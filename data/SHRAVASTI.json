@@ -1,0 +1,7874 @@
+[
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510100105",
+    "school_name": "COMPOSITE K.U.P.S. GILAULA [9510100105]",
+    "lat": 27.5457889,
+    "lon": 81.8014903
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106102",
+    "school_name": "COMPOSITE P.M.S. BHAUNSAWA [9510106102]",
+    "lat": 27.6012807,
+    "lon": 81.7273433
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107703",
+    "school_name": "COMPOSITE P.M.S. KESHWAPUR PAJAWA [9510107703]",
+    "lat": 27.6319124,
+    "lon": 81.7633351
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102702",
+    "school_name": "COMPOSITE P.M.S. DIKRA [9510102702]",
+    "lat": 27.6111173,
+    "lon": 81.8055264
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510103705",
+    "school_name": "COMPOSITE P.M.S. KOKALWARA [9510103705]",
+    "lat": 27.6077478,
+    "lon": 81.742636
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106406",
+    "school_name": "COMPOSITE P.M.S.AKARA [9510106406]",
+    "lat": 27.6750363,
+    "lon": 81.7904923
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510100112",
+    "school_name": "COMPOSITE P.M.S.BHIKARIPUR MASDI [9510100112]",
+    "lat": 27.5075801,
+    "lon": 81.7718182
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109306",
+    "school_name": "COMPOSITE P.M.S.BARDEHRA [9510109306]",
+    "lat": 27.6811528,
+    "lon": 81.7759993
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109603",
+    "school_name": "COMPOSITE P.M.S.DIKAULI [9510109603]",
+    "lat": 27.6532759,
+    "lon": 81.7368228
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510100111",
+    "school_name": "COMPOSITE P.M.S.DARZIPURWA TILAKPUR [9510100111]",
+    "lat": 27.5574722,
+    "lon": 81.7861635
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510103704",
+    "school_name": "COMPOSITE P.M.S.GOPALPUR [9510103704]",
+    "lat": 27.5903746,
+    "lon": 81.7891563
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510100113",
+    "school_name": "COMPOSITE P.M.S.DANDAULI [9510100113]",
+    "lat": 27.5160698,
+    "lon": 81.7871923
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102905",
+    "school_name": "COMPOSITE P.M.S.KALYANPUR [9510102905]",
+    "lat": 27.6515429,
+    "lon": 81.8433061
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102605",
+    "school_name": "COMPOSITE P.M.S.HARIVANSHPUR [9510102605]",
+    "lat": 27.5783946,
+    "lon": 81.8407579
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510110502",
+    "school_name": "COMPOSITE P.M.S.KASHIYAPUR [9510110502]",
+    "lat": 27.6515309,
+    "lon": 81.8524677
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510101105",
+    "school_name": "COMPOSITE P.M.S.KOTMUBARAKPUR [9510101105]",
+    "lat": 27.5235626,
+    "lon": 81.8241278
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111003",
+    "school_name": "COMPOSITE P.M.S.NIBABHARI [9510111003]",
+    "lat": 27.7192626,
+    "lon": 81.8034715
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102603",
+    "school_name": "COMPOSITE P.M.S.MANIKAURA [9510102603]",
+    "lat": 27.5691223,
+    "lon": 81.8407079
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111702",
+    "school_name": "COMPOSITE P.M.S.RAM NAGAR [9510111702]",
+    "lat": 27.6102457,
+    "lon": 81.8536973
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107803",
+    "school_name": "COMPOSITE P.M.S.RATNAPUR [9510107803]",
+    "lat": 27.6395386,
+    "lon": 81.7106852
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510101106",
+    "school_name": "COMPOSITE P.M.S.RAMPUR PAIDA [9510101106]",
+    "lat": 27.5541837,
+    "lon": 81.8468544
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109904",
+    "school_name": "COMPOSITE P.M.S.TULSIPUR [9510109904]",
+    "lat": 27.6855513,
+    "lon": 81.7144076
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111902",
+    "school_name": "COMPOSITE P.M.S.SEHNIYA [9510111902]",
+    "lat": 27.6331205,
+    "lon": 81.8762892
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510101104",
+    "school_name": "COMPOSITE P.M.S.PIPRA GOSAIN GILAULA [9510101104]",
+    "lat": 27.5669337,
+    "lon": 81.8328875
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107807",
+    "school_name": "COMPOSITE P.M.S.TURAHINI BALRAM [9510107807]",
+    "lat": 27.6366925,
+    "lon": 81.7395585
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510104902",
+    "school_name": "COMPOSITE P.M.S.PAREWPUR [9510104902]",
+    "lat": 27.56436,
+    "lon": 81.7090333
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109305",
+    "school_name": "COMPOSITE P.M.S.UTTAMAPUR [9510109305]",
+    "lat": 27.6760829,
+    "lon": 81.7304531
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102904",
+    "school_name": "COMPOSITE SCHOOL BEDAURA [9510102904]",
+    "lat": 27.6696156,
+    "lon": 81.8523968
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510104702",
+    "school_name": "COMPOSITE PMS. GUTUHURU [9510104702]",
+    "lat": 27.6161746,
+    "lon": 81.7572472
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510115501",
+    "school_name": "COMPOSITE SCHOOL BALGAR SINGH PURWA [9510115501]",
+    "lat": 27.5232983,
+    "lon": 81.80024
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107902",
+    "school_name": "COMPOSITE U.P.S. AURAIYA TIKAI [9510107902]",
+    "lat": 27.6284836,
+    "lon": 81.723254
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510100203",
+    "school_name": "COMPOSITE U.P.S. CHANDRAWAN [9510100203]",
+    "lat": 27.539501,
+    "lon": 81.7907499
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510104202",
+    "school_name": "COMPOSITE U.P.S. DOOB KALA [9510104202]",
+    "lat": 27.6337937,
+    "lon": 81.7912778
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510115001",
+    "school_name": "COMPOSITE U.P.S. EKGHARWA [9510115001]",
+    "lat": 27.5322606,
+    "lon": 81.826202
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109802",
+    "school_name": "COMPOSITE U.P.S. GUJARWARA [9510109802]",
+    "lat": 27.6601424,
+    "lon": 81.7406319
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510108803",
+    "school_name": "COMPOSITE U.P.S. BHITIYA CHICHRI [9510108803]",
+    "lat": 27.6418177,
+    "lon": 81.6724266
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106302",
+    "school_name": "COMPOSITE U.P.S. EKDANGWA [9510106302]",
+    "lat": 27.6042774,
+    "lon": 81.7210906
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109307",
+    "school_name": "COMPOSITE U.P.S. KAKANDHOO [9510109307]",
+    "lat": 27.6809821,
+    "lon": 81.7515326
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111502",
+    "school_name": "COMPOSITE U.P.S. GAUHANIYA [9510111502]",
+    "lat": 27.6331418,
+    "lon": 81.8764967
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510115601",
+    "school_name": "COMPOSITE U.P.S. KALYANPUR BHITAURARAMSA [9510115601]",
+    "lat": 27.5749051,
+    "lon": 81.8011673
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107102",
+    "school_name": "COMPOSITE U.P.S. LAKHAHI KHAS [9510107102]",
+    "lat": 27.668671,
+    "lon": 81.8180474
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510103103",
+    "school_name": "COMPOSITE U.P.S. KATAR [9510103103]",
+    "lat": 27.5934817,
+    "lon": 81.8171817
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106409",
+    "school_name": "COMPOSITE U.P.S. NEWARIYA [9510106409]",
+    "lat": 27.6764721,
+    "lon": 81.7901506
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510104803",
+    "school_name": "COMPOSITE U.P.S. PACHDEWARI MAFI [9510104803]",
+    "lat": 27.5974472,
+    "lon": 81.7781108
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510110702",
+    "school_name": "COMPOSITE U.P.S. VISHUNAPUR [9510110702]",
+    "lat": 27.633503,
+    "lon": 81.8285629
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111102",
+    "school_name": "COMPOSITE U.P.S. NAKAHA DHARMNAGAR [9510111102]",
+    "lat": 27.7251584,
+    "lon": 81.7867871
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510105103",
+    "school_name": "COMPOSITE U.P.S.BAGHBANI [9510105103]",
+    "lat": 27.5812175,
+    "lon": 81.6968195
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510116101",
+    "school_name": "COMPOSITE U.P.S. REDGAWAN [9510116101]",
+    "lat": 27.53706,
+    "lon": 81.805425
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107602",
+    "school_name": "COMPOSITE U.P.S.GILAULI [9510107602]",
+    "lat": 27.6460349,
+    "lon": 81.779853
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510108402",
+    "school_name": "COMPOSITE U.P.S.RAMPUR KODRI [9510108402]",
+    "lat": 27.6588155,
+    "lon": 81.7055664
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510101602",
+    "school_name": "COMPOSITE UPS HARILLA [9510101602]",
+    "lat": 27.5707626,
+    "lon": 81.8154103
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510103302",
+    "school_name": "COMPOSITE U.P.S. LAKHNA [9510103302]",
+    "lat": 27.6294609,
+    "lon": 81.8127894
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111202",
+    "school_name": "COMPOSITE U.P.S.BHAWANI NAGAR [9510111202]",
+    "lat": 27.7171205,
+    "lon": 81.8311457
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510112501",
+    "school_name": "P S RAGHUNATHPUR [9510112501]",
+    "lat": 27.6902683,
+    "lon": 81.8088267
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102502",
+    "school_name": "P.M.S.KHARAILA [9510102502]",
+    "lat": 27.555374,
+    "lon": 81.8636443
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107806",
+    "school_name": "P.M.S.CHANDRAKHA BUJURG [9510107806]",
+    "lat": 27.6759963,
+    "lon": 81.6968016
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510105502",
+    "school_name": "P.M.S. MEERAMAU [9510105502]",
+    "lat": 27.5926675,
+    "lon": 81.7053031
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106404",
+    "school_name": "P.M.S. KHURUHARI [9510106404]",
+    "lat": 27.6597791,
+    "lon": 81.7604149
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510116201",
+    "school_name": "P.M.S. AMWA [9510116201]",
+    "lat": 27.6376282,
+    "lon": 81.8169432
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109304",
+    "school_name": "P.M.S.MANIHAR TARA [9510109304]",
+    "lat": 27.6874091,
+    "lon": 81.6914766
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510108302",
+    "school_name": "P.M.S. DHUSWA [9510108302]",
+    "lat": 27.6410022,
+    "lon": 81.6957687
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510110802",
+    "school_name": "P.M.S. RAMNAGRA [9510110802]",
+    "lat": 27.6605196,
+    "lon": 81.837519
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510110902",
+    "school_name": "P.M.S.PAKARIYA [9510110902]",
+    "lat": 27.6545325,
+    "lon": 81.8212107
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111302",
+    "school_name": "P.M.S.KISHUNPUR CHANDANBHARI [9510111302]",
+    "lat": 27.7420869,
+    "lon": 81.7920793
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107805",
+    "school_name": "P.M.S.MOHRANIA [9510107805]",
+    "lat": 27.6489481,
+    "lon": 81.7375067
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102604",
+    "school_name": "P.M.S.RAIPUR VILELA [9510102604]",
+    "lat": 27.6025821,
+    "lon": 81.8321325
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106002",
+    "school_name": "P.M.S.VIJAIYPUR SISAWA [9510106002]",
+    "lat": 27.5953612,
+    "lon": 81.7303251
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106408",
+    "school_name": "P.M.S.SHANKARPUR [9510106408]",
+    "lat": 27.6836215,
+    "lon": 81.8111431
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107003",
+    "school_name": "P.S. AMWA [9510107003]",
+    "lat": 27.6403011,
+    "lon": 81.808152
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510128601",
+    "school_name": "P.S. BEDSERI [9510128601]",
+    "lat": 27.6675182,
+    "lon": 81.8096787
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102907",
+    "school_name": "P.S. BEDSARA [9510102907]",
+    "lat": 27.6498367,
+    "lon": 81.8524011
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510129001",
+    "school_name": "P.S. AHIRANPURWA [9510129001]",
+    "lat": 27.5913204,
+    "lon": 81.841128
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111004",
+    "school_name": "P.S. BAIRAGI PURWA [9510111004]",
+    "lat": 27.7345903,
+    "lon": 81.8165948
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510130101",
+    "school_name": "P.S. BAIBHI [9510130101]",
+    "lat": 27.664785,
+    "lon": 81.7756867
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510129201",
+    "school_name": "P.S. BHAGDAHA PURWA [9510129201]",
+    "lat": 27.5825718,
+    "lon": 81.7385501
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510115901",
+    "school_name": "P.S. BHADAI PUR [9510115901]",
+    "lat": 27.6215086,
+    "lon": 81.7115292
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109704",
+    "school_name": "P.S. BHARI GAON [9510109704]",
+    "lat": 27.6648272,
+    "lon": 81.7678118
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510128101",
+    "school_name": "P.S. BHITHIYA [9510128101]",
+    "lat": 27.6357728,
+    "lon": 81.7494916
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510100603",
+    "school_name": "P.S. CHAYAN SINGH PURWA [9510100603]",
+    "lat": 27.5854427,
+    "lon": 81.7839994
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510130001",
+    "school_name": "P.S. CHOTKI DUBE [9510130001]",
+    "lat": 27.6337101,
+    "lon": 81.7725792
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510128501",
+    "school_name": "P.S. DUGHARA [9510128501]",
+    "lat": 27.6880212,
+    "lon": 81.8019723
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102906",
+    "school_name": "P.S. KACHNAPUR [9510102906]",
+    "lat": 27.6433323,
+    "lon": 81.8422365
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510114201",
+    "school_name": "P.S. KAHARI [9510114201]",
+    "lat": 27.6025034,
+    "lon": 81.802322
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510115301",
+    "school_name": "P.S. ITRAURI [9510115301]",
+    "lat": 27.6400594,
+    "lon": 81.674216
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510115401",
+    "school_name": "P.S. KHARKHARA PURWA [9510115401]",
+    "lat": 27.5208298,
+    "lon": 81.8164061
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510129401",
+    "school_name": "P.S. DURGAPUR [9510129401]",
+    "lat": 27.6712502,
+    "lon": 81.7922581
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107702",
+    "school_name": "P.S. KESHWAPUR [9510107702]",
+    "lat": 27.6383142,
+    "lon": 81.7610948
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510112806",
+    "school_name": "P.S. KODRI KHURD [9510112806]",
+    "lat": 27.6403623,
+    "lon": 81.8697238
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510128801",
+    "school_name": "P.S. KUMHARANPURWA [9510128801]",
+    "lat": 27.5798523,
+    "lon": 81.7511841
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106602",
+    "school_name": "P.S. FATUHAPUR-II [9510106602]",
+    "lat": 27.675522,
+    "lon": 81.7925426
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510128901",
+    "school_name": "P.S. KHAMBHARA [9510128901]",
+    "lat": 27.6767194,
+    "lon": 81.7453715
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510116001",
+    "school_name": "P.S. LOHARI [9510116001]",
+    "lat": 27.6220238,
+    "lon": 81.8290694
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510113903",
+    "school_name": "P.S. MANIKAPUR KHURD [9510113903]",
+    "lat": 27.5900233,
+    "lon": 81.7585251
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510128401",
+    "school_name": "P.S. NANDAN PURWA [9510128401]",
+    "lat": 27.7424064,
+    "lon": 81.792056
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510129301",
+    "school_name": "P.S. NIBIYAPURWA [9510129301]",
+    "lat": 27.6427124,
+    "lon": 81.8160468
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510125001",
+    "school_name": "P.S. NIRHA [9510125001]",
+    "lat": 27.6622415,
+    "lon": 81.7241005
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510114002",
+    "school_name": "P.S. PARSIYA [9510114002]",
+    "lat": 27.6109961,
+    "lon": 81.8034765
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510128301",
+    "school_name": "P.S. SAGARI PURWA [9510128301]",
+    "lat": 27.5858482,
+    "lon": 81.8130346
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510112502",
+    "school_name": "P.S. RAGHUNATHPUR (GOPALPUR) [9510112502]",
+    "lat": 27.5975467,
+    "lon": 81.7919171
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510115801",
+    "school_name": "P.S. PARSIYA BHAWANI NAGAR [9510115801]",
+    "lat": 27.6907509,
+    "lon": 81.8284134
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510114402",
+    "school_name": "P.S. PIPRI [9510114402]",
+    "lat": 27.6782122,
+    "lon": 81.712618
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102402",
+    "school_name": "P.S. SAUTAN PURWA [9510102402]",
+    "lat": 27.5490464,
+    "lon": 81.8400249
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510129101",
+    "school_name": "P.S. PIPRAHAN PURWA [9510129101]",
+    "lat": 27.5790284,
+    "lon": 81.78024
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111402",
+    "school_name": "P.S. RAMGARHI-2 [9510111402]",
+    "lat": 27.6879042,
+    "lon": 81.7935312
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510101804",
+    "school_name": "P.S. SHIVALAPURWA [9510101804]",
+    "lat": 27.5282513,
+    "lon": 81.8086012
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510115201",
+    "school_name": "P.S. SHIV BALAK PURWA [9510115201]",
+    "lat": 27.540448,
+    "lon": 81.8048191
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510101805",
+    "school_name": "P.S. SHIVPURWA [9510101805]",
+    "lat": 27.5384062,
+    "lon": 81.8263641
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510128701",
+    "school_name": "P.S. SOHARWAPURWA [9510128701]",
+    "lat": 27.5593216,
+    "lon": 81.7183542
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109303",
+    "school_name": "P.S.ADRAI [9510109303]",
+    "lat": 27.6931955,
+    "lon": 81.7104865
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510105401",
+    "school_name": "P.S.AGARDIHA [9510105401]",
+    "lat": 27.5845854,
+    "lon": 81.7052531
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107301",
+    "school_name": "P.S.AHIRAGHASI [9510107301]",
+    "lat": 27.6312661,
+    "lon": 81.8137256
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510101501",
+    "school_name": "P.S.ASWA [9510101501]",
+    "lat": 27.5600294,
+    "lon": 81.8348485
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510108201",
+    "school_name": "P.S.BARAWAN HARGUN [9510108201]",
+    "lat": 27.626755,
+    "lon": 81.7123217
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510100801",
+    "school_name": "P.S.BANTWARA [9510100801]",
+    "lat": 27.5331446,
+    "lon": 81.7813977
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510100301",
+    "school_name": "P.S.AURAIYA NIDHAN [9510100301]",
+    "lat": 27.5712337,
+    "lon": 81.787012
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510105101",
+    "school_name": "P.S.BAGHBANI [9510105101]",
+    "lat": 27.5976869,
+    "lon": 81.6956847
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510105801",
+    "school_name": "P.S.BELWA KHATIB [9510105801]",
+    "lat": 27.5694328,
+    "lon": 81.7535774
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106402",
+    "school_name": "P.S.BETAUNI [9510106402]",
+    "lat": 27.6501801,
+    "lon": 81.8010849
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510112201",
+    "school_name": "P.S.BHAGWANPUR [9510112201]",
+    "lat": 27.5840057,
+    "lon": 81.8027932
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510105601",
+    "school_name": "P.S.BHARAURA [9510105601]",
+    "lat": 27.5850639,
+    "lon": 81.7073404
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510108701",
+    "school_name": "P.S.BHITHIYA [9510108701]",
+    "lat": 27.6358768,
+    "lon": 81.7495555
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510103001",
+    "school_name": "P.S.BHITHAURA RAMSAHAI [9510103001]",
+    "lat": 27.55252,
+    "lon": 81.7754551
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106201",
+    "school_name": "P.S.CHANDANPUR BARHAITARA [9510106201]",
+    "lat": 27.6028521,
+    "lon": 81.7414454
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510108501",
+    "school_name": "P.S.CHANDARKHA BUJURG [9510108501]",
+    "lat": 27.6649453,
+    "lon": 81.6952971
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510103901",
+    "school_name": "P.S.CHETIYA MURAR [9510103901]",
+    "lat": 27.6091267,
+    "lon": 81.8034432
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510105901",
+    "school_name": "P.S.DHOBI PURWA [9510105901]",
+    "lat": 27.5576465,
+    "lon": 81.726905
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510100401",
+    "school_name": "P.S.DAMAWAN [9510100401]",
+    "lat": 27.5538149,
+    "lon": 81.7727208
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102001",
+    "school_name": "P.S.DARJI PURWA [9510102001]",
+    "lat": 27.5405511,
+    "lon": 81.8242469
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510108301",
+    "school_name": "P.S.DHUSWA [9510108301]",
+    "lat": 27.6418282,
+    "lon": 81.6960115
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107001",
+    "school_name": "P.S.EMLIYA NARAYAN [9510107001]",
+    "lat": 27.6588157,
+    "lon": 81.8239732
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510104601",
+    "school_name": "P.S.DHAINSARA [9510104601]",
+    "lat": 27.6202847,
+    "lon": 81.7366936
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510108101",
+    "school_name": "P.S.DHANAUPUR [9510108101]",
+    "lat": 27.6376944,
+    "lon": 81.7227335
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510104001",
+    "school_name": "P.S.GHORMA MATHA [9510104001]",
+    "lat": 27.6167589,
+    "lon": 81.7920634
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106601",
+    "school_name": "P.S.FATUHAPUR [9510106601]",
+    "lat": 27.679355,
+    "lon": 81.8099165
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510104002",
+    "school_name": "P.S.GHORMA PARSIYA [9510104002]",
+    "lat": 27.6097801,
+    "lon": 81.7947921
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510100102",
+    "school_name": "P.S.GILAULA -II [9510100102]",
+    "lat": 27.5470146,
+    "lon": 81.7993765
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102401",
+    "school_name": "P.S.GORARI [9510102401]",
+    "lat": 27.5557042,
+    "lon": 81.8417323
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510101201",
+    "school_name": "P.S.HARNAMAR [9510101201]",
+    "lat": 27.5437135,
+    "lon": 81.8113343
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510103401",
+    "school_name": "P.S.KASHIPUR MOOSA [9510103401]",
+    "lat": 27.6147418,
+    "lon": 81.8315867
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510108601",
+    "school_name": "P.S.JIGNIYA [9510108601]",
+    "lat": 27.6556475,
+    "lon": 81.7001171
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510105102",
+    "school_name": "P.S.KEDARPURWA [9510105102]",
+    "lat": 27.5899093,
+    "lon": 81.6985398
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510100601",
+    "school_name": "P.S.KATAHA [9510100601]",
+    "lat": 27.5801818,
+    "lon": 81.7812653
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111601",
+    "school_name": "P.S.KERWANIYA [9510111601]",
+    "lat": 27.6116897,
+    "lon": 81.8528985
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510104501",
+    "school_name": "P.S.HARIHAR PUR [9510104501]",
+    "lat": 27.6132951,
+    "lon": 81.7381396
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107501",
+    "school_name": "P.S.KHAIRA KALA [9510107501]",
+    "lat": 27.6345443,
+    "lon": 81.8026911
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102602",
+    "school_name": "P.S.HASNA BHARI [9510102602]",
+    "lat": 27.5756931,
+    "lon": 81.8533418
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107401",
+    "school_name": "P.S.KHAIRAGHASI [9510107401]",
+    "lat": 27.6504026,
+    "lon": 81.8048431
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102501",
+    "school_name": "P.S.KHARAILA [9510102501]",
+    "lat": 27.5499082,
+    "lon": 81.860336
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510104301",
+    "school_name": "P.S.KHEWNAYE [9510104301]",
+    "lat": 27.5856348,
+    "lon": 81.7497363
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107201",
+    "school_name": "P.S.KHURHARI [9510107201]",
+    "lat": 27.6585088,
+    "lon": 81.7642753
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111301",
+    "school_name": "P.S.KISHUNPUR CHANDANBHARI [9510111301]",
+    "lat": 27.7420869,
+    "lon": 81.7920793
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510105701",
+    "school_name": "P.S.KURBENI [9510105701]",
+    "lat": 27.5589778,
+    "lon": 81.7186962
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106701",
+    "school_name": "P.S.LAXMAN NAGAR [9510106701]",
+    "lat": 27.6792438,
+    "lon": 81.8094835
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109401",
+    "school_name": "P.S.LALKAINDUA [9510109401]",
+    "lat": 27.6921293,
+    "lon": 81.7474231
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510103701",
+    "school_name": "P.S.LENGRI GOOLAR [9510103701]",
+    "lat": 27.5976423,
+    "lon": 81.7659273
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510110101",
+    "school_name": "P.S.LOHRASPUR NIRHA [9510110101]",
+    "lat": 27.6717598,
+    "lon": 81.735781
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510112001",
+    "school_name": "P.S.MADHYA NAGAR [9510112001]",
+    "lat": 27.6165618,
+    "lon": 81.898464
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510105301",
+    "school_name": "P.S.MAHORI [9510105301]",
+    "lat": 27.5717467,
+    "lon": 81.7065705
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510110201",
+    "school_name": "P.S.MANIHAR TARA [9510110201]",
+    "lat": 27.6912233,
+    "lon": 81.6865725
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109501",
+    "school_name": "P.S.MALBHAUKHARA [9510109501]",
+    "lat": 27.6631627,
+    "lon": 81.7114656
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510104904",
+    "school_name": "P.S.MANADOL [9510104904]",
+    "lat": 27.5629565,
+    "lon": 81.7487907
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510105001",
+    "school_name": "P.S.MANOHRAPUR [9510105001]",
+    "lat": 27.5743421,
+    "lon": 81.691426
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510101901",
+    "school_name": "P.S.MOHAMMADAPUR [9510101901]",
+    "lat": 27.5393842,
+    "lon": 81.8190309
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510101601",
+    "school_name": "P.S.MANSUKHA [9510101601]",
+    "lat": 27.5739973,
+    "lon": 81.8257051
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510105501",
+    "school_name": "P.S.MEERAMAU [9510105501]",
+    "lat": 27.5933308,
+    "lon": 81.7157451
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109001",
+    "school_name": "P.S.MOHRANIYA [9510109001]",
+    "lat": 27.6492882,
+    "lon": 81.7310091
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510110401",
+    "school_name": "P.S.NARAYANPUR [9510110401]",
+    "lat": 27.6513916,
+    "lon": 81.8277303
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510104401",
+    "school_name": "P.S.NAGRAURA [9510104401]",
+    "lat": 27.5885079,
+    "lon": 81.772242
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111001",
+    "school_name": "P.S.NIBABHARI [9510111001]",
+    "lat": 27.7120631,
+    "lon": 81.8029342
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102102",
+    "school_name": "P.S.NAUN PURWA [9510102102]",
+    "lat": 27.5254859,
+    "lon": 81.8165659
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510110901",
+    "school_name": "P.S.PAKARIYA [9510110901]",
+    "lat": 27.6619274,
+    "lon": 81.8207441
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106501",
+    "school_name": "P.S.PARANPUR [9510106501]",
+    "lat": 27.6630346,
+    "lon": 81.8076389
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510110701",
+    "school_name": "P.S.PRAHLADA [9510110701]",
+    "lat": 27.645544,
+    "lon": 81.8225885
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510104802",
+    "school_name": "P.S.PARSAULI [9510104802]",
+    "lat": 27.635312,
+    "lon": 81.7898089
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510103501",
+    "school_name": "P.S.RAIPUR PYARE [9510103501]",
+    "lat": 27.6009571,
+    "lon": 81.8437079
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109302",
+    "school_name": "P.S.PURKHIAPUR [9510109302]",
+    "lat": 27.6848831,
+    "lon": 81.7361163
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102201",
+    "school_name": "P.S.RAJAPUR KHURD [9510102201]",
+    "lat": 27.5187648,
+    "lon": 81.8381775
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102601",
+    "school_name": "P.S.RAIPUR VILELA [9510102601]",
+    "lat": 27.6041233,
+    "lon": 81.83317
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510102801",
+    "school_name": "P.S.RAIMUNIYA [9510102801]",
+    "lat": 27.622444,
+    "lon": 81.8246563
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111401",
+    "school_name": "P.S.RAMGARHI [9510111401]",
+    "lat": 27.6331418,
+    "lon": 81.8764967
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510108901",
+    "school_name": "P.S.RAMWAPUR MAFI [9510108901]",
+    "lat": 27.6381775,
+    "lon": 81.6731892
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106901",
+    "school_name": "P.S.SHAHPUR KATHAUTIYA [9510106901]",
+    "lat": 27.6565609,
+    "lon": 81.8017072
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510101401",
+    "school_name": "P.S.SHAHPUR BARA [9510101401]",
+    "lat": 27.574957,
+    "lon": 81.8222654
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510109101",
+    "school_name": "P.S.SONWA [9510109101]",
+    "lat": 27.6569673,
+    "lon": 81.7530058
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510110801",
+    "school_name": "P.S.RAMNAGRA [9510110801]",
+    "lat": 27.6603982,
+    "lon": 81.837633
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510111801",
+    "school_name": "P.S.SINGHJOT DIGAULI [9510111801]",
+    "lat": 27.6295163,
+    "lon": 81.8400907
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510107804",
+    "school_name": "P.S.SURJAPUR [9510107804]",
+    "lat": 27.6246001,
+    "lon": 81.7452873
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510100501",
+    "school_name": "P.S.TILAKPUR [9510100501]",
+    "lat": 27.5521427,
+    "lon": 81.7829909
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510101101",
+    "school_name": "P.S.SUBIKHA [9510101101]",
+    "lat": 27.5604562,
+    "lon": 81.8153994
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510108001",
+    "school_name": "P.S.TIKAR ALLADAD [9510108001]",
+    "lat": 27.6172166,
+    "lon": 81.7241637
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510110603",
+    "school_name": "P.S.VISHUNAPUR-2 [9510110603]",
+    "lat": 27.633503,
+    "lon": 81.8285629
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510106001",
+    "school_name": "P.S.VIJAIYPUR SISAWA [9510106001]",
+    "lat": 27.5647909,
+    "lon": 81.7306671
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510103903",
+    "school_name": "U.P.S. CHETIYA MURAR [9510103903]",
+    "lat": 27.6080899,
+    "lon": 81.8094252
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510100302",
+    "school_name": "U.P.S AURAIYA NIDHAN [9510100302]",
+    "lat": 27.5735241,
+    "lon": 81.7880895
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510114001",
+    "school_name": "U.P.S. GHORMA PARSIA [9510114001]",
+    "lat": 27.617239,
+    "lon": 81.7921322
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510115701",
+    "school_name": "U.P.S. MOHRANIYA DEEH [9510115701]",
+    "lat": 27.6370106,
+    "lon": 81.818508
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510105702",
+    "school_name": "U.P.S. KURBENI [9510105702]",
+    "lat": 27.5852982,
+    "lon": 81.718545
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510101107",
+    "school_name": "U.P.S. SUVIKHA [9510101107]",
+    "lat": 27.5583516,
+    "lon": 81.8157332
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510108805",
+    "school_name": "U.P.S. CHICHRI [9510108805]",
+    "lat": 27.6464952,
+    "lon": 81.7988489
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510113902",
+    "school_name": "U.P.S. KHEWNAI MANIKAPUR KHURD [9510113902]",
+    "lat": 27.5876678,
+    "lon": 81.7587131
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510113201",
+    "school_name": "U.P.S. TRIBHAWANA [9510113201]",
+    "lat": 27.6351675,
+    "lon": 81.8304626
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209202",
+    "school_name": "COMPOSITE JHS RAJAPUR RANI [9510209202]",
+    "lat": 27.6977521,
+    "lon": 81.936423
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "GILAULA",
+    "school_id": "9510104402",
+    "school_name": "U.P.S. NAGRAURA [9510104402]",
+    "lat": 27.5891774,
+    "lon": 81.7743144
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206902",
+    "school_name": "COMPOSITE JHS KHAIRI KALAN [9510206902]",
+    "lat": 27.7032054,
+    "lon": 81.8915715
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510216701",
+    "school_name": "COMPOSITE P.M.S MUJHENA [9510216701]",
+    "lat": 27.6513325,
+    "lon": 81.8914844
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510213701",
+    "school_name": "COMPOSITE P.M.S MAJGAWAN [9510213701]",
+    "lat": 27.7064613,
+    "lon": 81.8381197
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209808",
+    "school_name": "COMPOSITE P.M.S BHINGA II [9510209808]",
+    "lat": 27.7083372,
+    "lon": 81.9358491
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510204502",
+    "school_name": "COMPOSITE P.M.S.HARIHARPUR RANI [9510204502]",
+    "lat": 27.7123388,
+    "lon": 81.8673389
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510205702",
+    "school_name": "COMPOSITE P.M.S. CHITAIPUR [9510205702]",
+    "lat": 27.660723,
+    "lon": 81.899761
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510217801",
+    "school_name": "COMPOSITE P.M.S. BINDOHWA [9510217801]",
+    "lat": 27.6906189,
+    "lon": 81.9628572
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209502",
+    "school_name": "COMPOSITE P.M.S. LAKHAHI BENI NAGAR [9510209502]",
+    "lat": 27.6672815,
+    "lon": 82.0000071
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510200602",
+    "school_name": "COMPOSITE P.M.S.PARSA DEHARIYA [9510200602]",
+    "lat": 27.8116267,
+    "lon": 81.83601
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201902",
+    "school_name": "COMPOSITE P.M.S. SULTANJOT [9510201902]",
+    "lat": 27.7731826,
+    "lon": 81.806893
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209002",
+    "school_name": "COMPOSITE P.M.S.SEMRI CHAKPIHANI [9510209002]",
+    "lat": 27.6367353,
+    "lon": 81.9462583
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201403",
+    "school_name": "COMPOSITE P.M.S.MACHHRIHWA [9510201403]",
+    "lat": 27.7715582,
+    "lon": 81.8779203
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510215801",
+    "school_name": "COMPOSITE P.M.S. LALPUR MAHRI [9510215801]",
+    "lat": 27.7717418,
+    "lon": 81.8955399
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510204002",
+    "school_name": "COMPOSITE P.S.PATNA KHARGAURA  [9510204002]",
+    "lat": 27.6866361,
+    "lon": 81.8780629
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202301",
+    "school_name": "COMPOSITE P.S.BHANGHA  [9510202301]",
+    "lat": 27.7380378,
+    "lon": 81.8314195
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202003",
+    "school_name": "COMPOSITE P.M.S.SHIVGARH KALA [9510202003]",
+    "lat": 27.7705426,
+    "lon": 81.8190356
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510210002",
+    "school_name": "COMPOSITE U,P.S. CHAHALWA [9510210002]",
+    "lat": 27.7345068,
+    "lon": 81.8977137
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201802",
+    "school_name": "COMPOSITE U.P.S ASHARFA BAZAR [9510201802]",
+    "lat": 27.7906026,
+    "lon": 81.7939094
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510217001",
+    "school_name": "COMPOSITE U.P.S. ALI NAGAR DHARAM NAGAR [9510217001]",
+    "lat": 27.8037277,
+    "lon": 81.8287961
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510205602",
+    "school_name": "COMPOSITE U.P.S KHANPURWA [9510205602]",
+    "lat": 27.6814761,
+    "lon": 81.8937189
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209403",
+    "school_name": "COMPOSITE U.P.S. BHALUHIYA [9510209403]",
+    "lat": 27.6891582,
+    "lon": 81.8755311
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510200202",
+    "school_name": "COMPOSITE U.P.S. ASAN HARIYA [9510200202]",
+    "lat": 27.8772332,
+    "lon": 81.8582154
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202702",
+    "school_name": "COMPOSITE U.P.S. AILAHWA [9510202702]",
+    "lat": 27.7807215,
+    "lon": 81.8605114
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208902",
+    "school_name": "COMPOSITE U.P.S. KESHWA PUR [9510208902]",
+    "lat": 27.6112267,
+    "lon": 81.9486995
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510216502",
+    "school_name": "COMPOSITE U.P.S. JOGNI [9510216502]",
+    "lat": 27.6179419,
+    "lon": 81.903148
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510213401",
+    "school_name": "COMPOSITE U.P.S. DEHRIYA [9510213401]",
+    "lat": 27.8450883,
+    "lon": 81.8273833
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510212202",
+    "school_name": "COMPOSITE U.P.S. GULRA BANJARA [9510212202]",
+    "lat": 27.7166441,
+    "lon": 81.8724591
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207602",
+    "school_name": "COMPOSITE U.P.S. GORPURWA [9510207602]",
+    "lat": 27.6643637,
+    "lon": 81.9434226
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510204904",
+    "school_name": "COMPOSITE U.P.S. KHAJUHA [9510204904]",
+    "lat": 27.6850115,
+    "lon": 81.8355333
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209302",
+    "school_name": "COMPOSITE U.P.S. KISHUNPUR CHORWABHARI [9510209302]",
+    "lat": 27.6358053,
+    "lon": 81.9659664
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209702",
+    "school_name": "COMPOSITE U.P.S. NAUWWA GAON [9510209702]",
+    "lat": 27.6429334,
+    "lon": 81.9963844
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510204902",
+    "school_name": "COMPOSITE U.P.S. RAJGARWA [9510204902]",
+    "lat": 27.6882706,
+    "lon": 81.8532101
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510205002",
+    "school_name": "COMPOSITE U.P.S. PANDAY PURWA [9510205002]",
+    "lat": 27.6948954,
+    "lon": 81.8604491
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510204302",
+    "school_name": "COMPOSITE U.P.S. RAJA VIR PUR [9510204302]",
+    "lat": 27.7325689,
+    "lon": 81.8277303
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510203004",
+    "school_name": "COMPOSITE U.P.S. LAUKI PURWA [9510203004]",
+    "lat": 27.7596431,
+    "lon": 81.8962766
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202502",
+    "school_name": "COMPOSITE U.P.S. KOKAL [9510202502]",
+    "lat": 27.7468633,
+    "lon": 81.8232901
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208402",
+    "school_name": "COMPOSITE U.P.S. RAMKHADWA [9510208402]",
+    "lat": 27.6687298,
+    "lon": 81.9655915
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207402",
+    "school_name": "COMPOSITE U.P.S. SHIV BALAK PURWA [9510207402]",
+    "lat": 27.6686396,
+    "lon": 81.9063192
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209817",
+    "school_name": "COMPOSITE U.P.S. SATI CHAURA [9510209817]",
+    "lat": 27.7084771,
+    "lon": 81.9359085
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510218301",
+    "school_name": "COMPOSITE U.P.S. SHAH PUR KHALE [9510218301]",
+    "lat": 27.7847912,
+    "lon": 81.8223739
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510203902",
+    "school_name": "COMPOSITE U.P.S. SISWA [9510203902]",
+    "lat": 27.7006636,
+    "lon": 81.88751
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510203502",
+    "school_name": "COMPOSITE U.P.S. VARGA VARGI [9510203502]",
+    "lat": 27.7205078,
+    "lon": 81.9105336
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510210902",
+    "school_name": "P M S  KUNNANPUR [9510210902]",
+    "lat": 27.7003975,
+    "lon": 81.9369432
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510210701",
+    "school_name": "P S GULHARIYA [9510210701]",
+    "lat": 27.7204216,
+    "lon": 81.8548055
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510210901",
+    "school_name": "P S KUNNANPUR [9510210901]",
+    "lat": 27.7007158,
+    "lon": 81.9450408
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208302",
+    "school_name": "COMPOSITE U.P.S.BANSKUDI [9510208302]",
+    "lat": 27.6596843,
+    "lon": 81.9714254
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209102",
+    "school_name": "COMPOSITE UPS SAKTU PUR [9510209102]",
+    "lat": 27.6466157,
+    "lon": 81.9638799
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510205502",
+    "school_name": "P.M.S. DATT NAGAR [9510205502]",
+    "lat": 27.6726111,
+    "lon": 81.8676651
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208002",
+    "school_name": "P.M.S.BAIRAGI JOT [9510208002]",
+    "lat": 27.6636932,
+    "lon": 81.9829742
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510210601",
+    "school_name": "P S BASTHANWA [9510210601]",
+    "lat": 27.646455,
+    "lon": 81.9473978
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510210202",
+    "school_name": "P S NEWADA [9510210202]",
+    "lat": 27.6598392,
+    "lon": 81.9846723
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202304",
+    "school_name": "P.M.S.BHANGAHA [9510202304]",
+    "lat": 27.7396816,
+    "lon": 81.8312068
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209807",
+    "school_name": "P.M.S.BHINGA [9510209807]",
+    "lat": 27.706931,
+    "lon": 81.9369748
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207702",
+    "school_name": "P.M.S. KEWALPUR [9510207702]",
+    "lat": 27.6470237,
+    "lon": 81.926584
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206203",
+    "school_name": "P.M.S.GOTHWA [9510206203]",
+    "lat": 27.6451511,
+    "lon": 81.9046565
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207802",
+    "school_name": "P.M.S.K.AKBARPUR [9510207802]",
+    "lat": 27.6394402,
+    "lon": 81.9394278
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510210402",
+    "school_name": "P.M.S.K.SUKAIYA [9510210402]",
+    "lat": 27.7958008,
+    "lon": 81.8632425
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208602",
+    "school_name": "P.M.S.K.NAUBASTA [9510208602]",
+    "lat": 27.6305013,
+    "lon": 81.918525
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510216401",
+    "school_name": "P.S. ANANDI PURWA [9510216401]",
+    "lat": 27.6701596,
+    "lon": 81.9014716
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510210501",
+    "school_name": "P.M.S.K.LAXMANPUR ITWARIYA [9510210501]",
+    "lat": 27.7084795,
+    "lon": 81.9359067
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206602",
+    "school_name": "P.S. BANKATWA [9510206602]",
+    "lat": 27.7059383,
+    "lon": 81.9361532
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206904",
+    "school_name": "P.S. BADKI KHAIRI [9510206904]",
+    "lat": 27.6992099,
+    "lon": 81.9216818
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209006",
+    "school_name": "P.S. ASAIPURWA [9510209006]",
+    "lat": 27.622883,
+    "lon": 81.9462624
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209824",
+    "school_name": "P.S. BANDRAHA (UTTARI) [9510209824]",
+    "lat": 27.7084983,
+    "lon": 81.9358222
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510218601",
+    "school_name": "P.S. BANDRAHA (DAKSHINI) [9510218601]",
+    "lat": 27.7062585,
+    "lon": 81.9266251
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201202",
+    "school_name": "P.S. BADA MAHRAULI [9510201202]",
+    "lat": 27.7854347,
+    "lon": 81.8587949
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510211301",
+    "school_name": "P.S. BANKATWA [9510211301]",
+    "lat": 27.7147378,
+    "lon": 81.8453072
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209304",
+    "school_name": "P.S. BHAYAPURWA-3 [9510209304]",
+    "lat": 27.6169458,
+    "lon": 81.9771941
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510217301",
+    "school_name": "P.S. BELWA [9510217301]",
+    "lat": 27.6834283,
+    "lon": 81.8421573
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201603",
+    "school_name": "P.S. BHARTHA PURVI [9510201603]",
+    "lat": 27.7733665,
+    "lon": 81.8791251
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208603",
+    "school_name": "P.S. BHAWALPUR [9510208603]",
+    "lat": 27.641133,
+    "lon": 81.9396946
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510216301",
+    "school_name": "P.S. BHINUHANY [9510216301]",
+    "lat": 27.6879607,
+    "lon": 81.862507
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209004",
+    "school_name": "P.S. CHAK PIHANI [9510209004]",
+    "lat": 27.6369283,
+    "lon": 81.946225
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209303",
+    "school_name": "P.S. CHORWA BHARI [9510209303]",
+    "lat": 27.6332303,
+    "lon": 81.9717204
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510218201",
+    "school_name": "P.S. BHUD KULWA [9510218201]",
+    "lat": 27.7607693,
+    "lon": 81.8000598
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510211701",
+    "school_name": "P.S. BHITTHI [9510211701]",
+    "lat": 27.7147117,
+    "lon": 81.84583
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510210003",
+    "school_name": "P.S. CHAHALWA [9510210003]",
+    "lat": 27.7731826,
+    "lon": 81.806893
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510217101",
+    "school_name": "P.S. CHAMARAN PURWA [9510217101]",
+    "lat": 27.754399,
+    "lon": 81.7960792
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207704",
+    "school_name": "P.S. DEENAPURWA [9510207704]",
+    "lat": 27.6394954,
+    "lon": 81.9278516
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510216101",
+    "school_name": "P.S. GADDI PURWA [9510216101]",
+    "lat": 27.701145,
+    "lon": 81.8874764
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510216601",
+    "school_name": "P.S. GAUR DHOI [9510216601]",
+    "lat": 27.6302054,
+    "lon": 81.8842078
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510216201",
+    "school_name": "P.S. JAMUNANI [9510216201]",
+    "lat": 27.7244677,
+    "lon": 81.8637663
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510216801",
+    "school_name": "P.S. KAYAPUR [9510216801]",
+    "lat": 27.6243449,
+    "lon": 81.9311153
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510213402",
+    "school_name": "P.S. GODIYAN PURWA [9510213402]",
+    "lat": 27.8117781,
+    "lon": 81.8359476
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510216901",
+    "school_name": "P.S. KHALE KAKRA [9510216901]",
+    "lat": 27.7863123,
+    "lon": 81.8403203
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510217201",
+    "school_name": "P.S. HASNA PUR [9510217201]",
+    "lat": 27.6919214,
+    "lon": 81.8420738
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201005",
+    "school_name": "P.S. JARAILA PURWA [9510201005]",
+    "lat": 27.8076857,
+    "lon": 81.8466091
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201003",
+    "school_name": "P.S. KEWTANPURWA [9510201003]",
+    "lat": 27.7789252,
+    "lon": 81.8466108
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510216001",
+    "school_name": "P.S. LOKHADIYAN PURWA [9510216001]",
+    "lat": 27.7634632,
+    "lon": 81.8233569
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510218701",
+    "school_name": "P.S. LAL PUR [9510218701]",
+    "lat": 27.7718819,
+    "lon": 81.8772377
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206903",
+    "school_name": "P.S. KHALE PURWA [9510206903]",
+    "lat": 27.699934,
+    "lon": 81.935238
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510218901",
+    "school_name": "P.S. LONIYAN PURWA [9510218901]",
+    "lat": 27.7767303,
+    "lon": 81.8889063
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510219101",
+    "school_name": "P.S. ORI PURWA [9510219101]",
+    "lat": 27.7673917,
+    "lon": 81.8006234
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510218001",
+    "school_name": "P.S. NAVI NAGAR [9510218001]",
+    "lat": 27.8009267,
+    "lon": 81.8717286
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510217501",
+    "school_name": "P.S. MAJAUWA [9510217501]",
+    "lat": 27.606957,
+    "lon": 81.9245351
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510218401",
+    "school_name": "P.S. NAK CHIRWA [9510218401]",
+    "lat": 27.6257107,
+    "lon": 81.9567224
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510213403",
+    "school_name": "P.S. MOHAMMADPUR [9510213403]",
+    "lat": 27.8209266,
+    "lon": 81.8466175
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510205902",
+    "school_name": "P.S. PARAWAN [9510205902]",
+    "lat": 27.6401989,
+    "lon": 81.8768529
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510215701",
+    "school_name": "P.S. NEWADA [9510215701]",
+    "lat": 27.8221393,
+    "lon": 81.8410494
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202307",
+    "school_name": "P.S. PATAN PURWA [9510202307]",
+    "lat": 27.7252489,
+    "lon": 81.8331948
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510204101",
+    "school_name": "P.S. PATNA KHAS [9510204101]",
+    "lat": 27.6821173,
+    "lon": 81.8796269
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510218501",
+    "school_name": "P.S. PASIYAN PURWA [9510218501]",
+    "lat": 27.6658222,
+    "lon": 81.933751
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207703",
+    "school_name": "P.S. PURAINIYA [9510207703]",
+    "lat": 27.6519061,
+    "lon": 81.9359467
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510213901",
+    "school_name": "P.S. RAM LAL PURWA [9510213901]",
+    "lat": 27.6473715,
+    "lon": 81.9783363
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201004",
+    "school_name": "P.S. RAMPUR KAKRA-2 [9510201004]",
+    "lat": 27.7908983,
+    "lon": 81.8628909
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510211001",
+    "school_name": "P.S. SALARPUR [9510211001]",
+    "lat": 27.7296972,
+    "lon": 81.8345609
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209005",
+    "school_name": "P.S. SALAWAT PURWA [9510209005]",
+    "lat": 27.6333623,
+    "lon": 81.9380714
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209823",
+    "school_name": "P.S. SATTI CHAURA [9510209823]",
+    "lat": 27.7084394,
+    "lon": 81.935993
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510219201",
+    "school_name": "P.S. RATANPURWA [9510219201]",
+    "lat": 27.8119272,
+    "lon": 81.8548633
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510217601",
+    "school_name": "P.S. SHUKUL PURWA [9510217601]",
+    "lat": 27.6516678,
+    "lon": 81.8920954
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207803",
+    "school_name": "P.S. SEMRA KHURD [9510207803]",
+    "lat": 27.6456576,
+    "lon": 81.953652
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510211802",
+    "school_name": "P.S. TURSAMA [9510211802]",
+    "lat": 27.8855583,
+    "lon": 81.8438033
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207801",
+    "school_name": "P.S.AKBARPUR [9510207801]",
+    "lat": 27.6429739,
+    "lon": 81.9425359
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208801",
+    "school_name": "P.S.ACHLAPUR [9510208801]",
+    "lat": 27.6236142,
+    "lon": 81.9441046
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510210203",
+    "school_name": "P.S. VARANGA [9510210203]",
+    "lat": 27.823955,
+    "lon": 81.7978228
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510205201",
+    "school_name": "P.S.AMWA [9510205201]",
+    "lat": 27.6627191,
+    "lon": 81.8730077
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510200801",
+    "school_name": "P.S.BAHADUR PURWA [9510200801]",
+    "lat": 27.8204328,
+    "lon": 81.8532566
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207301",
+    "school_name": "P.S.AVDHOOT NAGAR [9510207301]",
+    "lat": 27.6704274,
+    "lon": 81.9264849
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510203601",
+    "school_name": "P.S.BALU PURWA [9510203601]",
+    "lat": 27.7281907,
+    "lon": 81.9079495
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206801",
+    "school_name": "P.S.BAGURAIYA [9510206801]",
+    "lat": 27.7086859,
+    "lon": 81.9104137
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510205101",
+    "school_name": "P.S.BASANTAPUR [9510205101]",
+    "lat": 27.6815294,
+    "lon": 81.8820159
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207101",
+    "school_name": "P.S.BHABHRAPUR [9510207101]",
+    "lat": 27.693705,
+    "lon": 81.953311
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510210301",
+    "school_name": "P.S.BARAHI PURWA [9510210301]",
+    "lat": 27.7005328,
+    "lon": 81.9370451
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510204601",
+    "school_name": "P.S.BANGHUSRA [9510204601]",
+    "lat": 27.7124619,
+    "lon": 81.8432815
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202901",
+    "school_name": "P.S.BHANGHI [9510202901]",
+    "lat": 27.7333077,
+    "lon": 81.8433535
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208001",
+    "school_name": "P.S.BAIRAGIJOT [9510208001]",
+    "lat": 27.6634662,
+    "lon": 81.9827585
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510203101",
+    "school_name": "P.S.BHANGRA MANIKA CHAUK [9510203101]",
+    "lat": 27.732871,
+    "lon": 81.8619515
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209401",
+    "school_name": "P.S.BHALUHIYA [9510209401]",
+    "lat": 27.642802,
+    "lon": 81.9736271
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209801",
+    "school_name": "P.S.BHINGA -I [9510209801]",
+    "lat": 27.7003975,
+    "lon": 81.9369432
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510205301",
+    "school_name": "P.S.BHAWNEYA PUR [9510205301]",
+    "lat": 27.6738531,
+    "lon": 81.8885445
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201601",
+    "school_name": "P.S.BHARTHA BELBHARIYA [9510201601]",
+    "lat": 27.7768685,
+    "lon": 81.8745661
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510203401",
+    "school_name": "P.S.CHAHLWA  -I [9510203401]",
+    "lat": 27.7357014,
+    "lon": 81.8918243
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208501",
+    "school_name": "P.S.CHAKWA [9510208501]",
+    "lat": 27.6863546,
+    "lon": 81.9618825
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201301",
+    "school_name": "P.S.DHARAM NAGAR [9510201301]",
+    "lat": 27.793361,
+    "lon": 81.8241998
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206101",
+    "school_name": "P.S.DONDRA [9510206101]",
+    "lat": 27.6549215,
+    "lon": 81.8939602
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510203402",
+    "school_name": "P.S.CHAHLWA  -II [9510203402]",
+    "lat": 27.735425,
+    "lon": 81.88866
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510205501",
+    "school_name": "P.S.DATTNAGAR [9510205501]",
+    "lat": 27.6726075,
+    "lon": 81.8696361
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510200301",
+    "school_name": "P.S.GHORDAURIYA [9510200301]",
+    "lat": 27.8856521,
+    "lon": 81.843761
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206501",
+    "school_name": "P.S.CHAILAHI [9510206501]",
+    "lat": 27.644678,
+    "lon": 81.9131814
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206201",
+    "school_name": "P.S.GOTHWA -I [9510206201]",
+    "lat": 27.6456558,
+    "lon": 81.9041844
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202801",
+    "school_name": "P.S.GORIYAN PURWA [9510202801]",
+    "lat": 27.7738723,
+    "lon": 81.8599516
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207501",
+    "school_name": "P.S.HALLAJOT [9510207501]",
+    "lat": 27.680465,
+    "lon": 81.9447866
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206202",
+    "school_name": "P.S.GOTHWA -II [9510206202]",
+    "lat": 27.642043,
+    "lon": 81.9027771
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206001",
+    "school_name": "P.S.HARIPUR [9510206001]",
+    "lat": 27.630197,
+    "lon": 81.8842377
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510203201",
+    "school_name": "P.S.JAGTA PUR [9510203201]",
+    "lat": 27.7481992,
+    "lon": 81.8655195
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510203801",
+    "school_name": "P.S.HARIHARPUR RANI -I [9510203801]",
+    "lat": 27.6970724,
+    "lon": 81.8615355
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510200101",
+    "school_name": "P.S.KAKARDARI [9510200101]",
+    "lat": 27.8999875,
+    "lon": 81.8117841
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510203802",
+    "school_name": "P.S.HARIHARPUR RANI -II [9510203802]",
+    "lat": 27.7097078,
+    "lon": 81.8721178
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206401",
+    "school_name": "P.S.JAUGARH [9510206401]",
+    "lat": 27.6362884,
+    "lon": 81.9093564
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206301",
+    "school_name": "P.S.KHARCH [9510206301]",
+    "lat": 27.6196014,
+    "lon": 81.8913791
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510200901",
+    "school_name": "P.S.JANKI NAGAR [9510200901]",
+    "lat": 27.8098582,
+    "lon": 81.8756807
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510200401",
+    "school_name": "P.S.LAXMANPUR KOTHI [9510200401]",
+    "lat": 27.8577929,
+    "lon": 81.8274024
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201402",
+    "school_name": "P.S.MACHHRIHWA -II [9510201402]",
+    "lat": 27.7807478,
+    "lon": 81.8661222
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207701",
+    "school_name": "P.S.KEWALPUR [9510207701]",
+    "lat": 27.6429478,
+    "lon": 81.9410697
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510210101",
+    "school_name": "P.S.KORARI [9510210101]",
+    "lat": 27.6987759,
+    "lon": 81.8471958
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209201",
+    "school_name": "P.S.MAKKAN PURWA [9510209201]",
+    "lat": 27.616928,
+    "lon": 81.9507324
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510203701",
+    "school_name": "P.S.MURFORWA [9510203701]",
+    "lat": 27.7115855,
+    "lon": 81.9103377
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207901",
+    "school_name": "P.S.PACHPAKRI [9510207901]",
+    "lat": 27.6659498,
+    "lon": 81.9562571
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201201",
+    "school_name": "P.S.MURWA MAHRAULI [9510201201]",
+    "lat": 27.7750478,
+    "lon": 81.8354019
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208601",
+    "school_name": "P.S.NAUBASTA [9510208601]",
+    "lat": 27.6267388,
+    "lon": 81.9198506
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510204201",
+    "school_name": "P.S.MANIKAPUR [9510204201]",
+    "lat": 27.7174037,
+    "lon": 81.8297795
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202601",
+    "school_name": "P.S.MATKHANWA [9510202601]",
+    "lat": 27.738835,
+    "lon": 81.83468
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201501",
+    "school_name": "P.S.NAUSHAHRA [9510201501]",
+    "lat": 27.7835349,
+    "lon": 81.8645117
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208701",
+    "school_name": "P.S.PARSAURA [9510208701]",
+    "lat": 27.626635,
+    "lon": 81.9198061
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207201",
+    "school_name": "P.S.PARSHURAMPUR [9510207201]",
+    "lat": 27.6802677,
+    "lon": 81.9242731
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510203001",
+    "school_name": "P.S.PATIJHEYA [9510203001]",
+    "lat": 27.7552252,
+    "lon": 81.8837169
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208502",
+    "school_name": "P.S.PURE GOKUL SINGH [9510208502]",
+    "lat": 27.6909996,
+    "lon": 81.9629571
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510204501",
+    "school_name": "P.S.PURE ADHARI [9510204501]",
+    "lat": 27.7254776,
+    "lon": 81.8574544
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206701",
+    "school_name": "P.S.PURE KHAIRI [9510206701]",
+    "lat": 27.699413,
+    "lon": 81.9217322
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510200701",
+    "school_name": "P.S.RAMPUR JABDI [9510200701]",
+    "lat": 27.817683,
+    "lon": 81.8631084
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201001",
+    "school_name": "P.S.RAMPUR KAKRA [9510201001]",
+    "lat": 27.8001017,
+    "lon": 81.8601287
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202401",
+    "school_name": "P.S.RASOOLPUR [9510202401]",
+    "lat": 27.751654,
+    "lon": 81.8257284
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208201",
+    "school_name": "P.S.REHLI VESHUNPUR [9510208201]",
+    "lat": 27.6795895,
+    "lon": 81.9775884
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510208101",
+    "school_name": "P.S.SHIWA JOT [9510208101]",
+    "lat": 27.671394,
+    "lon": 81.9926584
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510204701",
+    "school_name": "P.S.REVLIYA [9510204701]",
+    "lat": 27.701685,
+    "lon": 81.8430016
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202001",
+    "school_name": "P.S.SHIVGARH KALA -I [9510202001]",
+    "lat": 27.7622833,
+    "lon": 81.8308985
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202101",
+    "school_name": "P.S.SHAHPUR KALA [9510202101]",
+    "lat": 27.7848585,
+    "lon": 81.8221592
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510201101",
+    "school_name": "P.S.SORAHIYA [9510201101]",
+    "lat": 27.8089897,
+    "lon": 81.8596835
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202201",
+    "school_name": "P.S.TIKUIYA [9510202201]",
+    "lat": 27.7625671,
+    "lon": 81.833302
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510210401",
+    "school_name": "P.S.SUKAIYA [9510210401]",
+    "lat": 27.8004715,
+    "lon": 81.8779748
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510206601",
+    "school_name": "P.S.TANDWA BANKATWA [9510206601]",
+    "lat": 27.7047236,
+    "lon": 81.9175017
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510205401",
+    "school_name": "P.S.SUJANDEEH [9510205401]",
+    "lat": 27.6628052,
+    "lon": 81.8829534
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510204801",
+    "school_name": "P.S.TILAKPUR [9510204801]",
+    "lat": 27.6977477,
+    "lon": 81.8376432
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209601",
+    "school_name": "P.S.VIRAIPURWA [9510209601]",
+    "lat": 27.643045,
+    "lon": 81.9962509
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510209825",
+    "school_name": "U.P.S. BANDRAHA (DAKSHINI) [9510209825]",
+    "lat": 27.702514,
+    "lon": 81.9233006
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510205801",
+    "school_name": "P.S.UDAIPUR [9510205801]",
+    "lat": 27.653576,
+    "lon": 81.9116496
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207302",
+    "school_name": "U.P.S AVDHOOT NAGAR [9510207302]",
+    "lat": 27.6702998,
+    "lon": 81.9263152
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202202",
+    "school_name": "U.P.S ORIPURWA BHUDKULWA [9510202202]",
+    "lat": 27.7685343,
+    "lon": 81.807688
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202902",
+    "school_name": "U.P.S. BHANGHI [9510202902]",
+    "lat": 27.7367397,
+    "lon": 81.8395481
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510219001",
+    "school_name": "U.P.S. KEWATAN PURWA [9510219001]",
+    "lat": 27.7920876,
+    "lon": 81.8666642
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510207902",
+    "school_name": "U.P.S. PACH PAKRI [9510207902]",
+    "lat": 27.6643637,
+    "lon": 81.9434226
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510203003",
+    "school_name": "U.P.S. JAGTAPUR [9510203003]",
+    "lat": 27.7461353,
+    "lon": 81.871116
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510218801",
+    "school_name": "U.P.S. MUNEEM PUR [9510218801]",
+    "lat": 27.7322466,
+    "lon": 81.8572773
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510218101",
+    "school_name": "U.P.S. KALLANDAR DERA [9510218101]",
+    "lat": 27.6798264,
+    "lon": 81.9772342
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510204102",
+    "school_name": "U.P.S. PATNA [9510204102]",
+    "lat": 27.6987204,
+    "lon": 81.8808346
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510211801",
+    "school_name": "U.P.S. TURSAMA [9510211801]",
+    "lat": 27.8273336,
+    "lon": 81.8618463
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510200402",
+    "school_name": "U.P.S. LAXMANPUR KOTHI [9510200402]",
+    "lat": 27.861703,
+    "lon": 81.8211082
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510200102",
+    "school_name": "U.P.S.KAKARDARI [9510200102]",
+    "lat": 27.9001129,
+    "lon": 81.8118106
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510200702",
+    "school_name": "U.P.S. RAMPUR JABDI [9510200702]",
+    "lat": 27.8098508,
+    "lon": 81.8485616
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "HARIHARPUR RANI",
+    "school_id": "9510202308",
+    "school_name": "U.P.S. RASOOL PUR [9510202308]",
+    "lat": 27.7632971,
+    "lon": 81.8337719
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510300101",
+    "school_name": "C.P.S.IKAUNA-I [9510300101]",
+    "lat": 27.5274126,
+    "lon": 81.9638867
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308903",
+    "school_name": "COMPOSITE JHS DHARAM PUR [9510308903]",
+    "lat": 27.6215049,
+    "lon": 81.9803504
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304202",
+    "school_name": "COMPOSITE J.H.S. GOPALPUR [9510304202]",
+    "lat": 27.465584,
+    "lon": 81.9954949
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308202",
+    "school_name": "COMPOSITE J.H.S. MAHARAULI [9510308202]",
+    "lat": 27.5892912,
+    "lon": 81.9453166
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510309702",
+    "school_name": "COMPOSITE JHS MALAUNA KHASYARI [9510309702]",
+    "lat": 27.5687651,
+    "lon": 82.0193413
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306903",
+    "school_name": "COMPOSITE JHS MAJHILA BANKATI [9510306903]",
+    "lat": 27.5739662,
+    "lon": 81.892254
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305402",
+    "school_name": "COMPOSITE JHS JORDEEH [9510305402]",
+    "lat": 27.4285695,
+    "lon": 82.0545572
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302802",
+    "school_name": "COMPOSITE JHS.DIGURAJOT [9510302802]",
+    "lat": 27.5328328,
+    "lon": 82.0287702
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307802",
+    "school_name": "COMPOSITE JHS MANOHARA PUR [9510307802]",
+    "lat": 27.5939306,
+    "lon": 81.9712901
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305102",
+    "school_name": "COMPOSITE JHS VISHNA PUR [9510305102]",
+    "lat": 27.446446,
+    "lon": 81.9870579
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510309202",
+    "school_name": "COMPOSITE JHS.KIREHAUNA [9510309202]",
+    "lat": 27.5918448,
+    "lon": 82.0022132
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304802",
+    "school_name": "COMPOSITE JHS BELHA RAGHAV [9510304802]",
+    "lat": 27.4599879,
+    "lon": 82.0139314
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306003",
+    "school_name": "COMPOSITE JHS RAMPUR BANKAT [9510306003]",
+    "lat": 27.5437365,
+    "lon": 81.911503
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303604",
+    "school_name": "COMPOSITE P.M.S. BAIDAURA MASRIKH [9510303604]",
+    "lat": 27.5037456,
+    "lon": 81.9945551
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510310802",
+    "school_name": "COMPOSITE P.M.S. BHARTHAPUR [9510310802]",
+    "lat": 27.5994984,
+    "lon": 81.8741658
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510312203",
+    "school_name": "COMPOSITE P.M.S. CHAUKIDARPURWA [9510312203]",
+    "lat": 27.5397424,
+    "lon": 81.9246974
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305403",
+    "school_name": "COMPOSITE P.M.S. BHUBANDHA [9510305403]",
+    "lat": 27.4365431,
+    "lon": 82.068803
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510309802",
+    "school_name": "COMPOSITE P.M.S. GANESHPUR [9510309802]",
+    "lat": 27.6198019,
+    "lon": 82.0112731
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510300702",
+    "school_name": "COMPOSITE P.M.S. MOHAMMADPUR RAJA [9510300702]",
+    "lat": 27.5316267,
+    "lon": 81.993905
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306702",
+    "school_name": "COMPOSITE P.M.S. KOLABHAR HARIJAN [9510306702]",
+    "lat": 27.5850843,
+    "lon": 81.8949188
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308802",
+    "school_name": "COMPOSITE P.M.S. MUJHANIYA [9510308802]",
+    "lat": 27.6089311,
+    "lon": 81.984196
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305002",
+    "school_name": "COMPOSITE P.M.S. DASIYA PUR [9510305002]",
+    "lat": 27.4508185,
+    "lon": 82.0377468
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306202",
+    "school_name": "COMPOSITE P.M.S. MAHADEW JAGDISH [9510306202]",
+    "lat": 27.5212902,
+    "lon": 81.9011258
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302302",
+    "school_name": "COMPOSITE P.M.S. MASJIDIYA [9510302302]",
+    "lat": 27.5168542,
+    "lon": 81.9376253
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308402",
+    "school_name": "COMPOSITE P.M.S. DAHAWAR KALA [9510308402]",
+    "lat": 27.5926209,
+    "lon": 81.918525
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510313701",
+    "school_name": "COMPOSITE P.M.S. PATKHAULI KHURD [9510313701]",
+    "lat": 27.4508185,
+    "lon": 82.0377468
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510309902",
+    "school_name": "COMPOSITE P.M.S. RAMPURWA [9510309902]",
+    "lat": 27.5761606,
+    "lon": 81.9932852
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510314602",
+    "school_name": "COMPOSITE P.M.S. TIRCHA [9510314602]",
+    "lat": 27.4351452,
+    "lon": 81.9990687
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306102",
+    "school_name": "COMPOSITE P.M.S. SONRAI [9510306102]",
+    "lat": 27.5009091,
+    "lon": 81.9140903
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510300114",
+    "school_name": "COMPOSITE P.M.S.K.IKAUNA [9510300114]",
+    "lat": 27.5324255,
+    "lon": 81.9663041
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307202",
+    "school_name": "COMPOSITE P.M.S.PURUSHOTTAMPUR [9510307202]",
+    "lat": 27.5973415,
+    "lon": 81.8829188
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302605",
+    "school_name": "COMPOSITE P.M.S.KATRA [9510302605]",
+    "lat": 27.5164327,
+    "lon": 82.0060816
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510300602",
+    "school_name": "COMPOSITE P.M.S.KAILASHPUR [9510300602]",
+    "lat": 27.5326617,
+    "lon": 81.9362396
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307902",
+    "school_name": "COMPOSITE P.M.S.BHOJPUR [9510307902]",
+    "lat": 27.60027,
+    "lon": 81.9372843
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308703",
+    "school_name": "COMPOSITE P.M.S.SEMRI TARHAR [9510308703]",
+    "lat": 27.6082184,
+    "lon": 82.0058867
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303302",
+    "school_name": "COMPOSITE PMS MUSKABAD [9510303302]",
+    "lat": 27.5272034,
+    "lon": 82.0188479
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303903",
+    "school_name": "COMPOSITE PMS CHAUGWAN [9510303903]",
+    "lat": 27.4834481,
+    "lon": 82.0322821
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305602",
+    "school_name": "COMPOSITE P.M.S.TILAKPUR CHAUKI [9510305602]",
+    "lat": 27.4340301,
+    "lon": 82.0253102
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307402",
+    "school_name": "COMPOSITE U.P.S. BASBHARIYA PURAINA [9510307402]",
+    "lat": 27.5682562,
+    "lon": 81.8720644
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510314401",
+    "school_name": "COMPOSITE U.P.S. BAGAHA [9510314401]",
+    "lat": 27.5355296,
+    "lon": 82.0414889
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510309002",
+    "school_name": "COMPOSITE U.P.S. LAXMANPUR GORPURWA [9510309002]",
+    "lat": 27.6303327,
+    "lon": 82.006379
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302609",
+    "school_name": "COMPOSITE U.P.S. KATRA GULRIHA [9510302609]",
+    "lat": 27.5086461,
+    "lon": 82.035435
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305302",
+    "school_name": "COMPOSITE U.P.S. LAL BOJHI [9510305302]",
+    "lat": 27.4177773,
+    "lon": 82.067111
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510311801",
+    "school_name": "COMPOSITE U.P.S. CHICHDI [9510311801]",
+    "lat": 27.54637,
+    "lon": 81.9649994
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306303",
+    "school_name": "COMPOSITE U.P.S. JAICHANDPUR KATGHARA [9510306303]",
+    "lat": 27.5290478,
+    "lon": 81.8867502
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510310601",
+    "school_name": "COMPOSITE U.P.S. BHITTHI [9510310601]",
+    "lat": 27.5168139,
+    "lon": 82.0042694
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510313001",
+    "school_name": "COMPOSITE U.P.S. MAJHUWA SUMAL [9510313001]",
+    "lat": 27.5520876,
+    "lon": 81.9986441
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510312301",
+    "school_name": "COMPOSITE U.P.S. MAINIHAWA [9510312301]",
+    "lat": 27.49982,
+    "lon": 81.9391583
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510309302",
+    "school_name": "COMPOSITE U.P.S. NARAYAN JOT [9510309302]",
+    "lat": 27.6016622,
+    "lon": 82.0306669
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510314501",
+    "school_name": "COMPOSITE U.P.S. PATEL NAGAR [9510314501]",
+    "lat": 27.5314486,
+    "lon": 81.968509
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307102",
+    "school_name": "COMPOSITE U.P.S. PATKHAULI KALA [9510307102]",
+    "lat": 27.5869141,
+    "lon": 81.8707524
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306602",
+    "school_name": "COMPOSITE U.P.S. SHAURUPUR [9510306602]",
+    "lat": 27.5429396,
+    "lon": 81.88961
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302005",
+    "school_name": "COMPOSITE U.P.S.MADHYA NAGAR MANOHARPUR [9510302005]",
+    "lat": 27.514672,
+    "lon": 81.9628572
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302402",
+    "school_name": "COMPOSITE UPS DENNAMGARH [9510302402]",
+    "lat": 27.4907782,
+    "lon": 81.9703376
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305702",
+    "school_name": "COMPOSITE U.P.S. SHIVPUR BANKAT [9510305702]",
+    "lat": 27.4341951,
+    "lon": 82.009516
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510313601",
+    "school_name": "P.M.S KEWTANPURWA [9510313601]",
+    "lat": 27.5656332,
+    "lon": 81.9118158
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304102",
+    "school_name": "COMPOSITE U.P.S. VIDUHANI [9510304102]",
+    "lat": 27.5020362,
+    "lon": 82.0471498
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510310101",
+    "school_name": "P S AHIRANPURWA-II [9510310101]",
+    "lat": 27.6016855,
+    "lon": 82.009856
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308303",
+    "school_name": "P.M.S. BHABHRI BAHGWANPUR [9510308303]",
+    "lat": 27.5742883,
+    "lon": 81.9544333
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303702",
+    "school_name": "J.H.S. TENDUHA PANDIT [9510303702]",
+    "lat": 27.48376,
+    "lon": 82.0190718
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302202",
+    "school_name": "JHS RIHAN PURWA [9510302202]",
+    "lat": 27.5101802,
+    "lon": 81.9608117
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308002",
+    "school_name": "P.M.S. CHAI PURWA [9510308002]",
+    "lat": 27.6111296,
+    "lon": 81.9737656
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301402",
+    "school_name": "P.M.S. KUMHAR GARHI [9510301402]",
+    "lat": 27.5787456,
+    "lon": 81.9200897
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302902",
+    "school_name": "P.M.S. FATTUPUR TANAJA [9510302902]",
+    "lat": 27.5511293,
+    "lon": 82.0456931
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305504",
+    "school_name": "P.M.S. MISHRAULIYA [9510305504]",
+    "lat": 27.4225735,
+    "lon": 82.0221516
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301202",
+    "school_name": "P.M.S. MOTIPURWA [9510301202]",
+    "lat": 27.5345567,
+    "lon": 81.9504083
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304702",
+    "school_name": "P.M.S. MAHDEIYA [9510304702]",
+    "lat": 27.4599931,
+    "lon": 82.040823
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305802",
+    "school_name": "P.M.S.SITADWAR [9510305802]",
+    "lat": 27.5243182,
+    "lon": 81.9093142
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510313901",
+    "school_name": "P.M.S. RAMWAPUR [9510313901]",
+    "lat": 27.4347848,
+    "lon": 82.0672193
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510315401",
+    "school_name": "P.M.S. MADHYA NAGAR TANDA [9510315401]",
+    "lat": 27.5056273,
+    "lon": 81.9723555
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510312101",
+    "school_name": "P.M.S.KHAWAN POKHAR [9510312101]",
+    "lat": 27.5225618,
+    "lon": 81.97956
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510300402",
+    "school_name": "P.S. ADHUWAPUR [9510300402]",
+    "lat": 27.5224962,
+    "lon": 81.9093142
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301603",
+    "school_name": "P.M.S.SEMGARHA [9510301603]",
+    "lat": 27.5576207,
+    "lon": 81.9055613
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510300902",
+    "school_name": "P.M.S.LALPUR KHADARA [9510300902]",
+    "lat": 27.5640941,
+    "lon": 81.9435929
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510310102",
+    "school_name": "P.S. AHIRANPURWA-I [9510310102]",
+    "lat": 27.6159638,
+    "lon": 81.9754698
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307502",
+    "school_name": "P.S. AKHTAR NAGAR [9510307502]",
+    "lat": 27.5602021,
+    "lon": 81.8921211
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510300127",
+    "school_name": "P.S. AMBEDKAR NAGAR [9510300127]",
+    "lat": 27.5305064,
+    "lon": 81.9743924
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510313801",
+    "school_name": "P.S. AUTARPURWA [9510313801]",
+    "lat": 27.6189081,
+    "lon": 82.0227143
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510315501",
+    "school_name": "P.S. BALUHA [9510315501]",
+    "lat": 27.5634945,
+    "lon": 81.9290798
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304805",
+    "school_name": "P.S. BANJARHI [9510304805]",
+    "lat": 27.4561165,
+    "lon": 82.0171494
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305103",
+    "school_name": "P.S. BARGADHI [9510305103]",
+    "lat": 27.4528176,
+    "lon": 81.9946982
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304806",
+    "school_name": "P.S. BEHNANPURWA [9510304806]",
+    "lat": 27.4599879,
+    "lon": 82.0139314
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302002",
+    "school_name": "P.S. BANKATA [9510302002]",
+    "lat": 27.5033885,
+    "lon": 81.9508723
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308704",
+    "school_name": "P.S. BHAYA PURWA [9510308704]",
+    "lat": 27.6015768,
+    "lon": 82.0099156
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303002",
+    "school_name": "P.S. CHAKRA BHANDAR [9510303002]",
+    "lat": 27.5101691,
+    "lon": 82.0454798
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304204",
+    "school_name": "P.S. CHAUKHADIYA [9510304204]",
+    "lat": 27.4562273,
+    "lon": 81.9939085
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510312201",
+    "school_name": "P.S. BHKURHIYA [9510312201]",
+    "lat": 27.529492,
+    "lon": 81.9203667
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308302",
+    "school_name": "P.S. BHABHRI BAHGWANPUR [9510308302]",
+    "lat": 27.5718767,
+    "lon": 81.956345
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301604",
+    "school_name": "P.S. CHAUKIDAAR PURWA [9510301604]",
+    "lat": 27.5647874,
+    "lon": 81.9165912
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308904",
+    "school_name": "P.S. DHOBAHA [9510308904]",
+    "lat": 27.6197669,
+    "lon": 81.9713329
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510311601",
+    "school_name": "P.S. JAGRAWAL GARHI [9510311601]",
+    "lat": 27.5779841,
+    "lon": 81.9167247
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510314901",
+    "school_name": "P.S. KAKRA [9510314901]",
+    "lat": 27.608073,
+    "lon": 81.8643039
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303003",
+    "school_name": "P.S. GOMDAPUR [9510303003]",
+    "lat": 27.4991678,
+    "lon": 82.0410778
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510311201",
+    "school_name": "P.S. EMLIA [9510311201]",
+    "lat": 27.586635,
+    "lon": 81.948617
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306203",
+    "school_name": "P.S. GOBAR [9510306203]",
+    "lat": 27.5239995,
+    "lon": 81.884714
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510315201",
+    "school_name": "P.S. LAL BANKATI [9510315201]",
+    "lat": 27.5436423,
+    "lon": 81.911389
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307903",
+    "school_name": "P.S. LAXMANPUR [9510307903]",
+    "lat": 27.5993317,
+    "lon": 81.9560933
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301103",
+    "school_name": "P.S. LAIBUDWA [9510301103]",
+    "lat": 27.5450968,
+    "lon": 81.9785375
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301608",
+    "school_name": "P.S. LONIYAN PURWA [9510301608]",
+    "lat": 27.5563642,
+    "lon": 81.9174156
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304703",
+    "school_name": "P.S. MAHDEIYA KHAS [9510304703]",
+    "lat": 27.4847742,
+    "lon": 82.0514399
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306103",
+    "school_name": "P.S. MAHESRA [9510306103]",
+    "lat": 27.5005442,
+    "lon": 81.9140428
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510312801",
+    "school_name": "P.S. MARWATIYA [9510312801]",
+    "lat": 27.4664543,
+    "lon": 82.0124334
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510313401",
+    "school_name": "P.S. PANDAY PURWA [9510313401]",
+    "lat": 27.5354324,
+    "lon": 81.8803582
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307103",
+    "school_name": "P.S. NARKUTWA [9510307103]",
+    "lat": 27.5816143,
+    "lon": 81.8673389
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301502",
+    "school_name": "P.S. PANDIT PURWA [9510301502]",
+    "lat": 27.4811464,
+    "lon": 82.0564331
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510313201",
+    "school_name": "P.S. NIDDHA BANDH [9510313201]",
+    "lat": 27.5576207,
+    "lon": 81.9055613
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307403",
+    "school_name": "P.S. MUTHA [9510307403]",
+    "lat": 27.5760133,
+    "lon": 81.8595683
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510313101",
+    "school_name": "P.S. RADHA NAGAR [9510313101]",
+    "lat": 27.6227469,
+    "lon": 81.9604112
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510313002",
+    "school_name": "P.S. PATEHDA [9510313002]",
+    "lat": 27.5398648,
+    "lon": 81.9885316
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307503",
+    "school_name": "P.S. PYAREPUR [9510307503]",
+    "lat": 27.5610565,
+    "lon": 81.8722071
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308803",
+    "school_name": "P.S. MATKHANWA [9510308803]",
+    "lat": 27.6030131,
+    "lon": 81.9958196
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510314302",
+    "school_name": "P.S. RAJAPUR [9510314302]",
+    "lat": 27.5357483,
+    "lon": 81.9884691
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510315001",
+    "school_name": "P.S. RAGHU NATH PUR [9510315001]",
+    "lat": 27.5820386,
+    "lon": 81.868363
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510309003",
+    "school_name": "P.S. RAM NAGAR [9510309003]",
+    "lat": 27.6188738,
+    "lon": 82.0226711
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510315101",
+    "school_name": "P.S. RAMWA PUR KHAS [9510315101]",
+    "lat": 27.4179326,
+    "lon": 82.0670801
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302203",
+    "school_name": "P.S. RIHARANPURWA [9510302203]",
+    "lat": 27.4972126,
+    "lon": 81.9582689
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302003",
+    "school_name": "P.S. TANDA [9510302003]",
+    "lat": 27.5245811,
+    "lon": 81.9703569
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303605",
+    "school_name": "P.S. SULEMPUR [9510303605]",
+    "lat": 27.4951562,
+    "lon": 81.9957744
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306304",
+    "school_name": "P.S. SHOBHARAM PURWA [9510306304]",
+    "lat": 27.530252,
+    "lon": 81.8861113
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510315301",
+    "school_name": "P.S. SHASHTRI NAGAR [9510315301]",
+    "lat": 27.5328233,
+    "lon": 81.96296
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303701",
+    "school_name": "P.S.AMRE BHARIYA [9510303701]",
+    "lat": 27.4992503,
+    "lon": 82.0043009
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301801",
+    "school_name": "P.S.AKBARPUR [9510301801]",
+    "lat": 27.5231135,
+    "lon": 81.9764924
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303703",
+    "school_name": "P.S. TENDUHA PANDIT [9510303703]",
+    "lat": 27.4931666,
+    "lon": 82.0272507
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304301",
+    "school_name": "P.S. VEERPUR PURE MANSHARAM [9510304301]",
+    "lat": 27.4313365,
+    "lon": 81.9969404
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308301",
+    "school_name": "P.S.ANDHAR PURWA [9510308301]",
+    "lat": 27.5867871,
+    "lon": 81.9484175
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307702",
+    "school_name": "P.S. TRIPATHIPURWA [9510307702]",
+    "lat": 27.5857709,
+    "lon": 81.970835
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306401",
+    "school_name": "P.S.AUDHOOT NAGAR [9510306401]",
+    "lat": 27.5311057,
+    "lon": 81.8820159
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307601",
+    "school_name": "P.S.BAGNAHA [9510307601]",
+    "lat": 27.5872583,
+    "lon": 81.8704111
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301101",
+    "school_name": "P.S.BHAME PARA [9510301101]",
+    "lat": 27.5532994,
+    "lon": 81.9640269
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510300401",
+    "school_name": "P.S.BHAGWANPUR [9510300401]",
+    "lat": 27.5176049,
+    "lon": 81.9337063
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301201",
+    "school_name": "P.S.BARAI PUR [9510301201]",
+    "lat": 27.5403666,
+    "lon": 81.9424515
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303801",
+    "school_name": "P.S.BHATPURWA [9510303801]",
+    "lat": 27.4933634,
+    "lon": 82.0020452
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302201",
+    "school_name": "P.S.BHALUHIYA DASAUDHI [9510302201]",
+    "lat": 27.506308,
+    "lon": 81.9505833
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510309701",
+    "school_name": "P.S.BHUTAHA [9510309701]",
+    "lat": 27.5579452,
+    "lon": 82.0069206
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301501",
+    "school_name": "P.S.CHICHRI [9510301501]",
+    "lat": 27.5462422,
+    "lon": 81.9649261
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304804",
+    "school_name": "P.S.CHHADUPURWA [9510304804]",
+    "lat": 27.4508185,
+    "lon": 82.0377468
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308001",
+    "school_name": "P.S.GANESHI JOT [9510308001]",
+    "lat": 27.602108,
+    "lon": 81.9633225
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302401",
+    "school_name": "P.S.DEENNAM GARH [9510302401]",
+    "lat": 27.4823441,
+    "lon": 81.9803319
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302901",
+    "school_name": "P.S.FATTUPUR TANAJA [9510302901]",
+    "lat": 27.5527758,
+    "lon": 82.0474475
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510300801",
+    "school_name": "P.S.ITAUJHA [9510300801]",
+    "lat": 27.5287876,
+    "lon": 81.9429652
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304901",
+    "school_name": "P.S.KATAHI BAGAHI [9510304901]",
+    "lat": 27.4508185,
+    "lon": 82.0377468
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303401",
+    "school_name": "P.S.KALYANPUR [9510303401]",
+    "lat": 27.4951842,
+    "lon": 81.995814
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304501",
+    "school_name": "P.S.JHABBA PURWA [9510304501]",
+    "lat": 27.4487058,
+    "lon": 81.9898892
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302101",
+    "school_name": "P.S.KANJARWA [9510302101]",
+    "lat": 27.514672,
+    "lon": 81.9628572
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510300501",
+    "school_name": "P.S.JAMUNAHA [9510300501]",
+    "lat": 27.520795,
+    "lon": 81.9507032
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306901",
+    "school_name": "P.S.JANKI NAGAR [9510306901]",
+    "lat": 27.5778737,
+    "lon": 81.8842854
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303001",
+    "school_name": "P.S.KHARGOOPUR [9510303001]",
+    "lat": 27.4988307,
+    "lon": 82.0373157
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301901",
+    "school_name": "P.S.KHARCH VEERAN [9510301901]",
+    "lat": 27.4927017,
+    "lon": 81.9896183
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510309501",
+    "school_name": "P.S.KHASIYARI [9510309501]",
+    "lat": 27.5590588,
+    "lon": 82.0222889
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308501",
+    "school_name": "P.S.KOTWA [9510308501]",
+    "lat": 27.5883662,
+    "lon": 81.9376278
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306801",
+    "school_name": "P.S.KOLABHAR MAJGAWA [9510306801]",
+    "lat": 27.5713908,
+    "lon": 81.8980549
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303101",
+    "school_name": "P.S.KHARGAURA BASTI [9510303101]",
+    "lat": 27.5120806,
+    "lon": 82.0091422
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301401",
+    "school_name": "P.S.KUMHAR GARHI [9510301401]",
+    "lat": 27.5836508,
+    "lon": 81.9074492
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301001",
+    "school_name": "P.S.LALPUR KHADARA KHAS [9510301001]",
+    "lat": 27.5630783,
+    "lon": 81.943175
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302501",
+    "school_name": "P.S.MADARA [9510302501]",
+    "lat": 27.5109274,
+    "lon": 81.9171605
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303501",
+    "school_name": "P.S.LAKHAHI [9510303501]",
+    "lat": 27.4797833,
+    "lon": 82.0069276
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510300901",
+    "school_name": "P.S.LALPUR KHADARA [9510300901]",
+    "lat": 27.5579353,
+    "lon": 81.9403033
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307501",
+    "school_name": "P.S.LAKKHI BHARI [9510307501]",
+    "lat": 27.5629095,
+    "lon": 81.8633133
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302001",
+    "school_name": "P.S.MADHYA NAGAR MANOHARPUR [9510302001]",
+    "lat": 27.5091981,
+    "lon": 81.9642505
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304701",
+    "school_name": "P.S.MAHDEIYA [9510304701]",
+    "lat": 27.4645451,
+    "lon": 82.0487844
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308601",
+    "school_name": "P.S.MANIKA KOT [9510308601]",
+    "lat": 27.5858506,
+    "lon": 81.9709039
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510300201",
+    "school_name": "P.S.NATTHA PURWA [9510300201]",
+    "lat": 27.525215,
+    "lon": 81.9823267
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510309101",
+    "school_name": "P.S.PARAMPUR [9510309101]",
+    "lat": 27.626942,
+    "lon": 81.9952366
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304401",
+    "school_name": "P.S.NARPATPUR [9510304401]",
+    "lat": 27.4404538,
+    "lon": 82.0160199
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305501",
+    "school_name": "P.S.MISHRAULIYA [9510305501]",
+    "lat": 27.4240321,
+    "lon": 82.0221516
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301701",
+    "school_name": "P.S.RAGHUBEERPURWA [9510301701]",
+    "lat": 27.5165337,
+    "lon": 81.9787531
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305901",
+    "school_name": "P.S.PARSAURA MAFI [9510305901]",
+    "lat": 27.5233111,
+    "lon": 81.9045377
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510302701",
+    "school_name": "P.S.RAJGARH GULRIHA [9510302701]",
+    "lat": 27.5073112,
+    "lon": 82.0439487
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510303901",
+    "school_name": "P.S.RAMWAPUR DAKAHI [9510303901]",
+    "lat": 27.4878293,
+    "lon": 82.0347538
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301301",
+    "school_name": "P.S.RANI KUNDA [9510301301]",
+    "lat": 27.5461284,
+    "lon": 81.9359862
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305201",
+    "school_name": "P.S.RAMWAPUR [9510305201]",
+    "lat": 27.4159845,
+    "lon": 82.0599469
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307001",
+    "school_name": "P.S.RAMPUR KATEL [9510307001]",
+    "lat": 27.5888977,
+    "lon": 81.8915256
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510308101",
+    "school_name": "P.S.RAJAPUR SHIWAJOT [9510308101]",
+    "lat": 27.6105014,
+    "lon": 81.9563
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510304601",
+    "school_name": "P.S.PARSHURAMPUR [9510304601]",
+    "lat": 27.4432808,
+    "lon": 82.0113466
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301601",
+    "school_name": "P.S.SEMGARHA [9510301601]",
+    "lat": 27.5673245,
+    "lon": 81.9076669
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306601",
+    "school_name": "P.S.SHUKULPURWA [9510306601]",
+    "lat": 27.5428064,
+    "lon": 81.8894055
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305601",
+    "school_name": "P.S.TILAKPUR CHAUKI [9510305601]",
+    "lat": 27.435109,
+    "lon": 82.0454751
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307801",
+    "school_name": "P.S.SONPUR [9510307801]",
+    "lat": 27.5728077,
+    "lon": 81.9662662
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510307301",
+    "school_name": "P.S.SISWARA [9510307301]",
+    "lat": 27.5971183,
+    "lon": 81.8826117
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510305801",
+    "school_name": "P.S.SITADWAR [9510305801]",
+    "lat": 27.5243182,
+    "lon": 81.9093142
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510309401",
+    "school_name": "P.S.VIRAHIMPUR [9510309401]",
+    "lat": 27.5296702,
+    "lon": 82.0017107
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510315701",
+    "school_name": "PS HAJARIYA [9510315701]",
+    "lat": 27.603496,
+    "lon": 81.9278331
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510300121",
+    "school_name": "U.P.S. IKAUNA DEHAT [9510300121]",
+    "lat": 27.5317117,
+    "lon": 81.9837467
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510306904",
+    "school_name": "PS BADHAIYA [9510306904]",
+    "lat": 27.5602279,
+    "lon": 81.892148
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510315601",
+    "school_name": "PS JHOLIYA [9510315601]",
+    "lat": 27.6048439,
+    "lon": 81.953311
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510301102",
+    "school_name": "PMS ITWARIYA [9510301102]",
+    "lat": 27.558228,
+    "lon": 81.9635222
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510310501",
+    "school_name": "PMS CHAINPUR [9510310501]",
+    "lat": 27.4360987,
+    "lon": 82.0436401
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "IKAUNA",
+    "school_id": "9510312901",
+    "school_name": "U.P.S. BHAGWANPUR BANKAT [9510312901]",
+    "lat": 27.5173667,
+    "lon": 81.9326667
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404802",
+    "school_name": "COMPOSITE JHS ALA GAON [9510404802]",
+    "lat": 27.8474231,
+    "lon": 81.6532658
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510409302",
+    "school_name": "COMOSITE P.M.S.MAHROO MURTIHA [9510409302]",
+    "lat": 27.7461248,
+    "lon": 81.7389197
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510414702",
+    "school_name": "COMPOSITE JHS AKAR [9510414702]",
+    "lat": 27.8560399,
+    "lon": 81.773165
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406803",
+    "school_name": "COMPOSITE JHS BAHORWA [9510406803]",
+    "lat": 27.7828011,
+    "lon": 81.7471216
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510418002",
+    "school_name": "COMPOSITE JHS CHAMARPURWA [9510418002]",
+    "lat": 27.8840498,
+    "lon": 81.6889839
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510409802",
+    "school_name": "COMPOSITE JHS CHANDAN KOTIYA [9510409802]",
+    "lat": 27.7420547,
+    "lon": 81.7566055
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404702",
+    "school_name": "COMPOSITE JHS DEVRA [9510404702]",
+    "lat": 27.8322162,
+    "lon": 81.6655263
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510401403",
+    "school_name": "COMPOSITE JHS GAJOBARI [9510401403]",
+    "lat": 27.85802,
+    "lon": 81.7984663
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510416101",
+    "school_name": "COMPOSITE JHS DHOMBOJHI DURGA [9510416101]",
+    "lat": 27.7152707,
+    "lon": 81.7791634
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510403402",
+    "school_name": "COMPOSITE JHS ELBHARIYA [9510403402]",
+    "lat": 27.8634566,
+    "lon": 81.6919672
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510403802",
+    "school_name": "COMPOSITE JHS DAMODRA [9510403802]",
+    "lat": 27.8779857,
+    "lon": 81.7148953
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404903",
+    "school_name": "COMPOSITE JHS EMALIYA KARANPUR [9510404903]",
+    "lat": 27.8036866,
+    "lon": 81.6547945
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510412502",
+    "school_name": "COMPOSITE JHS JOGIYA [9510412502]",
+    "lat": 27.7781156,
+    "lon": 81.76777
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510415001",
+    "school_name": "COMPOSITE JHS KATHRA BAZZAR [9510415001]",
+    "lat": 27.829985,
+    "lon": 81.7926935
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404602",
+    "school_name": "COMPOSITE JHS HARBANSHPUR [9510404602]",
+    "lat": 27.8619259,
+    "lon": 81.6202721
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510402303",
+    "school_name": "COMPOSITE JHS KODIYA GAON [9510402303]",
+    "lat": 27.9058379,
+    "lon": 81.7443457
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510401002",
+    "school_name": "COMPOSITE JHS KARYATI PURWA [9510401002]",
+    "lat": 27.8495335,
+    "lon": 81.7751803
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510411101",
+    "school_name": "COMPOSITE JHS KUMHARAN PURWA [9510411101]",
+    "lat": 27.9074994,
+    "lon": 81.7296411
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510411301",
+    "school_name": "COMPOSITE JHS MALHI PUR KHURD [9510411301]",
+    "lat": 27.8309236,
+    "lon": 81.748911
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510409202",
+    "school_name": "COMPOSITE JHS SITKAHNA [9510409202]",
+    "lat": 27.7462453,
+    "lon": 81.697243
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510400403",
+    "school_name": "COMPOSITE JHS LAHOR KALAN [9510400403]",
+    "lat": 27.8169984,
+    "lon": 81.7461966
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405102",
+    "school_name": "COMPOSITE P.M.S. BANKATWA MAHOLI [9510405102]",
+    "lat": 27.834875,
+    "lon": 81.6340237
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510409702",
+    "school_name": "COMPOSITE P.M.S. CHAUBEDEEH [9510409702]",
+    "lat": 27.8110963,
+    "lon": 81.7255241
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404402",
+    "school_name": "COMPOSITE JHS TIWARI GAON [9510404402]",
+    "lat": 27.8654875,
+    "lon": 81.6610274
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406002",
+    "school_name": "COMPOSITE P.M.S. BABHAN PURWA [9510406002]",
+    "lat": 27.7662515,
+    "lon": 81.672847
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407702",
+    "school_name": "COMPOSITE P.M.S. ACHRAURA SHAHPUR [9510407702]",
+    "lat": 27.7270095,
+    "lon": 81.7536092
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510402702",
+    "school_name": "COMPOSITE JHS SONPUR KALA [9510402702]",
+    "lat": 27.913183,
+    "lon": 81.714126
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510409003",
+    "school_name": "COMPOSITE P.M.S. DADAURA (UTTARI) [9510409003]",
+    "lat": 27.7271541,
+    "lon": 81.7075065
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407404",
+    "school_name": "COMPOSITE P.M.S. DHOBIHA [9510407404]",
+    "lat": 27.760131,
+    "lon": 81.7754807
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407002",
+    "school_name": "COMPOSITE P.M.S. LALPUR HARIDEEH [9510407002]",
+    "lat": 27.7639974,
+    "lon": 81.7306872
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510402202",
+    "school_name": "COMPOSITE P.M.S. LAL BOJHA [9510402202]",
+    "lat": 27.8746928,
+    "lon": 81.7463973
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405802",
+    "school_name": "COMPOSITE P.M.S. NEWADA JAMADAR [9510405802]",
+    "lat": 27.7483365,
+    "lon": 81.6773024
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510402102",
+    "school_name": "COMPOSITE P.M.S. PERSOHNA [9510402102]",
+    "lat": 27.891641,
+    "lon": 81.7287122
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510402502",
+    "school_name": "COMPOSITE P.M.S. SAGAR GAUN [9510402502]",
+    "lat": 27.9393842,
+    "lon": 81.7266684
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510409002",
+    "school_name": "COMPOSITE P.M.S.DADAURA (DAKHINI) [9510409002]",
+    "lat": 27.7097265,
+    "lon": 81.7099724
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510400602",
+    "school_name": "COMPOSITE P.M.S. UTTAMA PUR [9510400602]",
+    "lat": 27.7812901,
+    "lon": 81.7861218
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510419301",
+    "school_name": "COMPOSITE P.M.S. TENDUA [9510419301]",
+    "lat": 27.7566095,
+    "lon": 81.6995539
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408002",
+    "school_name": "COMPOSITE P.M.S.CHAUGOI [9510408002]",
+    "lat": 27.6936054,
+    "lon": 81.7360621
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408102",
+    "school_name": "COMPOSITE P.M.S.DAMOO PURWA [9510408102]",
+    "lat": 27.6970784,
+    "lon": 81.7590374
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510410201",
+    "school_name": "COMPOSITE P.M.S. SANGAM PURWA [9510410201]",
+    "lat": 27.7392931,
+    "lon": 81.7840792
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405902",
+    "school_name": "COMPOSITE P.M.S.DANDEKUIYAN [9510405902]",
+    "lat": 27.802232,
+    "lon": 81.674387
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510401102",
+    "school_name": "COMPOSITE P.M.S. Tikuiya [9510401102]",
+    "lat": 27.8672454,
+    "lon": 81.7798061
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408503",
+    "school_name": "COMPOSITE P.M.S.GAUSPUR [9510408503]",
+    "lat": 27.7155104,
+    "lon": 81.7275316
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510401902",
+    "school_name": "COMPOSITE P.M.S.JAMUNHA [9510401902]",
+    "lat": 27.8903154,
+    "lon": 81.7638269
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405403",
+    "school_name": "COMPOSITE P.M.S.HARDUTT NAGAR GIRANT [9510405403]",
+    "lat": 27.782056,
+    "lon": 81.7030046
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407402",
+    "school_name": "COMPOSITE P.M.S.LAXMANPUR SEMRAHANIYA [9510407402]",
+    "lat": 27.7553209,
+    "lon": 81.7696445
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510400103",
+    "school_name": "COMPOSITE P.M.S.SHIKARI [9510400103]",
+    "lat": 27.8075117,
+    "lon": 81.7691083
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510403102",
+    "school_name": "COMPOSITE P.M.S.SRI NAGAR [9510403102]",
+    "lat": 27.9225864,
+    "lon": 81.7250951
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510414701",
+    "school_name": "COMPOSITE P.M.S.MALHIPUR KALA [9510414701]",
+    "lat": 27.8405833,
+    "lon": 81.75544
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407903",
+    "school_name": "COMPOSITE P.M.S.NASIRGANJ [9510407903]",
+    "lat": 27.7319654,
+    "lon": 81.7609847
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404002",
+    "school_name": "COMPOSITE P.M.S.RAJAPUR PURAINA [9510404002]",
+    "lat": 27.8575817,
+    "lon": 81.6451726
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510419401",
+    "school_name": "COMPOSITE P.M.V. BADA KARAN PUR [9510419401]",
+    "lat": 27.7950613,
+    "lon": 81.6491773
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405202",
+    "school_name": "COMPOSITE P.M.S.MANWARIYA DIWAN [9510405202]",
+    "lat": 27.8354017,
+    "lon": 81.6838533
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408402",
+    "school_name": "COMPOSITE P.M.V. KHALIFAT PUR [9510408402]",
+    "lat": 27.7126482,
+    "lon": 81.7508601
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407202",
+    "school_name": "COMPOSITE P.M.V. PIPREHWA [9510407202]",
+    "lat": 27.7858079,
+    "lon": 81.7649198
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407605",
+    "school_name": "COMPOSITE U.P.S. DHOOM BOJHI [9510407605]",
+    "lat": 27.7059577,
+    "lon": 81.7701666
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405502",
+    "school_name": "COMPOSITE U.P.S. GAYADUTT PURWA [9510405502]",
+    "lat": 27.8169652,
+    "lon": 81.6995388
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510411901",
+    "school_name": "COMPOSITE U.P.S. JHARIHAK DEEH [9510411901]",
+    "lat": 27.8709223,
+    "lon": 81.694162
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510403303",
+    "school_name": "COMPOSITE U.P.S. KHANWA KHURD [9510403303]",
+    "lat": 27.8505226,
+    "lon": 81.7617823
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510403602",
+    "school_name": "COMPOSITE U.P.S. JHIRJHIRWA [9510403602]",
+    "lat": 27.8621941,
+    "lon": 81.7389327
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510418903",
+    "school_name": "COMPOSITE U.P.S. SALARPUR [9510418903]",
+    "lat": 27.8125729,
+    "lon": 81.6930378
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510413502",
+    "school_name": "COMPOSITE U.P.S. KUMBHIYA [9510413502]",
+    "lat": 27.8676071,
+    "lon": 81.6410096
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404202",
+    "school_name": "JHS CHAURI KOTIYA [9510404202]",
+    "lat": 27.8539552,
+    "lon": 81.6197771
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510411802",
+    "school_name": "COMPOSITE U.P.S. KUNDA [9510411802]",
+    "lat": 27.8800628,
+    "lon": 81.729844
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510400803",
+    "school_name": "COMPOSITE UPS VEERPUR [9510400803]",
+    "lat": 27.8145296,
+    "lon": 81.7886481
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404302",
+    "school_name": "P S ACHAK PURWA [9510404302]",
+    "lat": 27.8425181,
+    "lon": 81.631328
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510410301",
+    "school_name": "JHS MISHRA PURWA [9510410301]",
+    "lat": 27.7943,
+    "lon": 81.7947733
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510409303",
+    "school_name": "P S BANKATI [9510409303]",
+    "lat": 27.7438506,
+    "lon": 81.7200891
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405703",
+    "school_name": "JHS RAMPUR BASTI [9510405703]",
+    "lat": 27.7565117,
+    "lon": 81.6965191
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510402002",
+    "school_name": "P S DILWA [9510402002]",
+    "lat": 27.8808385,
+    "lon": 81.7718983
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510402302",
+    "school_name": "P S DURVASH GAON [9510402302]",
+    "lat": 27.9291115,
+    "lon": 81.7323771
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510410901",
+    "school_name": "P S MANKORA [9510410901]",
+    "lat": 27.8930143,
+    "lon": 81.744205
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407906",
+    "school_name": "P S KALA [9510407906]",
+    "lat": 27.7393761,
+    "lon": 81.7635889
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510412501",
+    "school_name": "P S NARAIN JOT [9510412501]",
+    "lat": 27.7738162,
+    "lon": 81.7901011
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408302",
+    "school_name": "P S KORI PURWA [9510408302]",
+    "lat": 27.7152097,
+    "lon": 81.7316931
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510418901",
+    "school_name": "P.M.S. MAHADEVA SALAR PUR [9510418901]",
+    "lat": 27.810665,
+    "lon": 81.6772717
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406903",
+    "school_name": "P.M.S. UDLAHWA SEHRIYA [9510406903]",
+    "lat": 27.7524573,
+    "lon": 81.7460554
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408702",
+    "school_name": "P.M.S. GOPALA SARAI [9510408702]",
+    "lat": 27.7211966,
+    "lon": 81.7367759
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510413601",
+    "school_name": "P S RANIPUR [9510413601]",
+    "lat": 27.8397688,
+    "lon": 81.6464369
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510403202",
+    "school_name": "P.M.S.BHAGWANPUR BHAISAHI [9510403202]",
+    "lat": 27.8662824,
+    "lon": 81.7214394
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407102",
+    "school_name": "P.M.S.CHIRAIYA [9510407102]",
+    "lat": 27.7673543,
+    "lon": 81.7457134
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406102",
+    "school_name": "P.M.S.DEWRANIYA [9510406102]",
+    "lat": 27.762562,
+    "lon": 81.6695061
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510401202",
+    "school_name": "P.M.S.KANIBOJHI [9510401202]",
+    "lat": 27.8615302,
+    "lon": 81.7573381
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510420401",
+    "school_name": "P.S. AINTHA [9510420401]",
+    "lat": 27.8231481,
+    "lon": 81.7797447
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510418201",
+    "school_name": "P.S. BANDRA [9510418201]",
+    "lat": 27.8512217,
+    "lon": 81.7866483
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404703",
+    "school_name": "P.S. AHIRAN DEVRA [9510404703]",
+    "lat": 27.8187319,
+    "lon": 81.6745583
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406302",
+    "school_name": "P.M.V. PATPAR GANJ [9510406302]",
+    "lat": 27.7886978,
+    "lon": 81.6725655
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510414301",
+    "school_name": "P.S. BADKA FATTE PUR [9510414301]",
+    "lat": 27.8806357,
+    "lon": 81.7716659
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510419801",
+    "school_name": "P.S. AVSHAN KUNDI [9510419801]",
+    "lat": 27.8097452,
+    "lon": 81.6769454
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510418701",
+    "school_name": "P.S. BALAKRAM PURWA [9510418701]",
+    "lat": 27.7495174,
+    "lon": 81.6855482
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408103",
+    "school_name": "P.S. BARI BAGH [9510408103]",
+    "lat": 27.6947396,
+    "lon": 81.7826396
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510403203",
+    "school_name": "P.S. BHAISAHI [9510403203]",
+    "lat": 27.8552208,
+    "lon": 81.731959
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510417901",
+    "school_name": "P.S. CHEDI PURWA [9510417901]",
+    "lat": 27.7753664,
+    "lon": 81.6731892
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404904",
+    "school_name": "P.S. BHAWANI PURWA [9510404904]",
+    "lat": 27.8198643,
+    "lon": 81.6752428
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510412101",
+    "school_name": "P.S. CHAMARPURWA--2 [9510412101]",
+    "lat": 27.8786221,
+    "lon": 81.6974007
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510400104",
+    "school_name": "P.S. GUDHWA [9510400104]",
+    "lat": 27.806494,
+    "lon": 81.7498054
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510420001",
+    "school_name": "P.S. DHAISARA [9510420001]",
+    "lat": 27.6945533,
+    "lon": 81.7730428
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408505",
+    "school_name": "P.S. HARDWARI [9510408505]",
+    "lat": 27.7156421,
+    "lon": 81.7274139
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510420201",
+    "school_name": "P.S. HASANPUR [9510420201]",
+    "lat": 27.8885059,
+    "lon": 81.6499117
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510418101",
+    "school_name": "P.S. JAMUNAHI [9510418101]",
+    "lat": 27.7507692,
+    "lon": 81.7284514
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510420101",
+    "school_name": "P.S. JAI PATTAR PURWA [9510420101]",
+    "lat": 27.7766711,
+    "lon": 81.714792
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510418301",
+    "school_name": "P.S. KASHIRAM PURWA [9510418301]",
+    "lat": 27.8833013,
+    "lon": 81.7584649
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408104",
+    "school_name": "P.S. HITAI NAGAR [9510408104]",
+    "lat": 27.6913435,
+    "lon": 81.7668934
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405903",
+    "school_name": "P.S. HARIHARPUR [9510405903]",
+    "lat": 27.7870222,
+    "lon": 81.6855097
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510412503",
+    "school_name": "P.S. JOGIYA [9510412503]",
+    "lat": 27.7770991,
+    "lon": 81.7747525
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404905",
+    "school_name": "P.S. KATWA [9510404905]",
+    "lat": 27.8032487,
+    "lon": 81.6633213
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406902",
+    "school_name": "P.S. KATKUIYA [9510406902]",
+    "lat": 27.7504851,
+    "lon": 81.7482521
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510413101",
+    "school_name": "P.S. KHAJURI - II [9510413101]",
+    "lat": 27.7266705,
+    "lon": 81.7286151
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510418501",
+    "school_name": "P.S. KHATIKAN PURWA [9510418501]",
+    "lat": 27.8735213,
+    "lon": 81.7258725
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510420301",
+    "school_name": "P.S. LALAKGAON [9510420301]",
+    "lat": 27.8594312,
+    "lon": 81.6657163
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510411302",
+    "school_name": "P.S. MOGLA [9510411302]",
+    "lat": 27.8288553,
+    "lon": 81.737035
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510419901",
+    "school_name": "P.S. PAKADIYA [9510419901]",
+    "lat": 27.6981984,
+    "lon": 81.707069
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510411501",
+    "school_name": "P.S. ODAHI [9510411501]",
+    "lat": 27.8502157,
+    "lon": 81.6630612
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510409204",
+    "school_name": "P.S. NAUWA PURWA [9510409204]",
+    "lat": 27.8008642,
+    "lon": 81.7060076
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510418601",
+    "school_name": "P.S. NAGAI GAON [9510418601]",
+    "lat": 27.766299,
+    "lon": 81.6938352
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510409203",
+    "school_name": "P.S. LAMBUIYA [9510409203]",
+    "lat": 27.787424,
+    "lon": 81.6680551
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510403204",
+    "school_name": "P.S. MAIKU PURWA [9510403204]",
+    "lat": 27.8601536,
+    "lon": 81.7271692
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406303",
+    "school_name": "P.S. PATPARGANJ-2 [9510406303]",
+    "lat": 27.7930356,
+    "lon": 81.6607079
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510411303",
+    "school_name": "P.S. MALHIPUR KHURD [9510411303]",
+    "lat": 27.8341782,
+    "lon": 81.7583244
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408003",
+    "school_name": "P.S. PASIYAN PURWA [9510408003]",
+    "lat": 27.6901753,
+    "lon": 81.7263417
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510400306",
+    "school_name": "P.S. PATNA - II [9510400306]",
+    "lat": 27.8274191,
+    "lon": 81.7640834
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510412201",
+    "school_name": "P.S. PATWARI PURWA [9510412201]",
+    "lat": 27.828853,
+    "lon": 81.6770799
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405405",
+    "school_name": "P.S. PURE BARGADHI [9510405405]",
+    "lat": 27.801076,
+    "lon": 81.7060753
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510418401",
+    "school_name": "P.S. VIDHAYAK PURWA [9510418401]",
+    "lat": 27.8956075,
+    "lon": 81.7556287
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408601",
+    "school_name": "P.S.ASNI [9510408601]",
+    "lat": 27.7321493,
+    "lon": 81.7289571
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510417801",
+    "school_name": "P.S. RETAHIYA [9510417801]",
+    "lat": 27.9058983,
+    "lon": 81.737055
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406801",
+    "school_name": "P.S.BAHORWA [9510406801]",
+    "lat": 27.7758485,
+    "lon": 81.7482501
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406501",
+    "school_name": "P.S.BAIJNATH PUR [9510406501]",
+    "lat": 27.7535452,
+    "lon": 81.7424938
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510402801",
+    "school_name": "P.S.BELRI [9510402801]",
+    "lat": 27.9296857,
+    "lon": 81.7367458
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510411001",
+    "school_name": "P.S. TIGHARWA [9510411001]",
+    "lat": 27.8580071,
+    "lon": 81.7708084
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510419601",
+    "school_name": "P.S. SALARU GAON [9510419601]",
+    "lat": 27.8405819,
+    "lon": 81.6674133
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404501",
+    "school_name": "P.S.BEGAMPUR [9510404501]",
+    "lat": 27.869693,
+    "lon": 81.6299187
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406201",
+    "school_name": "P.S.BARGADAHI [9510406201]",
+    "lat": 27.7741048,
+    "lon": 81.6738842
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510400402",
+    "school_name": "P.S.BHAGWANPUR [9510400402]",
+    "lat": 27.8184592,
+    "lon": 81.7669099
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510403201",
+    "school_name": "P.S.BHAGWANPUR BHAISAHI [9510403201]",
+    "lat": 27.8680633,
+    "lon": 81.7213563
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510403701",
+    "school_name": "P.S.BHELA GAUN [9510403701]",
+    "lat": 27.8432722,
+    "lon": 81.7492266
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406101",
+    "school_name": "P.S.DEWRANIYA [9510406101]",
+    "lat": 27.7732846,
+    "lon": 81.6602414
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407101",
+    "school_name": "P.S.CHIRAIYA [9510407101]",
+    "lat": 27.769325,
+    "lon": 81.75035
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510409401",
+    "school_name": "P.S.EMILIYA MAHADEWA [9510409401]",
+    "lat": 27.7195153,
+    "lon": 81.7653836
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510400501",
+    "school_name": "P.S.BHAUSAV [9510400501]",
+    "lat": 27.7924366,
+    "lon": 81.7943676
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408901",
+    "school_name": "P.S.FULWARIYA SHAHPUR [9510408901]",
+    "lat": 27.7037325,
+    "lon": 81.7248306
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510410001",
+    "school_name": "P.S.DODIPURWA [9510410001]",
+    "lat": 27.8162524,
+    "lon": 81.6692676
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510402601",
+    "school_name": "P.S.GANGAPUR BHAGAR [9510402601]",
+    "lat": 27.9255587,
+    "lon": 81.733745
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404201",
+    "school_name": "P.S.CHAURI KOTIYA [9510404201]",
+    "lat": 27.8513188,
+    "lon": 81.6110024
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408701",
+    "school_name": "P.S.GOPALA SARAI [9510408701]",
+    "lat": 27.7198876,
+    "lon": 81.742978
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407201",
+    "school_name": "P.S.HARIHARPUR KARANPUR [9510407201]",
+    "lat": 27.7968735,
+    "lon": 81.7686449
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510409501",
+    "school_name": "P.S.JABDI [9510409501]",
+    "lat": 27.869312,
+    "lon": 81.6183763
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510401901",
+    "school_name": "P.S.JAMUNAHA .II [9510401901]",
+    "lat": 27.8883611,
+    "lon": 81.7621241
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408801",
+    "school_name": "P.S.KHAJURI [9510408801]",
+    "lat": 27.7404882,
+    "lon": 81.7493628
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510402901",
+    "school_name": "P.S.KALKALWA [9510402901]",
+    "lat": 27.8998269,
+    "lon": 81.7532355
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510401801",
+    "school_name": "P.S.KHAMHRIYA [9510401801]",
+    "lat": 27.8483522,
+    "lon": 81.7627371
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510403301",
+    "school_name": "P.S.KHANWA KALA [9510403301]",
+    "lat": 27.8639333,
+    "lon": 81.7566983
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510401201",
+    "school_name": "P.S.KANIBOJHI [9510401201]",
+    "lat": 27.8638733,
+    "lon": 81.7679483
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405001",
+    "school_name": "P.S.MAHADEWA SALARPUR [9510405001]",
+    "lat": 27.8096135,
+    "lon": 81.6770729
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510400901",
+    "school_name": "P.S.LAXMANPUR GANGAPUR [9510400901]",
+    "lat": 27.8385414,
+    "lon": 81.7782814
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510402301",
+    "school_name": "P.S.LALBOJHA DURVESH GAUN- I [9510402301]",
+    "lat": 27.9147495,
+    "lon": 81.7292991
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407701",
+    "school_name": "P.S.LAXMANPUR ACHRAURA [9510407701]",
+    "lat": 27.7303087,
+    "lon": 81.7590474
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405301",
+    "school_name": "P.S.MANWARIYA BHOJA [9510405301]",
+    "lat": 27.8502224,
+    "lon": 81.6778347
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406401",
+    "school_name": "P.S.MIRJAPUR [9510406401]",
+    "lat": 27.790127,
+    "lon": 81.6646322
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510401402",
+    "school_name": "P.S.MOHAN PURWA [9510401402]",
+    "lat": 27.8508105,
+    "lon": 81.8039414
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407901",
+    "school_name": "P.S.NASIRGANJ .I [9510407901]",
+    "lat": 27.7320647,
+    "lon": 81.7608868
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510400301",
+    "school_name": "P.S.PATNA [9510400301]",
+    "lat": 27.8240233,
+    "lon": 81.7731367
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405601",
+    "school_name": "P.S.NAUWWA PURWA [9510405601]",
+    "lat": 27.7441234,
+    "lon": 81.7006592
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510401501",
+    "school_name": "P.S.PHATEHPUR BANGAI [9510401501]",
+    "lat": 27.8711781,
+    "lon": 81.7678571
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406301",
+    "school_name": "P.S.PATPAR GANJ [9510406301]",
+    "lat": 27.7802647,
+    "lon": 81.6639476
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510407501",
+    "school_name": "P.S.PONDILA [9510407501]",
+    "lat": 27.7480052,
+    "lon": 81.7751823
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510401601",
+    "school_name": "P.S.RAGHUNATHPUR [9510401601]",
+    "lat": 27.8874785,
+    "lon": 81.7692423
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405701",
+    "school_name": "P.S.RAMPUR BASTI [9510405701]",
+    "lat": 27.7565137,
+    "lon": 81.6965237
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510400201",
+    "school_name": "P.S.RAMWAPUR [9510400201]",
+    "lat": 27.8081194,
+    "lon": 81.7694128
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404101",
+    "school_name": "P.S.RAHMAT NAGAR [9510404101]",
+    "lat": 27.885493,
+    "lon": 81.6362157
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510400701",
+    "school_name": "P.S.SANGAMPURWA [9510400701]",
+    "lat": 27.7461561,
+    "lon": 81.7835746
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510408301",
+    "school_name": "P.S.SATRAHI [9510408301]",
+    "lat": 27.7013297,
+    "lon": 81.7521021
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510409601",
+    "school_name": "P.S.SEMRAHNA [9510409601]",
+    "lat": 27.7381342,
+    "lon": 81.691019
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404301",
+    "school_name": "P.S.TRILOKPUR [9510404301]",
+    "lat": 27.8440865,
+    "lon": 81.6158015
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510404303",
+    "school_name": "U.P.S. TRILOKPUR [9510404303]",
+    "lat": 27.8279822,
+    "lon": 81.6112139
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406901",
+    "school_name": "P.S.URALAHWA SEHARIYA [9510406901]",
+    "lat": 27.7524573,
+    "lon": 81.7460554
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510406601",
+    "school_name": "P.S.TENDUA BARAUN [9510406601]",
+    "lat": 27.7567901,
+    "lon": 81.7316125
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510405602",
+    "school_name": "U.P.S.NAUWWA PURWA [9510405602]",
+    "lat": 27.7954096,
+    "lon": 81.7039865
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "JAMUNHA",
+    "school_id": "9510400102",
+    "school_name": "P.S.SHIKARI -II [9510400102]",
+    "lat": 27.8086893,
+    "lon": 81.7703089
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510611203",
+    "school_name": "COMPOSITE P.M.S. BALANPUR [9510611203]",
+    "lat": 27.7176207,
+    "lon": 82.0812103
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510616102",
+    "school_name": "COMPOSITE P.M.S. AHLAD NAGAR [9510616102]",
+    "lat": 27.8172091,
+    "lon": 82.0817943
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607703",
+    "school_name": "COMPOSITE  UPS BANTHEHWA [9510607703]",
+    "lat": 27.6716665,
+    "lon": 82.0381595
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510620201",
+    "school_name": "COMPOSITE P.M.S. BHATPURWA [9510620201]",
+    "lat": 27.7949663,
+    "lon": 82.1161189
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510609102",
+    "school_name": "COMPOSITE P.M.S. GARHI [9510609102]",
+    "lat": 27.6425906,
+    "lon": 82.0579986
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510620401",
+    "school_name": "COMPOSITE P.M.S. GANGAPUR MADHYANAGAR [9510620401]",
+    "lat": 27.7085186,
+    "lon": 82.1186176
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601204",
+    "school_name": "COMPOSITE P.M.S. KATKUIYA KALA [9510601204]",
+    "lat": 27.8627594,
+    "lon": 81.9953441
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601403",
+    "school_name": "COMPOSITE P.M.S. MOTIPUR MASAHA [9510601403]",
+    "lat": 27.8341783,
+    "lon": 82.0005727
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510604402",
+    "school_name": "COMPOSITE P.M.S. LALPUR BALAPUR [9510604402]",
+    "lat": 27.8058925,
+    "lon": 82.1069902
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607304",
+    "school_name": "COMPOSITE P.M.S. JOGIN BHARIYA [9510607304]",
+    "lat": 27.7063179,
+    "lon": 82.0899054
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602902",
+    "school_name": "COMPOSITE P.M.S. VISHUNAPUR LOHTI [9510602902]",
+    "lat": 27.8192965,
+    "lon": 82.0156511
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510610502",
+    "school_name": "COMPOSITE P.M.S. PUREDARI [9510610502]",
+    "lat": 27.7986153,
+    "lon": 81.9940256
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510622101",
+    "school_name": "COMPOSITE P.M.S. PIPRAHWA RANJEETPUR [9510622101]",
+    "lat": 27.8206706,
+    "lon": 82.0463324
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510600102",
+    "school_name": "COMPOSITE P.M.S.BHARTHA ROSHANGARH [9510600102]",
+    "lat": 27.8658731,
+    "lon": 81.8729287
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510604704",
+    "school_name": "COMPOSITE P.M.S.SIRSIYA [9510604704]",
+    "lat": 27.7969001,
+    "lon": 82.0950098
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510609403",
+    "school_name": "COMPOSITE PMS PADRI [9510609403]",
+    "lat": 27.6298683,
+    "lon": 82.0605467
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510610302",
+    "school_name": "COMPOSITE U P S BAHADURPUR GHAUDH PURWA [9510610302]",
+    "lat": 27.622243,
+    "lon": 82.0211297
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602202",
+    "school_name": "COMPOSITE P.M.S.PIPRAHWA [9510602202]",
+    "lat": 27.8384844,
+    "lon": 81.9445391
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510608802",
+    "school_name": "COMPOSITE P.S.K. LAXMANPUR BAZAR [9510608802]",
+    "lat": 27.6612895,
+    "lon": 82.0667605
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510617303",
+    "school_name": "COMPOSITE U P S BANKATWA [9510617303]",
+    "lat": 27.6582768,
+    "lon": 82.0459919
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510609402",
+    "school_name": "COMPOSITE U P S BARAT BHARI [9510609402]",
+    "lat": 27.6246156,
+    "lon": 82.0503749
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510615901",
+    "school_name": "COMPOSITE U P S BANGAI [9510615901]",
+    "lat": 27.7460411,
+    "lon": 82.0833653
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510611002",
+    "school_name": "COMPOSITE U P S CHAUBE PUR [9510611002]",
+    "lat": 27.8122142,
+    "lon": 81.9407662
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510604102",
+    "school_name": "COMPOSITE U P S BHAGWANPUR [9510604102]",
+    "lat": 27.7978077,
+    "lon": 82.0918784
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510600902",
+    "school_name": "COMPOSITE U P S MADAR GARH [9510600902]",
+    "lat": 27.8682647,
+    "lon": 81.9269845
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510613502",
+    "school_name": "COMPOSITE U P S KOTIYA [9510613502]",
+    "lat": 27.6811291,
+    "lon": 82.0190858
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510604502",
+    "school_name": "COMPOSITE U P S MEDHAKIYA [9510604502]",
+    "lat": 27.7792588,
+    "lon": 82.1215252
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510603002",
+    "school_name": "COMPOSITE U P S BARIHAWA [9510603002]",
+    "lat": 27.813399,
+    "lon": 82.0023922
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510612001",
+    "school_name": "COMPOSITE U P S MOTIPUR BADHRAHAWA [9510612001]",
+    "lat": 27.6793763,
+    "lon": 82.0773128
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510609202",
+    "school_name": "COMPOSITE U P S PARSIYA RAJA [9510609202]",
+    "lat": 27.6340809,
+    "lon": 82.0623349
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510613901",
+    "school_name": "COMPOSITE U P S PURE BALE [9510613901]",
+    "lat": 27.8434909,
+    "lon": 81.8882108
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510604103",
+    "school_name": "COMPOSITE U P S SUHAILWA [9510604103]",
+    "lat": 27.8342361,
+    "lon": 82.0825447
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510619902",
+    "school_name": "COMPOSITE U.P.S. BABHAN PURWA [9510619902]",
+    "lat": 27.8535531,
+    "lon": 81.9409147
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510615401",
+    "school_name": "COMPOSITE U P S VISHUNPUR PADHWALIYA [9510615401]",
+    "lat": 27.7485963,
+    "lon": 82.044826
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510610002",
+    "school_name": "COMPOSITE U P S YAKGHARWA [9510610002]",
+    "lat": 27.6118576,
+    "lon": 82.0370336
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602302",
+    "school_name": "COMPOSITE U.P.S. BHARTHA KALA [9510602302]",
+    "lat": 27.8222767,
+    "lon": 81.9642533
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510605402",
+    "school_name": "COMPOSITE U.P.S. BHITUHARIYA [9510605402]",
+    "lat": 27.744005,
+    "lon": 82.0632367
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510600203",
+    "school_name": "COMPOSITE U.P.S. BHARTHA PURWA [9510600203]",
+    "lat": 27.8681456,
+    "lon": 81.8712767
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510605602",
+    "school_name": "COMPOSITE U.P.S. BUTHAR [9510605602]",
+    "lat": 27.72247,
+    "lon": 82.05117
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607902",
+    "school_name": "COMPOSITE U.P.S. BELHARI [9510607902]",
+    "lat": 27.7836294,
+    "lon": 82.0760118
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510603802",
+    "school_name": "COMPOSITE U.P.S. GABBA PUR [9510603802]",
+    "lat": 27.8346169,
+    "lon": 82.0638171
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510618801",
+    "school_name": "Composite U.P.S. DURGAPUR K.P. [9510618801]",
+    "lat": 27.6650747,
+    "lon": 82.0248766
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510618101",
+    "school_name": "COMPOSITE U.P.S. GHOLIYA BALU [9510618101]",
+    "lat": 27.7841013,
+    "lon": 82.139951
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510605002",
+    "school_name": "COMPOSITE U.P.S. DAURA BOJHI [9510605002]",
+    "lat": 27.759287,
+    "lon": 82.1026243
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510620001",
+    "school_name": "COMPOSITE U.P.S. HEMPUR BARD REHWA [9510620001]",
+    "lat": 27.8157804,
+    "lon": 81.9152871
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510615903",
+    "school_name": "COMPOSITE U.P.S. KHAPRI PUR [9510615903]",
+    "lat": 27.7554456,
+    "lon": 82.0640371
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510613002",
+    "school_name": "COMPOSITE U.P.S. JUDEY PURWA [9510613002]",
+    "lat": 27.7575767,
+    "lon": 82.130615
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607803",
+    "school_name": "COMPOSITE U.P.S. MADRAHWA JUDPANIYA [9510607803]",
+    "lat": 27.8205888,
+    "lon": 82.0559218
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510617801",
+    "school_name": "COMPOSITE U.P.S. LALPUR KUSHMAHWA [9510617801]",
+    "lat": 27.7990313,
+    "lon": 82.0921933
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607804",
+    "school_name": "COMPOSITE U.P.S. MADRAHWA [9510607804]",
+    "lat": 27.7895863,
+    "lon": 82.060499
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510622302",
+    "school_name": "COMPOSITE U.P.S. RAM GARHIYA [9510622302]",
+    "lat": 27.6470605,
+    "lon": 82.04271
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510620102",
+    "school_name": "COMPOSITE U.P.S. PHULAHIYA [9510620102]",
+    "lat": 27.8040627,
+    "lon": 82.0929681
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510605802",
+    "school_name": "COMPOSITE U.P.S. PURE PRASAD [9510605802]",
+    "lat": 27.7220764,
+    "lon": 82.0303477
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510608402",
+    "school_name": "COMPOSITE U.P.S. SARRA [9510608402]",
+    "lat": 27.778375,
+    "lon": 82.091115
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510616302",
+    "school_name": "COMPOSITE U.P.S. SARRA BOJHI [9510616302]",
+    "lat": 27.7694472,
+    "lon": 82.0779835
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510608202",
+    "school_name": "COMPOSITE U.P.S. SACHAULI [9510608202]",
+    "lat": 27.7805439,
+    "lon": 82.0302662
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510603502",
+    "school_name": "COMPOSITE U.P.S. SEMRA TETIHIRIYA [9510603502]",
+    "lat": 27.8163938,
+    "lon": 81.9662662
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602003",
+    "school_name": "COMPOSITE U.P.S. SHANKAR PUR [9510602003]",
+    "lat": 27.8351603,
+    "lon": 81.9572759
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510604802",
+    "school_name": "COMPOSITE U.P.S. TANGPASRI [9510604802]",
+    "lat": 27.7782883,
+    "lon": 82.10218
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510618701",
+    "school_name": "COMPOSITE U.P.S. TENDUA [9510618701]",
+    "lat": 27.7944017,
+    "lon": 81.963125
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510620702",
+    "school_name": "COMPOSITE U.P.S. VAN MASHA [9510620702]",
+    "lat": 27.8712222,
+    "lon": 82.0147869
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510622801",
+    "school_name": "COMPOSITE U.P.S. VADE PURWA [9510622801]",
+    "lat": 27.7145886,
+    "lon": 82.0179245
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601803",
+    "school_name": "COMPOSITE UPS GHOLIYA [9510601803]",
+    "lat": 27.7681501,
+    "lon": 82.0446371
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510609502",
+    "school_name": "COMPOSITE U.P.S.AGGAPUR [9510609502]",
+    "lat": 27.6535946,
+    "lon": 82.035021
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510622401",
+    "school_name": "COMPOSITE UPS DAGMARA [9510622401]",
+    "lat": 27.7648942,
+    "lon": 82.0834593
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601903",
+    "school_name": "COMPOSITE UPS KAUAA PUR [9510601903]",
+    "lat": 27.6879786,
+    "lon": 82.0241953
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510614901",
+    "school_name": "COMPOSITE UPS BECHUHA [9510614901]",
+    "lat": 27.84671,
+    "lon": 81.9871483
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601602",
+    "school_name": "COMPOSITE UPS LALPUR [9510601602]",
+    "lat": 27.819418,
+    "lon": 82.0035918
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606302",
+    "school_name": "COMPOSITE UPS GANDEEHA [9510606302]",
+    "lat": 27.7431627,
+    "lon": 82.1031948
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510617101",
+    "school_name": "COMPOSITE UPS RAMPUR DEMANN [9510617101]",
+    "lat": 27.6875256,
+    "lon": 82.059033
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510611701",
+    "school_name": "P S BADALPUR [9510611701]",
+    "lat": 27.7951484,
+    "lon": 82.0033548
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510613302",
+    "school_name": "COMPOSITE UPS SHIV GRAH KHURD [9510613302]",
+    "lat": 27.7730621,
+    "lon": 82.0580298
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602702",
+    "school_name": "COMPOSITE UPS VISHUNPUR RAM NAGAR [9510602702]",
+    "lat": 27.6553467,
+    "lon": 82.0025167
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606802",
+    "school_name": "COMPOSITE UPS SONAURHA TARAI [9510606802]",
+    "lat": 27.728025,
+    "lon": 82.119595
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602203",
+    "school_name": "P S JOGA GAON [9510602203]",
+    "lat": 27.8595064,
+    "lon": 81.9380558
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607302",
+    "school_name": "P S KESAVPUR [9510607302]",
+    "lat": 27.6945225,
+    "lon": 82.0619945
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510617301",
+    "school_name": "P S SANGRAM GANJ [9510617301]",
+    "lat": 27.6556367,
+    "lon": 82.050759
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510613201",
+    "school_name": "P S DURGAPUR [9510613201]",
+    "lat": 27.7154796,
+    "lon": 82.1080912
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510611901",
+    "school_name": "P S RAMKARAN PURWA [9510611901]",
+    "lat": 27.8564638,
+    "lon": 81.9967011
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510616601",
+    "school_name": "P.M.S. BEERPUR BAGHI [9510616601]",
+    "lat": 27.7517555,
+    "lon": 82.0249676
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510613801",
+    "school_name": "P S SHANKAR NAGAR [9510613801]",
+    "lat": 27.8561906,
+    "lon": 81.881502
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602802",
+    "school_name": "P.M.S. CHILHARIYA [9510602802]",
+    "lat": 27.820651,
+    "lon": 82.0459919
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510620901",
+    "school_name": "P.M.S. JANKINAGAR KALA [9510620901]",
+    "lat": 27.6609817,
+    "lon": 82.0851
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510614801",
+    "school_name": "P.M.S.JAMUNI KALA [9510614801]",
+    "lat": 27.8172467,
+    "lon": 81.98863
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601102",
+    "school_name": "P.M.S.BHACHKAHI [9510601102]",
+    "lat": 27.8872106,
+    "lon": 81.9783721
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510611702",
+    "school_name": "P.M.S.BADALPUR [9510611702]",
+    "lat": 27.7962166,
+    "lon": 82.0070469
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601203",
+    "school_name": "P.M.S.KATKUIYA [9510601203]",
+    "lat": 27.6995425,
+    "lon": 82.0873044
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510614701",
+    "school_name": "P.M.S.MASAHA KALA [9510614701]",
+    "lat": 27.8407857,
+    "lon": 82.02303
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606603",
+    "school_name": "P.M.S.DURGAPUR TARAI [9510606603]",
+    "lat": 27.7044831,
+    "lon": 82.0960307
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607003",
+    "school_name": "P.M.S.K.PIPRI [9510607003]",
+    "lat": 27.6888033,
+    "lon": 82.1025383
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510610601",
+    "school_name": "P.M.S.K.PARSOHANA [9510610601]",
+    "lat": 27.832784,
+    "lon": 81.908807
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510611601",
+    "school_name": "P.M.S.LAXMANPUR BAZAR [9510611601]",
+    "lat": 27.6598326,
+    "lon": 82.0667605
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510610402",
+    "school_name": "P.M.S.K.BHUJANGA [9510610402]",
+    "lat": 27.6718373,
+    "lon": 82.0221516
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510610801",
+    "school_name": "P.M.S.RANIYAPUR [9510610801]",
+    "lat": 27.864096,
+    "lon": 82.0226453
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601802",
+    "school_name": "P.S GHOLIYA JUNGLE [9510601802]",
+    "lat": 27.7703381,
+    "lon": 82.1334518
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510622701",
+    "school_name": "P.S. BADAI PURWA [9510622701]",
+    "lat": 27.832911,
+    "lon": 81.9127257
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607401",
+    "school_name": "P.S. BELAS [9510607401]",
+    "lat": 27.691868,
+    "lon": 82.0853166
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510623001",
+    "school_name": "P.S. BANGHUSREE [9510623001]",
+    "lat": 27.6620375,
+    "lon": 82.0671009
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510619301",
+    "school_name": "P.S. BHEEKHPUR TARAI [9510619301]",
+    "lat": 27.6338628,
+    "lon": 82.0570693
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510616101",
+    "school_name": "P.S. AHLAD NAGAR UT. TITHIRIYA [9510616101]",
+    "lat": 27.7990451,
+    "lon": 82.0943293
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510622901",
+    "school_name": "P.S. BALDIDEEH [9510622901]",
+    "lat": 27.6593303,
+    "lon": 82.0453108
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510622001",
+    "school_name": "P.S. ATARPARI-II [9510622001]",
+    "lat": 27.7635203,
+    "lon": 82.0719449
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510623101",
+    "school_name": "P.S. CHANDGARHI [9510623101]",
+    "lat": 27.8042443,
+    "lon": 82.0834392
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510618201",
+    "school_name": "P.S. CHATURI GAON [9510618201]",
+    "lat": 27.8448788,
+    "lon": 81.9618344
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510617304",
+    "school_name": "P.S. CHARGAHIYA [9510617304]",
+    "lat": 27.670042,
+    "lon": 82.0451428
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510605003",
+    "school_name": "P.S. DAURA BOJHI [9510605003]",
+    "lat": 27.7629352,
+    "lon": 82.0971693
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510611202",
+    "school_name": "P.S. DUBEY PURWA [9510611202]",
+    "lat": 27.7301821,
+    "lon": 82.094767
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510620601",
+    "school_name": "P.S. FATTEPUR [9510620601]",
+    "lat": 27.8134417,
+    "lon": 81.9561433
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510622501",
+    "school_name": "P.S. GOPI PURWA [9510622501]",
+    "lat": 27.8042204,
+    "lon": 81.9696751
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606902",
+    "school_name": "P.S. GANGA PUR BAHORI PRUWA [9510606902]",
+    "lat": 27.71561,
+    "lon": 82.1225586
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510605902",
+    "school_name": "P.S. KIRIHAWAN PURWA [9510605902]",
+    "lat": 27.6829675,
+    "lon": 82.0320292
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510619501",
+    "school_name": "P.S. GAIN DEEH [9510619501]",
+    "lat": 27.7260954,
+    "lon": 82.1103238
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510609002",
+    "school_name": "P.S. HARRAIYA-2 [9510609002]",
+    "lat": 27.667776,
+    "lon": 82.0723683
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510618401",
+    "school_name": "P.S. GURWA [9510618401]",
+    "lat": 27.8323461,
+    "lon": 81.9403535
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510618301",
+    "school_name": "P.S. HUSSAINPUR [9510618301]",
+    "lat": 27.8081564,
+    "lon": 81.9560386
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510622601",
+    "school_name": "P.S. FATWA [9510622601]",
+    "lat": 27.7732617,
+    "lon": 82.0081717
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510621901",
+    "school_name": "P.S. KALYANPUR [9510621901]",
+    "lat": 27.783238,
+    "lon": 82.0663797
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510621401",
+    "school_name": "P.S. KONHA [9510621401]",
+    "lat": 27.7644801,
+    "lon": 82.1248889
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607303",
+    "school_name": "P.S. KOYLAHWA [9510607303]",
+    "lat": 27.7157737,
+    "lon": 82.0769724
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510620301",
+    "school_name": "P.S. KUTHNI [9510620301]",
+    "lat": 27.7525824,
+    "lon": 82.1163788
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510621301",
+    "school_name": "P.S. LOHANIYA-II [9510621301]",
+    "lat": 27.7282618,
+    "lon": 82.0534829
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510621801",
+    "school_name": "P.S. LAHDAURI [9510621801]",
+    "lat": 27.7762878,
+    "lon": 82.0706172
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510621001",
+    "school_name": "P.S. MANIHARAN PURWA [9510621001]",
+    "lat": 27.8262139,
+    "lon": 82.0695994
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510613303",
+    "school_name": "P.S. MAJHGAWAN [9510613303]",
+    "lat": 27.7638755,
+    "lon": 82.0633805
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510615201",
+    "school_name": "P.S. NANDNAGAR BHELA [9510615201]",
+    "lat": 27.8086909,
+    "lon": 81.9464916
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510621201",
+    "school_name": "P.S. PAKADIYA [9510621201]",
+    "lat": 27.8312026,
+    "lon": 82.1073951
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510620501",
+    "school_name": "P.S. LONIYAN PURWA [9510620501]",
+    "lat": 27.8350624,
+    "lon": 82.019363
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510610605",
+    "school_name": "P.S. PARSOHNA-2 [9510610605]",
+    "lat": 27.8490301,
+    "lon": 81.9270526
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510618001",
+    "school_name": "P.S. NIBIHA [9510618001]",
+    "lat": 27.7445423,
+    "lon": 82.1243509
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510612002",
+    "school_name": "P.S. RAM NAGAR CHARAIDEEH [9510612002]",
+    "lat": 27.6843638,
+    "lon": 82.0895349
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510621701",
+    "school_name": "P.S. RAM PRASAD PURWA [9510621701]",
+    "lat": 27.6675652,
+    "lon": 82.0238547
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510620801",
+    "school_name": "P.S. RATANPUR [9510620801]",
+    "lat": 27.8166584,
+    "lon": 81.9645617
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606303",
+    "school_name": "P.S. SEKHWANIYA [9510606303]",
+    "lat": 27.7553505,
+    "lon": 82.0878036
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510608203",
+    "school_name": "P.S. RANJEETPUR [9510608203]",
+    "lat": 27.7838606,
+    "lon": 82.0416548
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510621101",
+    "school_name": "P.S. RAMPUR BANDH [9510621101]",
+    "lat": 27.8486011,
+    "lon": 82.0385
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510617501",
+    "school_name": "P.S. SHANKAR NAGAR [9510617501]",
+    "lat": 27.6327798,
+    "lon": 82.0650584
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510612601",
+    "school_name": "P.S. SONPUR SUIYA [9510612601]",
+    "lat": 27.8555962,
+    "lon": 81.9162316
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510622201",
+    "school_name": "P.S. SUKHLAL PURWA [9510622201]",
+    "lat": 27.5899459,
+    "lon": 82.0232971
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510612501",
+    "school_name": "P.S. SONPUR [9510612501]",
+    "lat": 27.7946067,
+    "lon": 81.9780197
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510613902",
+    "school_name": "P.S. SADHAI PURWA [9510613902]",
+    "lat": 27.8520957,
+    "lon": 81.8958485
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510618602",
+    "school_name": "P.S. SUIYA [9510618602]",
+    "lat": 27.8356612,
+    "lon": 81.9099965
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510619601",
+    "school_name": "P.S. TATHU PURWA [9510619601]",
+    "lat": 27.8627833,
+    "lon": 82.0218031
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510623201",
+    "school_name": "P.S. SHIVPURA [9510623201]",
+    "lat": 27.7628067,
+    "lon": 82.0293316
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510604602",
+    "school_name": "P.S. VIBHUTI NATH MERKIYA [9510604602]",
+    "lat": 27.79501,
+    "lon": 82.1164099
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602703",
+    "school_name": "P.S. VISHUNAPUR [9510602703]",
+    "lat": 27.6465617,
+    "lon": 82.006055
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510609301",
+    "school_name": "P.S.AMRAHWA [9510609301]",
+    "lat": 27.643038,
+    "lon": 82.0660797
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510608601",
+    "school_name": "P.S.BAGHI [9510608601]",
+    "lat": 27.7395303,
+    "lon": 82.0290958
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602704",
+    "school_name": "P.S. VISHUNAPUR LOHTI [9510602704]",
+    "lat": 27.8195967,
+    "lon": 82.01588
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510619701",
+    "school_name": "P.S. VEERPUR [9510619701]",
+    "lat": 27.7022671,
+    "lon": 82.0944326
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607202",
+    "school_name": "P.S. TIKUYYA NAGARIYA [9510607202]",
+    "lat": 27.6945225,
+    "lon": 82.0619945
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510615402",
+    "school_name": "P.S. VISHUNAPUR PADHWALIYA [9510615402]",
+    "lat": 27.7339224,
+    "lon": 82.0442892
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607201",
+    "school_name": "P.S.BAKWA [9510607201]",
+    "lat": 27.6970985,
+    "lon": 82.0440633
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510610201",
+    "school_name": "P.S.BENIDEEH [9510610201]",
+    "lat": 27.6121467,
+    "lon": 82.02763
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601001",
+    "school_name": "P.S.BANKATI [9510601001]",
+    "lat": 27.8741209,
+    "lon": 81.9393304
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510608501",
+    "school_name": "P.S.BARGADWA [9510608501]",
+    "lat": 27.7518314,
+    "lon": 82.0356163
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601101",
+    "school_name": "P.S.BHACHKAHI [9510601101]",
+    "lat": 27.8871144,
+    "lon": 81.9785716
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510610901",
+    "school_name": "P.S.BHOJPUR BILLI [9510610901]",
+    "lat": 27.8422526,
+    "lon": 81.9604708
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510605201",
+    "school_name": "P.S.CHAIN PURWA [9510605201]",
+    "lat": 27.7360283,
+    "lon": 82.0172217
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602801",
+    "school_name": "P.S.CHILHARIYA [9510602801]",
+    "lat": 27.820651,
+    "lon": 82.0459919
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510605501",
+    "school_name": "P.S.DOMAI [9510605501]",
+    "lat": 27.7271633,
+    "lon": 82.0528917
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602501",
+    "school_name": "P.S.CHAILAHI [9510602501]",
+    "lat": 27.7724137,
+    "lon": 82.0173826
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510611301",
+    "school_name": "P.S.BHUTNA [9510611301]",
+    "lat": 27.8186133,
+    "lon": 81.9305467
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606701",
+    "school_name": "P.S.GEHUWA BHARI [9510606701]",
+    "lat": 27.7022671,
+    "lon": 82.0944326
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510609701",
+    "school_name": "P.S.DUDHWANIYA [9510609701]",
+    "lat": 27.648785,
+    "lon": 82.0128467
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510604901",
+    "school_name": "P.S.DHARMANTAPUR [9510604901]",
+    "lat": 27.770064,
+    "lon": 82.1133182
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510604501",
+    "school_name": "P.S.GHOGHWA [9510604501]",
+    "lat": 27.79501,
+    "lon": 82.1164099
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606001",
+    "school_name": "P.S.GANDHI KALA [9510606001]",
+    "lat": 27.6729508,
+    "lon": 82.0098878
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510603301",
+    "school_name": "P.S.GULRA BANKAT [9510603301]",
+    "lat": 27.7792366,
+    "lon": 82.0156201
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510609001",
+    "school_name": "P.S.HARRAIYA TARAI [9510609001]",
+    "lat": 27.6768973,
+    "lon": 82.0842325
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601801",
+    "school_name": "P.S.GHOLIYA KALA [9510601801]",
+    "lat": 27.8301526,
+    "lon": 81.9861266
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510603401",
+    "school_name": "P.S.GULRA [9510603401]",
+    "lat": 27.7753052,
+    "lon": 82.0208496
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606602",
+    "school_name": "P.S.K.JOKHWA BAZAR [9510606602]",
+    "lat": 27.7043859,
+    "lon": 82.0943293
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510600601",
+    "school_name": "P.S.HEMPUR [9510600601]",
+    "lat": 27.8224723,
+    "lon": 81.9270526
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510603601",
+    "school_name": "P.S.K. TETIHARIYA [9510603601]",
+    "lat": 27.8124835,
+    "lon": 81.970519
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606601",
+    "school_name": "P.S.JOKHWA  BAZAR [9510606601]",
+    "lat": 27.7282622,
+    "lon": 82.1195706
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601701",
+    "school_name": "P.S.JAMUNI BHAISAHI [9510601701]",
+    "lat": 27.8280188,
+    "lon": 81.9885084
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510608701",
+    "school_name": "P.S.K. BAURIHWA [9510608701]",
+    "lat": 27.6628142,
+    "lon": 82.0348762
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510608901",
+    "school_name": "P.S.JANKI NAGAR [9510608901]",
+    "lat": 27.6609208,
+    "lon": 82.085089
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510603201",
+    "school_name": "P.S.KATKUIYA [9510603201]",
+    "lat": 27.7925284,
+    "lon": 82.0131259
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510609601",
+    "school_name": "P.S.LALPUR AYODHYA [9510609601]",
+    "lat": 27.6382975,
+    "lon": 82.0423513
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510600401",
+    "school_name": "P.S.KHAIRI TARAI [9510600401]",
+    "lat": 27.843561,
+    "lon": 81.9144315
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602601",
+    "school_name": "P.S.KUKURBHUKWA [9510602601]",
+    "lat": 27.8353471,
+    "lon": 82.0379446
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510604001",
+    "school_name": "P.S.KOYALAHWA [9510604001]",
+    "lat": 27.823482,
+    "lon": 82.0572281
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510611501",
+    "school_name": "P.S.LAXMANPUR MAJGAWA [9510611501]",
+    "lat": 27.7521818,
+    "lon": 82.0705061
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510600701",
+    "school_name": "P.S.PARSOHNA [9510600701]",
+    "lat": 27.8349832,
+    "lon": 81.9102924
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510605701",
+    "school_name": "P.S.LOHNIYA [9510605701]",
+    "lat": 27.7197158,
+    "lon": 82.0381077
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606101",
+    "school_name": "P.S.PATKHAULI [9510606101]",
+    "lat": 27.7719773,
+    "lon": 82.1283854
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606304",
+    "school_name": "P.S.PANDIT PURWA-2 [9510606304]",
+    "lat": 27.7389261,
+    "lon": 82.1157625
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606201",
+    "school_name": "P.S.MADHWAPUR KUTHNI [9510606201]",
+    "lat": 27.7611113,
+    "lon": 82.1180587
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510605101",
+    "school_name": "P.S.PARSA DEWTAHA [9510605101]",
+    "lat": 27.7406246,
+    "lon": 82.0294833
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601501",
+    "school_name": "P.S.MASAHA KALA [9510601501]",
+    "lat": 27.8341783,
+    "lon": 82.0005727
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607001",
+    "school_name": "P.S.PIPRI [9510607001]",
+    "lat": 27.706562,
+    "lon": 82.094733
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510611401",
+    "school_name": "P.S.PIPRAHWA [9510611401]",
+    "lat": 27.6414105,
+    "lon": 82.0253076
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510601301",
+    "school_name": "P.S.RANIYAPUR [9510601301]",
+    "lat": 27.8644392,
+    "lon": 82.0228112
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510610401",
+    "school_name": "P.S.SAMBHAPURWA [9510610401]",
+    "lat": 27.668058,
+    "lon": 82.0197671
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510609901",
+    "school_name": "P.S.SAHIYAPUR [9510609901]",
+    "lat": 27.6281934,
+    "lon": 82.0437031
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510611001",
+    "school_name": "P.S.RANIPUR BHELA [9510611001]",
+    "lat": 27.8066101,
+    "lon": 81.9382556
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510603101",
+    "school_name": "P.S.SEMRA SONBARSA [9510603101]",
+    "lat": 27.8020417,
+    "lon": 82.0354882
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510608401",
+    "school_name": "P.S.SHAHPUR BARGADWA [9510608401]",
+    "lat": 27.7528197,
+    "lon": 82.0446536
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510610403",
+    "school_name": "P.S.SAMBHAPURWA-II [9510610403]",
+    "lat": 27.65659,
+    "lon": 82.0260367
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606501",
+    "school_name": "P.S.SANTALIYA [9510606501]",
+    "lat": 27.7209157,
+    "lon": 82.0923503
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510600502",
+    "school_name": "P.S.SHAHPUR PURESHIVDEEN [9510600502]",
+    "lat": 27.8349737,
+    "lon": 81.9106788
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607101",
+    "school_name": "P.S.SHRI NAGAR [9510607101]",
+    "lat": 27.6845767,
+    "lon": 82.0979417
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510604701",
+    "school_name": "P.S.SIRSIYA [9510604701]",
+    "lat": 27.7977714,
+    "lon": 82.0915832
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510600801",
+    "school_name": "P.S.TALBAGHAURA [9510600801]",
+    "lat": 27.8490301,
+    "lon": 81.9270526
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510610001",
+    "school_name": "P.S.YAKGHARWA [9510610001]",
+    "lat": 27.6012978,
+    "lon": 82.0306669
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510609902",
+    "school_name": "U.P.S. SAHIYA PUR [9510609902]",
+    "lat": 27.6283113,
+    "lon": 82.0438276
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510611402",
+    "school_name": "UPS PIPREHWA [9510611402]",
+    "lat": 27.6414815,
+    "lon": 82.0252072
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602602",
+    "school_name": "U.P.S. KUKURBHUKWA [9510602602]",
+    "lat": 27.8342666,
+    "lon": 82.0442336
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510606502",
+    "school_name": "U.P.S. SANTALYA [9510606502]",
+    "lat": 27.7230505,
+    "lon": 82.0926582
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602701",
+    "school_name": "P.S.VISHUNAPUR BANKAT [9510602701]",
+    "lat": 27.8205815,
+    "lon": 82.0510995
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510602101",
+    "school_name": "P.S.UDHAUPURWA [9510602101]",
+    "lat": 27.8336338,
+    "lon": 81.9656196
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510608502",
+    "school_name": "UPS SHAHPUR BARGADWA [9510608502]",
+    "lat": 27.7528197,
+    "lon": 82.0446536
+  },
+  {
+    "district": "SHRAVASTI",
+    "block": "SIRSIYA",
+    "school_id": "9510607102",
+    "school_name": "U.P.S. SHRI NAGAR [9510607102]",
+    "lat": 27.6839459,
+    "lon": 82.0964716
+  }
+]

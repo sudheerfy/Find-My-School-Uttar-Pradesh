@@ -1,0 +1,6498 @@
+[
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603902",
+    "school_name": "COMPOSITE(1_5) PS AMOOND [9380603902]",
+    "lat": 25.7241385,
+    "lon": 79.6733365
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604302",
+    "school_name": "COMPOSITE(1_5) PS KACHHVA  KALAN [9380604302]",
+    "lat": 25.7006783,
+    "lon": 79.6071783
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601602",
+    "school_name": "COMPOSITE(1_5) PS JIGNI [9380601602]",
+    "lat": 25.7487686,
+    "lon": 79.4070057
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604802",
+    "school_name": "COMPOSITE(1_5) PS DHANAURI [9380604802]",
+    "lat": 25.6147173,
+    "lon": 79.6588321
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605304",
+    "school_name": "COMPOSITE(1_8) UPS AKAUNA [9380605304]",
+    "lat": 25.5967117,
+    "lon": 79.6553786
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601002",
+    "school_name": "COMPOSITE(1_8) UPS ALKACHHAVA [9380601002]",
+    "lat": 25.7531067,
+    "lon": 79.6356133
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380609401",
+    "school_name": "COMPOSITE(1_8) UPS BILGAON [9380609401]",
+    "lat": 25.7304657,
+    "lon": 79.5384436
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601702",
+    "school_name": "COMPOSITE(1_8) UPS CHANDVARI [9380601702]",
+    "lat": 25.7978912,
+    "lon": 79.4074298
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380600803",
+    "school_name": "COMPOSITE(1_8) UPS BILGAON DANDA [9380600803]",
+    "lat": 25.7705347,
+    "lon": 79.3906565
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603602",
+    "school_name": "COMPOSITE(1_8) UPS BAGIPURA [9380603602]",
+    "lat": 25.6798495,
+    "lon": 79.5510362
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606402",
+    "school_name": "COMPOSITE(1_8) UPS BARGARH [9380606402]",
+    "lat": 25.7290611,
+    "lon": 79.4716576
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601901",
+    "school_name": "COMPOSITE(1_8) UPS CHAK AMARPURA [9380601901]",
+    "lat": 25.7210185,
+    "lon": 79.41021
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380600202",
+    "school_name": "COMPOSITE(1_8) UPS CHIKASI [9380600202]",
+    "lat": 25.8081252,
+    "lon": 79.4702127
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606505",
+    "school_name": "COMPOSITE(1_8) UPS JARAKHAR [9380606505]",
+    "lat": 25.6575656,
+    "lon": 79.4763474
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380602702",
+    "school_name": "COMPOSITE(1_8) UPS ITAYAL [9380602702]",
+    "lat": 25.6290535,
+    "lon": 79.5717577
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603002",
+    "school_name": "COMPOSITE(1_8) UPS KUMHARIYA [9380603002]",
+    "lat": 25.642169,
+    "lon": 79.5705073
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380607614",
+    "school_name": "COMPOSITE(1_8) UPS GOHAND [9380607614]",
+    "lat": 25.6969831,
+    "lon": 79.547365
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601205",
+    "school_name": "COMPOSITE(1_8) UPS ITAILIA BAJA [9380601205]",
+    "lat": 25.7502199,
+    "lon": 79.5540816
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380602602",
+    "school_name": "COMPOSITE(1_8) UPS NANDNA [9380602602]",
+    "lat": 25.6675485,
+    "lon": 79.6216801
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380600703",
+    "school_name": "COMPOSITE(1_8) UPS MANGRAUTH [9380600703]",
+    "lat": 25.7800352,
+    "lon": 79.4532349
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606202",
+    "school_name": "COMPOSITE(1_8) UPS UJNEH [9380606202]",
+    "lat": 25.6927139,
+    "lon": 79.4595193
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606302",
+    "school_name": "COMPOSITE(1_8) UPS NAHDAURA [9380606302]",
+    "lat": 25.6880159,
+    "lon": 79.4665448
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606802",
+    "school_name": "COMPOSITE(1_8) UPS SAINA [9380606802]",
+    "lat": 25.6250282,
+    "lon": 79.5386327
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380709301",
+    "school_name": "COMPOSITE(1_8) UPS RIGVARA KHURD [9380709301]",
+    "lat": 25.7172028,
+    "lon": 79.6789525
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603803",
+    "school_name": "COMPOSITE(1_8) UPS UMARIA [9380603803]",
+    "lat": 25.6892598,
+    "lon": 79.6363502
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605003",
+    "school_name": "GANGA KA DERA PS [9380605003]",
+    "lat": 25.6295644,
+    "lon": 79.6918044
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605201",
+    "school_name": "GPS AUNTA [9380605201]",
+    "lat": 25.6376411,
+    "lon": 79.6298765
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603302",
+    "school_name": "GPS  AMGAON [9380603302]",
+    "lat": 25.6579157,
+    "lon": 79.5793686
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605302",
+    "school_name": "GPS AKAUNA [9380605302]",
+    "lat": 25.5991811,
+    "lon": 79.6552979
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601302",
+    "school_name": "GPS BEERA [9380601302]",
+    "lat": 25.7248646,
+    "lon": 79.5917221
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380607002",
+    "school_name": "GPS BIGVAN [9380607002]",
+    "lat": 25.6534068,
+    "lon": 79.5502556
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606102",
+    "school_name": "GPS RAHANK [9380606102]",
+    "lat": 25.7171325,
+    "lon": 79.4852916
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380600401",
+    "school_name": "GPS RIHUNTA [9380600401]",
+    "lat": 25.7548707,
+    "lon": 79.4762213
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601604",
+    "school_name": "GUPS JIGNI [9380601604]",
+    "lat": 25.7510606,
+    "lon": 79.4083263
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604502",
+    "school_name": "GPS CHILLI [9380604502]",
+    "lat": 25.6550259,
+    "lon": 79.6500228
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601403",
+    "school_name": "GUPS PAVAI [9380601403]",
+    "lat": 25.7497415,
+    "lon": 79.5994795
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380600403",
+    "school_name": "GUPS RIHUTA [9380600403]",
+    "lat": 25.75259,
+    "lon": 79.4782369
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604202",
+    "school_name": "GUPS PATH KHURI [9380604202]",
+    "lat": 25.7338065,
+    "lon": 79.6261406
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603502",
+    "school_name": "NUPS MAHJAULI [9380603502]",
+    "lat": 25.6755229,
+    "lon": 79.5334856
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380607608",
+    "school_name": "NPS GOHAND DEHAT [9380607608]",
+    "lat": 25.7049315,
+    "lon": 79.549941
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605101",
+    "school_name": "NPS KHAREHTA [9380605101]",
+    "lat": 25.6036646,
+    "lon": 79.6777947
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380600301",
+    "school_name": "PS  BARAULI KHARKA [9380600301]",
+    "lat": 25.799262,
+    "lon": 79.5019922
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603301",
+    "school_name": "PS AMGAON [9380603301]",
+    "lat": 25.6593016,
+    "lon": 79.5796533
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380600601",
+    "school_name": "PS ATRA [9380600601]",
+    "lat": 25.7727914,
+    "lon": 79.4982353
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380608801",
+    "school_name": "PS BADA GHAT [9380608801]",
+    "lat": 25.7911867,
+    "lon": 79.512385
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380608901",
+    "school_name": "PS AURA KHERA [9380608901]",
+    "lat": 25.6202385,
+    "lon": 79.7271012
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605204",
+    "school_name": "PS AUNTA [9380605204]",
+    "lat": 25.6365912,
+    "lon": 79.6291876
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380602501",
+    "school_name": "PS BAHPUR [9380602501]",
+    "lat": 25.6680643,
+    "lon": 79.6189856
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601301",
+    "school_name": "PS BEERA [9380601301]",
+    "lat": 25.733081,
+    "lon": 79.5860389
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601101",
+    "school_name": "PS BARA  KHARKA [9380601101]",
+    "lat": 25.748834,
+    "lon": 79.5145955
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606701",
+    "school_name": "PS BARUA [9380606701]",
+    "lat": 25.670993,
+    "lon": 79.5043079
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380602101",
+    "school_name": "PS BANGRA [9380602101]",
+    "lat": 25.7316306,
+    "lon": 79.4369831
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380602901",
+    "school_name": "PS BARA [9380602901]",
+    "lat": 25.6219215,
+    "lon": 79.6014732
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380607001",
+    "school_name": "PS BIGVAN [9380607001]",
+    "lat": 25.6524419,
+    "lon": 79.5496675
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604701",
+    "school_name": "PS CHHIRAVAL [9380604701]",
+    "lat": 25.5807632,
+    "lon": 79.6845455
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604503",
+    "school_name": "PS CHILLI [9380604503]",
+    "lat": 25.6549275,
+    "lon": 79.650063
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605901",
+    "school_name": "PS CHURHA [9380605901]",
+    "lat": 25.7262808,
+    "lon": 79.5106334
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604601",
+    "school_name": "PS DHANAURA [9380604601]",
+    "lat": 25.6178816,
+    "lon": 79.6622957
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380600303",
+    "school_name": "PS DADA KA TALAB [9380600303]",
+    "lat": 25.8007098,
+    "lon": 79.4968183
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606001",
+    "school_name": "PS DHAGVAN [9380606001]",
+    "lat": 25.6889294,
+    "lon": 79.4241465
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601202",
+    "school_name": "PS ITAILIA BAJA [9380601202]",
+    "lat": 25.749528,
+    "lon": 79.553968
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380602001",
+    "school_name": "PS GARHAR [9380602001]",
+    "lat": 25.7158335,
+    "lon": 79.3807562
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601801",
+    "school_name": "PS GHURAULI [9380601801]",
+    "lat": 25.7897803,
+    "lon": 79.4303256
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380602201",
+    "school_name": "PS ITAILIA RAJA [9380602201]",
+    "lat": 25.7188525,
+    "lon": 79.4385666
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603701",
+    "school_name": "PS ITAURA GANG [9380603701]",
+    "lat": 25.6829125,
+    "lon": 79.572494
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605001",
+    "school_name": "PS JAKHERI [9380605001]",
+    "lat": 25.6308818,
+    "lon": 79.7051044
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380600901",
+    "school_name": "PS JAMKHURI [9380600901]",
+    "lat": 25.7595556,
+    "lon": 79.6195025
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603201",
+    "school_name": "PS KAIMOKHAR [9380603201]",
+    "lat": 25.7198052,
+    "lon": 79.5524931
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604101",
+    "school_name": "PS KARAHI [9380604101]",
+    "lat": 25.7146226,
+    "lon": 79.6353788
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604401",
+    "school_name": "PS KARAUNDI [9380604401]",
+    "lat": 25.6701346,
+    "lon": 79.5926849
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605601",
+    "school_name": "PS KHAREHTA  MAF [9380605601]",
+    "lat": 25.6552096,
+    "lon": 79.6710905
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606601",
+    "school_name": "PS MACHAHARI [9380606601]",
+    "lat": 25.6754273,
+    "lon": 79.4919053
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380607101",
+    "school_name": "PS KARGAVAN [9380607101]",
+    "lat": 25.6423145,
+    "lon": 79.5317182
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605401",
+    "school_name": "PS NAVAINI [9380605401]",
+    "lat": 25.6370517,
+    "lon": 79.66459
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380609001",
+    "school_name": "PS MATAN TALA [9380609001]",
+    "lat": 25.8032838,
+    "lon": 79.5136741
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603501",
+    "school_name": "PS MAHJAULI [9380603501]",
+    "lat": 25.6754977,
+    "lon": 79.5339341
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603401",
+    "school_name": "PS MASGAVAN [9380603401]",
+    "lat": 25.6754549,
+    "lon": 79.5338965
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606901",
+    "school_name": "PS LEENGA [9380606901]",
+    "lat": 25.6400802,
+    "lon": 79.5422213
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604201",
+    "school_name": "PS PATHKHURI [9380604201]",
+    "lat": 25.7360603,
+    "lon": 79.6246698
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601401",
+    "school_name": "PS PAVAI [9380601401]",
+    "lat": 25.7497755,
+    "lon": 79.5995629
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380602301",
+    "school_name": "PS SARSAI [9380602301]",
+    "lat": 25.6280757,
+    "lon": 79.5954015
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380600402",
+    "school_name": "PS RIHUNTA [9380600402]",
+    "lat": 25.7530195,
+    "lon": 79.476189
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605801",
+    "school_name": "PS RAWATPURA [9380605801]",
+    "lat": 25.6989489,
+    "lon": 79.5218777
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606101",
+    "school_name": "PS RAHANK [9380606101]",
+    "lat": 25.7169907,
+    "lon": 79.4848732
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380602401",
+    "school_name": "PS SYAVARI [9380602401]",
+    "lat": 25.6275716,
+    "lon": 79.5613399
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604901",
+    "school_name": "PS SARSENDA  MAF [9380604901]",
+    "lat": 25.6036927,
+    "lon": 79.6778095
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380607201",
+    "school_name": "PS TEEKUR [9380607201]",
+    "lat": 25.6400699,
+    "lon": 79.542452
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380600501",
+    "school_name": "PS SIKRAUDHA [9380600501]",
+    "lat": 25.7629998,
+    "lon": 79.4712781
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605501",
+    "school_name": "PS TOLA [9380605501]",
+    "lat": 25.6357356,
+    "lon": 79.6220301
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603101",
+    "school_name": "PS TYONTNA [9380603101]",
+    "lat": 25.7615427,
+    "lon": 79.5672269
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380609301",
+    "school_name": "PS UDAL PAL KA DERA [9380609301]",
+    "lat": 25.6184121,
+    "lon": 79.6697859
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603801",
+    "school_name": "PS UMARIA [9380603801]",
+    "lat": 25.6863002,
+    "lon": 79.6375746
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380608701",
+    "school_name": "PS KHAJURI [9380608701]",
+    "lat": 25.7004733,
+    "lon": 79.6070939
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380602102",
+    "school_name": "UPS BANGRA [9380602102]",
+    "lat": 25.7316942,
+    "lon": 79.43927
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380600603",
+    "school_name": "UPS ATRA [9380600603]",
+    "lat": 25.7743681,
+    "lon": 79.4953342
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603303",
+    "school_name": "UPS AMGAON [9380603303]",
+    "lat": 25.6616216,
+    "lon": 79.5806119
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601502",
+    "school_name": "PS VIRVAHI [9380601502]",
+    "lat": 25.7392334,
+    "lon": 79.5795802
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601102",
+    "school_name": "UPS BARA KHARKA [9380601102]",
+    "lat": 25.7264412,
+    "lon": 79.5028297
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605202",
+    "school_name": "UPS AUNTA [9380605202]",
+    "lat": 25.637697,
+    "lon": 79.6297626
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603905",
+    "school_name": "UPS AMOOND [9380603905]",
+    "lat": 25.7241385,
+    "lon": 79.6733365
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380600302",
+    "school_name": "UPS BARAULI KHARKA [9380600302]",
+    "lat": 25.7831851,
+    "lon": 79.4836436
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606702",
+    "school_name": "UPS BARUA [9380606702]",
+    "lat": 25.6745267,
+    "lon": 79.5060819
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601303",
+    "school_name": "UPS BEERA [9380601303]",
+    "lat": 25.7314486,
+    "lon": 79.5839261
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380607003",
+    "school_name": "UPS BIGVAN [9380607003]",
+    "lat": 25.6507141,
+    "lon": 79.5526106
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604804",
+    "school_name": "UPS DHANAURI [9380604804]",
+    "lat": 25.6184121,
+    "lon": 79.6697859
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605902",
+    "school_name": "UPS CHURHA [9380605902]",
+    "lat": 25.7413705,
+    "lon": 79.4921574
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605002",
+    "school_name": "UPS JAKHERI [9380605002]",
+    "lat": 25.6223576,
+    "lon": 79.7138702
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380602002",
+    "school_name": "UPS GARHAR [9380602002]",
+    "lat": 25.7169483,
+    "lon": 79.3817504
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601605",
+    "school_name": "UPS JIGNI [9380601605]",
+    "lat": 25.7509961,
+    "lon": 79.4083212
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604402",
+    "school_name": "UPS KARAUNDI [9380604402]",
+    "lat": 25.6768833,
+    "lon": 79.5942443
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380607102",
+    "school_name": "UPS KARGAVAN [9380607102]",
+    "lat": 25.637266,
+    "lon": 79.5214737
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603202",
+    "school_name": "UPS KAIMOKHAR [9380603202]",
+    "lat": 25.7200452,
+    "lon": 79.5519862
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606504",
+    "school_name": "UPS JARAKHAR [9380606504]",
+    "lat": 25.660211,
+    "lon": 79.4713245
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380601204",
+    "school_name": "UPS ITAILIA  BAJA [9380601204]",
+    "lat": 25.7557853,
+    "lon": 79.5523808
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605102",
+    "school_name": "UPS KHAREHTA NAVIN [9380605102]",
+    "lat": 25.6029002,
+    "lon": 79.6771867
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380603402",
+    "school_name": "UPS MASGAVAN [9380603402]",
+    "lat": 25.6687064,
+    "lon": 79.5587634
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380606104",
+    "school_name": "UPS RAHANK [9380606104]",
+    "lat": 25.7158362,
+    "lon": 79.4825165
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380602303",
+    "school_name": "UPS SARSAI [9380602303]",
+    "lat": 25.6419721,
+    "lon": 79.5709125
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605803",
+    "school_name": "UPS RAWATPURA [9380605803]",
+    "lat": 25.6926878,
+    "lon": 79.5022779
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380605402",
+    "school_name": "UPS NAVAINI [9380605402]",
+    "lat": 25.6370042,
+    "lon": 79.66471
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380604902",
+    "school_name": "UPS SARSENDA MAF [9380604902]",
+    "lat": 25.5844754,
+    "lon": 79.6877793
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105302",
+    "school_name": "COMPOSITE(1_5) PS SIVNI [9380105302]",
+    "lat": 26.0350582,
+    "lon": 79.963641
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380104312",
+    "school_name": "COMPOSITE(1_8) UPS BERI [9380104312]",
+    "lat": 25.9074386,
+    "lon": 79.8955216
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380104102",
+    "school_name": "COMPOSITE(1_5) PS BACHRAULI [9380104102]",
+    "lat": 26.05408,
+    "lon": 80.0230176
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105502",
+    "school_name": "COMPOSITE(1_8) UPS BARUVA [9380105502]",
+    "lat": 26.0563996,
+    "lon": 79.9735923
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380104902",
+    "school_name": "COMPOSITE(1_8) UPS BAIJE ISLAMPUR [9380104902]",
+    "lat": 25.9320589,
+    "lon": 79.9489215
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "GOHAND",
+    "school_id": "9380602402",
+    "school_name": "UPS SYAVARI [9380602402]",
+    "lat": 25.6499305,
+    "lon": 79.5607288
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380101202",
+    "school_name": "COMPOSITE(1_8) UPS BHAINSAPALI [9380101202]",
+    "lat": 25.9617,
+    "lon": 79.92263
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380100903",
+    "school_name": "COMPOSITE(1_8) UPS DAMAR [9380100903]",
+    "lat": 25.983715,
+    "lon": 79.960375
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380100602",
+    "school_name": "COMPOSITE(1_8) UPS KHARAUNJ [9380100602]",
+    "lat": 26.0196275,
+    "lon": 79.9882797
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105002",
+    "school_name": "COMPOSITE(1_8) UPS DEVIGANJ [9380105002]",
+    "lat": 25.9165693,
+    "lon": 79.9141978
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102304",
+    "school_name": "COMPOSITE(1_8) UPS KUSMARA [9380102304]",
+    "lat": 25.9822648,
+    "lon": 80.0740641
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380104803",
+    "school_name": "COMPOSITE(1_8) UPS KAKRAU [9380104803]",
+    "lat": 25.9395821,
+    "lon": 79.881722
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105802",
+    "school_name": "COMPOSITE(1_8) UPS MANKI KHURD [9380105802]",
+    "lat": 26.1684004,
+    "lon": 79.9482931
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105702",
+    "school_name": "COMPOSITE(1_8) UPS MANKI KALA [9380105702]",
+    "lat": 26.1523733,
+    "lon": 79.9455883
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380106102",
+    "school_name": "COMPOSITE(1_8) UPS PACHKHURA [9380106102]",
+    "lat": 26.0294167,
+    "lon": 79.9689017
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380106502",
+    "school_name": "COMPOSITE(1_8) UPS MERAPUR BHILAVAN [9380106502]",
+    "lat": 25.9534954,
+    "lon": 80.162918
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102504",
+    "school_name": "COMPOSITE(1_8) UPS PATARA [9380102504]",
+    "lat": 25.9296463,
+    "lon": 80.0354952
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380109402",
+    "school_name": "COMPOSITE(1_8) UPS LAKHAUNDA [9380109402]",
+    "lat": 26.0109533,
+    "lon": 80.03232
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103402",
+    "school_name": "COMPOSITE(1_8) UPS RAGHWA [9380103402]",
+    "lat": 26.0026173,
+    "lon": 80.0154809
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380100304",
+    "school_name": "COMPOSITE(1_8) UPS SARSAI [9380100304]",
+    "lat": 25.9883883,
+    "lon": 79.9396038
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102203",
+    "school_name": "COMPOSITE(1_8) UPS SIKRORHI [9380102203]",
+    "lat": 26.0070681,
+    "lon": 80.0697317
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380104303",
+    "school_name": "GUPS BERI [9380104303]",
+    "lat": 25.9036384,
+    "lon": 79.8888672
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380108622",
+    "school_name": "GPS  KURARA [9380108622]",
+    "lat": 25.9784988,
+    "lon": 79.9900993
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380100402",
+    "school_name": "GUPS KUTUB PUR [9380100402]",
+    "lat": 26.0178584,
+    "lon": 79.9684874
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380108641",
+    "school_name": "KANSHIRAM COLONY KURARA [9380108641]",
+    "lat": 25.9793742,
+    "lon": 79.9918247
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380106601",
+    "school_name": "NUPS BHATPURA [9380106601]",
+    "lat": 26.0414919,
+    "lon": 80.0858487
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102503",
+    "school_name": "GUPS PATARA [9380102503]",
+    "lat": 25.9256806,
+    "lon": 80.0353948
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380100603",
+    "school_name": "NPS KHARAUNJ [9380100603]",
+    "lat": 26.0222553,
+    "lon": 79.984286
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380108632",
+    "school_name": "GUPS KURARA [9380108632]",
+    "lat": 25.9808364,
+    "lon": 79.9918247
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102102",
+    "school_name": "NUPS CHANDU PUR [9380102102]",
+    "lat": 25.9882857,
+    "lon": 80.0882118
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380104201",
+    "school_name": "PS  BILAUTA [9380104201]",
+    "lat": 26.0633152,
+    "lon": 79.9691033
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380106302",
+    "school_name": "NUPS HARAULIPUR [9380106302]",
+    "lat": 26.0902763,
+    "lon": 79.9436345
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103802",
+    "school_name": "PS (G) BHAULI [9380103802]",
+    "lat": 26.0580033,
+    "lon": 80.0645767
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380101302",
+    "school_name": "PS (G) JAKHELA [9380101302]",
+    "lat": 25.9458683,
+    "lon": 79.9525614
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103201",
+    "school_name": "PS  KEWTARA [9380103201]",
+    "lat": 25.9023559,
+    "lon": 80.0836986
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103701",
+    "school_name": "PS  SHEKHU PUR [9380103701]",
+    "lat": 26.0330967,
+    "lon": 80.039355
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380100501",
+    "school_name": "PS  PARUI [9380100501]",
+    "lat": 26.0099747,
+    "lon": 80.0166368
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105401",
+    "school_name": "PS (G) MISHRI PUR [9380105401]",
+    "lat": 26.077749,
+    "lon": 79.9462844
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102502",
+    "school_name": "PS (G) PATARA [9380102502]",
+    "lat": 25.9216089,
+    "lon": 80.0393458
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102602",
+    "school_name": "PS (G) JHALOKHAR [9380102602]",
+    "lat": 25.9636634,
+    "lon": 80.0237997
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380108701",
+    "school_name": "PS BACHCHI KA DERA [9380108701]",
+    "lat": 25.9765148,
+    "lon": 80.119161
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380101601",
+    "school_name": "PS BADAN PUR [9380101601]",
+    "lat": 25.9566515,
+    "lon": 80.1144106
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380108201",
+    "school_name": "PS BAMHAN PUR [9380108201]",
+    "lat": 26.0222553,
+    "lon": 79.984286
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102202",
+    "school_name": "PS (G) SIKRORHI [9380102202]",
+    "lat": 26.010965,
+    "lon": 80.0774
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380107601",
+    "school_name": "PS BARE DEO MUHAL [9380107601]",
+    "lat": 25.9857256,
+    "lon": 79.9894552
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380110901",
+    "school_name": "PS BHAIDAN DERA [9380110901]",
+    "lat": 26.1296918,
+    "lon": 79.9372107
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103801",
+    "school_name": "PS BHAULI [9380103801]",
+    "lat": 26.0555879,
+    "lon": 80.0681163
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380110601",
+    "school_name": "PS BHOLA KA DERA [9380110601]",
+    "lat": 25.9283864,
+    "lon": 80.1777039
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103901",
+    "school_name": "PS BHEETRI [9380103901]",
+    "lat": 26.0636806,
+    "lon": 79.9691033
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380107701",
+    "school_name": "PS BINDPURI (BARAULI) [9380107701]",
+    "lat": 25.8886921,
+    "lon": 79.9348873
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380110701",
+    "school_name": "PS BHAINSPURA [9380110701]",
+    "lat": 25.9786127,
+    "lon": 80.0761001
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103601",
+    "school_name": "PS BHAT PURA [9380103601]",
+    "lat": 26.0413517,
+    "lon": 80.084286
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380110101",
+    "school_name": "PS BHIKHUVA KA DERA [9380110101]",
+    "lat": 25.9741819,
+    "lon": 80.1219504
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380101001",
+    "school_name": "PS CHAKOTHI [9380101001]",
+    "lat": 25.9842999,
+    "lon": 79.9680544
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380107401",
+    "school_name": "PS BRAHMA KA DERA [9380107401]",
+    "lat": 25.9684772,
+    "lon": 80.1316893
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102101",
+    "school_name": "PS CHANDU PUR [9380102101]",
+    "lat": 25.9899623,
+    "lon": 80.091472
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380107501",
+    "school_name": "PS DADRI [9380107501]",
+    "lat": 26.0966397,
+    "lon": 79.9506685
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380109901",
+    "school_name": "PS DHANIRAM KA DERA [9380109901]",
+    "lat": 26.0261857,
+    "lon": 79.9869314
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380107801",
+    "school_name": "PS CHHAKI KA DERA [9380107801]",
+    "lat": 26.0502481,
+    "lon": 79.994609
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380109501",
+    "school_name": "PS GOKUL KA DERA [9380109501]",
+    "lat": 26.0341333,
+    "lon": 80.0235784
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380108001",
+    "school_name": "PS GIMUHAN [9380108001]",
+    "lat": 25.9534997,
+    "lon": 80.0882374
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380104401",
+    "school_name": "PS GUJAURA [9380104401]",
+    "lat": 25.9336055,
+    "lon": 79.8893744
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380101901",
+    "school_name": "PS GANGWA KA DERA [9380101901]",
+    "lat": 25.9829892,
+    "lon": 80.1124751
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105201",
+    "school_name": "PS INDRA PURI [9380105201]",
+    "lat": 25.8812733,
+    "lon": 79.921505
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103301",
+    "school_name": "PS HAREHTA [9380103301]",
+    "lat": 25.9026293,
+    "lon": 80.017382
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380104501",
+    "school_name": "PS GULAB GANJ [9380104501]",
+    "lat": 25.9150091,
+    "lon": 79.9127985
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380106301",
+    "school_name": "PS HARAULI PUR [9380106301]",
+    "lat": 26.1136453,
+    "lon": 79.935587
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380101301",
+    "school_name": "PS JAKHELA [9380101301]",
+    "lat": 25.9449199,
+    "lon": 79.9499712
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380108301",
+    "school_name": "PS JAGAN PUR [9380108301]",
+    "lat": 26.04891,
+    "lon": 79.9268296
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380110301",
+    "school_name": "PS KALI MAI KA DERA [9380110301]",
+    "lat": 26.0050591,
+    "lon": 80.0753512
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380108501",
+    "school_name": "PS JAMREHI TEER [9380108501]",
+    "lat": 26.0589217,
+    "lon": 80.09039
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102601",
+    "school_name": "PS JHALOKHAR [9380102601]",
+    "lat": 25.9635358,
+    "lon": 80.0245729
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380104001",
+    "school_name": "PS JAMREHI UPAR [9380104001]",
+    "lat": 26.0528683,
+    "lon": 80.0646133
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102901",
+    "school_name": "PS JALLA [9380102901]",
+    "lat": 25.9434276,
+    "lon": 79.9762886
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380101801",
+    "school_name": "PS KANAUTA [9380101801]",
+    "lat": 25.9487871,
+    "lon": 80.0971463
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380104701",
+    "school_name": "PS KARIA PUR [9380104701]",
+    "lat": 25.9335778,
+    "lon": 79.8895548
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380109601",
+    "school_name": "PS KESARIA KA DERA [9380109601]",
+    "lat": 25.9539789,
+    "lon": 80.1614826
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380104601",
+    "school_name": "PS KHAREHTA [9380104601]",
+    "lat": 25.9612217,
+    "lon": 79.8930917
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103001",
+    "school_name": "PS KANDAUR [9380103001]",
+    "lat": 25.907638,
+    "lon": 79.9854867
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380101101",
+    "school_name": "PS KHIRWA [9380101101]",
+    "lat": 25.993979,
+    "lon": 80.0289712
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380108621",
+    "school_name": "PS KURARA [9380108621]",
+    "lat": 25.980237,
+    "lon": 79.9836396
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380100403",
+    "school_name": "PS KUTUBPUR KHOR [9380100403]",
+    "lat": 25.987501,
+    "lon": 79.9574714
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380100801",
+    "school_name": "PS KUSHAULI PURVA [9380100801]",
+    "lat": 25.964079,
+    "lon": 79.9396696
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105101",
+    "school_name": "PS LAHRA [9380105101]",
+    "lat": 25.9647491,
+    "lon": 79.865439
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380108616",
+    "school_name": "PS NAVIN BASTI [9380108616]",
+    "lat": 25.9801717,
+    "lon": 79.9940833
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380101401",
+    "school_name": "PS MERA PUR [9380101401]",
+    "lat": 25.9479467,
+    "lon": 80.1566389
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105601",
+    "school_name": "PS MANGAL PUR [9380105601]",
+    "lat": 26.0284667,
+    "lon": 79.978771
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380108101",
+    "school_name": "PS LALLI KA DERA [9380108101]",
+    "lat": 26.0269582,
+    "lon": 80.0222497
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380100401",
+    "school_name": "PS KUTUB PUR [9380100401]",
+    "lat": 26.0187121,
+    "lon": 79.9700559
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103101",
+    "school_name": "PS NAITHI [9380103101]",
+    "lat": 25.920921,
+    "lon": 80.0669236
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105402",
+    "school_name": "PS MISHRI PUR [9380105402]",
+    "lat": 26.0763625,
+    "lon": 79.9466675
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380109801",
+    "school_name": "PS PALI NAVIN [9380109801]",
+    "lat": 25.9508204,
+    "lon": 79.9115242
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102701",
+    "school_name": "PS PARA  (KANDAUR) [9380102701]",
+    "lat": 25.9164717,
+    "lon": 79.9718216
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380108401",
+    "school_name": "PS PARSI KA DERA [9380108401]",
+    "lat": 26.028348,
+    "lon": 80.0159963
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380101501",
+    "school_name": "PS RAMERI DANDA [9380101501]",
+    "lat": 25.9471914,
+    "lon": 80.1562901
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380107901",
+    "school_name": "PS PATIA KOTUPUR [9380107901]",
+    "lat": 26.0576092,
+    "lon": 80.0711285
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380100701",
+    "school_name": "PS RITHARI [9380100701]",
+    "lat": 25.9691385,
+    "lon": 79.9918247
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102801",
+    "school_name": "PS SHANKAR PUR PARA [9380102801]",
+    "lat": 25.9219884,
+    "lon": 79.9865813
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102401",
+    "school_name": "PS RITHAURA [9380102401]",
+    "lat": 25.9373241,
+    "lon": 80.0863738
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380109701",
+    "school_name": "PS SIDDHA BABA KA DERA [9380109701]",
+    "lat": 25.9567426,
+    "lon": 80.0875391
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103501",
+    "school_name": "PS SHANKAR PUR [9380103501]",
+    "lat": 26.0336531,
+    "lon": 80.0052714
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380101701",
+    "school_name": "PS SHITAL PUR [9380101701]",
+    "lat": 25.9619716,
+    "lon": 80.0883258
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380106001",
+    "school_name": "PS SIMRA [9380106001]",
+    "lat": 26.0533563,
+    "lon": 79.9602863
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380106201",
+    "school_name": "PS TODAR PUR [9380106201]",
+    "lat": 26.0189414,
+    "lon": 79.9194462
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105901",
+    "school_name": "PS UMRAHAT [9380105901]",
+    "lat": 26.1190901,
+    "lon": 79.9571234
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380110801",
+    "school_name": "UPS BARAULI [9380110801]",
+    "lat": 25.8886767,
+    "lon": 79.9355883
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380107502",
+    "school_name": "UPS DADRI [9380107502]",
+    "lat": 26.0937667,
+    "lon": 79.9488083
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380101002",
+    "school_name": "UPS CHAKOTHI [9380101002]",
+    "lat": 25.9550517,
+    "lon": 79.9867783
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380107402",
+    "school_name": "UPS BRAMHA KA DERA [9380107402]",
+    "lat": 25.9682495,
+    "lon": 80.1320746
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380104204",
+    "school_name": "UPS BILAUTA [9380104204]",
+    "lat": 26.0509239,
+    "lon": 79.9895076
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103805",
+    "school_name": "UPS BHAULI [9380103805]",
+    "lat": 26.0528155,
+    "lon": 80.0646488
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380104103",
+    "school_name": "UPS BACHRAULI [9380104103]",
+    "lat": 26.0544273,
+    "lon": 80.0226528
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102902",
+    "school_name": "UPS JALLA [9380102902]",
+    "lat": 25.941396,
+    "lon": 79.9732177
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380108002",
+    "school_name": "UPS GIMUHAN [9380108002]",
+    "lat": 25.9363311,
+    "lon": 80.0938232
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102303",
+    "school_name": "UPS KUSMARA [9380102303]",
+    "lat": 25.9896207,
+    "lon": 80.0924268
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103004",
+    "school_name": "UPS KANDAUR [9380103004]",
+    "lat": 25.9083037,
+    "lon": 79.9820931
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380100404",
+    "school_name": "UPS KUTUBPUR KHOR [9380100404]",
+    "lat": 26.0253805,
+    "lon": 79.9692292
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105102",
+    "school_name": "UPS LAHRA [9380105102]",
+    "lat": 25.9651971,
+    "lon": 79.8653029
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105404",
+    "school_name": "UPS MISHRI PUR [9380105404]",
+    "lat": 26.0571651,
+    "lon": 79.9563923
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301802",
+    "school_name": "COMPOSITE(1_5) PS BHULSI [9380301802]",
+    "lat": 25.6676254,
+    "lon": 80.3053946
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380101707",
+    "school_name": "UPS SHITAL PUR [9380101707]",
+    "lat": 25.9572524,
+    "lon": 80.0896339
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303701",
+    "school_name": "COMPOSITE(1_5) PS BHAINSMARI [9380303701]",
+    "lat": 25.6357025,
+    "lon": 80.235788
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300502",
+    "school_name": "COMPOSITE (1_5) PS PARCHHACHH  [9380300502]",
+    "lat": 25.7070587,
+    "lon": 80.1929747
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380102802",
+    "school_name": "UPS SHANKARPUR PARA [9380102802]",
+    "lat": 25.9219884,
+    "lon": 79.9865813
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380106203",
+    "school_name": "UPS TODARPUR [9380106203]",
+    "lat": 26.0225204,
+    "lon": 79.9196359
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380105306",
+    "school_name": "UPS SIVNI [9380105306]",
+    "lat": 26.03786,
+    "lon": 79.9586606
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380106002",
+    "school_name": "UPS SIMRA [9380106002]",
+    "lat": 26.03786,
+    "lon": 79.9586606
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "KURARA",
+    "school_id": "9380103702",
+    "school_name": "UPS SHEKHU PUR [9380103702]",
+    "lat": 26.0437343,
+    "lon": 80.0442609
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380310902",
+    "school_name": "COMPOSITE(1_5) PS KUNEHTA [9380310902]",
+    "lat": 25.651485,
+    "lon": 79.9730017
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380309302",
+    "school_name": "COMPOSITE(1_8) UPS  RATVA [9380309302]",
+    "lat": 25.5515943,
+    "lon": 80.0999879
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306702",
+    "school_name": "COMPOSITE(1_8) UPS  SILAULI [9380306702]",
+    "lat": 25.7052714,
+    "lon": 80.0504572
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380302502",
+    "school_name": "COMPOSITE(1_8) UPS BAKCHHA [9380302502]",
+    "lat": 25.6134694,
+    "lon": 80.2720017
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380304902",
+    "school_name": "COMPOSITE(1_8) UPS FATTEPURVA [9380304902]",
+    "lat": 25.5561957,
+    "lon": 80.1761722
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303202",
+    "school_name": "COMPOSITE(1_8) UPS BARA LEVA [9380303202]",
+    "lat": 25.6391886,
+    "lon": 80.2084008
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303402",
+    "school_name": "COMPOSITE(1_8) UPS GAHRAULI KHURD [9380303402]",
+    "lat": 25.6509363,
+    "lon": 80.1852661
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380311002",
+    "school_name": "COMPOSITE(1_8) UPS BIGAHNA [9380311002]",
+    "lat": 25.6611508,
+    "lon": 80.0122555
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380302402",
+    "school_name": "COMPOSITE(1_8) UPS BHATURI [9380302402]",
+    "lat": 25.6466368,
+    "lon": 80.2618814
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380302102",
+    "school_name": "COMPOSITE(1_8) UPS BURHAI [9380302102]",
+    "lat": 25.6971175,
+    "lon": 80.2782629
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380302202",
+    "school_name": "COMPOSITE(1_8) UPS GARHA [9380302202]",
+    "lat": 25.7157305,
+    "lon": 80.3279654
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380305302",
+    "school_name": "COMPOSITE(1_8) UPS BHAINSTA [9380305302]",
+    "lat": 25.6389355,
+    "lon": 80.1594744
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380302703",
+    "school_name": "COMPOSITE(1_8) UPS BHABHAI [9380302703]",
+    "lat": 25.6024138,
+    "lon": 80.239931
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380311302",
+    "school_name": "COMPOSITE(1_8) UPS HIMAULI [9380311302]",
+    "lat": 25.6195543,
+    "lon": 80.0204782
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303803",
+    "school_name": "COMPOSITE(1_8) UPS GUSIYARI [9380303803]",
+    "lat": 25.5385307,
+    "lon": 80.1803574
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380304302",
+    "school_name": "COMPOSITE(1_8) UPS JIGNAURA [9380304302]",
+    "lat": 25.5185164,
+    "lon": 80.2092468
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308603",
+    "school_name": "COMPOSITE(1_8) UPS NARAICH [9380308603]",
+    "lat": 25.662999,
+    "lon": 80.0845908
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380311102",
+    "school_name": "COMPOSITE(1_8) UPS MUTNI [9380311102]",
+    "lat": 25.6800429,
+    "lon": 79.9897276
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380305504",
+    "school_name": "COMPOSITE(1_8) UPS KARAHIYA [9380305504]",
+    "lat": 25.6129938,
+    "lon": 80.1279865
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306602",
+    "school_name": "COMPOSITE(1_8) UPS MANCHA [9380306602]",
+    "lat": 25.6889645,
+    "lon": 80.0350255
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380304403",
+    "school_name": "COMPOSITE(1_8) UPS KHANDEH [9380304403]",
+    "lat": 25.5743574,
+    "lon": 80.1467771
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380311202",
+    "school_name": "COMPOSITE(1_8) UPS PARA [9380311202]",
+    "lat": 25.6217771,
+    "lon": 80.0103498
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380302602",
+    "school_name": "COMPOSITE(1_8) UPS KHAIR [9380302602]",
+    "lat": 25.5920582,
+    "lon": 80.2734172
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301205",
+    "school_name": "COMPOSITE(1_8) UPS PARHORI [9380301205]",
+    "lat": 25.6634041,
+    "lon": 80.1872288
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308205",
+    "school_name": "COMPOSITE(1_8) UPS RAGAUL [9380308205]",
+    "lat": 25.6860163,
+    "lon": 80.0947414
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308802",
+    "school_name": "COMPOSITE(1_8) UPS RATAULI [9380308802]",
+    "lat": 25.6396781,
+    "lon": 80.0452881
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380305807",
+    "school_name": "COMPOSITE(1_8) UPS PATANPUR [9380305807]",
+    "lat": 25.7557462,
+    "lon": 80.0544328
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306805",
+    "school_name": "COMPOSITE(1_8) UPS RIVAN [9380306805]",
+    "lat": 25.5820952,
+    "lon": 80.0774138
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301002",
+    "school_name": "COMPOSITE(1_8) UPS TINDUHI KISHANCHAND [9380301002]",
+    "lat": 25.719902,
+    "lon": 80.1244501
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300103",
+    "school_name": "GPS  ARTRA [9380300103]",
+    "lat": 25.7164715,
+    "lon": 80.1638397
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301902",
+    "school_name": "GPS  BAIJE MAU [9380301902]",
+    "lat": 25.7019205,
+    "lon": 80.2970835
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380305103",
+    "school_name": "COMPOSITE(1_8) UPS URDANA [9380305103]",
+    "lat": 25.6208138,
+    "lon": 80.1786136
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303102",
+    "school_name": "GPS CHANDI KALA [9380303102]",
+    "lat": 25.6000972,
+    "lon": 80.2273569
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303902",
+    "school_name": "GPS ICHAULI [9380303902]",
+    "lat": 25.5289916,
+    "lon": 80.1690767
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301302",
+    "school_name": "GPS  SISOLAR [9380301302]",
+    "lat": 25.6667741,
+    "lon": 80.25217
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308602",
+    "school_name": "GPS  NARAICH [9380308602]",
+    "lat": 25.65843,
+    "lon": 80.0809087
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306402",
+    "school_name": "GPS KAMHARIYA [9380306402]",
+    "lat": 25.7096365,
+    "lon": 80.0392644
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380304001",
+    "school_name": "GPS NAYAKPURVA [9380304001]",
+    "lat": 25.5146654,
+    "lon": 80.1740796
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301702",
+    "school_name": "GPS KISVAHI [9380301702]",
+    "lat": 25.7378205,
+    "lon": 80.2750422
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380304402",
+    "school_name": "GPS KHANDEH [9380304402]",
+    "lat": 25.5698005,
+    "lon": 80.1444284
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380305802",
+    "school_name": "GPS PATANPUR [9380305802]",
+    "lat": 25.7570254,
+    "lon": 80.0472721
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380310904",
+    "school_name": "GUPS KUNEHTA [9380310904]",
+    "lat": 25.6507702,
+    "lon": 79.9814282
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300106",
+    "school_name": "GUPS ARTRA [9380300106]",
+    "lat": 25.7143733,
+    "lon": 80.1653597
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306403",
+    "school_name": "GUPS KAMHARIYA [9380306403]",
+    "lat": 25.7096143,
+    "lon": 80.0404433
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306302",
+    "school_name": "GPS SAYAR [9380306302]",
+    "lat": 25.7403546,
+    "lon": 80.0068369
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301304",
+    "school_name": "GUPS SISOLAR [9380301304]",
+    "lat": 25.6684413,
+    "lon": 80.2497307
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300102",
+    "school_name": "NPS ARTRA [9380300102]",
+    "lat": 25.7197579,
+    "lon": 80.162174
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380305602",
+    "school_name": "GUPS TIKRI BUJURG [9380305602]",
+    "lat": 25.5869887,
+    "lon": 80.2060016
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300101",
+    "school_name": "OPS ARTRA [9380300101]",
+    "lat": 25.7141008,
+    "lon": 80.1630938
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300202",
+    "school_name": "NPS BAMHRAULI [9380300202]",
+    "lat": 25.6904359,
+    "lon": 80.2036086
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300201",
+    "school_name": "OPS BAMHRAULI [9380300201]",
+    "lat": 25.6913979,
+    "lon": 80.2120891
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380310901",
+    "school_name": "OPS KUNEHTA [9380310901]",
+    "lat": 25.6686947,
+    "lon": 80.0029409
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307001",
+    "school_name": "PS ALIPURA [9380307001]",
+    "lat": 25.6081221,
+    "lon": 80.0744576
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308101",
+    "school_name": "PS  BAMHAURA [9380308101]",
+    "lat": 25.6620023,
+    "lon": 80.0899413
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308401",
+    "school_name": "PS  SICHAULI [9380308401]",
+    "lat": 25.6857784,
+    "lon": 80.078309
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380312301",
+    "school_name": "PS ACHHRELA [9380312301]",
+    "lat": 25.7357161,
+    "lon": 80.0817373
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380311701",
+    "school_name": "PS ASUI [9380311701]",
+    "lat": 25.6994858,
+    "lon": 80.0382978
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301206",
+    "school_name": "PS ANAND PUR [9380301206]",
+    "lat": 25.6698173,
+    "lon": 80.172141
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306101",
+    "school_name": "PS BAHRELA [9380306101]",
+    "lat": 25.738342,
+    "lon": 80.0897179
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307904",
+    "school_name": "PS ANUSUCHIT BASTI MADARPUR [9380307904]",
+    "lat": 25.6467351,
+    "lon": 80.1046981
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301901",
+    "school_name": "PS BAIJE MAU [9380301901]",
+    "lat": 25.6998992,
+    "lon": 80.2977564
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380302001",
+    "school_name": "PS BERI BAIJE MAU [9380302001]",
+    "lat": 25.6924786,
+    "lon": 80.3134763
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380305901",
+    "school_name": "PS BHARSAVAN [9380305901]",
+    "lat": 25.7524268,
+    "lon": 80.0099976
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380311901",
+    "school_name": "PS BAIJE MAU DERA [9380311901]",
+    "lat": 25.7070492,
+    "lon": 80.3046785
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306901",
+    "school_name": "PS BHAVANI [9380306901]",
+    "lat": 25.6068173,
+    "lon": 80.0728785
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380310701",
+    "school_name": "PS CHAKDAHA [9380310701]",
+    "lat": 25.6831898,
+    "lon": 80.0358189
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301203",
+    "school_name": "PS BUDHUVAN KA DERA [9380301203]",
+    "lat": 25.6705399,
+    "lon": 80.1707632
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380302901",
+    "school_name": "PS BIHARKA [9380302901]",
+    "lat": 25.606505,
+    "lon": 80.2162712
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380313201",
+    "school_name": "PS BHAWANI DERA [9380313201]",
+    "lat": 25.6055167,
+    "lon": 80.0409483
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307201",
+    "school_name": "PS CHAMAR KHANNA [9380307201]",
+    "lat": 25.6280361,
+    "lon": 80.0585565
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303101",
+    "school_name": "PS CHANDI KALA [9380303101]",
+    "lat": 25.5991817,
+    "lon": 80.2326541
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380312401",
+    "school_name": "PS CHHIMAULI DERA [9380312401]",
+    "lat": 25.651221,
+    "lon": 80.122023
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307701",
+    "school_name": "PS CHHIRKA [9380307701]",
+    "lat": 25.6346522,
+    "lon": 80.0724267
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308001",
+    "school_name": "PS CHHIMAULI [9380308001]",
+    "lat": 25.6461321,
+    "lon": 80.1173542
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380302801",
+    "school_name": "PS CHANDI KHURD [9380302801]",
+    "lat": 25.6122075,
+    "lon": 80.2347128
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380302301",
+    "school_name": "PS CHHANI GAU GHAT [9380302301]",
+    "lat": 25.6238077,
+    "lon": 80.2744147
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303301",
+    "school_name": "PS CHHOTA LEVA [9380303301]",
+    "lat": 25.6396267,
+    "lon": 80.2160983
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380310401",
+    "school_name": "PS DUNGAVAN [9380310401]",
+    "lat": 25.6917038,
+    "lon": 80.0193681
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380313501",
+    "school_name": "PS CHILLA DERA [9380313501]",
+    "lat": 25.7101173,
+    "lon": 80.237882
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301101",
+    "school_name": "PS FATTEPUR [9380301101]",
+    "lat": 25.7128923,
+    "lon": 80.0976572
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307101",
+    "school_name": "PS GAHBARA [9380307101]",
+    "lat": 25.5986278,
+    "lon": 80.0728744
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380312901",
+    "school_name": "PS DAULATPURVA [9380312901]",
+    "lat": 25.5988625,
+    "lon": 80.1897731
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380305701",
+    "school_name": "PS GHATKANA [9380305701]",
+    "lat": 25.6087425,
+    "lon": 80.1791008
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308301",
+    "school_name": "PS DWARIKA PURI [9380308301]",
+    "lat": 25.6857073,
+    "lon": 80.0782203
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380304701",
+    "school_name": "PS GURDAHA [9380304701]",
+    "lat": 25.6054986,
+    "lon": 80.1623537
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380302903",
+    "school_name": "PS HARIJAN BASTI BIHARKA [9380302903]",
+    "lat": 25.6117606,
+    "lon": 80.2109843
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307401",
+    "school_name": "PS GURHA [9380307401]",
+    "lat": 25.557574,
+    "lon": 80.056561
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303801",
+    "school_name": "PS GUSIYARI [9380303801]",
+    "lat": 25.5512268,
+    "lon": 80.1912416
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380305501",
+    "school_name": "PS KARAHIYA [9380305501]",
+    "lat": 25.6108821,
+    "lon": 80.1238409
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303501",
+    "school_name": "PS KEVTAN KA DERA [9380303501]",
+    "lat": 25.6520083,
+    "lon": 80.17488
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380313601",
+    "school_name": "PS KACHHIN DERA [9380313601]",
+    "lat": 25.7016711,
+    "lon": 80.0648427
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306401",
+    "school_name": "PS KAMHARIYA [9380306401]",
+    "lat": 25.7097176,
+    "lon": 80.0392424
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301401",
+    "school_name": "PS KHADRA [9380301401]",
+    "lat": 25.665003,
+    "lon": 80.2764694
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303901",
+    "school_name": "PS ICHAULI [9380303901]",
+    "lat": 25.5279762,
+    "lon": 80.170053
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303001",
+    "school_name": "PS KAPSA [9380303001]",
+    "lat": 25.5708293,
+    "lon": 80.2177708
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380304401",
+    "school_name": "PS KHANDEH [9380304401]",
+    "lat": 25.5689262,
+    "lon": 80.1436693
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380310601",
+    "school_name": "PS KHAREHI [9380310601]",
+    "lat": 25.6753678,
+    "lon": 80.0125873
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301701",
+    "school_name": "PS KISVAHI [9380301701]",
+    "lat": 25.7366683,
+    "lon": 80.2764141
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300401",
+    "school_name": "PS KHAIRI [9380300401]",
+    "lat": 25.6924737,
+    "lon": 80.2096475
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380310801",
+    "school_name": "PS KISHAN PUR RAMNA [9380310801]",
+    "lat": 25.6833631,
+    "lon": 80.0861426
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380311801",
+    "school_name": "PS KYOTRA [9380311801]",
+    "lat": 25.5922006,
+    "lon": 80.2731947
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308501",
+    "school_name": "PS LARAUND [9380308501]",
+    "lat": 25.6375544,
+    "lon": 80.045452
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380313101",
+    "school_name": "PS MADAIN TOLA [9380313101]",
+    "lat": 25.57257,
+    "lon": 80.2226083
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307801",
+    "school_name": "PS LADAR [9380307801]",
+    "lat": 25.6095826,
+    "lon": 80.0104906
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380312201",
+    "school_name": "PS MAIYA DEEN KA DERA [9380312201]",
+    "lat": 25.679569,
+    "lon": 80.1974445
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300901",
+    "school_name": "PS MAKRAON [9380300901]",
+    "lat": 25.7128953,
+    "lon": 80.0976164
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307901",
+    "school_name": "PS MADARPUR [9380307901]",
+    "lat": 25.6466871,
+    "lon": 80.1046914
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308701",
+    "school_name": "PS MAVAIYA [9380308701]",
+    "lat": 25.636726,
+    "lon": 80.0808979
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380310501",
+    "school_name": "PS MASGAVAN [9380310501]",
+    "lat": 25.6975739,
+    "lon": 80.0010533
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307903",
+    "school_name": "PS MADARPUR DERABASTI [9380307903]",
+    "lat": 25.6573295,
+    "lon": 80.0965178
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306305",
+    "school_name": "PS MOHANPURVA [9380306305]",
+    "lat": 25.7463763,
+    "lon": 79.9955573
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380313301",
+    "school_name": "PS MUTNI DERA [9380313301]",
+    "lat": 25.6779212,
+    "lon": 79.9878096
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301601",
+    "school_name": "PS PAREHTA [9380301601]",
+    "lat": 25.7250238,
+    "lon": 80.2585769
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301201",
+    "school_name": "PS PARORI [9380301201]",
+    "lat": 25.6699498,
+    "lon": 80.1724219
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306502",
+    "school_name": "PS NATTHUPURA [9380306502]",
+    "lat": 25.735684,
+    "lon": 80.0013402
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306603",
+    "school_name": "PS PURVI TARAUS MANCHA [9380306603]",
+    "lat": 25.6945808,
+    "lon": 80.041285
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300801",
+    "school_name": "PS SARAH [9380300801]",
+    "lat": 25.6846485,
+    "lon": 80.1825097
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306801",
+    "school_name": "PS RIVAN [9380306801]",
+    "lat": 25.586876,
+    "lon": 80.097197
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306001",
+    "school_name": "PS ROHARI [9380306001]",
+    "lat": 25.7500142,
+    "lon": 80.0590869
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303601",
+    "school_name": "PS PASOON [9380303601]",
+    "lat": 25.6376828,
+    "lon": 80.2020075
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380313001",
+    "school_name": "PS PARSI DERA [9380313001]",
+    "lat": 25.5815597,
+    "lon": 80.0239176
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300702",
+    "school_name": "PS PARCHHA [9380300702]",
+    "lat": 25.6614999,
+    "lon": 80.1526764
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306201",
+    "school_name": "PS PIPRAUNDA [9380306201]",
+    "lat": 25.7191242,
+    "lon": 80.066869
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306301",
+    "school_name": "PS SAYAR [9380306301]",
+    "lat": 25.743899,
+    "lon": 80.0054588
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380305401",
+    "school_name": "PS SIJNAURA [9380305401]",
+    "lat": 25.6518316,
+    "lon": 80.148193
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301301",
+    "school_name": "PS SISOLAR [9380301301]",
+    "lat": 25.6680759,
+    "lon": 80.2471106
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380305001",
+    "school_name": "PS SIJVAHI [9380305001]",
+    "lat": 25.5980823,
+    "lon": 80.1871851
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380305601",
+    "school_name": "PS TIKRI BUJURG [9380305601]",
+    "lat": 25.5988625,
+    "lon": 80.1897731
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301501",
+    "school_name": "PS TOLA MAF [9380301501]",
+    "lat": 25.7019279,
+    "lon": 80.2390024
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380312601",
+    "school_name": "PS TINDUA [9380312601]",
+    "lat": 25.6271001,
+    "lon": 80.2421221
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307002",
+    "school_name": "UPS ALIPURA [9380307002]",
+    "lat": 25.621144,
+    "lon": 80.0648427
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300601",
+    "school_name": "PS TILSARAS [9380300601]",
+    "lat": 25.7080992,
+    "lon": 80.2173749
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308702",
+    "school_name": "UPS  MAVAIYA [9380308702]",
+    "lat": 25.6427646,
+    "lon": 80.0812545
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380312501",
+    "school_name": "UPS ANANDPUR [9380312501]",
+    "lat": 25.6704977,
+    "lon": 80.1712422
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380310502",
+    "school_name": "UPS  MASGAVAN [9380310502]",
+    "lat": 25.6976348,
+    "lon": 80.001041
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300105",
+    "school_name": "UPS ARTRA [9380300105]",
+    "lat": 25.715164,
+    "lon": 80.160825
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306501",
+    "school_name": "PS UPRI [9380306501]",
+    "lat": 25.7358417,
+    "lon": 80.0082504
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301903",
+    "school_name": "UPS BAIJE MAU [9380301903]",
+    "lat": 25.7038232,
+    "lon": 80.2980757
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308102",
+    "school_name": "UPS BAMHAURA [9380308102]",
+    "lat": 25.6567615,
+    "lon": 80.0935606
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303703",
+    "school_name": "UPS BHAINSMARI [9380303703]",
+    "lat": 25.6341387,
+    "lon": 80.2381899
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306902",
+    "school_name": "UPS BHAVANI [9380306902]",
+    "lat": 25.6047167,
+    "lon": 80.0480391
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380302302",
+    "school_name": "UPS CHHANI GAU GHAT [9380302302]",
+    "lat": 25.6238556,
+    "lon": 80.274153
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307702",
+    "school_name": "UPS CHHIRKA [9380307702]",
+    "lat": 25.6231313,
+    "lon": 80.070899
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380304702",
+    "school_name": "UPS GURDAHA [9380304702]",
+    "lat": 25.6044833,
+    "lon": 80.1627117
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308003",
+    "school_name": "UPS CHHIMAULI [9380308003]",
+    "lat": 25.6462237,
+    "lon": 80.1183167
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307402",
+    "school_name": "UPS GURHA [9380307402]",
+    "lat": 25.5524335,
+    "lon": 80.0619573
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301803",
+    "school_name": "UPS BHULSI [9380301803]",
+    "lat": 25.6661258,
+    "lon": 80.302463
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300402",
+    "school_name": "UPS KHAIRI [9380300402]",
+    "lat": 25.6901279,
+    "lon": 80.1945818
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303103",
+    "school_name": "UPS CHANDI KALA [9380303103]",
+    "lat": 25.5985033,
+    "lon": 80.2225459
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380303002",
+    "school_name": "UPS KAPSA [9380303002]",
+    "lat": 25.5715897,
+    "lon": 80.2179048
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380302902",
+    "school_name": "UPS BIHARKA [9380302902]",
+    "lat": 25.6149125,
+    "lon": 80.2097336
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380310802",
+    "school_name": "UPS KISHAN PUR RAMNA [9380310802]",
+    "lat": 25.659822,
+    "lon": 80.0309616
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380310908",
+    "school_name": "UPS KUNEHTA [9380310908]",
+    "lat": 25.6516114,
+    "lon": 79.9809551
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307802",
+    "school_name": "UPS LADAR [9380307802]",
+    "lat": 25.605209,
+    "lon": 80.0056346
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300902",
+    "school_name": "UPS MAKRAON [9380300902]",
+    "lat": 25.7160618,
+    "lon": 80.0987046
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380308504",
+    "school_name": "UPS LARAUND [9380308504]",
+    "lat": 25.6396515,
+    "lon": 80.0452165
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380307902",
+    "school_name": "UPS MADARPUR [9380307902]",
+    "lat": 25.6477139,
+    "lon": 80.1013083
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300506",
+    "school_name": "UPS PARCHHACHH [9380300506]",
+    "lat": 25.7099451,
+    "lon": 80.1996109
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301602",
+    "school_name": "UPS PAREHTA [9380301602]",
+    "lat": 25.7241717,
+    "lon": 80.26384
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380300703",
+    "school_name": "UPS PARCHHA [9380300703]",
+    "lat": 25.6607995,
+    "lon": 80.1528158
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301705",
+    "school_name": "UPS KISVAHI [9380301705]",
+    "lat": 25.7365517,
+    "lon": 80.2765984
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380304010",
+    "school_name": "UPS NAYAK PURVA [9380304010]",
+    "lat": 25.5213091,
+    "lon": 80.1715846
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301204",
+    "school_name": "UPS PARORI [9380301204]",
+    "lat": 25.6639446,
+    "lon": 80.1817775
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380306203",
+    "school_name": "UPS PIPRAUNDA [9380306203]",
+    "lat": 25.7175405,
+    "lon": 80.066722
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301502",
+    "school_name": "UPS TOLAMAF [9380301502]",
+    "lat": 25.7026135,
+    "lon": 80.2360292
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MAUDHA",
+    "school_id": "9380301303",
+    "school_name": "UPS SISOLAR [9380301303]",
+    "lat": 25.6685513,
+    "lon": 80.2449003
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380402002",
+    "school_name": "COMPOSITE(1_5) PS MASGAON [9380402002]",
+    "lat": 25.6748243,
+    "lon": 79.8836105
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400415",
+    "school_name": "COMPOSITE(1_8) UPS  MUSKARA [9380400415]",
+    "lat": 25.6664725,
+    "lon": 79.7986967
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400506",
+    "school_name": "COMPOSITE(1_8) UPS BASWARI [9380400506]",
+    "lat": 25.6677153,
+    "lon": 79.8333508
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404102",
+    "school_name": "COMPOSITE(1_8) UPS AINJHI [9380404102]",
+    "lat": 25.6388345,
+    "lon": 79.7974662
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404802",
+    "school_name": "COMPOSITE(1_8) UPS BIHUNI KALAN [9380404802]",
+    "lat": 25.6434158,
+    "lon": 79.7406953
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401505",
+    "school_name": "COMPOSITE(1_8) UPS BIHUNI KHURD [9380401505]",
+    "lat": 25.6410925,
+    "lon": 79.7408637
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401803",
+    "school_name": "COMPOSITE(1_8) UPS BHARKHARI [9380401803]",
+    "lat": 25.7248111,
+    "lon": 79.9396167
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400702",
+    "school_name": "COMPOSITE(1_5) PS BAJEHTA [9380400702]",
+    "lat": 25.8717961,
+    "lon": 79.9327366
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380402402",
+    "school_name": "COMPOSITE(1_5) PS RURI PARA [9380402402]",
+    "lat": 25.8368076,
+    "lon": 79.9018288
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404502",
+    "school_name": "COMPOSITE(1_8) UPS CHHANI BANDH [9380404502]",
+    "lat": 25.59696,
+    "lon": 79.723105
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380402902",
+    "school_name": "COMPOSITE(1_8) UPS CHHERI BASAYAK [9380402902]",
+    "lat": 25.8111398,
+    "lon": 79.8883318
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380406302",
+    "school_name": "COMPOSITE(1_8) UPS JALLA [9380406302]",
+    "lat": 25.729145,
+    "lon": 79.90198
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404202",
+    "school_name": "COMPOSITE(1_8) UPS DAMOO PURVA [9380404202]",
+    "lat": 25.6734497,
+    "lon": 79.8421041
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401007",
+    "school_name": "COMPOSITE(1_8) UPS PAHARI BHITARI [9380401007]",
+    "lat": 25.6254147,
+    "lon": 79.8144409
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380403902",
+    "school_name": "COMPOSITE(1_8) UPS MIHUNA [9380403902]",
+    "lat": 25.7274799,
+    "lon": 79.819694
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380403401",
+    "school_name": "GPS ACHH PURA [9380403401]",
+    "lat": 25.8828183,
+    "lon": 79.9768592
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380406702",
+    "school_name": "COMPOSITE(1_8) UPS PARUA DERA [9380406702]",
+    "lat": 25.6605447,
+    "lon": 79.7694115
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405303",
+    "school_name": "COMPOSITE(1_8) UPS TEEHAR [9380405303]",
+    "lat": 25.6924362,
+    "lon": 79.9436117
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400203",
+    "school_name": "GPS BANDHUR KHURD [9380400203]",
+    "lat": 25.7946786,
+    "lon": 79.8695773
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405902",
+    "school_name": "COMPOSITE(1_8) UPS SARUA DERA [9380405902]",
+    "lat": 25.6529013,
+    "lon": 79.7045855
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401306",
+    "school_name": "COMPOSITE(1_8) UPS LODHIPUR NIVADA [9380401306]",
+    "lat": 25.7817556,
+    "lon": 79.9421794
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401403",
+    "school_name": "GPS NEWRIA [9380401403]",
+    "lat": 25.6513029,
+    "lon": 79.9377603
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401904",
+    "school_name": "GPS GAHRAULI [9380401904]",
+    "lat": 25.6157964,
+    "lon": 79.8680878
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401304",
+    "school_name": "GPS LODHIPUR NIVADA [9380401304]",
+    "lat": 25.781707,
+    "lon": 79.94148
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400106",
+    "school_name": "GPS IMILIA [9380400106]",
+    "lat": 25.6627189,
+    "lon": 79.9086004
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401207",
+    "school_name": "GPS BINWAR [9380401207]",
+    "lat": 25.7504488,
+    "lon": 79.9180458
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400303",
+    "school_name": "GPS UMRI [9380400303]",
+    "lat": 25.7050101,
+    "lon": 79.9274902
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401002",
+    "school_name": "GPS PAHARI BHITARI [9380401002]",
+    "lat": 25.6274649,
+    "lon": 79.8175928
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401502",
+    "school_name": "GPS BIHUNI KHURD [9380401502]",
+    "lat": 25.643419,
+    "lon": 79.740705
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400503",
+    "school_name": "GPS BASWARI [9380400503]",
+    "lat": 25.6620273,
+    "lon": 79.8200442
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380403402",
+    "school_name": "GUPS BAHDINA ACHHPURA [9380403402]",
+    "lat": 25.8913625,
+    "lon": 79.9827369
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401211",
+    "school_name": "GUPS BINWAR [9380401211]",
+    "lat": 25.7595867,
+    "lon": 79.9310167
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401507",
+    "school_name": "NPS GANGA KEVAT KA DERA [9380401507]",
+    "lat": 25.6403083,
+    "lon": 79.7245133
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400413",
+    "school_name": "NPS  MUSKARA [9380400413]",
+    "lat": 25.6617672,
+    "lon": 79.7964936
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400108",
+    "school_name": "GUPS IMILIA [9380400108]",
+    "lat": 25.6615969,
+    "lon": 79.9082506
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404902",
+    "school_name": "GUPS HUSAINA [9380404902]",
+    "lat": 25.6165292,
+    "lon": 79.9074684
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400803",
+    "school_name": "GUPS KHAREHI LODHAN [9380400803]",
+    "lat": 25.6980702,
+    "lon": 79.8493706
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401907",
+    "school_name": "NPS GAHRAULI [9380401907]",
+    "lat": 25.6174723,
+    "lon": 79.8736086
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401206",
+    "school_name": "NPS BINWAR [9380401206]",
+    "lat": 25.7612751,
+    "lon": 79.9264409
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401703",
+    "school_name": "COMPOSITE(1_8) UPS KARGAON [9380401703]",
+    "lat": 25.7155465,
+    "lon": 79.9732218
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401909",
+    "school_name": "GUPS GAHRAULI [9380401909]",
+    "lat": 25.6234007,
+    "lon": 79.8641584
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380406101",
+    "school_name": "NPS BHITARI [9380406101]",
+    "lat": 25.6376953,
+    "lon": 79.8124599
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401205",
+    "school_name": "OPS BINWAR [9380401205]",
+    "lat": 25.7605435,
+    "lon": 79.9264409
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401908",
+    "school_name": "OPS GAHRAULI [9380401908]",
+    "lat": 25.6151113,
+    "lon": 79.8681214
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380403501",
+    "school_name": "PS  MAUKHARI [9380403501]",
+    "lat": 25.770705,
+    "lon": 79.97363
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405001",
+    "school_name": "PS ALRA GAURA [9380405001]",
+    "lat": 25.6343511,
+    "lon": 79.8428043
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404003",
+    "school_name": "PS BABA GANGA DAS KI KUTI [9380404003]",
+    "lat": 25.7161831,
+    "lon": 79.8010358
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380403403",
+    "school_name": "PS BAHDINA ACHHPURA [9380403403]",
+    "lat": 25.8833083,
+    "lon": 79.9646367
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401009",
+    "school_name": "PS BALA BHAGAT KA DERA [9380401009]",
+    "lat": 25.5931928,
+    "lon": 79.8193438
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380402501",
+    "school_name": "PS BANDHUR BUJURG [9380402501]",
+    "lat": 25.7859995,
+    "lon": 79.8823579
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380406801",
+    "school_name": "PS AURA DERA [9380406801]",
+    "lat": 25.5828514,
+    "lon": 79.8725994
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401906",
+    "school_name": "PS -3 GAHRAULI [9380401906]",
+    "lat": 25.6131476,
+    "lon": 79.8720227
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400202",
+    "school_name": "PS BANDHUR KHURD [9380400202]",
+    "lat": 25.799145,
+    "lon": 79.8692867
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380406601",
+    "school_name": "PS BASWARI DERA [9380406601]",
+    "lat": 25.7061017,
+    "lon": 79.7908211
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404401",
+    "school_name": "PS BARA DERA [9380404401]",
+    "lat": 25.6692079,
+    "lon": 79.7194799
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380402701",
+    "school_name": "PS BHATRA [9380402701]",
+    "lat": 25.754752,
+    "lon": 79.8698263
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405601",
+    "school_name": "PS BHUGAICHA [9380405601]",
+    "lat": 25.6911532,
+    "lon": 79.9745916
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380403001",
+    "school_name": "PS CHANDAULI AHIR [9380403001]",
+    "lat": 25.7979517,
+    "lon": 79.8909267
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404301",
+    "school_name": "PS CHANDAURA [9380404301]",
+    "lat": 25.6781481,
+    "lon": 79.7496175
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405801",
+    "school_name": "PS CHILEHTA [9380405801]",
+    "lat": 25.6946994,
+    "lon": 79.7748569
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380403201",
+    "school_name": "PS BHUJ PUR [9380403201]",
+    "lat": 25.8309852,
+    "lon": 79.9033525
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400602",
+    "school_name": "PS CHILLI [9380400602]",
+    "lat": 25.700383,
+    "lon": 79.8875855
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380406201",
+    "school_name": "PS DOHARI [9380406201]",
+    "lat": 25.6986944,
+    "lon": 79.9734512
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380403101",
+    "school_name": "PS GALHIA MAU [9380403101]",
+    "lat": 25.83524,
+    "lon": 79.8655088
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404501",
+    "school_name": "PS CHHANI KHURD [9380404501]",
+    "lat": 25.6007397,
+    "lon": 79.7243044
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405401",
+    "school_name": "PS CHIKSONA [9380405401]",
+    "lat": 25.6804607,
+    "lon": 79.9547228
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380407101",
+    "school_name": "PS GARARIANPURVA [9380407101]",
+    "lat": 25.8640594,
+    "lon": 79.9028416
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405101",
+    "school_name": "PS GORAN PURVA [9380405101]",
+    "lat": 25.651102,
+    "lon": 79.8762707
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404701",
+    "school_name": "PS GUNDELA [9380404701]",
+    "lat": 25.6174916,
+    "lon": 79.7482411
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400105",
+    "school_name": "PS IMILIA [9380400105]",
+    "lat": 25.6596269,
+    "lon": 79.9089961
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405501",
+    "school_name": "PS KAMOKHAR [9380405501]",
+    "lat": 25.6768348,
+    "lon": 79.9327366
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380407301",
+    "school_name": "PS JHUMAR RAHE DERA [9380407301]",
+    "lat": 25.6575933,
+    "lon": 79.7246233
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404901",
+    "school_name": "PS HUSAINA [9380404901]",
+    "lat": 25.6128155,
+    "lon": 79.9125534
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401602",
+    "school_name": "PS KANDHAULI [9380401602]",
+    "lat": 25.6111202,
+    "lon": 79.786464
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405701",
+    "school_name": "PS KHERA [9380405701]",
+    "lat": 25.6240603,
+    "lon": 79.9219447
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380403701",
+    "school_name": "PS LODHIPUR JALALPUR [9380403701]",
+    "lat": 25.7844861,
+    "lon": 79.9446274
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380402601",
+    "school_name": "PS LODHA MAU [9380402601]",
+    "lat": 25.7422683,
+    "lon": 79.8614
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380407001",
+    "school_name": "PS KEVTANA DERA [9380407001]",
+    "lat": 25.6628867,
+    "lon": 79.7262867
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400802",
+    "school_name": "PS KHAREHI LODHAN [9380400802]",
+    "lat": 25.6770818,
+    "lon": 79.8365021
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380402101",
+    "school_name": "PS MAHERA [9380402101]",
+    "lat": 25.7471234,
+    "lon": 79.8494562
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380407401",
+    "school_name": "PS MADARI KA DERA [9380407401]",
+    "lat": 25.7061017,
+    "lon": 79.7908211
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380407201",
+    "school_name": "PS MALKHAN KA DERA [9380407201]",
+    "lat": 25.7419734,
+    "lon": 79.8439436
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401402",
+    "school_name": "PS NEWRIA [9380401402]",
+    "lat": 25.6546321,
+    "lon": 79.9397314
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380406401",
+    "school_name": "PS MULLU PAL KA DERA [9380406401]",
+    "lat": 25.6463899,
+    "lon": 79.7663219
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380402201",
+    "school_name": "PS PURA JAHAN [9380402201]",
+    "lat": 25.7142819,
+    "lon": 79.9134981
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401905",
+    "school_name": "PS S.C. GAHRAULI [9380401905]",
+    "lat": 25.6215467,
+    "lon": 79.8638084
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380406501",
+    "school_name": "PS PANDEY KA DERA [9380406501]",
+    "lat": 25.8847934,
+    "lon": 79.9583282
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380406901",
+    "school_name": "PS MOHANPURVA [9380406901]",
+    "lat": 25.774028,
+    "lon": 79.9309878
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404001",
+    "school_name": "PS SIVNI [9380404001]",
+    "lat": 25.7061017,
+    "lon": 79.7908211
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380403601",
+    "school_name": "PS VIBHOONI [9380403601]",
+    "lat": 25.75083,
+    "lon": 79.9675567
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380403301",
+    "school_name": "PS TEEKA PUR [9380403301]",
+    "lat": 25.8913625,
+    "lon": 79.9827369
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400302",
+    "school_name": "PS UMRI [9380400302]",
+    "lat": 25.7060591,
+    "lon": 79.9267906
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405201",
+    "school_name": "PS TAGARI [9380405201]",
+    "lat": 25.6049299,
+    "lon": 79.9446729
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400705",
+    "school_name": "UPS BAJEHTA [9380400705]",
+    "lat": 25.8661524,
+    "lon": 79.9231197
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405603",
+    "school_name": "UPS BHUGAICHA [9380405603]",
+    "lat": 25.6937899,
+    "lon": 79.9765759
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401210",
+    "school_name": "UPS BINWAR [9380401210]",
+    "lat": 25.7578603,
+    "lon": 79.9299386
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380402502",
+    "school_name": "UPS BANDHUR BUJURG [9380402502]",
+    "lat": 25.7892683,
+    "lon": 79.8797083
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400204",
+    "school_name": "UPS BANDHUR KHURD [9380400204]",
+    "lat": 25.7964567,
+    "lon": 79.87026
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405003",
+    "school_name": "UPS ALRA GAURA [9380405003]",
+    "lat": 25.6306436,
+    "lon": 79.8476763
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400412",
+    "school_name": "PS-3 MUSKARA [9380400412]",
+    "lat": 25.665881,
+    "lon": 79.795421
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380403202",
+    "school_name": "UPS BHUJ PUR [9380403202]",
+    "lat": 25.8508545,
+    "lon": 79.9103496
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400804",
+    "school_name": "UPS KHAREHI LODHAN [9380400804]",
+    "lat": 25.6978652,
+    "lon": 79.8512066
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380400107",
+    "school_name": "UPS IMILIA [9380400107]",
+    "lat": 25.6582137,
+    "lon": 79.9070995
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405502",
+    "school_name": "UPS KAMOKHAR [9380405502]",
+    "lat": 25.67591,
+    "lon": 79.9333217
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404702",
+    "school_name": "UPS GUNDELA [9380404702]",
+    "lat": 25.6174696,
+    "lon": 79.7482301
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380404002",
+    "school_name": "UPS SIVNI [9380404002]",
+    "lat": 25.7060185,
+    "lon": 79.790968
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP HAMIRPUR",
+    "school_id": "9380800204",
+    "school_name": "COMPOSITE(1_5) PS RAMERI [9380800204]",
+    "lat": 25.9515408,
+    "lon": 80.1503594
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380402102",
+    "school_name": "UPS MAHERA [9380402102]",
+    "lat": 25.7396593,
+    "lon": 79.8626486
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP HAMIRPUR",
+    "school_id": "9380803101",
+    "school_name": "COMPOSITE(1_5) PS BOARDING HOUSE [9380803101]",
+    "lat": 25.9641429,
+    "lon": 80.1440484
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380402403",
+    "school_name": "UPS RURI PARA [9380402403]",
+    "lat": 25.835305,
+    "lon": 79.9080617
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380405202",
+    "school_name": "UPS TAGARI [9380405202]",
+    "lat": 25.6064874,
+    "lon": 79.9448463
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380401404",
+    "school_name": "UPS NEWRIA [9380401404]",
+    "lat": 25.65057,
+    "lon": 79.9374956
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "MUSKARA",
+    "school_id": "9380402003",
+    "school_name": "UPS MASGAON [9380402003]",
+    "lat": 25.6745685,
+    "lon": 79.8835405
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP HAMIRPUR",
+    "school_id": "9380802801",
+    "school_name": "JHS KANSHIRAM COLONY [9380802801]",
+    "lat": 25.9527725,
+    "lon": 80.1576855
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP HAMIRPUR",
+    "school_id": "9380801002",
+    "school_name": "PS (G) JAMUNA GHAT [9380801002]",
+    "lat": 25.9642129,
+    "lon": 80.137799
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP HAMIRPUR",
+    "school_id": "9380800805",
+    "school_name": "PS (G) NURSARY [9380800805]",
+    "lat": 25.9586986,
+    "lon": 80.149637
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP HAMIRPUR",
+    "school_id": "9380802403",
+    "school_name": "COMPOSITE(1_5) PS SARAIN [9380802403]",
+    "lat": 25.9531705,
+    "lon": 80.1367523
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP HAMIRPUR",
+    "school_id": "9380800103",
+    "school_name": "PS ARYA SAMAJ MANDIR [9380800103]",
+    "lat": 25.9630765,
+    "lon": 80.1479173
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP MAUDAHA",
+    "school_id": "9380901102",
+    "school_name": "PS HAIDARIA [9380901102]",
+    "lat": 25.6846063,
+    "lon": 80.1163726
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP MAUDAHA",
+    "school_id": "9380901204",
+    "school_name": "JHS KANSHIRAM COLONY [9380901204]",
+    "lat": 25.678949,
+    "lon": 80.1126727
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP MAUDAHA",
+    "school_id": "9380900303",
+    "school_name": "OPS UPRAUS [9380900303]",
+    "lat": 25.6812435,
+    "lon": 80.1082373
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP MAUDAHA",
+    "school_id": "9380900304",
+    "school_name": "NPS UPRAUS [9380900304]",
+    "lat": 25.6877817,
+    "lon": 80.1147
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP MAUDAHA",
+    "school_id": "9380901602",
+    "school_name": "PS ISLAMIA CHAUDHARANA [9380901602]",
+    "lat": 25.6846201,
+    "lon": 80.1163035
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381002504",
+    "school_name": "COMPOSITE(1_8) UPS MAHA RANI LAKSHMI BAI [9381002504]",
+    "lat": 25.5942497,
+    "lon": 79.5657876
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP MAUDAHA",
+    "school_id": "9380900705",
+    "school_name": "PS ISLAMIA HUSAINIYAN [9380900705]",
+    "lat": 25.6845774,
+    "lon": 80.1163191
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381002501",
+    "school_name": "COMPOSITE(1_8) UPS ACHARYA NARENDRA DEO [9381002501]",
+    "lat": 25.5937852,
+    "lon": 79.5617164
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP MAUDAHA",
+    "school_id": "9380901305",
+    "school_name": "PS MARATHI PURA [9380901305]",
+    "lat": 25.6909619,
+    "lon": 80.1055754
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP MAUDAHA",
+    "school_id": "9380900110",
+    "school_name": "PS POORVI TARAUS [9380900110]",
+    "lat": 25.6813323,
+    "lon": 80.125064
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381002704",
+    "school_name": "GPS LALITA SHASHTRI RATH [9381002704]",
+    "lat": 25.5935569,
+    "lon": 79.5669569
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381002406",
+    "school_name": "GUPS INDRA GANDHI RATH [9381002406]",
+    "lat": 25.5997606,
+    "lon": 79.5661388
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381004701",
+    "school_name": "PS (G) AHILYA BAI SIKANDARPURA [9381004701]",
+    "lat": 25.5892962,
+    "lon": 79.5733764
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381002407",
+    "school_name": "JHS KANSHIRAM COLONY [9381002407]",
+    "lat": 25.6006238,
+    "lon": 79.5754617
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381001701",
+    "school_name": "PS (G) CHANSAURIA [9381001701]",
+    "lat": 25.6053218,
+    "lon": 79.5671924
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381002404",
+    "school_name": "PS (G) KASTOORBA GANDHI [9381002404]",
+    "lat": 25.5978614,
+    "lon": 79.566688
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381002003",
+    "school_name": "PS LAL BAHADUR SHASTRI [9381002003]",
+    "lat": 25.5910842,
+    "lon": 79.5688122
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381004801",
+    "school_name": "PS SARDAR BALLABH BHAI PATEL [9381004801]",
+    "lat": 25.59657,
+    "lon": 79.5675436
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381001803",
+    "school_name": "PS PT. MADAN MOHAN MALVIA NAGA [9381001803]",
+    "lat": 25.5936515,
+    "lon": 79.5647219
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381002405",
+    "school_name": "PS SWAMI RAM TIRTH [9381002405]",
+    "lat": 25.5998451,
+    "lon": 79.5653594
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381004607",
+    "school_name": "PS SWAMI VIVEKA NAND [9381004607]",
+    "lat": 25.600633,
+    "lon": 79.575459
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381005013",
+    "school_name": "PS SUBHASH CHANDRA BOSH [9381005013]",
+    "lat": 25.5904655,
+    "lon": 79.5742159
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "NP RATH",
+    "school_id": "9381003901",
+    "school_name": "PS NEHRU SHISHU SHIKSHA NIKETAN [9381003901]",
+    "lat": 25.5905166,
+    "lon": 79.574769
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504401",
+    "school_name": "COMPOSITE(1_5) PS BARDA [9380504401]",
+    "lat": 25.570457,
+    "lon": 79.6423156
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504602",
+    "school_name": "COMPOSITE(1_5) PS BAHGAON [9380504602]",
+    "lat": 25.5577316,
+    "lon": 79.679496
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501601",
+    "school_name": "COMPOSITE(1_5) PS GIRVAR [9380501601]",
+    "lat": 25.5078764,
+    "lon": 79.4913883
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505605",
+    "school_name": "COMPOSITE(1_8) UPS ATRAULIA TEELA [9380505605]",
+    "lat": 25.5844256,
+    "lon": 79.56649
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502302",
+    "school_name": "COMPOSITE(1_5) PS BAKRAI [9380502302]",
+    "lat": 25.5757341,
+    "lon": 79.4743799
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502402",
+    "school_name": "COMPOSITE(1_8) UPS BAREL [9380502402]",
+    "lat": 25.5778506,
+    "lon": 79.4853286
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503201",
+    "school_name": "COMPOSITE(1_5) PS MALEHTA [9380503201]",
+    "lat": 25.5830263,
+    "lon": 79.4223606
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501103",
+    "school_name": "COMPOSITE(1_8) UPS BILRAKH [9380501103]",
+    "lat": 25.5443415,
+    "lon": 79.5074707
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500904",
+    "school_name": "COMPOSITE(1_8) UPS BASELA [9380500904]",
+    "lat": 25.5191947,
+    "lon": 79.513796
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505504",
+    "school_name": "COMPOSITE(1_8) UPS AUDERA [9380505504]",
+    "lat": 25.5606399,
+    "lon": 79.5608159
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500502",
+    "school_name": "COMPOSITE(1_8) UPS CHURVA [9380500502]",
+    "lat": 25.6042123,
+    "lon": 79.5192714
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504802",
+    "school_name": "COMPOSITE(1_8) UPS DADRI [9380504802]",
+    "lat": 25.5624759,
+    "lon": 79.643773
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502202",
+    "school_name": "COMPOSITE(1_8) UPS GAUHANI PANVARI [9380502202]",
+    "lat": 25.5685276,
+    "lon": 79.4476908
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505202",
+    "school_name": "COMPOSITE(1_8) UPS GALHIA [9380505202]",
+    "lat": 25.5663863,
+    "lon": 79.5772485
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501604",
+    "school_name": "COMPOSITE(1_8) UPS GIRVAR [9380501604]",
+    "lat": 25.5020724,
+    "lon": 79.4841754
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501502",
+    "school_name": "COMPOSITE(1_8) UPS JHINNA VEERA [9380501502]",
+    "lat": 25.5124143,
+    "lon": 79.4212173
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504002",
+    "school_name": "COMPOSITE(1_8) UPS KAITHI [9380504002]",
+    "lat": 25.4913333,
+    "lon": 79.6222112
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503304",
+    "school_name": "COMPOSITE(1_8) UPS MAJHGAWAN [9380503304]",
+    "lat": 25.622066,
+    "lon": 79.404447
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501705",
+    "school_name": "COMPOSITE(1_8) UPS KULHAINDA [9380501705]",
+    "lat": 25.5345903,
+    "lon": 79.4990362
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500306",
+    "school_name": "COMPOSITE(1_8) UPS NAURANGA [9380500306]",
+    "lat": 25.628438,
+    "lon": 79.4568523
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500803",
+    "school_name": "COMPOSITE(1_8) UPS KURRA [9380500803]",
+    "lat": 25.5951911,
+    "lon": 79.5229318
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505104",
+    "school_name": "COMPOSITE(1_8) UPS NAUHAI [9380505104]",
+    "lat": 25.539878,
+    "lon": 79.5341013
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502902",
+    "school_name": "COMPOSITE(1_8) UPS KOTHA [9380502902]",
+    "lat": 25.5944375,
+    "lon": 79.4627766
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500602",
+    "school_name": "COMPOSITE(1_8) UPS KHIRIA [9380500602]",
+    "lat": 25.6474626,
+    "lon": 79.4923584
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505802",
+    "school_name": "COMPOSITE(1_8) UPS SADAR [9380505802]",
+    "lat": 25.5232062,
+    "lon": 79.5187154
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500401",
+    "school_name": "GPS ATHGAON [9380500401]",
+    "lat": 25.6790737,
+    "lon": 79.4343463
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505501",
+    "school_name": "GPS AUDERA [9380505501]",
+    "lat": 25.5840308,
+    "lon": 79.5644764
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504901",
+    "school_name": "GPS DHAMNA [9380504901]",
+    "lat": 25.5849312,
+    "lon": 79.6093252
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501203",
+    "school_name": "COMPOSITE(1_8) UPS SAID PUR [9380501203]",
+    "lat": 25.5606028,
+    "lon": 79.5352286
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504102",
+    "school_name": "COMPOSITE(1_8) UPS PATHNAURI [9380504102]",
+    "lat": 25.5214137,
+    "lon": 79.6252527
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505402",
+    "school_name": "GPS MAVAI [9380505402]",
+    "lat": 25.5326718,
+    "lon": 79.584399
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505102",
+    "school_name": "GPS NAUHAI [9380505102]",
+    "lat": 25.5384922,
+    "lon": 79.5380451
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500303",
+    "school_name": "GPS NAURANGA [9380500303]",
+    "lat": 25.6220526,
+    "lon": 79.4494682
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501402",
+    "school_name": "GPS TOLA RAWAT [9380501402]",
+    "lat": 25.5491776,
+    "lon": 79.458572
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505301",
+    "school_name": "GPS KAITHA [9380505301]",
+    "lat": 25.5089293,
+    "lon": 79.5338233
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502601",
+    "school_name": "GPS MUSKARA KHURD [9380502601]",
+    "lat": 25.5678161,
+    "lon": 79.4863852
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504603",
+    "school_name": "GUPS BAHGAON [9380504603]",
+    "lat": 25.5755698,
+    "lon": 79.6679275
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504903",
+    "school_name": "GUPS DHAMNA [9380504903]",
+    "lat": 25.601673,
+    "lon": 79.5928255
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503205",
+    "school_name": "GUPS MALEHTA [9380503205]",
+    "lat": 25.5858769,
+    "lon": 79.4218939
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505403",
+    "school_name": "GUPS MAVAI [9380505403]",
+    "lat": 25.5355085,
+    "lon": 79.5882613
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505604",
+    "school_name": "GUPS ATRAULIA [9380505604]",
+    "lat": 25.586759,
+    "lon": 79.5633292
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505001",
+    "school_name": "PS  TIKARIA [9380505001]",
+    "lat": 25.5544156,
+    "lon": 79.6173985
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505303",
+    "school_name": "GUPS KAITHA [9380505303]",
+    "lat": 25.5116056,
+    "lon": 79.5301152
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503307",
+    "school_name": "HARIJAN BASTI PS  MAJHGWAN [9380503307]",
+    "lat": 25.6221063,
+    "lon": 79.4028689
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501503",
+    "school_name": "NPS HARIJAN B. JHINNA VEERA [9380501503]",
+    "lat": 25.5124644,
+    "lon": 79.4210741
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380506201",
+    "school_name": "PS ANU. BASTI LIDHAURA [9380506201]",
+    "lat": 25.6194913,
+    "lon": 79.402045
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380506401",
+    "school_name": "PS ANU BASTI KAITHI [9380506401]",
+    "lat": 25.4910866,
+    "lon": 79.617558
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501204",
+    "school_name": "PS ANU. BASTI SAID PUR [9380501204]",
+    "lat": 25.5644008,
+    "lon": 79.5330984
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500402",
+    "school_name": "PS ATHGAON [9380500402]",
+    "lat": 25.6782846,
+    "lon": 79.4385666
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505602",
+    "school_name": "PS ATRAULIA [9380505602]",
+    "lat": 25.5866582,
+    "lon": 79.5619244
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504902",
+    "school_name": "PS DHAMNA [9380504902]",
+    "lat": 25.590037,
+    "lon": 79.6142395
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505901",
+    "school_name": "PS BARAULI [9380505901]",
+    "lat": 25.5202964,
+    "lon": 79.5706729
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501001",
+    "school_name": "PS ITAURA [9380501001]",
+    "lat": 25.5859258,
+    "lon": 79.4958731
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500901",
+    "school_name": "PS BASELA [9380500901]",
+    "lat": 25.5345157,
+    "lon": 79.5085425
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503001",
+    "school_name": "PS IKTHAURA [9380503001]",
+    "lat": 25.6576889,
+    "lon": 79.4103428
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502001",
+    "school_name": "PS GUGARVARA [9380502001]",
+    "lat": 25.5182007,
+    "lon": 79.4241091
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503701",
+    "school_name": "PS GAUHANI [9380503701]",
+    "lat": 25.5259843,
+    "lon": 79.6267002
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503901",
+    "school_name": "PS BADANPURA [9380503901]",
+    "lat": 25.4975082,
+    "lon": 79.6248497
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502101",
+    "school_name": "PS IKTHAUR [9380502101]",
+    "lat": 25.5756003,
+    "lon": 79.4997391
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502501",
+    "school_name": "PS DEORA [9380502501]",
+    "lat": 25.5755699,
+    "lon": 79.4742467
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505302",
+    "school_name": "PS KAITHA [9380505302]",
+    "lat": 25.5110736,
+    "lon": 79.5331207
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504301",
+    "school_name": "PS KASVA KHERA [9380504301]",
+    "lat": 25.5386443,
+    "lon": 79.6296119
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501901",
+    "school_name": "PS MARAIYA [9380501901]",
+    "lat": 25.5036622,
+    "lon": 79.46072
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500701",
+    "school_name": "PS KHARAKHAR [9380500701]",
+    "lat": 25.6182396,
+    "lon": 79.4927099
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503601",
+    "school_name": "PS KUCHHECHHA [9380503601]",
+    "lat": 25.5829858,
+    "lon": 79.4225394
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505401",
+    "school_name": "PS MAVAI [9380505401]",
+    "lat": 25.5356986,
+    "lon": 79.5858035
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503501",
+    "school_name": "PS LIDHAURA [9380503501]",
+    "lat": 25.6037653,
+    "lon": 79.38458
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501301",
+    "school_name": "PS MALAUHAN [9380501301]",
+    "lat": 25.5797099,
+    "lon": 79.5338389
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500802",
+    "school_name": "PS KURRA [9380500802]",
+    "lat": 25.5909295,
+    "lon": 79.5246886
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503207",
+    "school_name": "PS NAI BASTI MALEHTA [9380503207]",
+    "lat": 25.5873828,
+    "lon": 79.4216277
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503301",
+    "school_name": "PS MAJHGAWAN [9380503301]",
+    "lat": 25.6215481,
+    "lon": 79.4038799
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502602",
+    "school_name": "PS MUSKARA KHURD [9380502602]",
+    "lat": 25.5481325,
+    "lon": 79.4881429
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500302",
+    "school_name": "PS NAURANGA [9380500302]",
+    "lat": 25.6232943,
+    "lon": 79.4565007
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380506501",
+    "school_name": "PS NEW BASTI MAVAI [9380506501]",
+    "lat": 25.5307855,
+    "lon": 79.5882413
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503101",
+    "school_name": "PS SARGAON [9380503101]",
+    "lat": 25.6586038,
+    "lon": 79.4157181
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503801",
+    "school_name": "PS RAURAU [9380503801]",
+    "lat": 25.5080681,
+    "lon": 79.5799133
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380506001",
+    "school_name": "PS PAHARI GARI [9380506001]",
+    "lat": 25.5381512,
+    "lon": 79.5211597
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504701",
+    "school_name": "PS PARA [9380504701]",
+    "lat": 25.5455725,
+    "lon": 79.637052
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504201",
+    "school_name": "PS PANDRA [9380504201]",
+    "lat": 25.5361626,
+    "lon": 79.6261459
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504501",
+    "school_name": "PS PAHARI VEER [9380504501]",
+    "lat": 25.5863368,
+    "lon": 79.6598588
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380506601",
+    "school_name": "PS NEW BASTI TOLA KHANGARAN [9380506601]",
+    "lat": 25.6955504,
+    "lon": 79.3984013
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501801",
+    "school_name": "PS SIKRAUDHA [9380501801]",
+    "lat": 25.5340099,
+    "lon": 79.4340299
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505701",
+    "school_name": "PS SUKLAHRI [9380505701]",
+    "lat": 25.5468801,
+    "lon": 79.5953611
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503401",
+    "school_name": "PS TOLA KHANGARAN [9380503401]",
+    "lat": 25.6939977,
+    "lon": 79.398466
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501401",
+    "school_name": "PS TOLA RAWAT [9380501401]",
+    "lat": 25.5448698,
+    "lon": 79.4540394
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502801",
+    "school_name": "PS TOONKA [9380502801]",
+    "lat": 25.605045,
+    "lon": 79.4996089
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502701",
+    "school_name": "PS VEEHAR [9380502701]",
+    "lat": 25.5736841,
+    "lon": 79.5178186
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502303",
+    "school_name": "UPS BAKRAI [9380502303]",
+    "lat": 25.5868001,
+    "lon": 79.475081
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501002",
+    "school_name": "UPS ITAURA [9380501002]",
+    "lat": 25.5987792,
+    "lon": 79.5067678
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502102",
+    "school_name": "UPS IKTHAUR [9380502102]",
+    "lat": 25.5743404,
+    "lon": 79.5025507
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500201",
+    "school_name": "PS UMANNIYAN [9380500201]",
+    "lat": 25.6213692,
+    "lon": 79.5119202
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500404",
+    "school_name": "UPS ATHGAON [9380500404]",
+    "lat": 25.6801702,
+    "lon": 79.4343463
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504302",
+    "school_name": "UPS KASVAKHERA [9380504302]",
+    "lat": 25.5401076,
+    "lon": 79.6297113
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500704",
+    "school_name": "UPS KHARAKHAR [9380500704]",
+    "lat": 25.6171403,
+    "lon": 79.4931765
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503602",
+    "school_name": "UPS KUCHHECHHA [9380503602]",
+    "lat": 25.5552002,
+    "lon": 79.4098462
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503502",
+    "school_name": "UPS LIDHAURA [9380503502]",
+    "lat": 25.6039522,
+    "lon": 79.3847296
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380506002",
+    "school_name": "UPS PAHARI GARHI [9380506002]",
+    "lat": 25.5381049,
+    "lon": 79.5211719
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380502603",
+    "school_name": "UPS MUSKARA KHURD [9380502603]",
+    "lat": 25.5489599,
+    "lon": 79.4864161
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504502",
+    "school_name": "UPS PAHARI VEER [9380504502]",
+    "lat": 25.5794079,
+    "lon": 79.6527165
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503102",
+    "school_name": "UPS SARGAON [9380503102]",
+    "lat": 25.67689,
+    "lon": 79.4375408
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501802",
+    "school_name": "UPS SIKRAUDHA [9380501802]",
+    "lat": 25.5315608,
+    "lon": 79.4393205
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504202",
+    "school_name": "UPS PANDRA [9380504202]",
+    "lat": 25.5354947,
+    "lon": 79.6192205
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380500202",
+    "school_name": "UPS UMANNIYAN [9380500202]",
+    "lat": 25.6053055,
+    "lon": 79.4958731
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503402",
+    "school_name": "UPS TOLA KHANGARAN [9380503402]",
+    "lat": 25.6929013,
+    "lon": 79.398466
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380501404",
+    "school_name": "UPS TOLA RAWAT [9380501404]",
+    "lat": 25.5480828,
+    "lon": 79.4579377
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380505002",
+    "school_name": "UPS TIKARIA [9380505002]",
+    "lat": 25.5699194,
+    "lon": 79.621225
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380503802",
+    "school_name": "UPS RAURAU [9380503802]",
+    "lat": 25.5080189,
+    "lon": 79.5799178
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "RATH",
+    "school_id": "9380504702",
+    "school_name": "UPS PARA [9380504702]",
+    "lat": 25.5457059,
+    "lon": 79.6378665
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701101",
+    "school_name": "COMPOSITE(1_5) PS KUPRA [9380701101]",
+    "lat": 25.8648203,
+    "lon": 79.873021
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701801",
+    "school_name": "COMPOSITE(1_5) PS BANDWA [9380701801]",
+    "lat": 25.6908584,
+    "lon": 79.7499662
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703302",
+    "school_name": "COMPOSITE(1_5) PS NEWLI BANSA [9380703302]",
+    "lat": 25.8675759,
+    "lon": 79.7082985
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380709201",
+    "school_name": "COMPOSITE(1_8) UPS BANGRA [9380709201]",
+    "lat": 25.8133863,
+    "lon": 79.7842564
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700202",
+    "school_name": "COMPOSITE(1_8)  UPS CHHERI BENI [9380700202]",
+    "lat": 25.7958076,
+    "lon": 79.8023573
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700404",
+    "school_name": "COMPOSITE(1_8) NUPS DHAUHAL BUJURG [9380700404]",
+    "lat": 25.8055785,
+    "lon": 79.8191123
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703505",
+    "school_name": "COMPOSITE(1_8) UPS BARAHRA [9380703505]",
+    "lat": 25.834215,
+    "lon": 79.6901469
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704702",
+    "school_name": "COMPOSITE(1_8) UPS JITKIREE DANDA [9380704702]",
+    "lat": 25.885567,
+    "lon": 79.6044497
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700106",
+    "school_name": "COMPOSITE(1_8) UPS BILGAON [9380700106]",
+    "lat": 25.7367554,
+    "lon": 79.8051144
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700903",
+    "school_name": "COMPOSITE(1_8) UPS JALALPUR [9380700903]",
+    "lat": 25.8631946,
+    "lon": 79.7997303
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705103",
+    "school_name": "COMPOSITE(1_8) UPS KARIYARI [9380705103]",
+    "lat": 25.7673046,
+    "lon": 79.6320487
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704902",
+    "school_name": "COMPOSITE(1_8) UPS MANKAHRI [9380704902]",
+    "lat": 25.8100468,
+    "lon": 79.7060061
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703104",
+    "school_name": "COMPOSITE(1_8) UPS MAMNA [9380703104]",
+    "lat": 25.7902731,
+    "lon": 79.7384518
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701302",
+    "school_name": "COMPOSITE(1_8) UPS MASIDAN [9380701302]",
+    "lat": 25.8413336,
+    "lon": 79.7866502
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702502",
+    "school_name": "COMPOSITE(1_8) UPS PARCHHA [9380702502]",
+    "lat": 25.7451651,
+    "lon": 79.7189629
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701402",
+    "school_name": "COMPOSITE(1_8) UPS RAHATIA [9380701402]",
+    "lat": 25.8226298,
+    "lon": 79.7626737
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380604002",
+    "school_name": "COMPOSITE(1_8) UPS RIGVARA KALAN [9380604002]",
+    "lat": 25.7252787,
+    "lon": 79.6735765
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702305",
+    "school_name": "COMPOSITE(1_8) UPS UPRAHANKA [9380702305]",
+    "lat": 25.715367,
+    "lon": 79.7678105
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703501",
+    "school_name": "GPS BARAHRA [9380703501]",
+    "lat": 25.8441041,
+    "lon": 79.6802046
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702202",
+    "school_name": "GPS BHAINSAI [9380702202]",
+    "lat": 25.6693302,
+    "lon": 79.7393938
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701002",
+    "school_name": "GPS BHERI [9380701002]",
+    "lat": 25.8686347,
+    "lon": 79.8151787
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704202",
+    "school_name": "GPS INDARPURA [9380704202]",
+    "lat": 25.8613895,
+    "lon": 79.6748433
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704302",
+    "school_name": "GPS CHANDAUT [9380704302]",
+    "lat": 25.9015867,
+    "lon": 79.6642603
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700902",
+    "school_name": "GPS JALAL PUR [9380700902]",
+    "lat": 25.8631946,
+    "lon": 79.7997303
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704501",
+    "school_name": "GPS DHAGWAN [9380704501]",
+    "lat": 25.8439386,
+    "lon": 79.637052
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705702",
+    "school_name": "GPS ISLAM PUR [9380705702]",
+    "lat": 25.8110927,
+    "lon": 79.5513875
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706502",
+    "school_name": "GPS KHERA SHILA JEET [9380706502]",
+    "lat": 25.8080481,
+    "lon": 79.6156435
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706302",
+    "school_name": "GPS JARIA [9380706302]",
+    "lat": 25.7577595,
+    "lon": 79.5986611
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380707104",
+    "school_name": "GPS SARILA [9380707104]",
+    "lat": 25.7615825,
+    "lon": 79.6763463
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702002",
+    "school_name": "GPS PAHRA [9380702002]",
+    "lat": 25.6854673,
+    "lon": 79.6757989
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702402",
+    "school_name": "GPS PURAINI [9380702402]",
+    "lat": 25.7550309,
+    "lon": 79.7662259
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703102",
+    "school_name": "GPS MAMNA [9380703102]",
+    "lat": 25.7930239,
+    "lon": 79.7427518
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702302",
+    "school_name": "GPS UPRAHANK [9380702302]",
+    "lat": 25.7156317,
+    "lon": 79.7673967
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380707107",
+    "school_name": "GUPS SARILA [9380707107]",
+    "lat": 25.7770779,
+    "lon": 79.6714432
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705802",
+    "school_name": "GUPS VIRHAT [9380705802]",
+    "lat": 25.7991317,
+    "lon": 79.5329456
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701003",
+    "school_name": "NPS BHERI [9380701003]",
+    "lat": 25.8658947,
+    "lon": 79.8114407
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701701",
+    "school_name": "NPS DHARAU PUR [9380701701]",
+    "lat": 25.831055,
+    "lon": 79.7883533
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701901",
+    "school_name": "NPS  TELIN KA DERA [9380701901]",
+    "lat": 25.7104158,
+    "lon": 79.7167223
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701602",
+    "school_name": "NPS DHARAUNDA [9380701602]",
+    "lat": 25.8681805,
+    "lon": 79.8540181
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380709001",
+    "school_name": "NPS GAUGHATIA KA DERA [9380709001]",
+    "lat": 25.8033957,
+    "lon": 79.8532746
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700801",
+    "school_name": "NPS RAJAMAU [9380700801]",
+    "lat": 25.7995407,
+    "lon": 79.8519822
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380707114",
+    "school_name": "NPS SARILA KHAS [9380707114]",
+    "lat": 25.7766288,
+    "lon": 79.6801937
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380709401",
+    "school_name": "NPS KABAR DERA [9380709401]",
+    "lat": 25.7755285,
+    "lon": 79.7947302
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380707106",
+    "school_name": "NPS SARILA [9380707106]",
+    "lat": 25.77923,
+    "lon": 79.673305
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702004",
+    "school_name": "NUPS PAHRA [9380702004]",
+    "lat": 25.6828664,
+    "lon": 79.6706294
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702403",
+    "school_name": "NPS PURAINI [9380702403]",
+    "lat": 25.7544492,
+    "lon": 79.7664475
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700802",
+    "school_name": "NUPS RAJAMAU [9380700802]",
+    "lat": 25.8019026,
+    "lon": 79.8485119
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380707105",
+    "school_name": "OPS SARILA [9380707105]",
+    "lat": 25.7726197,
+    "lon": 79.6752392
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705801",
+    "school_name": "PS  VIRHAT [9380705801]",
+    "lat": 25.797935,
+    "lon": 79.5365822
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704401",
+    "school_name": "PS ATRAULI [9380704401]",
+    "lat": 25.8361382,
+    "lon": 79.6352974
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380710401",
+    "school_name": "PS BABURAM KA DERA [9380710401]",
+    "lat": 25.8971623,
+    "lon": 79.6980239
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706701",
+    "school_name": "PS BANDHAULI [9380706701]",
+    "lat": 25.8388345,
+    "lon": 79.5783103
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380708801",
+    "school_name": "PS BARA KUPRA [9380708801]",
+    "lat": 25.8577832,
+    "lon": 79.8700409
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705001",
+    "school_name": "PS BARGWAN [9380705001]",
+    "lat": 25.7868578,
+    "lon": 79.7090585
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706601",
+    "school_name": "PS BAUKHAR [9380706601]",
+    "lat": 25.8536715,
+    "lon": 79.584399
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706001",
+    "school_name": "PS BARERA KHALSA [9380706001]",
+    "lat": 25.8396663,
+    "lon": 79.5072383
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702801",
+    "school_name": "PS BEEL PUR [9380702801]",
+    "lat": 25.7976393,
+    "lon": 79.7414478
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706801",
+    "school_name": "PS BARENDA MAF [9380706801]",
+    "lat": 25.8335102,
+    "lon": 79.5687014
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706201",
+    "school_name": "PS BENDA DANDA [9380706201]",
+    "lat": 25.9002742,
+    "lon": 79.5619244
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702201",
+    "school_name": "PS BHAINSAI [9380702201]",
+    "lat": 25.6761167,
+    "lon": 79.7296383
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700301",
+    "school_name": "PS BARKHERA [9380700301]",
+    "lat": 25.8163854,
+    "lon": 79.8044315
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703801",
+    "school_name": "PS BASARIA [9380703801]",
+    "lat": 25.9018908,
+    "lon": 79.7184219
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701001",
+    "school_name": "PS BHERI [9380701001]",
+    "lat": 25.8657148,
+    "lon": 79.8137505
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380707401",
+    "school_name": "PS BICHAURA [9380707401]",
+    "lat": 25.7817942,
+    "lon": 79.8299261
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704304",
+    "school_name": "PS CHANDAUT DANDA [9380704304]",
+    "lat": 25.901772,
+    "lon": 79.6689799
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702701",
+    "school_name": "PS CHHAKKI KA DERA [9380702701]",
+    "lat": 25.8180445,
+    "lon": 79.766097
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704301",
+    "school_name": "PS CHANDAUT [9380704301]",
+    "lat": 25.9025896,
+    "lon": 79.6645823
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703601",
+    "school_name": "PS BURHI [9380703601]",
+    "lat": 25.8526606,
+    "lon": 79.6823091
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704601",
+    "school_name": "PS DANDO [9380704601]",
+    "lat": 25.8235878,
+    "lon": 79.6647065
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702304",
+    "school_name": "PS DAIJWARA KA DERA [9380702304]",
+    "lat": 25.7196398,
+    "lon": 79.783087
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380709501",
+    "school_name": "PS CHANDA KA DERA [9380709501]",
+    "lat": 25.7989911,
+    "lon": 79.8518038
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700101",
+    "school_name": "PS BILGAON [9380700101]",
+    "lat": 25.7364129,
+    "lon": 79.8037565
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380710001",
+    "school_name": "PS DEVRAYI KA DERA [9380710001]",
+    "lat": 25.918569,
+    "lon": 79.6869964
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705301",
+    "school_name": "PS CHHIBAULI [9380705301]",
+    "lat": 25.7361849,
+    "lon": 79.6966824
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700501",
+    "school_name": "PS DEO KHARI [9380700501]",
+    "lat": 25.8176899,
+    "lon": 79.83176
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701601",
+    "school_name": "PS DHARAUNDA [9380701601]",
+    "lat": 25.858668,
+    "lon": 79.8487227
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703201",
+    "school_name": "PS GAHULI [9380703201]",
+    "lat": 25.7629135,
+    "lon": 79.7249159
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705901",
+    "school_name": "PS HARDUA [9380705901]",
+    "lat": 25.8422316,
+    "lon": 79.4893261
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704001",
+    "school_name": "PS HARSUNDI [9380704001]",
+    "lat": 25.8730572,
+    "lon": 79.7416016
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706401",
+    "school_name": "PS GUTAKWARA [9380706401]",
+    "lat": 25.799117,
+    "lon": 79.598065
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704201",
+    "school_name": "PS INDARPURA [9380704201]",
+    "lat": 25.8643416,
+    "lon": 79.6772863
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705701",
+    "school_name": "PS ISLAM PUR [9380705701]",
+    "lat": 25.8110927,
+    "lon": 79.5513875
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380710101",
+    "school_name": "PS JANAKPUR DERA [9380710101]",
+    "lat": 25.848021,
+    "lon": 79.6430174
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704801",
+    "school_name": "PS JAMAURI DANDA [9380704801]",
+    "lat": 25.9149699,
+    "lon": 79.6175059
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706301",
+    "school_name": "PS JARIA [9380706301]",
+    "lat": 25.7577716,
+    "lon": 79.6026555
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706101",
+    "school_name": "PS ICHHAURA [9380706101]",
+    "lat": 25.8712268,
+    "lon": 79.5424675
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705601",
+    "school_name": "PS JARIATEELA [9380705601]",
+    "lat": 25.7947011,
+    "lon": 79.699056
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701501",
+    "school_name": "PS HASAUPUR [9380701501]",
+    "lat": 25.8360089,
+    "lon": 79.8580791
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380708901",
+    "school_name": "PS JAWAHAR PURVA [9380708901]",
+    "lat": 25.8336699,
+    "lon": 79.8443484
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706501",
+    "school_name": "PS KHERA SHILA JEET [9380706501]",
+    "lat": 25.8078408,
+    "lon": 79.6149436
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704101",
+    "school_name": "PS KADAURA [9380704101]",
+    "lat": 25.8341255,
+    "lon": 79.7317555
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700601",
+    "school_name": "PS KATAHARI [9380700601]",
+    "lat": 25.7626331,
+    "lon": 79.852665
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380707801",
+    "school_name": "PS KANERA [9380707801]",
+    "lat": 25.8412113,
+    "lon": 79.8731214
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701201",
+    "school_name": "PS KHANDAUT [9380701201]",
+    "lat": 25.857889,
+    "lon": 79.7881827
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703001",
+    "school_name": "PS MAHRAJ PUR [9380703001]",
+    "lat": 25.8052634,
+    "lon": 79.7598752
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380709101",
+    "school_name": "PS KYOTRA [9380709101]",
+    "lat": 25.8720283,
+    "lon": 79.8329733
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705401",
+    "school_name": "PS MAGRAUL [9380705401]",
+    "lat": 25.725697,
+    "lon": 79.6947958
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380710201",
+    "school_name": "PS NADIYA DERA [9380710201]",
+    "lat": 25.7489195,
+    "lon": 79.8338912
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704503",
+    "school_name": "PS LALLU KA DERA [9380704503]",
+    "lat": 25.8380333,
+    "lon": 79.6622513
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703901",
+    "school_name": "PS LODHI PURA [9380703901]",
+    "lat": 25.8621218,
+    "lon": 79.7124677
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704703",
+    "school_name": "PS NAYI BASTI JITKIRI [9380704703]",
+    "lat": 25.8785731,
+    "lon": 79.6209941
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700104",
+    "school_name": "PS PATRIA DERA [9380700104]",
+    "lat": 25.7664631,
+    "lon": 79.8310693
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705201",
+    "school_name": "PS PACH KHURA [9380705201]",
+    "lat": 25.8152254,
+    "lon": 79.7313754
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702001",
+    "school_name": "PS PAHRA [9380702001]",
+    "lat": 25.6854597,
+    "lon": 79.6719124
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380710301",
+    "school_name": "PS PIRI KA DERA [9380710301]",
+    "lat": 25.7701045,
+    "lon": 79.7499766
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702401",
+    "school_name": "PS PURAINI [9380702401]",
+    "lat": 25.7548434,
+    "lon": 79.7657017
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380709901",
+    "school_name": "PS PARAMLAL KA DERA [9380709901]",
+    "lat": 25.7271382,
+    "lon": 79.7365958
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380709801",
+    "school_name": "PS RAMPUR KA DERA [9380709801]",
+    "lat": 25.9034305,
+    "lon": 79.7417467
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380707501",
+    "school_name": "PS SRI RAM PUR KA DERA [9380707501]",
+    "lat": 25.7359501,
+    "lon": 79.7323951
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380707601",
+    "school_name": "PS SUJGAVAN [9380707601]",
+    "lat": 25.8422316,
+    "lon": 79.4893261
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380709601",
+    "school_name": "PS SUMMERA KA DERA [9380709601]",
+    "lat": 25.718058,
+    "lon": 79.7353187
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703701",
+    "school_name": "PS RIRUA BUJURG [9380703701]",
+    "lat": 25.887255,
+    "lon": 79.750205
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380707701",
+    "school_name": "PS SUTHAR KA DERA [9380707701]",
+    "lat": 27.6811933,
+    "lon": 78.2907633
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702101",
+    "school_name": "PS TURNA [9380702101]",
+    "lat": 25.6598967,
+    "lon": 79.6849397
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704402",
+    "school_name": "UPS ATRAULI DHAGWAN [9380704402]",
+    "lat": 25.8361382,
+    "lon": 79.6352974
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706702",
+    "school_name": "UPS BADHAULI [9380706702]",
+    "lat": 25.83776,
+    "lon": 79.5817392
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703802",
+    "school_name": "UPS BASARIA [9380703802]",
+    "lat": 25.9010494,
+    "lon": 79.7153742
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702901",
+    "school_name": "PS TAI [9380702901]",
+    "lat": 25.816323,
+    "lon": 79.7438963
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705002",
+    "school_name": "UPS BARGWAN [9380705002]",
+    "lat": 25.7867255,
+    "lon": 79.708136
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706604",
+    "school_name": "UPS BAUKHAR [9380706604]",
+    "lat": 25.8600915,
+    "lon": 79.6054718
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380709701",
+    "school_name": "PS VIPATPURA [9380709701]",
+    "lat": 25.8607105,
+    "lon": 79.7003248
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706202",
+    "school_name": "UPS BENDA DANDA [9380706202]",
+    "lat": 25.8719542,
+    "lon": 79.572287
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700302",
+    "school_name": "UPS BARKHERA [9380700302]",
+    "lat": 25.8152954,
+    "lon": 79.8003968
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701006",
+    "school_name": "UPS BHERI DANDA [9380701006]",
+    "lat": 25.8621317,
+    "lon": 79.8232858
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702203",
+    "school_name": "UPS BHAINSAI [9380702203]",
+    "lat": 25.678158,
+    "lon": 79.7305704
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704305",
+    "school_name": "UPS CHANDAUT [9380704305]",
+    "lat": 25.9019294,
+    "lon": 79.6649425
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706402",
+    "school_name": "UPS GUTAKWARA [9380706402]",
+    "lat": 25.7991628,
+    "lon": 79.6089742
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704602",
+    "school_name": "UPS DANDO [9380704602]",
+    "lat": 25.8279417,
+    "lon": 79.666146
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706102",
+    "school_name": "UPS ICHHAURA [9380706102]",
+    "lat": 25.870749,
+    "lon": 79.5422168
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704002",
+    "school_name": "UPS HARSUNDI [9380704002]",
+    "lat": 25.8739264,
+    "lon": 79.7407693
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705703",
+    "school_name": "UPS ISLAMPUR [9380705703]",
+    "lat": 25.8107329,
+    "lon": 79.5499681
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704102",
+    "school_name": "UPS KADAURA [9380704102]",
+    "lat": 25.8341679,
+    "lon": 79.7318276
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704203",
+    "school_name": "UPS INDRAPURA [9380704203]",
+    "lat": 25.8636942,
+    "lon": 79.6746921
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380706303",
+    "school_name": "UPS JARIA [9380706303]",
+    "lat": 25.7560394,
+    "lon": 79.6023823
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380704802",
+    "school_name": "UPS JAMAURI DANDA [9380704802]",
+    "lat": 25.9151091,
+    "lon": 79.6172279
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703202",
+    "school_name": "UPS GAHULI [9380703202]",
+    "lat": 25.7612185,
+    "lon": 79.722359
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705902",
+    "school_name": "UPS HARDUA [9380705902]",
+    "lat": 25.8445799,
+    "lon": 79.5070216
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380700602",
+    "school_name": "UPS KATAHARI [9380700602]",
+    "lat": 25.7600097,
+    "lon": 79.8508542
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701103",
+    "school_name": "UPS KUPRA [9380701103]",
+    "lat": 25.8578787,
+    "lon": 79.8691973
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380701202",
+    "school_name": "UPS KHANDAUT [9380701202]",
+    "lat": 25.8613849,
+    "lon": 79.7895284
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705402",
+    "school_name": "UPS MANGRAUL [9380705402]",
+    "lat": 25.7303405,
+    "lon": 79.6943547
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703303",
+    "school_name": "UPS NEWLI BANSA [9380703303]",
+    "lat": 25.8661614,
+    "lon": 79.708826
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380703702",
+    "school_name": "UPS RIRUA BUJURG [9380703702]",
+    "lat": 25.88765,
+    "lon": 79.74902
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702404",
+    "school_name": "UPS PURAINI [9380702404]",
+    "lat": 25.7550283,
+    "lon": 79.7714655
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380707502",
+    "school_name": "UPS SRI RAM PUR KA DERA [9380707502]",
+    "lat": 25.7361803,
+    "lon": 79.7322926
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380708601",
+    "school_name": "UPS PATARIA DERA [9380708601]",
+    "lat": 25.7636083,
+    "lon": 79.8344272
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380705202",
+    "school_name": "UPS PACHKHURA [9380705202]",
+    "lat": 25.8164162,
+    "lon": 79.7342722
+  },
+  {
+    "district": "HAMIRPUR",
+    "block": "SARILA",
+    "school_id": "9380702102",
+    "school_name": "UPS TURNA [9380702102]",
+    "lat": 25.6573482,
+    "lon": 79.6837015
+  }
+]

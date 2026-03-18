@@ -1,0 +1,7874 @@
+[
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070804903",
+    "school_name": "JN H S (composite) AJHAUTA [9070804903]",
+    "lat": 29.1040786,
+    "lon": 77.758619
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070807406",
+    "school_name": "JN H. S (COMPOSITE) MACHARI [9070807406]",
+    "lat": 29.1279241,
+    "lon": 77.677857
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070805002",
+    "school_name": "JN H.S (COMPOSITE) AKHTYARPUR [9070805002]",
+    "lat": 29.1405057,
+    "lon": 77.7392237
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070801002",
+    "school_name": "JN H.S (COMPOSITE) BAFAWAT  [9070801002]",
+    "lat": 29.098529,
+    "lon": 77.6693946
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070803802",
+    "school_name": "JN H S CHINDAURI [9070803802]",
+    "lat": 29.1355409,
+    "lon": 77.7933013
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070800604",
+    "school_name": "JN H.S (COMPOSITE) BARKALI [9070800604]",
+    "lat": 29.1669441,
+    "lon": 77.7149827
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070805602",
+    "school_name": "JN H.S (COMPOSITE) BANSHIPURA [9070805602]",
+    "lat": 29.1500965,
+    "lon": 77.7496685
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070806901",
+    "school_name": "JN H.S (COMPOSITE) BATJEWRA [9070806901]",
+    "lat": 29.0584116,
+    "lon": 77.6455012
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070805302",
+    "school_name": "JN H.S (COMPOSITE) CHARLA [9070805302]",
+    "lat": 29.1478732,
+    "lon": 77.7973504
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070804403",
+    "school_name": "JN H.S (COMPOSITE) DEDWA [9070804403]",
+    "lat": 29.0878607,
+    "lon": 77.7547734
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070801202",
+    "school_name": "JN H.S (COMPOSITE) DHANJU [9070801202]",
+    "lat": 29.0810329,
+    "lon": 77.7338086
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070804302",
+    "school_name": "JN H.S (COMPOSITE) BEEHTA [9070804302]",
+    "lat": 29.0688077,
+    "lon": 77.7875813
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070800703",
+    "school_name": "JN H.S (COMPOSITE) CHIRAURI [9070800703]",
+    "lat": 29.1492178,
+    "lon": 77.6781288
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070800108",
+    "school_name": "JN H.S (COMPOSITE) GIRLS DAURALA [9070800108]",
+    "lat": 29.1126102,
+    "lon": 77.7056847
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070805502",
+    "school_name": "JN H.S (COMPOSITE) JAINPUR  [9070805502]",
+    "lat": 29.1131612,
+    "lon": 77.763983
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070803106",
+    "school_name": "JN H.S (COMPOSITE) GIRLS LAWAR [9070803106]",
+    "lat": 29.1182504,
+    "lon": 77.7764979
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070804602",
+    "school_name": "JN H.S (COMPOSITE) KHANUDA [9070804602]",
+    "lat": 29.0705407,
+    "lon": 77.7547159
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070803003",
+    "school_name": "JN H.S (COMPOSITE) KHIRWA NAUABAD [9070803003]",
+    "lat": 29.0878387,
+    "lon": 77.6508951
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070801702",
+    "school_name": "JN H.S (composite) IKLAUTA [9070801702]",
+    "lat": 29.0961838,
+    "lon": 77.7377462
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070803202",
+    "school_name": "JN H.S (COMPOSITE) KHERI TAPPA LAWAR [9070803202]",
+    "lat": 29.1247921,
+    "lon": 77.7461572
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070800502",
+    "school_name": "JN H.S (COMPOSITE) LOIYA [9070800502]",
+    "lat": 29.1513956,
+    "lon": 77.7245149
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070800203",
+    "school_name": "JN H.S (COMPOSITE) MATAUR [9070800203]",
+    "lat": 29.1342283,
+    "lon": 77.7131939
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070804702",
+    "school_name": "JN H.S (composite) MAITHNA INDRA SINGH [9070804702]",
+    "lat": 29.055658,
+    "lon": 77.7633086
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070805403",
+    "school_name": "JN H.S (COMPOSITE) NIHAURI [9070805403]",
+    "lat": 29.1541653,
+    "lon": 77.7818609
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070803703",
+    "school_name": "JN H.S (COMPOSITE) NAGLI AZAD [9070803703]",
+    "lat": 29.1798687,
+    "lon": 77.7702543
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070801103",
+    "school_name": "JN H.S (COMPOSITE) PABARSA  [9070801103]",
+    "lat": 29.0913048,
+    "lon": 77.6876652
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070801502",
+    "school_name": "JN H.S (COMPOSITE) PANWARI [9070801502]",
+    "lat": 29.1092269,
+    "lon": 77.7342077
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070805202",
+    "school_name": "JN H.S (COMPOSITE) RASULPUR [9070805202]",
+    "lat": 29.1634068,
+    "lon": 77.7748249
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070805802",
+    "school_name": "JN H.S (COMPOSITE) MAWI MEERA [9070805802]",
+    "lat": 29.1225924,
+    "lon": 77.7671395
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070803402",
+    "school_name": "JN H.S (COMPOSITE) SAMASPUR [9070803402]",
+    "lat": 29.1370209,
+    "lon": 77.7782856
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070804502",
+    "school_name": "JN H.S (COMPOSITE) MITHEPUR [9070804502]",
+    "lat": 29.0978068,
+    "lon": 77.7643406
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070800303",
+    "school_name": "JN H.S (COMPOSITE) SAMOLI SALEMPUR [9070800303]",
+    "lat": 29.1324445,
+    "lon": 77.7364453
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070803602",
+    "school_name": "JN H.S (COMPOSITE) TANDI [9070803602]",
+    "lat": 29.1700517,
+    "lon": 77.7635983
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070801401",
+    "school_name": "JN H.S (COMPOSITE) SIWAYA [9070801401]",
+    "lat": 29.0903691,
+    "lon": 77.7116363
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070800902",
+    "school_name": "JN H.S (COMPOSITE) SURANI [9070800902]",
+    "lat": 29.1105746,
+    "lon": 77.6611219
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070802703",
+    "school_name": "JN H.S GIRLS. PAWLI KHURD [9070802703]",
+    "lat": 29.0632659,
+    "lon": 77.6656028
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070800402",
+    "school_name": "JN H.S (composite) WALIDPUR [9070800402]",
+    "lat": 29.148111,
+    "lon": 77.7177971
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070803902",
+    "school_name": "JN H.S JAMALPUR [9070803902]",
+    "lat": 29.1138619,
+    "lon": 77.7793582
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070804102",
+    "school_name": "JN.H.S (COMPOSITE)  ANDAWALI [9070804102]",
+    "lat": 29.0837181,
+    "lon": 77.778012
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070802603",
+    "school_name": "JN.H.S (composite)  JEORI [9070802603]",
+    "lat": 29.0550081,
+    "lon": 77.6685439
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070801404",
+    "school_name": "JN.H.S (COMPOSITE) GIRLS SIWAYA [9070801404]",
+    "lat": 29.0853375,
+    "lon": 77.7106896
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070802302",
+    "school_name": "JN H.S PAWLI KHAS [9070802302]",
+    "lat": 29.0701208,
+    "lon": 77.6777709
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070802902",
+    "school_name": "JN H.S. POHALLI [9070802902]",
+    "lat": 29.0729246,
+    "lon": 77.6424031
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070804004",
+    "school_name": "JN H.S MAHAL [9070804004]",
+    "lat": 29.0973334,
+    "lon": 77.7928006
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070806601",
+    "school_name": "P.P MISHRIPURA [9070806601]",
+    "lat": 29.1596696,
+    "lon": 77.759886
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070805102",
+    "school_name": "JN.H.S (composite) ULAKHPUR [9070805102]",
+    "lat": 29.0555773,
+    "lon": 77.768274
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070801301",
+    "school_name": "P.P, BHARALA [9070801301]",
+    "lat": 29.0957477,
+    "lon": 77.7110474
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070800106",
+    "school_name": "JN.H.S DAURALA [9070800106]",
+    "lat": 29.1162823,
+    "lon": 77.6995306
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070801801",
+    "school_name": "P.P, DULHEDA 1 [9070801801]",
+    "lat": 29.0779879,
+    "lon": 77.724704
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070803801",
+    "school_name": "P.P, CHINDAURI [9070803801]",
+    "lat": 29.1371694,
+    "lon": 77.7954462
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070802501",
+    "school_name": "P.P, DWARIKA PURI [9070802501]",
+    "lat": 29.0673028,
+    "lon": 77.6887775
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070801802",
+    "school_name": "P.P, DULHEDA 2 [9070801802]",
+    "lat": 29.0727483,
+    "lon": 77.72801
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070802602",
+    "school_name": "P.P, JEWRI 2 [9070802602]",
+    "lat": 29.0428486,
+    "lon": 77.6731186
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070804201",
+    "school_name": "P.P, JALALPUR [9070804201]",
+    "lat": 29.0746754,
+    "lon": 77.7706093
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070802401",
+    "school_name": "P.P, KABOOL PURI [9070802401]",
+    "lat": 29.0679457,
+    "lon": 77.6895606
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070801601",
+    "school_name": "P.P, M. PUR HAYAK [9070801601]",
+    "lat": 29.1184518,
+    "lon": 77.7216263
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070803901",
+    "school_name": "P.P, JAMAL PUR [9070803901]",
+    "lat": 29.112775,
+    "lon": 77.7986636
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070804001",
+    "school_name": "P.P, MAHEL [9070804001]",
+    "lat": 29.09382,
+    "lon": 77.7944089
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070803501",
+    "school_name": "P.P, MAHELKA [9070803501]",
+    "lat": 29.1516564,
+    "lon": 77.777928
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070803102",
+    "school_name": "P.P, LAWAD 2 [9070803102]",
+    "lat": 29.1136271,
+    "lon": 77.7729223
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070800201",
+    "school_name": "P.P, MATAUR 1 [9070800201]",
+    "lat": 29.1457747,
+    "lon": 77.7142672
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070804801",
+    "school_name": "P.P, NAGLA MUKHTYAR PUR [9070804801]",
+    "lat": 29.0419741,
+    "lon": 77.768274
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070802301",
+    "school_name": "P.P, PAWLI KHAS [9070802301]",
+    "lat": 29.0690531,
+    "lon": 77.6819155
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070802701",
+    "school_name": "P.P, PAWLI KHURD [9070802701]",
+    "lat": 29.0688595,
+    "lon": 77.6487801
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070800113",
+    "school_name": "P.P,DAURALA  DEHAT [9070800113]",
+    "lat": 29.125508,
+    "lon": 77.7179381
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070803301",
+    "school_name": "P.P, SARSWA [9070803301]",
+    "lat": 29.142594,
+    "lon": 77.7611223
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070802901",
+    "school_name": "P.P. POHALLI [9070802901]",
+    "lat": 29.0717127,
+    "lon": 77.6407782
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203502",
+    "school_name": "JHS DUDHALI KHADAR [9071203502]",
+    "lat": 29.1449374,
+    "lon": 78.046487
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071207716",
+    "school_name": "JHS (ADRASH) HASTANAPUR [9071207716]",
+    "lat": 29.1558878,
+    "lon": 77.9885651
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071201602",
+    "school_name": "JHS M.PUR SHAKIST [9071201602]",
+    "lat": 29.2309309,
+    "lon": 77.9800757
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070800101",
+    "school_name": "P.P,DAURALA 1 [9070800101]",
+    "lat": 29.110761,
+    "lon": 77.704014
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071204802",
+    "school_name": "JN H.S AKBARPUR GARHI [9071204802]",
+    "lat": 29.0701735,
+    "lon": 77.9911733
+  },
+  {
+    "district": "MEERUT",
+    "block": "DAURALA",
+    "school_id": "9070805702",
+    "school_name": "P.P. SHYAMPUR [9070805702]",
+    "lat": 29.0887308,
+    "lon": 77.7979486
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071206002",
+    "school_name": "JN H.S AKBARPUR ICHABAD [9071206002]",
+    "lat": 29.0512951,
+    "lon": 77.984393
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071204303",
+    "school_name": "JN H.S ALIPUR MORNA [9071204303]",
+    "lat": 29.0877599,
+    "lon": 77.9836793
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071200103",
+    "school_name": "JN H.S GANESHPUR [9071200103]",
+    "lat": 29.1439868,
+    "lon": 77.9614133
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071205602",
+    "school_name": "JN H.S GUDHA [9071205602]",
+    "lat": 29.0489489,
+    "lon": 77.9849873
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202002",
+    "school_name": "JN H.S HANSAPUR [9071202002]",
+    "lat": 29.19506,
+    "lon": 77.9629789
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071200902",
+    "school_name": "JN H.S IKWARA [9071200902]",
+    "lat": 29.1153169,
+    "lon": 77.9941525
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071206602",
+    "school_name": "JN H.S GURA COLONEY [9071206602]",
+    "lat": 29.0447528,
+    "lon": 78.0116488
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071207901",
+    "school_name": "JN H.S HASTINAPUR [9071207901]",
+    "lat": 29.1506392,
+    "lon": 77.9994962
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071205402",
+    "school_name": "JN H.S BASTORA NARANG [9071205402]",
+    "lat": 29.1123642,
+    "lon": 78.0498166
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071205702",
+    "school_name": "JN H.S KHOD DAYALPUR [9071205702]",
+    "lat": 29.1032729,
+    "lon": 78.0061104
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071201307",
+    "school_name": "JN H.S GIRLS BAHESUMA [9071201307]",
+    "lat": 29.1988249,
+    "lon": 77.9662392
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071200202",
+    "school_name": "JN H.S KAREEMPUR [9071200202]",
+    "lat": 29.1449507,
+    "lon": 77.9420302
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071204902",
+    "school_name": "JN H.S KUDI KAMALPUR [9071204902]",
+    "lat": 29.0859768,
+    "lon": 77.9339722
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071206802",
+    "school_name": "JN H.S JALALPUR JORA [9071206802]",
+    "lat": 29.0478797,
+    "lon": 78.0384805
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202603",
+    "school_name": "JN H.S LATEEFPUR [9071202603]",
+    "lat": 29.1775675,
+    "lon": 78.0445619
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071201802",
+    "school_name": "JN H.S M.PUR SHIHERA [9071201802]",
+    "lat": 29.1996408,
+    "lon": 77.9957312
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071205802",
+    "school_name": "JN H.S PALRA [9071205802]",
+    "lat": 29.1071923,
+    "lon": 77.9847499
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071204602",
+    "school_name": "JN H.S MEEWA [9071204602]",
+    "lat": 29.0788514,
+    "lon": 77.9683328
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071200802",
+    "school_name": "JN H.S RANI NAGLA [9071200802]",
+    "lat": 29.1321209,
+    "lon": 77.9770801
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071200702",
+    "school_name": "JN H.S SAIFPUR KARMCHANDPUR [9071200702]",
+    "lat": 29.1316007,
+    "lon": 77.9861217
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071201402",
+    "school_name": "JN H.S SAMASPUR [9071201402]",
+    "lat": 29.1846009,
+    "lon": 77.9664371
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071206202",
+    "school_name": "JN H.S PRATAP  NAGAR [9071206202]",
+    "lat": 29.0478792,
+    "lon": 78.032687
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202102",
+    "school_name": "JN H.S SHAHPUR [9071202102]",
+    "lat": 29.2214289,
+    "lon": 77.9402041
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203302",
+    "school_name": "JN H.S RATHORA KALAN [9071203302]",
+    "lat": 29.1998306,
+    "lon": 78.0700947
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202805",
+    "school_name": "JN H.S RATHORA KHURD [9071202805]",
+    "lat": 29.2144976,
+    "lon": 78.038048
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202203",
+    "school_name": "JN H.S SAIFPUR FIROJPUR [9071202203]",
+    "lat": 29.2541884,
+    "lon": 78.0165223
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071209601",
+    "school_name": "JN H.S SIRJEPUR [9071209601]",
+    "lat": 29.1907003,
+    "lon": 78.0941122
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203506",
+    "school_name": "P.P ADARSH VIDHAYALAY HASTINAPUR [9071203506]",
+    "lat": 29.1558437,
+    "lon": 77.9883185
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071204503",
+    "school_name": "JR. H. S. PALI [9071204503]",
+    "lat": 29.1071923,
+    "lon": 77.9847499
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071209201",
+    "school_name": "P.P CHOTI CHAMRODH [9071209201]",
+    "lat": 29.2253621,
+    "lon": 78.0519406
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203203",
+    "school_name": "JN H.S TARAPUR [9071203203]",
+    "lat": 29.2295889,
+    "lon": 78.0436993
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071210701",
+    "school_name": "P. P. NIDHYAPURI [9071210701]",
+    "lat": 29.2401584,
+    "lon": 78.0374874
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071207002",
+    "school_name": "JR. H. S. EDALPUR [9071207002]",
+    "lat": 29.1909435,
+    "lon": 78.0312623
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071210801",
+    "school_name": "JR. H. S. KISHORPUR [9071210801]",
+    "lat": 29.0854619,
+    "lon": 78.0347393
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071209401",
+    "school_name": "P.P HANSAPUR PARSAPUR [9071209401]",
+    "lat": 29.2079637,
+    "lon": 78.0863902
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071209501",
+    "school_name": "P.P KHEEMAPURI [9071209501]",
+    "lat": 29.0914444,
+    "lon": 78.0187381
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071209301",
+    "school_name": "P.P KUNDA [9071209301]",
+    "lat": 29.135235,
+    "lon": 78.029785
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071206001",
+    "school_name": "P.P, AKBARPUR ICHABAD [9071206001]",
+    "lat": 29.0674797,
+    "lon": 77.9885472
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071206501",
+    "school_name": "P.P, ASSE KI MADHIYA [9071206501]",
+    "lat": 29.0623997,
+    "lon": 78.0255179
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071201301",
+    "school_name": "P.P, BAHESUMA 1 [9071201301]",
+    "lat": 29.2022844,
+    "lon": 77.9704645
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071205901",
+    "school_name": "P.P, BAHODPUR [9071205901]",
+    "lat": 29.099915,
+    "lon": 77.9493762
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071201501",
+    "school_name": "P.P, BATAWALI [9071201501]",
+    "lat": 29.2207123,
+    "lon": 77.946779
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071201303",
+    "school_name": "P.P, BAHESUMA 3 [9071201303]",
+    "lat": 29.201579,
+    "lon": 77.970302
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071205401",
+    "school_name": "P.P, BASTORA NARANG [9071205401]",
+    "lat": 29.1094658,
+    "lon": 78.0489447
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071206401",
+    "school_name": "P.P, BHADRAKALI [9071206401]",
+    "lat": 29.053524,
+    "lon": 78.0086079
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202701",
+    "school_name": "P.P, BAMNAULI [9071202701]",
+    "lat": 29.1940902,
+    "lon": 78.0449528
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203701",
+    "school_name": "P.P, CHAMRAUDH [9071203701]",
+    "lat": 29.2277663,
+    "lon": 78.0683621
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071200301",
+    "school_name": "P.P, BHANDORA [9071200301]",
+    "lat": 29.1496972,
+    "lon": 77.952851
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071205201",
+    "school_name": "P.P, DARIYAPUR [9071205201]",
+    "lat": 29.1059299,
+    "lon": 77.9773275
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071205701",
+    "school_name": "P.P, DAYALPUR [9071205701]",
+    "lat": 29.1058835,
+    "lon": 77.9926844
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071204201",
+    "school_name": "P.P, FATEHPUR PREM [9071204201]",
+    "lat": 29.2321926,
+    "lon": 78.0850332
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071206701",
+    "school_name": "P.P, GAJROLA [9071206701]",
+    "lat": 29.0884438,
+    "lon": 77.9833224
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202202",
+    "school_name": "P.P, FIROJPUR 2 [9071202202]",
+    "lat": 29.2542868,
+    "lon": 78.0164739
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071200102",
+    "school_name": "P.P, GANESHPUR 2 [9071200102]",
+    "lat": 29.1417868,
+    "lon": 77.9614513
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071200101",
+    "school_name": "P.P, GANESHPUR 1 [9071200101]",
+    "lat": 29.1454705,
+    "lon": 77.9591648
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071204101",
+    "school_name": "P.P, JHADAKA [9071204101]",
+    "lat": 29.1850398,
+    "lon": 78.0182901
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071201201",
+    "school_name": "P.P, HASTINAPUR PANDWAN [9071201201]",
+    "lat": 29.1584476,
+    "lon": 78.0052007
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071205301",
+    "school_name": "P.P, KHODEROY [9071205301]",
+    "lat": 29.1021497,
+    "lon": 78.0033109
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071206301",
+    "school_name": "P.P, KRISHNA NAGAR [9071206301]",
+    "lat": 29.072993,
+    "lon": 78.0211331
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071206101",
+    "school_name": "P.P, JALALPUR HATUPURA [9071206101]",
+    "lat": 29.038411,
+    "lon": 78.0485159
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203801",
+    "school_name": "P.P, JALALPUR  MAQBULPUR [9071203801]",
+    "lat": 29.1652451,
+    "lon": 78.0330986
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071204001",
+    "school_name": "P.P, KANKAR KHEDA [9071204001]",
+    "lat": 29.181939,
+    "lon": 78.0464026
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071205001",
+    "school_name": "P.P, HIMAYUPUR [9071205001]",
+    "lat": 29.0580035,
+    "lon": 77.9833224
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071201001",
+    "school_name": "P.P, LUKADHADI [9071201001]",
+    "lat": 29.1252736,
+    "lon": 78.0272478
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203101",
+    "school_name": "P.P, KUNHERA [9071203101]",
+    "lat": 29.2132631,
+    "lon": 78.0486367
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202601",
+    "school_name": "P.P, LATEEFPUR 1 [9071202601]",
+    "lat": 29.1776354,
+    "lon": 78.0424784
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203601",
+    "school_name": "P.P, MAANPUR [9071203601]",
+    "lat": 29.2473502,
+    "lon": 78.0577711
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202901",
+    "school_name": "P.P, MALI PUR [9071202901]",
+    "lat": 29.1777421,
+    "lon": 78.0286354
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071200501",
+    "school_name": "P.P, MAKHAN NAGAR [9071200501]",
+    "lat": 29.1627199,
+    "lon": 77.9694036
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071205501",
+    "school_name": "P.P, MAMEPUR [9071205501]",
+    "lat": 29.0936731,
+    "lon": 78.0448581
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071204601",
+    "school_name": "P.P, MEEWA [9071204601]",
+    "lat": 29.076744,
+    "lon": 77.9563529
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071201901",
+    "school_name": "P.P, MODE KALA [9071201901]",
+    "lat": 29.2310173,
+    "lon": 77.9806618
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071201701",
+    "school_name": "P.P, MODE KHURD 1 [9071201701]",
+    "lat": 29.227188,
+    "lon": 77.9851099
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071204701",
+    "school_name": "P.P, MATAURA [9071204701]",
+    "lat": 29.071237,
+    "lon": 77.9633358
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071204302",
+    "school_name": "P.P, MORNA 2 [9071204302]",
+    "lat": 29.0884438,
+    "lon": 77.9833224
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071201702",
+    "school_name": "P.P, MODE KHURD 2 [9071201702]",
+    "lat": 29.2247362,
+    "lon": 77.9811079
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203001",
+    "school_name": "P.P, NAGLI GAJROLI [9071203001]",
+    "lat": 29.2019206,
+    "lon": 78.032853
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071204401",
+    "school_name": "P.P, NEDAWALI [9071204401]",
+    "lat": 29.1057923,
+    "lon": 77.9927171
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071201101",
+    "school_name": "P.P, NAGLACHAND [9071201101]",
+    "lat": 29.1299411,
+    "lon": 77.9868911
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203401",
+    "school_name": "P.P, PATEL NAGAR [9071203401]",
+    "lat": 29.1912151,
+    "lon": 78.0947433
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071200401",
+    "school_name": "P.P, RAHEMAPUR [9071200401]",
+    "lat": 29.1620809,
+    "lon": 77.9652953
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071204501",
+    "school_name": "P.P, PALI [9071204501]",
+    "lat": 29.1071923,
+    "lon": 77.9847499
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071206201",
+    "school_name": "P.P, PRATAP NAGAR [9071206201]",
+    "lat": 29.047908,
+    "lon": 78.0314303
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202802",
+    "school_name": "P.P, RATHORA KHURD 2 [9071202802]",
+    "lat": 29.2231708,
+    "lon": 78.0385331
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203301",
+    "school_name": "P.P, RATHORA KALA [9071203301]",
+    "lat": 29.2003349,
+    "lon": 78.0690584
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202801",
+    "school_name": "P.P, RATHORA KHURD 1 [9071202801]",
+    "lat": 29.2132261,
+    "lon": 78.0379497
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203901",
+    "school_name": "P.P, RUSTAMPUR BHIKUND [9071203901]",
+    "lat": 29.1676656,
+    "lon": 78.0598145
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202501",
+    "school_name": "P.P, SADARPUR [9071202501]",
+    "lat": 29.2186329,
+    "lon": 77.9775761
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202201",
+    "school_name": "P.P, saifpur firojpur  [9071202201]",
+    "lat": 29.2430857,
+    "lon": 77.9978237
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202401",
+    "school_name": "P.P, TAJPURA [9071202401]",
+    "lat": 29.1789895,
+    "lon": 77.9704363
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202101",
+    "school_name": "P.P, SHAHPUR [9071202101]",
+    "lat": 29.226741,
+    "lon": 77.9438574
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203201",
+    "school_name": "P.P, TARAPUR [9071203201]",
+    "lat": 29.2334084,
+    "lon": 78.0406148
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071207501",
+    "school_name": "P.P. KHERI KALAN [9071207501]",
+    "lat": 29.1301674,
+    "lon": 78.0718685
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071202301",
+    "school_name": "P.P, TALAB NAGAR [9071202301]",
+    "lat": 29.2497747,
+    "lon": 78.006882
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071210201",
+    "school_name": "P.P. DABKHERI [9071210201]",
+    "lat": 29.214474,
+    "lon": 78.0780217
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070400502",
+    "school_name": "JN H.S ( COMPOSITE) SISOLA KALAN [9070400502]",
+    "lat": 28.9828725,
+    "lon": 77.5671361
+  },
+  {
+    "district": "MEERUT",
+    "block": "HASTINAPUR",
+    "school_id": "9071203503",
+    "school_name": "P.P. PALTUPURI [9071203503]",
+    "lat": 29.1797449,
+    "lon": 78.0429033
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070403702",
+    "school_name": "JN H .S (COMPOSITE) AGHEDHA [9070403702]",
+    "lat": 28.9067405,
+    "lon": 77.5517696
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404803",
+    "school_name": "JN H.S ( COMPOSITE) DHOLDHI [9070404803]",
+    "lat": 28.923096,
+    "lon": 77.4793391
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401204",
+    "school_name": "JN H.S (COMPOSITE)  GHAT [9070401204]",
+    "lat": 28.9478796,
+    "lon": 77.6218096
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070400402",
+    "school_name": "JN H.S (COMPOSITE) BAFAR [9070400402]",
+    "lat": 28.9578939,
+    "lon": 77.5840662
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070400202",
+    "school_name": "JN H.S (COMPOSITE) BHUPGARI [9070400202]",
+    "lat": 28.9759607,
+    "lon": 77.562121
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070402702",
+    "school_name": "JN H.S (COMPOSITE) DIMAULI [9070402702]",
+    "lat": 28.9102818,
+    "lon": 77.6008512
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401602",
+    "school_name": "JN H.S (COMPOSITE) CHAUBLA [9070401602]",
+    "lat": 28.9909945,
+    "lon": 77.5277254
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404003",
+    "school_name": "JN H.S (COMPOSITE) KURALI [9070404003]",
+    "lat": 28.953609,
+    "lon": 77.5275144
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070405002",
+    "school_name": "JN H.S (COMPOSITE) MEERPUR JAKHERA [9070405002]",
+    "lat": 28.9406119,
+    "lon": 77.4704144
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070400702",
+    "school_name": "JN H.S (COMPOSITE) NANGLA JAMALPUR [9070400702]",
+    "lat": 28.9665247,
+    "lon": 77.5987046
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401403",
+    "school_name": "JN H.S (COMPOSITE) NEK [9070401403]",
+    "lat": 28.9746403,
+    "lon": 77.5315407
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070402002",
+    "school_name": "JN H.S (COMPOSITE) TIMKIYA [9070402002]",
+    "lat": 28.9716666,
+    "lon": 77.5163277
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404602",
+    "school_name": "JN H.S CHANDAURA [9070404602]",
+    "lat": 28.9408184,
+    "lon": 77.5480085
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401102",
+    "school_name": "JN H.S AFJALPUR PAWTI [9070401102]",
+    "lat": 28.9774828,
+    "lon": 77.6129786
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401803",
+    "school_name": "JN H.S AMANULLAPUR [9070401803]",
+    "lat": 29.0040123,
+    "lon": 77.5291588
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404902",
+    "school_name": "JN H.S BHAWI [9070404902]",
+    "lat": 28.8976929,
+    "lon": 77.5062229
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070402302",
+    "school_name": "JN H.S BAHERAMPUR MORNA [9070402302]",
+    "lat": 28.9861844,
+    "lon": 77.5073445
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070400302",
+    "school_name": "JN H.S JANI KALA [9070400302]",
+    "lat": 28.9581591,
+    "lon": 77.5538107
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070402802",
+    "school_name": "JN H.S KAJMABADGUNE [9070402802]",
+    "lat": 28.9188546,
+    "lon": 77.5678526
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070405202",
+    "school_name": "JN H.S KISHORI [9070405202]",
+    "lat": 28.9055154,
+    "lon": 77.5202424
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401904",
+    "school_name": "JN H.S SATWAI [9070401904]",
+    "lat": 29.0059466,
+    "lon": 77.5514437
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070405802",
+    "school_name": "JN H.S KITHOLI [9070405802]",
+    "lat": 28.9653716,
+    "lon": 77.5828966
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070403502",
+    "school_name": "JN H.S( COMPOSITE) DHIDHALA [9070403502]",
+    "lat": 28.9128463,
+    "lon": 77.5879108
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401503",
+    "school_name": "JN H.S TEEKARI [9070401503]",
+    "lat": 28.9768006,
+    "lon": 77.5513826
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070403002",
+    "school_name": "JN H.S PUTHARI [9070403002]",
+    "lat": 28.9344317,
+    "lon": 77.5672092
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070400802",
+    "school_name": "JN HS. ( composite) SISOLA KHURD [9070400802]",
+    "lat": 28.9955777,
+    "lon": 77.5728675
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070403102",
+    "school_name": "JN H.S( COMPOSITE) FAIZABAD PACHGAON [9070403102]",
+    "lat": 28.9155067,
+    "lon": 77.5320254
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404704",
+    "school_name": "JN HS. KHANPUR [9070404704]",
+    "lat": 28.9151822,
+    "lon": 77.5094485
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070405701",
+    "school_name": "P.P ANJAULI [9070405701]",
+    "lat": 28.9249714,
+    "lon": 77.6043676
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401801",
+    "school_name": "P.P, AMANULLAPUR [9070401801]",
+    "lat": 29.0130917,
+    "lon": 77.5309967
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404708",
+    "school_name": "KANYA JN H S( COMPOSITE) KHANPUR [9070404708]",
+    "lat": 28.9440794,
+    "lon": 77.5104881
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401101",
+    "school_name": "P.P, AFJALPUR PAWATI [9070401101]",
+    "lat": 28.9787481,
+    "lon": 77.6111882
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070405601",
+    "school_name": "P.P NANU FATEHPUR [9070405601]",
+    "lat": 28.933524,
+    "lon": 77.4836409
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070402101",
+    "school_name": "P.P, BAHERAMPUR [9070402101]",
+    "lat": 28.9878409,
+    "lon": 77.5047947
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404901",
+    "school_name": "P.P, BHAWI [9070404901]",
+    "lat": 28.9045618,
+    "lon": 77.4954701
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070405301",
+    "school_name": "P.P, BASA TIKARI [9070405301]",
+    "lat": 28.8962942,
+    "lon": 77.5065813
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070405901",
+    "school_name": "P.P, BHAGWAN GARI [9070405901]",
+    "lat": 28.9656153,
+    "lon": 77.5510152
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401701",
+    "school_name": "P.P, DHADHRA [9070401701]",
+    "lat": 29.0024465,
+    "lon": 77.5277254
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404601",
+    "school_name": "P.P, CHANDAURA [9070404601]",
+    "lat": 28.9368349,
+    "lon": 77.551785
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404301",
+    "school_name": "P.P, DALUHEDA [9070404301]",
+    "lat": 28.9626056,
+    "lon": 77.4789743
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404802",
+    "school_name": "P.P, DHOLDHI 2 [9070404802]",
+    "lat": 28.9220767,
+    "lon": 77.4761126
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070403601",
+    "school_name": "P.P, JOHRA [9070403601]",
+    "lat": 28.8963942,
+    "lon": 77.5305921
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070402601",
+    "school_name": "P.P, GEJHA [9070402601]",
+    "lat": 28.9241963,
+    "lon": 77.5560309
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070400102",
+    "school_name": "P.P, JANI KHURD 2 [9070400102]",
+    "lat": 28.9629147,
+    "lon": 77.5604127
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070400101",
+    "school_name": "P.P, JANI KHURD 1 [9070400101]",
+    "lat": 28.9619114,
+    "lon": 77.5613289
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404701",
+    "school_name": "P.P, KHANPUR [9070404701]",
+    "lat": 28.9291036,
+    "lon": 77.5082201
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401001",
+    "school_name": "P.P, KALANJARI 1 [9070401001]",
+    "lat": 28.9418514,
+    "lon": 77.5879108
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401301",
+    "school_name": "P.P, KHEDKI M. PUR [9070401301]",
+    "lat": 28.9739044,
+    "lon": 77.5810404
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401002",
+    "school_name": "P.P, KALANJARI 2 [9070401002]",
+    "lat": 28.9384527,
+    "lon": 77.5935173
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070405201",
+    "school_name": "P.P, KISHORI [9070405201]",
+    "lat": 28.9096319,
+    "lon": 77.5301514
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070402501",
+    "school_name": "P.P, M.PUR DHUMI [9070402501]",
+    "lat": 28.9733452,
+    "lon": 77.4939042
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070405102",
+    "school_name": "P.P, LOHADDA 2 [9070405102]",
+    "lat": 28.9130118,
+    "lon": 77.5130325
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404002",
+    "school_name": "P.P, KURALI 2 [9070404002]",
+    "lat": 28.9542927,
+    "lon": 77.5275884
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070405801",
+    "school_name": "P.P, KITHOLI [9070405801]",
+    "lat": 28.9923148,
+    "lon": 77.5954317
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070406001",
+    "school_name": "P.P, MANSAB GARH [9070406001]",
+    "lat": 28.9945994,
+    "lon": 77.5416957
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070405101",
+    "school_name": "P.P, LOHADDA 1 [9070405101]",
+    "lat": 28.9160641,
+    "lon": 77.5118446
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404101",
+    "school_name": "P.P, MAHEPA [9070404101]",
+    "lat": 28.9440589,
+    "lon": 77.5103736
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070402201",
+    "school_name": "P.P, NANDPURA [9070402201]",
+    "lat": 28.9847267,
+    "lon": 77.4800561
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070400901",
+    "school_name": "P.P, PANCHLI 1 [9070400901]",
+    "lat": 28.9583496,
+    "lon": 77.615127
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404501",
+    "school_name": "P.P, NAGLA KUMBHA [9070404501]",
+    "lat": 28.9263191,
+    "lon": 77.5336014
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070400902",
+    "school_name": "P.P, PANCHLI 2 [9070400902]",
+    "lat": 28.9616213,
+    "lon": 77.6113861
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404401",
+    "school_name": "P.P, PASTRA [9070404401]",
+    "lat": 28.9141035,
+    "lon": 77.5308432
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070403001",
+    "school_name": "P.P, PUTHARI [9070403001]",
+    "lat": 28.932024,
+    "lon": 77.5700755
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070404201",
+    "school_name": "P.P, RAGHUNATH PUR [9070404201]",
+    "lat": 28.9590481,
+    "lon": 77.5027175
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070403901",
+    "school_name": "P.P, SIWAL 1 [9070403901]",
+    "lat": 28.9371904,
+    "lon": 77.5227085
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070403401",
+    "school_name": "P.P, SALEH NAGAR [9070403401]",
+    "lat": 28.8925276,
+    "lon": 77.5349883
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401901",
+    "school_name": "P.P, SATWAI [9070401901]",
+    "lat": 29.0105378,
+    "lon": 77.5457615
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070402401",
+    "school_name": "P.P, RAWA 1 [9070402401]",
+    "lat": 28.9655074,
+    "lon": 77.4926026
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070403301",
+    "school_name": "P.P, SHIPURA [9070403301]",
+    "lat": 28.9258992,
+    "lon": 77.5474325
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070403902",
+    "school_name": "P.P, SIWAL 2 [9070403902]",
+    "lat": 28.9381972,
+    "lon": 77.5334587
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070403201",
+    "school_name": "P.P, SOHARKA [9070403201]",
+    "lat": 28.9278856,
+    "lon": 77.604805
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070403903",
+    "school_name": "P.P, SIWAL 3 [9070403903]",
+    "lat": 28.9389338,
+    "lon": 77.5274637
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401501",
+    "school_name": "P.P, TEEKARI 1 [9070401501]",
+    "lat": 28.973233,
+    "lon": 77.55209
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070401502",
+    "school_name": "P.P, TEEKARI 2 [9070401502]",
+    "lat": 28.973233,
+    "lon": 77.55209
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070402801",
+    "school_name": "P.P,KAJMABADGUNE [9070402801]",
+    "lat": 28.9002089,
+    "lon": 77.5714347
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070402301",
+    "school_name": "P.P. BAHERAMPUR MORNA [9070402301]",
+    "lat": 28.987669,
+    "lon": 77.5004635
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070400303",
+    "school_name": "P.P. JANI KALA [9070400303]",
+    "lat": 28.9576954,
+    "lon": 77.5541588
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070303602",
+    "school_name": "COMPOSIT SCHOOL BADNAULI [9070303602]",
+    "lat": 28.7492341,
+    "lon": 77.7169098
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070402901",
+    "school_name": "P.P. MUJAKKIPUR [9070402901]",
+    "lat": 28.9206308,
+    "lon": 77.5370419
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300703",
+    "school_name": "COMPOSIT SCHOOL BEHRANPUR [9070300703]",
+    "lat": 28.8190798,
+    "lon": 77.7249653
+  },
+  {
+    "district": "MEERUT",
+    "block": "JANI",
+    "school_id": "9070402102",
+    "school_name": "RAJKIYA K.JN.HIGH S BAHERAMPUR [9070402102]",
+    "lat": 28.9662359,
+    "lon": 77.4965455
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302202",
+    "school_name": "COMPOSIT SCHOOL AJRARA  [9070302202]",
+    "lat": 28.8345494,
+    "lon": 77.8219104
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070303803",
+    "school_name": "COMPOSIT SCHOOL BIJOLI [9070303803]",
+    "lat": 28.8673988,
+    "lon": 77.7577987
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070303102",
+    "school_name": "COMPOSIT SCHOOL ATOLA [9070303102]",
+    "lat": 28.8135178,
+    "lon": 77.8301276
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070303302",
+    "school_name": "COMPOSIT SCHOOL DASTOI [9070303302]",
+    "lat": 28.7538217,
+    "lon": 77.743315
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070301404",
+    "school_name": "COMPOSIT SCHOOL FHAKHRPUR KABTTA [9070301404]",
+    "lat": 28.7941887,
+    "lon": 77.7766511
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070301204",
+    "school_name": "COMPOSIT SCHOOL MDAIYA ULDHAN  [9070301204]",
+    "lat": 28.8026834,
+    "lon": 77.7139094
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302606",
+    "school_name": "COMPOSIT SCHOOL JISORA [9070302606]",
+    "lat": 28.8625009,
+    "lon": 77.8568641
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302408",
+    "school_name": "COMPOSIT SCHOOL MUNDALI [9070302408]",
+    "lat": 28.8704525,
+    "lon": 77.8233109
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302902",
+    "school_name": "COMPOSIT SCHOOL RAJPURA [9070302902]",
+    "lat": 28.8026331,
+    "lon": 77.8072811
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300108",
+    "school_name": "COMPOSIT SCHOOL KHARKHAUDA [9070300108]",
+    "lat": 28.8388359,
+    "lon": 77.7427275
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302102",
+    "school_name": "JN H.S AADH [9070302102]",
+    "lat": 28.8669236,
+    "lon": 77.7890113
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302002",
+    "school_name": "JN .H.S DHIRKHERA [9070302002]",
+    "lat": 28.7743273,
+    "lon": 77.7800733
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070301102",
+    "school_name": "COMPOSIT SCHOOL NALPUR [9070301102]",
+    "lat": 28.818024,
+    "lon": 77.750259
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302707",
+    "school_name": "JN H.S ATRARA [9070302707]",
+    "lat": 28.8112346,
+    "lon": 77.8008067
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070303202",
+    "school_name": "JN H.S BADHOLI [9070303202]",
+    "lat": 28.8342269,
+    "lon": 77.7902903
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302803",
+    "school_name": "COMPOSIT SCHOOL SHAFIYABAD LOTI [9070302803]",
+    "lat": 28.8136758,
+    "lon": 77.8474724
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300302",
+    "school_name": "JN H.S KAHNPUR [9070300302]",
+    "lat": 28.869901,
+    "lon": 77.7023641
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070304202",
+    "school_name": "JN H.S KAUL [9070304202]",
+    "lat": 28.8509744,
+    "lon": 77.7940005
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300405",
+    "school_name": "JN. H. S. KHANDRAWALI [9070300405]",
+    "lat": 28.8610471,
+    "lon": 77.7214165
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070305103",
+    "school_name": "JN. H. S. DHANTALA [9070305103]",
+    "lat": 28.8358274,
+    "lon": 77.7114613
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070304302",
+    "school_name": "JN H.S CHATRI [9070304302]",
+    "lat": 28.8371447,
+    "lon": 77.7698922
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070304502",
+    "school_name": "JN H.S JISORI [9070304502]",
+    "lat": 28.8454551,
+    "lon": 77.8247562
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070304004",
+    "school_name": "JN.H.S. GOVINDPUR [9070304004]",
+    "lat": 28.8573909,
+    "lon": 77.7709228
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302502",
+    "school_name": "JN H.S NAGLA KABOOLPUR [9070302502]",
+    "lat": 28.8973467,
+    "lon": 77.8002983
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300404",
+    "school_name": "P. P. KHARJAL [9070300404]",
+    "lat": 28.8260209,
+    "lon": 77.7441201
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070303906",
+    "school_name": "JN.H.S. PEPLI KHEDA [9070303906]",
+    "lat": 28.8795894,
+    "lon": 77.7707769
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070303804",
+    "school_name": "P. P. GOVINDPUR [9070303804]",
+    "lat": 28.8548509,
+    "lon": 77.7716697
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300202",
+    "school_name": "JN H.S KHASPUR [9070300202]",
+    "lat": 28.8163096,
+    "lon": 77.7698197
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302201",
+    "school_name": "P.P, AJRARA [9070302201]",
+    "lat": 28.8377964,
+    "lon": 77.8175858
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302301",
+    "school_name": "P.P, ALLAHABAD MADAIYA [9070302301]",
+    "lat": 28.8292059,
+    "lon": 77.8303237
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302701",
+    "school_name": "P.P, ATRADA 1 [9070302701]",
+    "lat": 28.8112442,
+    "lon": 77.8005899
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302702",
+    "school_name": "P.P, ATRADA 2 [9070302702]",
+    "lat": 28.8111776,
+    "lon": 77.806291
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070304401",
+    "school_name": "P.P, CHANDPURA [9070304401]",
+    "lat": 28.8457026,
+    "lon": 77.7183638
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070303801",
+    "school_name": "P.P, BIJOLI 1 [9070303801]",
+    "lat": 28.863529,
+    "lon": 77.7578156
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070303201",
+    "school_name": "P.P, BADHOLI [9070303201]",
+    "lat": 28.8349359,
+    "lon": 77.7907427
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070301001",
+    "school_name": "P.P, DHANAUTA [9070301001]",
+    "lat": 28.8574576,
+    "lon": 77.7333212
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302101",
+    "school_name": "P.P, AADH [9070302101]",
+    "lat": 28.8659435,
+    "lon": 77.7891597
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070303001",
+    "school_name": "P.P, BAMANPURA [9070303001]",
+    "lat": 28.8195914,
+    "lon": 77.7797881
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070301601",
+    "school_name": "P.P, DADRI [9070301601]",
+    "lat": 28.7667195,
+    "lon": 77.7521592
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300801",
+    "school_name": "P.P, DHANTALA [9070300801]",
+    "lat": 28.8305251,
+    "lon": 77.7089535
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302001",
+    "school_name": "P.P, DHIRKHEDA [9070302001]",
+    "lat": 28.776804,
+    "lon": 77.7757828
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070303401",
+    "school_name": "P.P, HAIDAR NAGAR [9070303401]",
+    "lat": 28.762535,
+    "lon": 77.6895434
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070304301",
+    "school_name": "P.P, CHATRI [9070304301]",
+    "lat": 28.8370792,
+    "lon": 77.7701081
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070301301",
+    "school_name": "P.P, KAILI 1 [9070301301]",
+    "lat": 28.789241,
+    "lon": 77.7593351
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070301302",
+    "school_name": "P.P, KAILI 2 [9070301302]",
+    "lat": 28.7899194,
+    "lon": 77.7555369
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300401",
+    "school_name": "P.P, KHANDAWALI [9070300401]",
+    "lat": 28.8611709,
+    "lon": 77.7208727
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070304201",
+    "school_name": "P.P, KAUL [9070304201]",
+    "lat": 28.8556816,
+    "lon": 77.7875813
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300301",
+    "school_name": "P.P, KHANPUR [9070300301]",
+    "lat": 28.8672968,
+    "lon": 77.7087982
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070304501",
+    "school_name": "P.P, JISORI [9070304501]",
+    "lat": 28.8463078,
+    "lon": 77.8441374
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070304101",
+    "school_name": "P.P, KHADKHADI [9070304101]",
+    "lat": 28.8445074,
+    "lon": 77.781504
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300102",
+    "school_name": "P.P, KHARKHODA 2 [9070300102]",
+    "lat": 28.8381122,
+    "lon": 77.7413917
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070301801",
+    "school_name": "P.P, KUDHI [9070301801]",
+    "lat": 28.7993314,
+    "lon": 77.7646924
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070304701",
+    "school_name": "P.P, MIRZAPUR SARAWA [9070304701]",
+    "lat": 28.7743917,
+    "lon": 77.6871435
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300201",
+    "school_name": "P.P, KHAS PUR [9070300201]",
+    "lat": 28.8214629,
+    "lon": 77.7691813
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300601",
+    "school_name": "P.P, NAGLA PATU [9070300601]",
+    "lat": 28.8612403,
+    "lon": 77.6955098
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300901",
+    "school_name": "P.P, NAYA GAON 1 [9070300901]",
+    "lat": 28.8371055,
+    "lon": 77.7117277
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302402",
+    "school_name": "P.P, MUNDALI 2 [9070302402]",
+    "lat": 28.8725222,
+    "lon": 77.8253689
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070302501",
+    "school_name": "P.P, NAGLA KABOOLPUR [9070302501]",
+    "lat": 28.8974897,
+    "lon": 77.8003737
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070300902",
+    "school_name": "P.P, NAYA GAON 2 [9070300902]",
+    "lat": 28.7764127,
+    "lon": 77.7754252
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070301901",
+    "school_name": "P.P, PANCHI 1 [9070301901]",
+    "lat": 28.7960718,
+    "lon": 77.7472504
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070301201",
+    "school_name": "P.P, ULDHAN [9070301201]",
+    "lat": 28.8072771,
+    "lon": 77.7194029
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070303605",
+    "school_name": "P.P. NATOKI MADHIYA [9070303605]",
+    "lat": 28.7563467,
+    "lon": 77.7096155
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070305601",
+    "school_name": "P.P. MILAK MADHIYA [9070305601]",
+    "lat": 28.8333882,
+    "lon": 77.7591841
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070301701",
+    "school_name": "P.P, SAIT KUWAN [9070301701]",
+    "lat": 28.8220644,
+    "lon": 77.7453869
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070303901",
+    "school_name": "P.P. PEEPLI KHERA [9070303901]",
+    "lat": 28.873626,
+    "lon": 77.768274
+  },
+  {
+    "district": "MEERUT",
+    "block": "KHARKHODA",
+    "school_id": "9070301902",
+    "school_name": "P.P, PANCHI 2 [9070301902]",
+    "lat": 28.7979466,
+    "lon": 77.7443139
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071002502",
+    "school_name": "COMPOSITE SCHOOL ALLIPUR ALAMPUR [9071002502]",
+    "lat": 28.9695678,
+    "lon": 77.8849293
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003503",
+    "school_name": "COMPOSITE SCHOOL AMARPUR [9071003503]",
+    "lat": 28.9093075,
+    "lon": 77.878695
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003202",
+    "school_name": "COMPOSITE SCHOOL BHAGWANPUR [9071003202]",
+    "lat": 28.9222573,
+    "lon": 77.9437386
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001508",
+    "school_name": "COMPOSITE SCHOOL BAHERORA [9071001508]",
+    "lat": 28.8987623,
+    "lon": 77.9226052
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003903",
+    "school_name": "COMPOSITE SCHOOL HASANPUR KALAN [9071003903]",
+    "lat": 28.8964212,
+    "lon": 77.8715945
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000302",
+    "school_name": "COMPOSITE SCHOOL BHATIPURA [9071000302]",
+    "lat": 28.9070402,
+    "lon": 77.8436962
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001403",
+    "school_name": "COMPOSITE SCHOOL GOVINDPUR SAKARPUR [9071001403]",
+    "lat": 28.8883898,
+    "lon": 77.9701174
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001303",
+    "school_name": "COMPOSITE SCHOOL DABTHALA [9071001303]",
+    "lat": 28.9576865,
+    "lon": 77.896211
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003602",
+    "school_name": "COMPOSITE SCHOOL BAHELOLPUR [9071003602]",
+    "lat": 28.9694983,
+    "lon": 77.9100111
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001706",
+    "school_name": "COMPOSITE SCHOOL JADAUDA [9071001706]",
+    "lat": 28.8919927,
+    "lon": 77.9994317
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000902",
+    "school_name": "COMPOSITE SCHOOL KAILIRAMPUR [9071000902]",
+    "lat": 28.9391994,
+    "lon": 77.9394906
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071004702",
+    "school_name": "COMPOSITE SCHOOL BHADAULI [9071004702]",
+    "lat": 28.8825205,
+    "lon": 77.9976263
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003002",
+    "school_name": "COMPOSITE SCHOOL KASAMPUR [9071003002]",
+    "lat": 28.899232,
+    "lon": 77.8942459
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003402",
+    "school_name": "COMPOSITE SCHOOL LALPUR [9071003402]",
+    "lat": 29.0055005,
+    "lon": 77.8523581
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071002402",
+    "school_name": "COMPOSITE SCHOOL MEGHRAJPUR [9071002402]",
+    "lat": 28.8988899,
+    "lon": 77.8409786
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071002602",
+    "school_name": "COMPOSITE SCHOOL MAWI [9071002602]",
+    "lat": 28.9523306,
+    "lon": 77.9091574
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000502",
+    "school_name": "COMPOSITE SCHOOL NANGLI KITHORE [9071000502]",
+    "lat": 28.8651174,
+    "lon": 77.9178255
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071002302",
+    "school_name": "COMPOSITE SCHOOL MUBARIKPUR [9071002302]",
+    "lat": 28.9598383,
+    "lon": 77.8395884
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003302",
+    "school_name": "COMPOSITE SCHOOL NITYANANDPUR [9071003302]",
+    "lat": 28.8639456,
+    "lon": 77.9768862
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000603",
+    "school_name": "COMPOSITE SCHOOL RAHEDARA [9071000603]",
+    "lat": 28.9382399,
+    "lon": 77.9175305
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001802",
+    "school_name": "COMPOSITE SCHOOL KAYASTH BADDA [9071001802]",
+    "lat": 28.9387694,
+    "lon": 77.8458402
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003803",
+    "school_name": "COMPOSITE SCHOOL MANPUR [9071003803]",
+    "lat": 28.9507008,
+    "lon": 77.8571313
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071004902",
+    "school_name": "COMPOSITE SCHOOL SHAHJAMAL [9071004902]",
+    "lat": 28.8598833,
+    "lon": 77.9244228
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071004302",
+    "school_name": "COMPOSITE SCHOOL SADULLAPUR [9071004302]",
+    "lat": 28.8766188,
+    "lon": 77.9834626
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071002902",
+    "school_name": "COMPOSITE SCHOOL SHAHKULIPUR [9071002902]",
+    "lat": 28.9553464,
+    "lon": 77.8624472
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001002",
+    "school_name": "JN H.S BADA GAON [9071001002]",
+    "lat": 28.929406,
+    "lon": 77.9286258
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000803",
+    "school_name": "COMPOSITE SCHOOL SOLDA [9071000803]",
+    "lat": 28.8842118,
+    "lon": 77.8945467
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000303",
+    "school_name": "JN H. S GIRLS BHATIPURA [9071000303]",
+    "lat": 28.9150219,
+    "lon": 77.8447682
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071004803",
+    "school_name": "JHS NAGAL SHAHU [9071004803]",
+    "lat": 28.9843325,
+    "lon": 77.8465548
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003102",
+    "school_name": "JN H.S KHANDAWLI [9071003102]",
+    "lat": 28.9256423,
+    "lon": 77.881244
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071004202",
+    "school_name": "JN H.S DERIO [9071004202]",
+    "lat": 28.8721458,
+    "lon": 77.867329
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071004402",
+    "school_name": "JN H.S LP BAKSAR [9071004402]",
+    "lat": 28.9711954,
+    "lon": 77.8557942
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071005101",
+    "school_name": "P.P JHIDIO [9071005101]",
+    "lat": 28.8514982,
+    "lon": 77.9437442
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071002007",
+    "school_name": "JHS JAE [9071002007]",
+    "lat": 28.9843658,
+    "lon": 77.8461136
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071004001",
+    "school_name": "P.P, AMHEDA SANI [9071004001]",
+    "lat": 28.9187031,
+    "lon": 77.8419096
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000403",
+    "school_name": "JN H.S SHAHJAHANPUR [9071000403]",
+    "lat": 28.8527614,
+    "lon": 77.9587972
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001001",
+    "school_name": "P.P, BADA GAON [9071001001]",
+    "lat": 28.9292955,
+    "lon": 77.9285077
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001502",
+    "school_name": "P.P, BAHERODA 2 [9071001502]",
+    "lat": 28.8981492,
+    "lon": 77.9278569
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000701",
+    "school_name": "P.P, ETMADPUR [9071000701]",
+    "lat": 28.9696211,
+    "lon": 77.8847943
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071004201",
+    "school_name": "P.P, DERIO [9071004201]",
+    "lat": 28.8722347,
+    "lon": 77.8676197
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001401",
+    "school_name": "P.P, GOVIND PURI 1 [9071001401]",
+    "lat": 28.9171842,
+    "lon": 77.9182878
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003902",
+    "school_name": "P.P, HASANPUR KALA 2 [9071003902]",
+    "lat": 28.8944594,
+    "lon": 77.8708499
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001101",
+    "school_name": "P.P, FATEHPUR NARAIN [9071001101]",
+    "lat": 28.8667387,
+    "lon": 77.9900199
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071004501",
+    "school_name": "P.P, INDRAPURA [9071004501]",
+    "lat": 28.9126341,
+    "lon": 77.9408465
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071004601",
+    "school_name": "P.P, ISAPUR [9071004601]",
+    "lat": 28.8876882,
+    "lon": 77.9461434
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003101",
+    "school_name": "P.P, KHARDRAWALI [9071003101]",
+    "lat": 28.9241263,
+    "lon": 77.8772679
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071002001",
+    "school_name": "P.P, JAI [9071002001]",
+    "lat": 28.9823784,
+    "lon": 77.8447682
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001901",
+    "school_name": "P.P, KITHORE 1 [9071001901]",
+    "lat": 28.86511,
+    "lon": 77.9366819
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001902",
+    "school_name": "P.P, KITHORE 2 [9071001902]",
+    "lat": 28.8675519,
+    "lon": 77.9392359
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001903",
+    "school_name": "P.P, KITHORE 3 [9071001903]",
+    "lat": 28.8624742,
+    "lon": 77.9417666
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071002101",
+    "school_name": "P.P, KUWAN KHEDA [9071002101]",
+    "lat": 28.9329729,
+    "lon": 77.9103495
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071004401",
+    "school_name": "P.P, L.P.BAKSAR [9071004401]",
+    "lat": 28.9714395,
+    "lon": 77.855361
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001202",
+    "school_name": "P.P, MAHALWALA 2 [9071001202]",
+    "lat": 28.8766188,
+    "lon": 77.9834626
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001201",
+    "school_name": "P.P, MAHALWALA 1 [9071001201]",
+    "lat": 28.8799196,
+    "lon": 77.9636517
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000201",
+    "school_name": "P.P, NAGLI ABDULLA 1 [9071000201]",
+    "lat": 28.9033766,
+    "lon": 77.8979968
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071005001",
+    "school_name": "P.P, MACHARA [9071005001]",
+    "lat": 28.9016836,
+    "lon": 77.8951395
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071004801",
+    "school_name": "P.P, NAGLA SHAHU [9071004801]",
+    "lat": 28.9880999,
+    "lon": 77.8402142
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000101",
+    "school_name": "P.P, PASWADA 1 [9071000101]",
+    "lat": 28.936093,
+    "lon": 77.8928127
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000202",
+    "school_name": "P.P, NAGLI ABDULLA 2 [9071000202]",
+    "lat": 28.9026379,
+    "lon": 77.8974618
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071004101",
+    "school_name": "P.P, NAWIPUR [9071004101]",
+    "lat": 29.0121719,
+    "lon": 77.8431495
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000102",
+    "school_name": "P.P, PASWADA 2 [9071000102]",
+    "lat": 28.9423074,
+    "lon": 77.898585
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003701",
+    "school_name": "P.P, RACHAUTI 1 [9071003701]",
+    "lat": 28.8780499,
+    "lon": 77.8657823
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071002801",
+    "school_name": "P.P, SHAHJADPUR [9071002801]",
+    "lat": 29.0026315,
+    "lon": 77.8429816
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000401",
+    "school_name": "P.P, SHAHJAHANPUR 1 [9071000401]",
+    "lat": 28.8564495,
+    "lon": 77.9612892
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003702",
+    "school_name": "P.P, RACHAUTI 2 [9071003702]",
+    "lat": 28.8779341,
+    "lon": 77.8657289
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000402",
+    "school_name": "P.P, SHAHJAHANPUR 2 [9071000402]",
+    "lat": 28.8523096,
+    "lon": 77.9597262
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071002701",
+    "school_name": "P.P, SINGHPUR [9071002701]",
+    "lat": 28.9243014,
+    "lon": 77.8797805
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071000802",
+    "school_name": "P.P, SOLDA  2 [9071000802]",
+    "lat": 28.8794311,
+    "lon": 77.8965068
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904502",
+    "school_name": "J.H.S. RAFAN [9070904502]",
+    "lat": 29.0893315,
+    "lon": 77.8848415
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903814",
+    "school_name": "G. J. H. S. MAWANA KHURD [9070903814]",
+    "lat": 29.0930288,
+    "lon": 77.860087
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071003003",
+    "school_name": "P.P. SWAMIPURA [9071003003]",
+    "lat": 28.8932126,
+    "lon": 77.8926394
+  },
+  {
+    "district": "MEERUT",
+    "block": "MACHRA",
+    "school_id": "9071001601",
+    "school_name": "P.P. RADHNA INAYATPUR [9071001601]",
+    "lat": 28.9062038,
+    "lon": 77.9412963
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904904",
+    "school_name": "JH H S BISOLA [9070904904]",
+    "lat": 29.1119983,
+    "lon": 77.8283883
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901002",
+    "school_name": "JH .H.S MANDWARI [9070901002]",
+    "lat": 29.1957783,
+    "lon": 77.8059633
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900107",
+    "school_name": "JH H.S GIRLS FALAWDA [9070900107]",
+    "lat": 29.1857583,
+    "lon": 77.8297595
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070905307",
+    "school_name": "JH H S TATEENA [9070905307]",
+    "lat": 29.0576639,
+    "lon": 77.9081053
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903903",
+    "school_name": "JN .H.S BHAINSA [9070903903]",
+    "lat": 29.1112884,
+    "lon": 77.8722788
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903002",
+    "school_name": "JN H.S AKBAR PUR SADAT [9070903002]",
+    "lat": 29.1928579,
+    "lon": 77.9286327
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903805",
+    "school_name": "JH. H.S MAWANA KHURD [9070903805]",
+    "lat": 29.0961465,
+    "lon": 77.8550496
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904803",
+    "school_name": "JN H.S BHAGWANPUR [9070904803]",
+    "lat": 29.0941946,
+    "lon": 77.7950887
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901802",
+    "school_name": "JN H.S BAHJADKA [9070901802]",
+    "lat": 29.1437327,
+    "lon": 77.8666049
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900404",
+    "school_name": "JN H.S BADA GAON [9070900404]",
+    "lat": 29.179988,
+    "lon": 77.8565593
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900802",
+    "school_name": "JN H.S BATNAUR [9070900802]",
+    "lat": 29.1668416,
+    "lon": 77.7939721
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903103",
+    "school_name": "JN H.S ASSA [9070903103]",
+    "lat": 29.1821855,
+    "lon": 77.9158529
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901403",
+    "school_name": "JN H.S DANDUPUR [9070901403]",
+    "lat": 29.1981725,
+    "lon": 77.871737
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903402",
+    "school_name": "JN H.S DEDUPUR [9070903402]",
+    "lat": 29.1707291,
+    "lon": 77.8804949
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900703",
+    "school_name": "JN H.S GADINA [9070900703]",
+    "lat": 29.1602863,
+    "lon": 77.8211822
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900106",
+    "school_name": "JN H.S FALAWDA [9070900106]",
+    "lat": 29.1883091,
+    "lon": 77.8294727
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070905404",
+    "school_name": "JN H.S JANDHERI [9070905404]",
+    "lat": 29.0597372,
+    "lon": 77.8683492
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901202",
+    "school_name": "JN H.S GAGSONA [9070901202]",
+    "lat": 29.2167954,
+    "lon": 77.863811
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901902",
+    "school_name": "JN H.S JHIJHADPUR [9070901902]",
+    "lat": 29.1562367,
+    "lon": 77.8433389
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900503",
+    "school_name": "JN H.S KHATA [9070900503]",
+    "lat": 29.1733271,
+    "lon": 77.8697782
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902303",
+    "school_name": "JN H.S KAUL [9070902303]",
+    "lat": 29.1424966,
+    "lon": 77.9083537
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902802",
+    "school_name": "JN H.S JHUNJHUNI [9070902802]",
+    "lat": 29.1883976,
+    "lon": 77.9369193
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070905703",
+    "school_name": "JN H.S KHERI MANIHAR [9070905703]",
+    "lat": 29.115135,
+    "lon": 77.9010781
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070905503",
+    "school_name": "JN H.S KHEDKI JADEED [9070905503]",
+    "lat": 29.0760126,
+    "lon": 77.8779945
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902603",
+    "school_name": "JN H.S KHALIDPUR [9070902603]",
+    "lat": 29.1689713,
+    "lon": 77.8769228
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903602",
+    "school_name": "JN H.S KOHLA [9070903602]",
+    "lat": 29.1535465,
+    "lon": 77.9259285
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070905602",
+    "school_name": "JN H.S KISHANPUR BIRANA [9070905602]",
+    "lat": 29.0710093,
+    "lon": 77.9059056
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901302",
+    "school_name": "JN H.S KUNDA [9070901302]",
+    "lat": 29.1492339,
+    "lon": 77.8294021
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904702",
+    "school_name": "JN H.S PAHARPUR [9070904702]",
+    "lat": 29.1127732,
+    "lon": 77.8415522
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900902",
+    "school_name": "JN H.S NAIDU [9070900902]",
+    "lat": 29.206918,
+    "lon": 77.8553233
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902403",
+    "school_name": "JN H.S MUBARIKPUR [9070902403]",
+    "lat": 29.1483744,
+    "lon": 77.9121897
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901602",
+    "school_name": "JN H.S SANUTA [9070901602]",
+    "lat": 29.1649193,
+    "lon": 77.8404802
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070905004",
+    "school_name": "JN.H.S NILOHA [9070905004]",
+    "lat": 29.1305489,
+    "lon": 77.8676347
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902503",
+    "school_name": "JN H.S TIGRI [9070902503]",
+    "lat": 29.1386127,
+    "lon": 77.8964826
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903202",
+    "school_name": "JN H.S TAKHAWALI [9070903202]",
+    "lat": 29.2065692,
+    "lon": 77.9070079
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903101",
+    "school_name": "P.P, ASSA [9070903101]",
+    "lat": 29.1817626,
+    "lon": 77.9151387
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900402",
+    "school_name": "P.P, BADA GAON 2 [9070900402]",
+    "lat": 29.1818444,
+    "lon": 77.861204
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904302",
+    "school_name": "P.P, ATAURA 2 [9070904302]",
+    "lat": 29.0760126,
+    "lon": 77.8779945
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901703",
+    "school_name": "JN.H.S. PILONA [9070901703]",
+    "lat": 29.1452228,
+    "lon": 77.8715644
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904301",
+    "school_name": "P.P, ATAURA 1 [9070904301]",
+    "lat": 29.0843779,
+    "lon": 77.8990682
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904001",
+    "school_name": "P.P, BANA 1 [9070904001]",
+    "lat": 29.0870023,
+    "lon": 77.8415522
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904801",
+    "school_name": "P.P, BHAGWANPUR [9070904801]",
+    "lat": 29.1016162,
+    "lon": 77.8193356
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904002",
+    "school_name": "P.P, BANA 2 [9070904002]",
+    "lat": 29.0848033,
+    "lon": 77.8268219
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903401",
+    "school_name": "P.P, DEDUPUR [9070903401]",
+    "lat": 29.1677453,
+    "lon": 77.8864352
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903901",
+    "school_name": "P.P, BHAINSA 1 [9070903901]",
+    "lat": 29.1087943,
+    "lon": 77.8826451
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070905101",
+    "school_name": "P.P, DUDHALI BANGAR [9070905101]",
+    "lat": 29.1039316,
+    "lon": 77.8622758
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900101",
+    "school_name": "P.P, FALAWDA 1 [9070900101]",
+    "lat": 29.1859592,
+    "lon": 77.8334446
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903902",
+    "school_name": "P.P, BHAINSA 2 [9070903902]",
+    "lat": 29.1101511,
+    "lon": 77.8802455
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902101",
+    "school_name": "P.P, BUNIYADPURA [9070902101]",
+    "lat": 29.1849668,
+    "lon": 77.7986011
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901401",
+    "school_name": "P.P, DANDUPUR 1 [9070901401]",
+    "lat": 29.1972594,
+    "lon": 77.8759464
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904201",
+    "school_name": "P.P, FITKARI 1 [9070904201]",
+    "lat": 29.0741626,
+    "lon": 77.849266
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900701",
+    "school_name": "P.P, GADINA 1 [9070900701]",
+    "lat": 29.153492,
+    "lon": 77.8174872
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070905401",
+    "school_name": "P.P, JANDHERI 1 [9070905401]",
+    "lat": 29.0629311,
+    "lon": 77.8964378
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070905402",
+    "school_name": "P.P, JANDHERI 2 [9070905402]",
+    "lat": 29.0538779,
+    "lon": 77.8669202
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901901",
+    "school_name": "P.P, JHIJHADPUR [9070901901]",
+    "lat": 29.143732,
+    "lon": 77.8503038
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902301",
+    "school_name": "P.P, KAUL 1 [9070902301]",
+    "lat": 29.1511182,
+    "lon": 77.9165671
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070905502",
+    "school_name": "P.P, KHEDKI JADEED 2 [9070905502]",
+    "lat": 29.0601746,
+    "lon": 77.8821541
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903801",
+    "school_name": "P.P, MAWANA KHURD 1 [9070903801]",
+    "lat": 29.0921844,
+    "lon": 77.8629903
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900601",
+    "school_name": "P.P, GUDUMB [9070900601]",
+    "lat": 29.1931863,
+    "lon": 77.8093873
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902602",
+    "school_name": "P.P, KHALIDPUR 2 [9070902602]",
+    "lat": 29.181536,
+    "lon": 77.8858743
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902201",
+    "school_name": "P.P, MAUJIPURA [9070902201]",
+    "lat": 29.1659356,
+    "lon": 77.8355226
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903301",
+    "school_name": "P.P, MEERPUR [9070903301]",
+    "lat": 29.2214087,
+    "lon": 77.9144245
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904601",
+    "school_name": "P.P, KISHORI PURA [9070904601]",
+    "lat": 29.0961671,
+    "lon": 77.836228
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902401",
+    "school_name": "P.P, MUBARIKPUR 1 [9070902401]",
+    "lat": 29.1429319,
+    "lon": 77.9148718
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900201",
+    "school_name": "P.P, NAGAURI [9070900201]",
+    "lat": 29.2160812,
+    "lon": 77.8740592
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070905701",
+    "school_name": "P.P, KHEDI MANIHAR [9070905701]",
+    "lat": 29.1545693,
+    "lon": 77.9141373
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900301",
+    "school_name": "P.P, NAGLA KATAR [9070900301]",
+    "lat": 29.1937606,
+    "lon": 77.8342172
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901101",
+    "school_name": "P.P, NANGLA HARERU 1 [9070901101]",
+    "lat": 29.1631966,
+    "lon": 77.8556102
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904401",
+    "school_name": "P.P, NANGLI ESA [9070904401]",
+    "lat": 29.0841058,
+    "lon": 77.8411949
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070905001",
+    "school_name": "P.P, NILOHA [9070905001]",
+    "lat": 29.1113144,
+    "lon": 77.8529864
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902701",
+    "school_name": "P.P, RAHAWATI [9070902701]",
+    "lat": 29.1894971,
+    "lon": 77.8935992
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900901",
+    "school_name": "P.P, NAIDU [9070900901]",
+    "lat": 29.2042153,
+    "lon": 77.8537881
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901501",
+    "school_name": "P.P, PINAI [9070901501]",
+    "lat": 29.1512423,
+    "lon": 77.8368889
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903501",
+    "school_name": "P.P, RAMPUR GHORIA [9070903501]",
+    "lat": 29.1892967,
+    "lon": 77.9034417
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901702",
+    "school_name": "P.P, PILAUNA 2 [9070901702]",
+    "lat": 29.1483455,
+    "lon": 77.8704926
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903701",
+    "school_name": "P.P, SAIDIPUR SAITH [9070903701]",
+    "lat": 29.1249351,
+    "lon": 77.9254685
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902901",
+    "school_name": "P.P, SAKAUTI [9070902901]",
+    "lat": 29.1556585,
+    "lon": 77.8795632
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901601",
+    "school_name": "P.P, SANAUTA [9070901601]",
+    "lat": 29.1605319,
+    "lon": 77.8386099
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904101",
+    "school_name": "P.P, SANDHAN 1 [9070904101]",
+    "lat": 29.0599442,
+    "lon": 77.867912
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070904102",
+    "school_name": "P.P, SANDHAN 2 [9070904102]",
+    "lat": 29.0683262,
+    "lon": 77.8526291
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903201",
+    "school_name": "P.P, TAKHAWALI [9070903201]",
+    "lat": 29.2052059,
+    "lon": 77.9039366
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070905302",
+    "school_name": "P.P, TATEENA 2 [9070905302]",
+    "lat": 29.05637,
+    "lon": 77.9132083
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902501",
+    "school_name": "P.P, TIGRI 1 [9070902501]",
+    "lat": 29.1404617,
+    "lon": 77.8953184
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902502",
+    "school_name": "P.P, TIGRI 2 [9070902502]",
+    "lat": 29.1424409,
+    "lon": 77.8934702
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070903001",
+    "school_name": "P.P. AKBARPUR SADAT - 1 [9070903001]",
+    "lat": 29.1923376,
+    "lon": 77.9273787
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070901705",
+    "school_name": "P.P. BAHJADKA [9070901705]",
+    "lat": 29.1438,
+    "lon": 77.8665533
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070902001",
+    "school_name": "P.P. NANGLA AEZDI [9070902001]",
+    "lat": 29.1539588,
+    "lon": 77.8544642
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA",
+    "school_id": "9070900118",
+    "school_name": "P.P. FALAWDA 2 [9070900118]",
+    "lat": 29.1889328,
+    "lon": 77.8295793
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA NAGAR",
+    "school_id": "9071401302",
+    "school_name": "JN H.S DHIKAULI [9071401302]",
+    "lat": 29.0061532,
+    "lon": 77.7574069
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA NAGAR",
+    "school_id": "9071401102",
+    "school_name": "JN H.S MAWANA [9071401102]",
+    "lat": 29.1078091,
+    "lon": 77.9239936
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA NAGAR",
+    "school_id": "9071402501",
+    "school_name": "P. P. DHIKAULI 1 [9071402501]",
+    "lat": 29.0825596,
+    "lon": 77.9172748
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA NAGAR",
+    "school_id": "9071401103",
+    "school_name": "MU KANYA J.H.S. MAWANA [9071401103]",
+    "lat": 29.1072398,
+    "lon": 77.9233246
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA NAGAR",
+    "school_id": "9071402202",
+    "school_name": "P.P, KOTLA 1 [9071402202]",
+    "lat": 29.1026382,
+    "lon": 77.9214969
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA NAGAR",
+    "school_id": "9071401301",
+    "school_name": "P.P, RAMLEELA STATE 2 [9071401301]",
+    "lat": 29.097154,
+    "lon": 77.9236367
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA NAGAR",
+    "school_id": "9071400901",
+    "school_name": "P.P, ASHOK BIHAR COLONEY 9 [9071400901]",
+    "lat": 29.1116477,
+    "lon": 77.9233516
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA NAGAR",
+    "school_id": "9071400302",
+    "school_name": "P.P, PREET NAGAR 3 [9071400302]",
+    "lat": 29.0981377,
+    "lon": 77.9222863
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA NAGAR",
+    "school_id": "9071401801",
+    "school_name": "P.P, THAKUR DWARA 2 [9071401801]",
+    "lat": 29.097154,
+    "lon": 77.9236367
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA NAGAR",
+    "school_id": "9071401601",
+    "school_name": "P.P,TAHESEEL ROAD 1 [9071401601]",
+    "lat": 29.1064422,
+    "lon": 77.9250991
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101607",
+    "school_name": "JHS FAFUNDA [9070101607]",
+    "lat": 28.8823521,
+    "lon": 77.7420415
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070104803",
+    "school_name": "JN H S (COMPOSITE) SOLANA [9070104803]",
+    "lat": 28.872305,
+    "lon": 77.6600165
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100403",
+    "school_name": "JN H.S (COMPOSITE) KAYSATGAWADI [9070100403]",
+    "lat": 28.882756,
+    "lon": 77.5980927
+  },
+  {
+    "district": "MEERUT",
+    "block": "MAWANA NAGAR",
+    "school_id": "9071401101",
+    "school_name": "RAJKIYA KANYA J.HIGH SCHOOL [9071401101]",
+    "lat": 29.1096622,
+    "lon": 77.9251369
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070102102",
+    "school_name": "JN H S KUDHLA [9070102102]",
+    "lat": 28.8984525,
+    "lon": 77.770158
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100603",
+    "school_name": "JN H.S (COMPOSITE) BHURBARAL [9070100603]",
+    "lat": 28.9029889,
+    "lon": 77.6303141
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101402",
+    "school_name": "JN H.S (COMPOSITE) TATEENA SANI [9070101402]",
+    "lat": 28.9079099,
+    "lon": 77.7121541
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101902",
+    "school_name": "JN H.S ALIPUR JIJMANA [9070101902]",
+    "lat": 28.9064262,
+    "lon": 77.7487921
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101604",
+    "school_name": "JN H.S GIRLS (COMPOSITE)  FAFUNDA [9070101604]",
+    "lat": 28.8854641,
+    "lon": 77.7407082
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100803",
+    "school_name": "JN. H.S(COMPOSITE)  MAHRAULI [9070100803]",
+    "lat": 28.9269949,
+    "lon": 77.6248538
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070102202",
+    "school_name": "JN. H.S(COMPOSITE) HAJIPUR [9070102202]",
+    "lat": 28.917965,
+    "lon": 77.7362226
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101102",
+    "school_name": "JN.H.S ( COMPOSITE) KHERA BALRAMPUR [9070101102]",
+    "lat": 28.8832773,
+    "lon": 77.7014638
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100503",
+    "school_name": "JN.H.S (COMPOSITE) CHAJUPUR [9070100503]",
+    "lat": 28.9050761,
+    "lon": 77.6083236
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100203",
+    "school_name": "JN.H.S (COMPOSITE) MOHIUDDINPUR [9070100203]",
+    "lat": 28.8883346,
+    "lon": 77.6187306
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101303",
+    "school_name": "JN.H.S (COMPOSITE) GAGOLE [9070101303]",
+    "lat": 28.9118334,
+    "lon": 77.6967361
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070102002",
+    "school_name": "JN H.S JALALPUR [9070102002]",
+    "lat": 28.9198634,
+    "lon": 77.7509735
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101702",
+    "school_name": "JN.H.S NARHARA [9070101702]",
+    "lat": 28.9035523,
+    "lon": 77.7254334
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101501",
+    "school_name": "P.P, BAJAUT [9070101501]",
+    "lat": 28.9245151,
+    "lon": 77.7160189
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101901",
+    "school_name": "P.P, ALIPUR JIJMANA [9070101901]",
+    "lat": 28.9034224,
+    "lon": 77.7491383
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070105201",
+    "school_name": "P.P GOTKA [9070105201]",
+    "lat": 28.9044136,
+    "lon": 77.6954804
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100101",
+    "school_name": "P.P, CHANDSARA [9070100101]",
+    "lat": 28.8845046,
+    "lon": 77.7174782
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100602",
+    "school_name": "P.P, BHURBARAL 2 [9070100602]",
+    "lat": 28.9048333,
+    "lon": 77.6281783
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100902",
+    "school_name": "JN.H.S (COMPOSITE ) ITAIRA [9070100902]",
+    "lat": 28.8906002,
+    "lon": 77.6711148
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100502",
+    "school_name": "P.P, CHAJUPUR 2 [9070100502]",
+    "lat": 28.9123137,
+    "lon": 77.6129786
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101602",
+    "school_name": "P.P, FAFUNDA 2 [9070101602]",
+    "lat": 28.885537,
+    "lon": 77.7391619
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100401",
+    "school_name": "P.P, KAYASTHA GANWADI 1 [9070100401]",
+    "lat": 28.8852138,
+    "lon": 77.592772
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070102101",
+    "school_name": "P.P, KUDHLA [9070102101]",
+    "lat": 28.8973932,
+    "lon": 77.7662229
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070102201",
+    "school_name": "P.P, HAJIPUR [9070102201]",
+    "lat": 28.9157887,
+    "lon": 77.7396644
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101302",
+    "school_name": "P.P, GAGOLE 2 [9070101302]",
+    "lat": 28.9039119,
+    "lon": 77.69516
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100301",
+    "school_name": "P.P, IKLA [9070100301]",
+    "lat": 28.893284,
+    "lon": 77.604272
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100202",
+    "school_name": "P.P, MOHIUDDIN PUR 2 [9070100202]",
+    "lat": 28.889429,
+    "lon": 77.6170686
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070104701",
+    "school_name": "P.P, MOHAMMAD PUR GUMI [9070104701]",
+    "lat": 28.9225413,
+    "lon": 77.6964363
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070102001",
+    "school_name": "P.P, JALALPUR [9070102001]",
+    "lat": 28.9169256,
+    "lon": 77.7364453
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070104901",
+    "school_name": "P.P,JURANPUR [9070104901]",
+    "lat": 28.9243734,
+    "lon": 77.7157426
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101701",
+    "school_name": "P.P, NARHADA [9070101701]",
+    "lat": 28.9036346,
+    "lon": 77.7253768
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305403",
+    "school_name": "P.P, BAGPAT GATE 2 [9071305403]",
+    "lat": 28.9734342,
+    "lon": 77.6911796
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100805",
+    "school_name": "P.P.MAHROLI-2 [9070100805]",
+    "lat": 28.9295863,
+    "lon": 77.621572
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101001",
+    "school_name": "PP. BAHADURPUR [9070101001]",
+    "lat": 28.881569,
+    "lon": 77.6360848
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070101002",
+    "school_name": "P.P. SALEMPUR [9070101002]",
+    "lat": 28.8946517,
+    "lon": 77.7235135
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301801",
+    "school_name": "COMPOSIT SCHOOL  KHADOLI [9071301801]",
+    "lat": 28.9800611,
+    "lon": 77.6484221
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT",
+    "school_id": "9070100701",
+    "school_name": "P.P, UPLEHDA [9070100701]",
+    "lat": 28.9013502,
+    "lon": 77.6186206
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302704",
+    "school_name": "COMPOSIT SCHOOL  PURVA ELAHI BUKSH [9071302704]",
+    "lat": 28.9722077,
+    "lon": 77.7028186
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300802",
+    "school_name": "COMPOSIT SCHOOL SHOBHAPUR [9071300802]",
+    "lat": 29.0029568,
+    "lon": 77.6510247
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306908",
+    "school_name": "CAMPOSITE SCHOOL SWAMI PADA [9071306908]",
+    "lat": 28.9783876,
+    "lon": 77.7023844
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302328",
+    "school_name": "COMPOSIT VIDHALIYA NO.1 [9071302328]",
+    "lat": 28.9385508,
+    "lon": 77.737876
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302502",
+    "school_name": "COMPOSIT SCHOOL SUNDARAPUTHA [9071302502]",
+    "lat": 28.9427032,
+    "lon": 77.6548652
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302626",
+    "school_name": "COMPOSIT VIDHYALAYA NO. 3 [9071302626]",
+    "lat": 28.9220709,
+    "lon": 77.6367757
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306504",
+    "school_name": "COMPOSITE SCHOOL  KANOON GOYAN [9071306504]",
+    "lat": 28.9777388,
+    "lon": 77.7006719
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306805",
+    "school_name": "COMPOSITE SCHOOL  ANDAR KOTE [9071306805]",
+    "lat": 28.9762865,
+    "lon": 77.7045295
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302329",
+    "school_name": "COMPOSIT VIDHALIYA NO.2 [9071302329]",
+    "lat": 28.9399814,
+    "lon": 77.7396241
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304302",
+    "school_name": "COMPOSITE SCHOOL  KAISER GANG [9071304302]",
+    "lat": 28.9827889,
+    "lon": 77.6951121
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301003",
+    "school_name": "COMPOSITE SCHOOL  KHAIR NAGAR [9071301003]",
+    "lat": 28.9865913,
+    "lon": 77.6995985
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306701",
+    "school_name": "COMPOSITE SCHOOL  P.A.C [9071306701]",
+    "lat": 29.0369492,
+    "lon": 77.7060387
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301802",
+    "school_name": "COMPOSITE SCHOOL  PATHANPURA [9071301802]",
+    "lat": 28.9852354,
+    "lon": 77.6349919
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300503",
+    "school_name": "COMPOSITE SCHOOL  SARIKAJI [9071300503]",
+    "lat": 28.9472196,
+    "lon": 77.7555241
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301505",
+    "school_name": "COMPOSITE SCHOOL  PURVA AHIRAN [9071301505]",
+    "lat": 28.9792086,
+    "lon": 77.7098038
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300902",
+    "school_name": "COMPOSITE SCHOOL  PRAHLAD NAGAR [9071300902]",
+    "lat": 28.9707477,
+    "lon": 77.7063964
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302301",
+    "school_name": "COMPOSITE SCHOOL  NAGLA TASHI [9071302301]",
+    "lat": 29.0325207,
+    "lon": 77.6669986
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071303901",
+    "school_name": "COMPOSITE SCHOOL ACHRONDA [9071303901]",
+    "lat": 28.9029324,
+    "lon": 77.6439568
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306601",
+    "school_name": "COMPOSITE SCHOOL ABDULLAPUR [9071306601]",
+    "lat": 28.9909926,
+    "lon": 77.762275
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304003",
+    "school_name": "COMPOSITE SCHOOL KASERU KHERA [9071304003]",
+    "lat": 29.009003,
+    "lon": 77.736464
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300903",
+    "school_name": "COMPOSITE SCHOOL ANANDPURI [9071300903]",
+    "lat": 28.9783784,
+    "lon": 77.6876774
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071303101",
+    "school_name": "COMPOSITE SCHOOL KASHI [9071303101]",
+    "lat": 28.8858818,
+    "lon": 77.6567131
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300801",
+    "school_name": "COMPOSITE SCHOOL DABKA [9071300801]",
+    "lat": 29.013226,
+    "lon": 77.6478105
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305703",
+    "school_name": "COMPOSITE SCHOOL KRISHNA PURI [9071305703]",
+    "lat": 28.9747514,
+    "lon": 77.6956181
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300407",
+    "school_name": "COMPOSITE SCHOOL. PALHERA [9071300407]",
+    "lat": 29.0606533,
+    "lon": 77.7121999
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301810",
+    "school_name": "COMPOSITE SCHOOL RAMPUR PAWTI [9071301810]",
+    "lat": 28.9750631,
+    "lon": 77.6347286
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302405",
+    "school_name": "COMPOSITE SCHOOL SARAI BAHELEEM [9071302405]",
+    "lat": 28.9732287,
+    "lon": 77.7074853
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301903",
+    "school_name": "COMPOSOITE SCHOOL  KAJIPUR [9071301903]",
+    "lat": 28.9379033,
+    "lon": 77.7358944
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302501",
+    "school_name": "P.P DUNGRAWLI [9071302501]",
+    "lat": 28.9374029,
+    "lon": 77.6401888
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304906",
+    "school_name": "JN. H.S BAJAJA [9071304906]",
+    "lat": 28.9760863,
+    "lon": 77.7004176
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301002",
+    "school_name": "JN H.S FATEHULLAPUR [9071301002]",
+    "lat": 28.9383522,
+    "lon": 77.7130226
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301902",
+    "school_name": "JN H.S GIRLS JAHIDPUR [9071301902]",
+    "lat": 28.9279084,
+    "lon": 77.7261801
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071307401",
+    "school_name": "P.P AHAMAD NAGAR [9071307401]",
+    "lat": 28.9624833,
+    "lon": 77.7099741
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306702",
+    "school_name": "JN H S KANYA DORLI [9071306702]",
+    "lat": 29.0411472,
+    "lon": 77.7047245
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305706",
+    "school_name": "P.P KAMBOH GATE SOFIPUR [9071305706]",
+    "lat": 29.0276754,
+    "lon": 77.7063964
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300511",
+    "school_name": "P.P KALIYA GARI [9071300511]",
+    "lat": 28.9529438,
+    "lon": 77.7495138
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300314",
+    "school_name": "P.P MALIYANA-2 [9071300314]",
+    "lat": 28.9655389,
+    "lon": 77.6651625
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300408",
+    "school_name": "P.P SOFIPUR [9071300408]",
+    "lat": 29.0285995,
+    "lon": 77.7124768
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301004",
+    "school_name": "P.P NAGLA SHER KHAN JAINPUR [9071301004]",
+    "lat": 28.9334701,
+    "lon": 77.6987241
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071303301",
+    "school_name": "P.P TARAPURI [9071303301]",
+    "lat": 28.9539227,
+    "lon": 77.7000402
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304505",
+    "school_name": "P.P,  (G) MADHO NAGAR CHANAKYA PURI [9071304505]",
+    "lat": 28.9511577,
+    "lon": 77.7427904
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304901",
+    "school_name": "P.P,  (G) HARI NAGAR [9071304901]",
+    "lat": 28.9710853,
+    "lon": 77.7014463
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304904",
+    "school_name": "P.P, (G)  KARAM ALI [9071304904]",
+    "lat": 28.9723799,
+    "lon": 77.7032093
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304502",
+    "school_name": "P.P, (G) RAJENDRA NAGAR [9071304502]",
+    "lat": 28.9704625,
+    "lon": 77.7150704
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300517",
+    "school_name": "P.P(G) VASH ANATHALYA JAIBHIM NAGAR [9071300517]",
+    "lat": 28.9578081,
+    "lon": 77.7579898
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071303802",
+    "school_name": "P.P, (G) PURVA KAMBHOH GATE [9071303802]",
+    "lat": 28.9773191,
+    "lon": 77.6960094
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304601",
+    "school_name": "P.P, (B) PRAHLAD NAGAR [9071304601]",
+    "lat": 28.9692649,
+    "lon": 77.7080969
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306102",
+    "school_name": "P.P, (G) MOHAN PURI [9071306102]",
+    "lat": 28.9796495,
+    "lon": 77.7174868
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071303606",
+    "school_name": "P.P, (G) BRAHAM PURI 3 [9071303606]",
+    "lat": 28.9712048,
+    "lon": 77.664887
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305405",
+    "school_name": "P.P, (G) SARAI LAL DAS [9071305405]",
+    "lat": 28.9759951,
+    "lon": 77.7006712
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305501",
+    "school_name": "P.P, ANAND PURI [9071305501]",
+    "lat": 28.9779594,
+    "lon": 77.6874688
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304504",
+    "school_name": "P.P, BARUN SHOHRAB GATE [9071304504]",
+    "lat": 28.9738104,
+    "lon": 77.7133405
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305902",
+    "school_name": "P.P, BAGAM BAGH 2 [9071305902]",
+    "lat": 28.9926212,
+    "lon": 77.7104758
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304102",
+    "school_name": "P.P, BERI PURA [9071304102]",
+    "lat": 28.9677877,
+    "lon": 77.6844777
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306502",
+    "school_name": "P.P, KAGJI BAZAR [9071306502]",
+    "lat": 28.9754198,
+    "lon": 77.6997977
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071303602",
+    "school_name": "P.P, BRAHAM PURI 2 [9071303602]",
+    "lat": 28.9709074,
+    "lon": 77.6961586
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304101",
+    "school_name": "P.P, BHAGWAT PURA [9071304101]",
+    "lat": 28.9704448,
+    "lon": 77.6992407
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302103",
+    "school_name": "P.P, KOTHI ATAANAS [9071302103]",
+    "lat": 28.9849632,
+    "lon": 77.6982093
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304503",
+    "school_name": "P.P, KAILASH PURI [9071304503]",
+    "lat": 28.9708826,
+    "lon": 77.7163529
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304905",
+    "school_name": "P.P, KHIST PAZAN [9071304905]",
+    "lat": 28.9726649,
+    "lon": 77.703892
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302703",
+    "school_name": "P.P, JATAV GATE [9071302703]",
+    "lat": 28.9784117,
+    "lon": 77.6879716
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306204",
+    "school_name": "P.P, KHANDAK (MALIYANA 3) [9071306204]",
+    "lat": 28.9670602,
+    "lon": 77.6588024
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305401",
+    "school_name": "P.P, KRISHANA PURI [9071305401]",
+    "lat": 28.9732538,
+    "lon": 77.6962426
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304201",
+    "school_name": "P.P, MAQBARA 1 [9071304201]",
+    "lat": 28.9827703,
+    "lon": 77.6915032
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304202",
+    "school_name": "P.P, MAQBARA 2 [9071304202]",
+    "lat": 29.0134483,
+    "lon": 77.6787299
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300501",
+    "school_name": "P.P, MEDICAL CAMPUS [9071300501]",
+    "lat": 28.9641641,
+    "lon": 77.755679
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306101",
+    "school_name": "P.P, MOHAN PURI [9071306101]",
+    "lat": 28.981239,
+    "lon": 77.7165251
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306202",
+    "school_name": "P.P, MORI PADA [9071306202]",
+    "lat": 28.9740596,
+    "lon": 77.7076422
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302601",
+    "school_name": "P.P, MULTAN NAGAR [9071302601]",
+    "lat": 28.9739854,
+    "lon": 77.6641806
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305901",
+    "school_name": "P.P, NEHRU BAL VIHAR (KHADOULI) [9071305901]",
+    "lat": 28.9850734,
+    "lon": 77.6484221
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305905",
+    "school_name": "P.P, POLICE LINE [9071305905]",
+    "lat": 28.9835605,
+    "lon": 77.7210642
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305801",
+    "school_name": "P.P, NAUGAZA [9071305801]",
+    "lat": 28.9779018,
+    "lon": 77.7083407
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302701",
+    "school_name": "P.P, PURVA ELAAHE BAKSHA [9071302701]",
+    "lat": 28.9719488,
+    "lon": 77.703892
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306301",
+    "school_name": "P.P, PRBHAT NAGAR [9071306301]",
+    "lat": 28.9909011,
+    "lon": 77.7285874
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305601",
+    "school_name": "P.P, PADAM PURA [9071305601]",
+    "lat": 28.9699699,
+    "lon": 77.7040638
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300901",
+    "school_name": "P.P, PURVA SHAIKH LAL [9071300901]",
+    "lat": 28.9813443,
+    "lon": 77.7091858
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306804",
+    "school_name": "P.P, SABUN GARAN [9071306804]",
+    "lat": 28.9769635,
+    "lon": 77.7036317
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306001",
+    "school_name": "P.P, SABUN GODAM [9071306001]",
+    "lat": 28.9699824,
+    "lon": 77.6732906
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306007",
+    "school_name": "P.P, SWAMI PADA [9071306007]",
+    "lat": 28.9783876,
+    "lon": 77.7023844
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306004",
+    "school_name": "P.P, SHAH GHASA [9071306004]",
+    "lat": 28.9839773,
+    "lon": 77.6957526
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302402",
+    "school_name": "P.P, SARAI BAHELEEM  2 [9071302402]",
+    "lat": 28.9726425,
+    "lon": 77.7114051
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071303701",
+    "school_name": "P.P, SWAMI VIVEKANAND [9071303701]",
+    "lat": 28.9894457,
+    "lon": 77.70513
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306902",
+    "school_name": "P.P, VAIDH WADA [9071306902]",
+    "lat": 28.9789717,
+    "lon": 77.7042059
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301301",
+    "school_name": "P.P, ZAIDI NAGAR [9071301301]",
+    "lat": 28.960024,
+    "lon": 77.7221373
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304902",
+    "school_name": "P.P, THATERE WADA [9071304902]",
+    "lat": 28.9759951,
+    "lon": 77.7006712
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306005",
+    "school_name": "P.P. BHAAT WADA [9071306005]",
+    "lat": 28.9779834,
+    "lon": 77.7092442
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071307201",
+    "school_name": "P.P. (G) UNDERCOAT BAILPHATER COLONY LAKHIPURA [9071307201]",
+    "lat": 28.9481642,
+    "lon": 77.7143732
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302012",
+    "school_name": "P.P. FATEHULLAPUR [9071302012]",
+    "lat": 28.9380833,
+    "lon": 77.7133536
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300705",
+    "school_name": "P.P. ABDULLAPUR-1 [9071300705]",
+    "lat": 28.9928553,
+    "lon": 77.7675588
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305710",
+    "school_name": "P.P. IDHGAHA [9071305710]",
+    "lat": 28.9757227,
+    "lon": 77.695118
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300117",
+    "school_name": "P.P. JAHIDPUR [9071300117]",
+    "lat": 28.9285491,
+    "lon": 77.7263858
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302101",
+    "school_name": "P.P. G. PURVA FAIYAZ ALI [9071302101]",
+    "lat": 28.9819532,
+    "lon": 77.697188
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302320",
+    "school_name": "P.P. KAJIPUR-2 [9071302320]",
+    "lat": 28.9379865,
+    "lon": 77.7359746
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071303217",
+    "school_name": "P.P. KISHAN PURA [9071303217]",
+    "lat": 28.971648,
+    "lon": 77.6757617
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301115",
+    "school_name": "P.P. RETHANI-1 [9071301115]",
+    "lat": 28.9361368,
+    "lon": 77.6644376
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306006",
+    "school_name": "P.P. KANYA BHAAT WADA [9071306006]",
+    "lat": 28.9773104,
+    "lon": 77.7078466
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305305",
+    "school_name": "P.P. KANYA SARASWATI MANDIR [9071305305]",
+    "lat": 28.9782915,
+    "lon": 77.7143549
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305304",
+    "school_name": "P.P. SARASWATI BAL MANDIR [9071305304]",
+    "lat": 28.9762873,
+    "lon": 77.7130121
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301114",
+    "school_name": "P.P. KUNDHA [9071301114]",
+    "lat": 28.9312031,
+    "lon": 77.6505699
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304604",
+    "school_name": "P.P. MAQBARA - 3 [9071304604]",
+    "lat": 28.9862817,
+    "lon": 77.6885063
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300313",
+    "school_name": "P.P. MALIYANA-1 [9071300313]",
+    "lat": 28.9550981,
+    "lon": 77.6661603
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301017",
+    "school_name": "P.P.GOLABARH [9071301017]",
+    "lat": 28.9812498,
+    "lon": 77.6647355
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071305301",
+    "school_name": "P.P. VAISHYA ANATHALAYA  [9071305301]",
+    "lat": 28.9872218,
+    "lon": 77.713714
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071303313",
+    "school_name": "P.P.LAKHWAYA RASULPUR [9071303313]",
+    "lat": 28.9984239,
+    "lon": 77.6358519
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300910",
+    "school_name": "P.P.FAZILPUR [9071300910]",
+    "lat": 28.9918652,
+    "lon": 77.6731696
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301312",
+    "school_name": "P.P.INDRAPURAM COLONY [9071301312]",
+    "lat": 28.9147715,
+    "lon": 77.6522716
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300722",
+    "school_name": "P.P.LESARI NO-1 [9071300722]",
+    "lat": 28.9334429,
+    "lon": 77.6987583
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300218",
+    "school_name": "P.P.NEW BASTI MEERUT [9071300218]",
+    "lat": 28.9657255,
+    "lon": 77.6740829
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302623",
+    "school_name": "P.P.PARTAPUR-1 [9071302623]",
+    "lat": 28.9163753,
+    "lon": 77.637626
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301116",
+    "school_name": "P.P.MOKHAMPUR [9071301116]",
+    "lat": 28.952065,
+    "lon": 77.6710183
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304019",
+    "school_name": "P.P.SMITHGANJ JAIDEVI NAGAR [9071304019]",
+    "lat": 28.9608288,
+    "lon": 77.7209012
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301313",
+    "school_name": "P.P.RETHANI-2 [9071301313]",
+    "lat": 28.9351559,
+    "lon": 77.6654112
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071306713",
+    "school_name": "P.P.ROSHANPUR DARULI [9071306713]",
+    "lat": 29.03913,
+    "lon": 77.7063964
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302622",
+    "school_name": "P.P.PARTAPUR - 2 [9071302622]",
+    "lat": 28.9180543,
+    "lon": 77.6366582
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300911",
+    "school_name": "P.P.THAPER NAGAR  FAZALPUR [9071300911]",
+    "lat": 28.9896602,
+    "lon": 77.6699524
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300606",
+    "school_name": "P.V DABAKA 1 [9071300606]",
+    "lat": 29.0179951,
+    "lon": 77.648093
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301616",
+    "school_name": "P.V JATULI [9071301616]",
+    "lat": 29.036069,
+    "lon": 77.684928
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302109",
+    "school_name": "P.V AURANGSHAPUR [9071302109]",
+    "lat": 28.9660751,
+    "lon": 77.7446118
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302108",
+    "school_name": "P.V JILA JAIL [9071302108]",
+    "lat": 28.9747713,
+    "lon": 77.7385758
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302709",
+    "school_name": "P.V NAGLA TASHI MEERUT [9071302709]",
+    "lat": 29.0334846,
+    "lon": 77.6670154
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301311",
+    "school_name": "P.V. KANCHANPUR GHOPLA [9071301311]",
+    "lat": 28.9173352,
+    "lon": 77.6763738
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302407",
+    "school_name": "P.V M.PUR LALA [9071302407]",
+    "lat": 29.0153869,
+    "lon": 77.6671191
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301914",
+    "school_name": "PP GHOSIPUR [9071301914]",
+    "lat": 28.9251655,
+    "lon": 77.7390555
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071301405",
+    "school_name": "P.V RASHNA [9071301405]",
+    "lat": 28.9802788,
+    "lon": 77.7139083
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071302509",
+    "school_name": "P.V KESHRU BUXER NAGAR [9071302509]",
+    "lat": 29.0111236,
+    "lon": 77.7538859
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300607",
+    "school_name": "P.V.DAYAMPUR [9071300607]",
+    "lat": 29.019078,
+    "lon": 77.6638133
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071304305",
+    "school_name": "RAJKIYA KANYA JN H.S. KESAR GANJ MEERUT [9071304305]",
+    "lat": 28.9818106,
+    "lon": 77.69461
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071100604",
+    "school_name": "COMPOSITE SCHOOL ALAMGEER PUR BADHALA [9071100604]",
+    "lat": 28.9753232,
+    "lon": 77.9326349
+  },
+  {
+    "district": "MEERUT",
+    "block": "MEERUT NAGAR",
+    "school_id": "9071300719",
+    "school_name": "P.V NOOR NAGAR [9071300719]",
+    "lat": 28.9442796,
+    "lon": 77.695473
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101005",
+    "school_name": "COMPOSITE SCHOOL AMR SINGH PUR [9071101005]",
+    "lat": 28.9557492,
+    "lon": 77.9894412
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071103804",
+    "school_name": "COMPOSITE SCHOOL ASEELPUR [9071103804]",
+    "lat": 28.8974424,
+    "lon": 78.0229278
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101503",
+    "school_name": "COMPOSITE SCHOOL ATAL PUR [9071101503]",
+    "lat": 28.9342027,
+    "lon": 77.9791215
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071103102",
+    "school_name": "COMPOSITE SCHOOL DAYAL PUR [9071103102]",
+    "lat": 28.9661483,
+    "lon": 77.9774633
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071100504",
+    "school_name": "COMPOSITE SCHOOL CHITMANA SHERPUR [9071100504]",
+    "lat": 28.985824,
+    "lon": 77.9785818
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071106802",
+    "school_name": "COMPOSITE SCHOOL BALI [9071106802]",
+    "lat": 29.0195737,
+    "lon": 77.9078344
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101302",
+    "school_name": "COMPOSITE SCHOOL CHUCHAI [9071101302]",
+    "lat": 28.9116802,
+    "lon": 78.0094907
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071102602",
+    "school_name": "COMPOSITE SCHOOL DHANPURA [9071102602]",
+    "lat": 29.0152027,
+    "lon": 77.8787089
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101203",
+    "school_name": "COMPOSITE SCHOOL NARANGPUR [9071101203]",
+    "lat": 28.9692879,
+    "lon": 78.0086573
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071103502",
+    "school_name": "COMPOSITE SCHOOL ASHIFABAD [9071103502]",
+    "lat": 28.9604017,
+    "lon": 78.0214767
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071102902",
+    "school_name": "COMPOSITE SCHOOL ENCHI KHURD [9071102902]",
+    "lat": 29.0108949,
+    "lon": 77.9799935
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071104702",
+    "school_name": "COMPOSITE SCHOOL KHAIKHERA [9071104702]",
+    "lat": 29.0391048,
+    "lon": 77.9642169
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071104402",
+    "school_name": "COMPOSITE SCHOOL NASARPUR [9071104402]",
+    "lat": 29.0508217,
+    "lon": 77.9466164
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071100903",
+    "school_name": "COMPOSITE SCHOOL DURVESHPUR [9071100903]",
+    "lat": 29.0305831,
+    "lon": 77.8968266
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071100203",
+    "school_name": "COMPOSITE SCHOOL PUTHI [9071100203]",
+    "lat": 29.0083415,
+    "lon": 77.9491099
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071102502",
+    "school_name": "COMPOSITE SCHOOL RAJPUR [9071102502]",
+    "lat": 28.9779717,
+    "lon": 77.9443258
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101702",
+    "school_name": "COMPOSITE SCHOOL RAM NAGAR [9071101702]",
+    "lat": 29.0144378,
+    "lon": 77.933349
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071104602",
+    "school_name": "COMPOSITE SCHOOL RASUL PUR GAONDI [9071104602]",
+    "lat": 29.0450568,
+    "lon": 77.912368
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071105302",
+    "school_name": "COMPOSITE SCHOOL SHAUNDAT [9071105302]",
+    "lat": 28.9454652,
+    "lon": 77.9868911
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101004",
+    "school_name": "JN .H.S AMAR SINGH PUR [9071101004]",
+    "lat": 28.958523,
+    "lon": 77.9896577
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071105802",
+    "school_name": "J.H.S DHIKAINA [9071105802]",
+    "lat": 28.8798825,
+    "lon": 78.0866626
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071100703",
+    "school_name": "JN H S AGWANPUR [9071100703]",
+    "lat": 28.9933139,
+    "lon": 77.9957836
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071104502",
+    "school_name": "JN H.S BAHADURPUR [9071104502]",
+    "lat": 29.0389727,
+    "lon": 77.9290628
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101802",
+    "school_name": "JN .H.S GESU PUR SHUMALI [9071101802]",
+    "lat": 28.9403674,
+    "lon": 78.0218576
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071103602",
+    "school_name": "JN H.S AHMAD NAGAR BADHALA [9071103602]",
+    "lat": 29.0053696,
+    "lon": 77.885307
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071102303",
+    "school_name": "JN H.S LAIYANA [9071102303]",
+    "lat": 28.920997,
+    "lon": 77.9877211
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071107101",
+    "school_name": "JN H.S TARBIYATPUR JUNUBI [9071107101]",
+    "lat": 28.9240271,
+    "lon": 78.0586463
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071105002",
+    "school_name": "JN H.S VEER NAGAR [9071105002]",
+    "lat": 29.0259639,
+    "lon": 78.0375636
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071107301",
+    "school_name": "P.P AMARGARH [9071107301]",
+    "lat": 29.0270494,
+    "lon": 78.0133945
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071107001",
+    "school_name": "P. P SHIV NAGAR [9071107001]",
+    "lat": 28.9325669,
+    "lon": 78.0816929
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071102202",
+    "school_name": "JN. H.S BONDRA [9071102202]",
+    "lat": 28.9196825,
+    "lon": 77.9684715
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071107201",
+    "school_name": "P.P KUNDA [9071107201]",
+    "lat": 29.0084648,
+    "lon": 78.045545
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071100701",
+    "school_name": "P.P, AGWAN PUR [9071100701]",
+    "lat": 28.9991295,
+    "lon": 77.9958996
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071105801",
+    "school_name": "P.P DHIKAINI [9071105801]",
+    "lat": 28.8821031,
+    "lon": 78.0879286
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071104302",
+    "school_name": "P.P, AHMED PURI 2 [9071104302]",
+    "lat": 28.9407601,
+    "lon": 77.9596152
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071103601",
+    "school_name": "P.P, AHMED NAGAR BADHLA [9071103601]",
+    "lat": 29.0076627,
+    "lon": 77.8880971
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071104301",
+    "school_name": "P.P, AHMED PURI 1 [9071104301]",
+    "lat": 28.9393655,
+    "lon": 77.9629789
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101502",
+    "school_name": "P.P, ATAL PUR 2 [9071101502]",
+    "lat": 28.9337122,
+    "lon": 77.9807612
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071104501",
+    "school_name": "P.P, BAHADAR PUR [9071104501]",
+    "lat": 29.0397075,
+    "lon": 77.9291505
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071103701",
+    "school_name": "P.P, BHIDWARA [9071103701]",
+    "lat": 29.0322186,
+    "lon": 77.9518131
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071100301",
+    "school_name": "P.P, DHANPUR [9071100301]",
+    "lat": 29.0382332,
+    "lon": 77.8741035
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071102701",
+    "school_name": "P.P, GAJIPUR [9071102701]",
+    "lat": 29.063784,
+    "lon": 77.8722056
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071102201",
+    "school_name": "P.P, BONDRA [9071102201]",
+    "lat": 28.919005,
+    "lon": 77.9735918
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071102801",
+    "school_name": "P.P, ENCHI KALA [9071102801]",
+    "lat": 29.0361942,
+    "lon": 77.9834873
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071104001",
+    "school_name": "P.P, IKLA RASULPUR [9071104001]",
+    "lat": 28.9941937,
+    "lon": 77.9009811
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071104801",
+    "school_name": "P.P, JATAULA [9071104801]",
+    "lat": 28.9755557,
+    "lon": 77.9986668
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101101",
+    "school_name": "P.P, JAI SINGH PUR [9071101101]",
+    "lat": 29.0448509,
+    "lon": 77.9707169
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101801",
+    "school_name": "P.P, GESUPUR SHUMALI [9071101801]",
+    "lat": 28.9386575,
+    "lon": 78.0167385
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071105201",
+    "school_name": "P.P, GAONDHA [9071105201]",
+    "lat": 28.9591934,
+    "lon": 77.9404895
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101901",
+    "school_name": "P.P, GESU PUR JUNUBI [9071101901]",
+    "lat": 28.9371014,
+    "lon": 78.0107263
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071105501",
+    "school_name": "P.P, JHABBA PURI [9071105501]",
+    "lat": 29.0255388,
+    "lon": 78.0025659
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071104201",
+    "school_name": "P.P, JEEVANPURA [9071104201]",
+    "lat": 28.9433233,
+    "lon": 78.0474822
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071100402",
+    "school_name": "P.P, KHAJURI 2 [9071100402]",
+    "lat": 28.9897702,
+    "lon": 77.8865673
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071100401",
+    "school_name": "P.P, KHAJURI 1 [9071100401]",
+    "lat": 28.9865512,
+    "lon": 77.8840139
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071105401",
+    "school_name": "P.P, MAHMOOD PUR GARIH [9071105401]",
+    "lat": 28.9087104,
+    "lon": 78.027558
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071106601",
+    "school_name": "P.P, KOTHARA [9071106601]",
+    "lat": 28.8847072,
+    "lon": 78.0319528
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071105901",
+    "school_name": "P.P, LODHI PUR JHAAL [9071105901]",
+    "lat": 28.986085,
+    "lon": 77.9419335
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071102001",
+    "school_name": "P.P, KHAN PUR BANGAR [9071102001]",
+    "lat": 28.9966766,
+    "lon": 77.9133902
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101401",
+    "school_name": "P.P, KHATKI [9071101401]",
+    "lat": 28.9795056,
+    "lon": 77.9590525
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071106401",
+    "school_name": "P.P, MEERPUR SADHO NANGAL [9071106401]",
+    "lat": 28.9718985,
+    "lon": 78.0549931
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071106501",
+    "school_name": "P.P, MISHRI PUR [9071106501]",
+    "lat": 28.8851359,
+    "lon": 78.0680406
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071102301",
+    "school_name": "P.P, LALIYANA [9071102301]",
+    "lat": 28.9204431,
+    "lon": 77.9836793
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071102101",
+    "school_name": "P.P, NAGLA GOSAI [9071102101]",
+    "lat": 29.0269959,
+    "lon": 78.0134194
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071104901",
+    "school_name": "P.P, NADALLI PUR [9071104901]",
+    "lat": 28.933577,
+    "lon": 78.0615233
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071106201",
+    "school_name": "P.P, MIRZAPUR [9071106201]",
+    "lat": 29.0281508,
+    "lon": 78.0521875
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071104101",
+    "school_name": "P.P, NAGLA SALEMPUR [9071104101]",
+    "lat": 28.92216,
+    "lon": 77.9573797
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071103401",
+    "school_name": "P.P, NEEMKA [9071103401]",
+    "lat": 28.9916897,
+    "lon": 78.023788
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071100801",
+    "school_name": "P.P, NAWAL SURAJ PUR [9071100801]",
+    "lat": 28.8998262,
+    "lon": 77.9692934
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071100102",
+    "school_name": "P.P, PARIKSHIT GARH 2 [9071100102]",
+    "lat": 28.9759093,
+    "lon": 77.9333904
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071105601",
+    "school_name": "P.P, RAMPUR SADHO NAGLI [9071105601]",
+    "lat": 29.0452235,
+    "lon": 77.8652835
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071106301",
+    "school_name": "P.P, SALAUR DAKSHINI [9071106301]",
+    "lat": 28.9016757,
+    "lon": 78.0158503
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071100202",
+    "school_name": "P.P, PUTHI 2 [9071100202]",
+    "lat": 28.9981429,
+    "lon": 77.9511993
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071100101",
+    "school_name": "P.P, PARIKSHIT GARH 1 [9071100101]",
+    "lat": 28.9785423,
+    "lon": 77.930293
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071106701",
+    "school_name": "P.P, SARANG PUR MISHRI [9071106701]",
+    "lat": 28.8852078,
+    "lon": 78.0681994
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071103301",
+    "school_name": "P.P, SEENA [9071103301]",
+    "lat": 29.0566882,
+    "lon": 77.9657424
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071103901",
+    "school_name": "P.P, SALAUR UTTRI [9071103901]",
+    "lat": 28.9016987,
+    "lon": 78.0157804
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071102401",
+    "school_name": "P.P, SATHALA [9071102401]",
+    "lat": 29.0541636,
+    "lon": 77.9280052
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101601",
+    "school_name": "P.P, SHIKHEDA [9071101601]",
+    "lat": 29.0201933,
+    "lon": 77.967944
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071103001",
+    "school_name": "P.P, TOFA PUR 1 [9071103001]",
+    "lat": 29.0270264,
+    "lon": 77.8685503
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071105101",
+    "school_name": "P.P, SHIV PURI [9071105101]",
+    "lat": 28.9487492,
+    "lon": 77.9957881
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071103201",
+    "school_name": "P.P, SONA [9071103201]",
+    "lat": 28.9866277,
+    "lon": 77.8841523
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071106901",
+    "school_name": "P.P, SIKANDAR PUR KALI N. [9071106901]",
+    "lat": 28.9175926,
+    "lon": 78.0778001
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071105001",
+    "school_name": "P.P, VEER NAGAR [9071105001]",
+    "lat": 29.025952,
+    "lon": 78.0376459
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071101001",
+    "school_name": "P.P,AMAR SINGH PUR  1 [9071101001]",
+    "lat": 28.9556547,
+    "lon": 77.9874132
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071106001",
+    "school_name": "P.P,MUZZAFAR PUR KHUNTI [9071106001]",
+    "lat": 28.9770486,
+    "lon": 78.0033053
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071107701",
+    "school_name": "P.P. KHARKHALI [9071107701]",
+    "lat": 28.9542143,
+    "lon": 78.0772351
+  },
+  {
+    "district": "MEERUT",
+    "block": "PARIKSHIT GARH",
+    "school_id": "9071103002",
+    "school_name": "P.P, TOFA PUR 2 [9071103002]",
+    "lat": 29.0323608,
+    "lon": 77.8744222
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503103",
+    "school_name": "GIRLS JN H.S COMPOSITE ARNAWALI [9070503103]",
+    "lat": 29.0229265,
+    "lon": 77.603223
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500803",
+    "school_name": "JN H.S BHADURA [9070500803]",
+    "lat": 29.0342493,
+    "lon": 77.5172295
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501504",
+    "school_name": "JN H S BADAM [9070501504]",
+    "lat": 29.0601465,
+    "lon": 77.5707182
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502602",
+    "school_name": "JN H.S ALAMGEERPUR [9070502602]",
+    "lat": 29.0072293,
+    "lon": 77.4872257
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500702",
+    "school_name": "JN H.S CHINDAURI [9070500702]",
+    "lat": 29.0300559,
+    "lon": 77.5302703
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500502",
+    "school_name": "JN H.S COMPOSITE DALAMPUR [9070500502]",
+    "lat": 29.0167494,
+    "lon": 77.5201442
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503004",
+    "school_name": "GIRLS JN H.S KALEENA [9070503004]",
+    "lat": 29.0757487,
+    "lon": 77.4719603
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503503",
+    "school_name": "JN H.S BOHLA [9070503503]",
+    "lat": 29.0093453,
+    "lon": 77.5735383
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501102",
+    "school_name": "JN H.S COMPOSITE DAMGARHI [9070501102]",
+    "lat": 29.0657517,
+    "lon": 77.5330117
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070504503",
+    "school_name": "JN H.S COMPOSITE JANJOKHAR [9070504503]",
+    "lat": 29.0411403,
+    "lon": 77.6082615
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070504202",
+    "school_name": "JN H.S GHASAULI [9070504202]",
+    "lat": 29.0322145,
+    "lon": 77.6234683
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503702",
+    "school_name": "JN H.S JAINPUR [9070503702]",
+    "lat": 29.0071733,
+    "lon": 77.6067049
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501903",
+    "school_name": "JN H.S COMPOSITE NARANG PUR [9070501903]",
+    "lat": 29.0808229,
+    "lon": 77.5151106
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501302",
+    "school_name": "JN H.S COMPOSITE DURJANPUR [9070501302]",
+    "lat": 29.0796402,
+    "lon": 77.5420582
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503003",
+    "school_name": "JN H.S KALEENA [9070503003]",
+    "lat": 29.0752586,
+    "lon": 77.4756729
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502403",
+    "school_name": "JN H.S KALYANPUR [9070502403]",
+    "lat": 29.0110849,
+    "lon": 77.4848251
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503202",
+    "school_name": "JN H.S JATPURA [9070503202]",
+    "lat": 29.0579292,
+    "lon": 77.5929248
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501602",
+    "school_name": "JN H.S MEERPUR [9070501602]",
+    "lat": 29.0553583,
+    "lon": 77.5148117
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502003",
+    "school_name": "JN H.S KINAUNI [9070502003]",
+    "lat": 29.0426619,
+    "lon": 77.4714568
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070505101",
+    "school_name": "JN H.S MAZRA [9070505101]",
+    "lat": 29.0463144,
+    "lon": 77.5539132
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503404",
+    "school_name": "JN H.S PUTH KHAS [9070503404]",
+    "lat": 29.0282317,
+    "lon": 77.5903217
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501203",
+    "school_name": "JN H.S RAMPUR MOTI [9070501203]",
+    "lat": 29.0755127,
+    "lon": 77.5382548
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503903",
+    "school_name": "JN H.S PEPLA [9070503903]",
+    "lat": 28.9911719,
+    "lon": 77.6145708
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500904",
+    "school_name": "JN H.S RASNA [9070500904]",
+    "lat": 29.064465,
+    "lon": 77.53631
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070504104",
+    "school_name": "JN H.S SINGHAWALI [9070504104]",
+    "lat": 29.0119558,
+    "lon": 77.6179915
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502103",
+    "school_name": "JN H.S RASULPUR [9070502103]",
+    "lat": 29.0369108,
+    "lon": 77.4710409
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503602",
+    "school_name": "JN.H.S COMPOSITE AZAMPUR [9070503602]",
+    "lat": 29.0170101,
+    "lon": 77.5930291
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070504403",
+    "school_name": "JN HS.COMPOSITE JANGETHI [9070504403]",
+    "lat": 29.0516416,
+    "lon": 77.6444845
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500108",
+    "school_name": "JN H.S.COMPOSITE ROHTA [9070500108]",
+    "lat": 29.0243998,
+    "lon": 77.5337349
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503802",
+    "school_name": "JN H.S.COMPOSITE SHEKHPURI [9070503802]",
+    "lat": 29.0034817,
+    "lon": 77.585505
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503304",
+    "school_name": "JN.H.S DUNGAR [9070503304]",
+    "lat": 29.0547519,
+    "lon": 77.5997805
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070505201",
+    "school_name": "P.P BUDHA BOHLA [9070505201]",
+    "lat": 29.0162769,
+    "lon": 77.5654736
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500302",
+    "school_name": "JN.H.S. SALAHPUR [9070500302]",
+    "lat": 29.0388113,
+    "lon": 77.5696512
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501802",
+    "school_name": "JN.H.SGIRLS ,LAHORE GARH [9070501802]",
+    "lat": 29.0557094,
+    "lon": 77.5128405
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502301",
+    "school_name": "P.P THIRAUT [9070502301]",
+    "lat": 29.016335,
+    "lon": 77.4838769
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070505001",
+    "school_name": "P.P MADAN GARI [9070505001]",
+    "lat": 29.0033452,
+    "lon": 77.5855427
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502601",
+    "school_name": "P.P, ALAMGEER PUR [9070502601]",
+    "lat": 29.0072311,
+    "lon": 77.4851704
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503101",
+    "school_name": "P.P, ARNAWALI 1 [9070503101]",
+    "lat": 29.0217884,
+    "lon": 77.6085226
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500701",
+    "school_name": "P.P, CHINDAUDI [9070500701]",
+    "lat": 29.0285201,
+    "lon": 77.517501
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503502",
+    "school_name": "P.P, BOHLA 2 [9070503502]",
+    "lat": 29.0083371,
+    "lon": 77.5701841
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501701",
+    "school_name": "P.P, BANWARI PUR [9070501701]",
+    "lat": 29.055187,
+    "lon": 77.522643
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501501",
+    "school_name": "P.P, BARAM [9070501501]",
+    "lat": 29.0565903,
+    "lon": 77.5785985
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500601",
+    "school_name": "P.P, ATTA [9070500601]",
+    "lat": 29.0321843,
+    "lon": 77.5163779
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503301",
+    "school_name": "P.P, DUNGAR 1 [9070503301]",
+    "lat": 29.046216,
+    "lon": 77.5891443
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501401",
+    "school_name": "P.P, FATEHPUR [9070501401]",
+    "lat": 29.0806736,
+    "lon": 77.5600059
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503302",
+    "school_name": "P.P, DUNGAR 2 [9070503302]",
+    "lat": 29.0443867,
+    "lon": 77.59135
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070504301",
+    "school_name": "P.P, DILAWRA [9070504301]",
+    "lat": 29.0112181,
+    "lon": 77.6125924
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070504001",
+    "school_name": "P.P, IDRISHPUR [9070504001]",
+    "lat": 28.9900633,
+    "lon": 77.6109517
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070504201",
+    "school_name": "P.P, GHASAULI [9070504201]",
+    "lat": 29.0283185,
+    "lon": 77.6285614
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503701",
+    "school_name": "P.P, JAINPUR [9070503701]",
+    "lat": 29.0087499,
+    "lon": 77.5989881
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070504402",
+    "school_name": "P.P, JANGETHI 2 [9070504402]",
+    "lat": 29.0427846,
+    "lon": 77.6398093
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070504502",
+    "school_name": "P.P, JANJOKHAR 2 [9070504502]",
+    "lat": 29.0379061,
+    "lon": 77.6126421
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502701",
+    "school_name": "P.P, JATAULA [9070502701]",
+    "lat": 29.0552759,
+    "lon": 77.4749935
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503001",
+    "school_name": "P.P, KALEENA 1 [9070503001]",
+    "lat": 29.0757487,
+    "lon": 77.4719603
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503002",
+    "school_name": "P.P, KALEENA 2 [9070503002]",
+    "lat": 29.0755825,
+    "lon": 77.4722755
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502801",
+    "school_name": "P.P, KAITHWADHI 1 [9070502801]",
+    "lat": 29.0626557,
+    "lon": 77.4774044
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502802",
+    "school_name": "P.P, KAITHWADHI 2 [9070502802]",
+    "lat": 29.067135,
+    "lon": 77.4965455
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503201",
+    "school_name": "P.P, JATPURA [9070503201]",
+    "lat": 29.0548394,
+    "lon": 77.5947695
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502001",
+    "school_name": "P.P, KINAUNI 1 [9070502001]",
+    "lat": 29.0415054,
+    "lon": 77.4675082
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502401",
+    "school_name": "P.P, KALYANPUR 1 [9070502401]",
+    "lat": 29.0079371,
+    "lon": 77.4845977
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502402",
+    "school_name": "P.P, KALYANPUR 2 [9070502402]",
+    "lat": 29.0163883,
+    "lon": 77.4838617
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502002",
+    "school_name": "P.P, KINAUNI 2 [9070502002]",
+    "lat": 29.0427322,
+    "lon": 77.4656121
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500401",
+    "school_name": "P.P, MADHI 1 [9070500401]",
+    "lat": 29.0190767,
+    "lon": 77.5553683
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501801",
+    "school_name": "P.P, LAHORE GARH [9070501801]",
+    "lat": 29.0571149,
+    "lon": 77.5115797
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503901",
+    "school_name": "P.P, PEPLA 1 [9070503901]",
+    "lat": 28.9956217,
+    "lon": 77.6127983
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500201",
+    "school_name": "P.P, MAJRA [9070500201]",
+    "lat": 29.0302842,
+    "lon": 77.5301009
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501001",
+    "school_name": "P.P, MIRZAPUR [9070501001]",
+    "lat": 29.0681284,
+    "lon": 77.5337006
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501601",
+    "school_name": "P.P, MEERPUR [9070501601]",
+    "lat": 29.0541233,
+    "lon": 77.5167558
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501902",
+    "school_name": "P.P, NARANG PUR 2 [9070501902]",
+    "lat": 29.0788621,
+    "lon": 77.507876
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500402",
+    "school_name": "P.P, MADHI 2 [9070500402]",
+    "lat": 29.0207954,
+    "lon": 77.5598733
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500901",
+    "school_name": "P.P, RAASNA 1 [9070500901]",
+    "lat": 29.0639856,
+    "lon": 77.5362702
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503401",
+    "school_name": "P.P, PUTHA  KHAS 1 [9070503401]",
+    "lat": 29.0289517,
+    "lon": 77.585655
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503402",
+    "school_name": "P.P, PUTHA  KHAS 2 [9070503402]",
+    "lat": 29.0301363,
+    "lon": 77.5854003
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070503902",
+    "school_name": "P.P, PEPLA 2 [9070503902]",
+    "lat": 28.9924364,
+    "lon": 77.6129438
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500902",
+    "school_name": "P.P, RAASNA 2 [9070500902]",
+    "lat": 29.069789,
+    "lon": 77.5411933
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500903",
+    "school_name": "P.P, RAASNA 3 [9070500903]",
+    "lat": 29.0696967,
+    "lon": 77.5361783
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502901",
+    "school_name": "P.P, RAJAAPUR [9070502901]",
+    "lat": 29.0683386,
+    "lon": 77.4752618
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501201",
+    "school_name": "P.P, RAMPUR 1 [9070501201]",
+    "lat": 29.0757272,
+    "lon": 77.5378699
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502102",
+    "school_name": "P.P, RASULPUR 2 [9070502102]",
+    "lat": 29.0426143,
+    "lon": 77.4717939
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500103",
+    "school_name": "P.P, ROHTA 3 [9070500103]",
+    "lat": 29.0276139,
+    "lon": 77.5328366
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070504101",
+    "school_name": "P.P, SINGHAWALI [9070504101]",
+    "lat": 29.0085367,
+    "lon": 77.6256973
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070501202",
+    "school_name": "P.P, RAMPUR 2 [9070501202]",
+    "lat": 29.0820187,
+    "lon": 77.5467678
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500101",
+    "school_name": "P.P, ROHTA 1 [9070500101]",
+    "lat": 29.0325521,
+    "lon": 77.5549561
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500802",
+    "school_name": "P.P. BHADAUDA [9070500802]",
+    "lat": 29.0403277,
+    "lon": 77.5139291
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500301",
+    "school_name": "P.P, SALAHPUR [9070500301]",
+    "lat": 29.0442433,
+    "lon": 77.57328
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502501",
+    "school_name": "P.P, UKHLEENA [9070502501]",
+    "lat": 29.0034209,
+    "lon": 77.4898891
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502101",
+    "school_name": "P.P. RASOOLPUR ZAHID-1 [9070502101]",
+    "lat": 29.034481,
+    "lon": 77.4711184
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070502201",
+    "school_name": "P.P. UKSIYA [9070502201]",
+    "lat": 29.0282622,
+    "lon": 77.468553
+  },
+  {
+    "district": "MEERUT",
+    "block": "ROHTA",
+    "school_id": "9070500104",
+    "school_name": "RAJKIYA GIRLS JN. HIGH SCHOOL ROHTA [9070500104]",
+    "lat": 29.0305724,
+    "lon": 77.545602
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602102",
+    "school_name": "JN. H. S. (COMPOSITE) AKKHEPUR [9070602102]",
+    "lat": 29.2204718,
+    "lon": 77.6273031
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601102",
+    "school_name": "JN. H. S. (COMPOSITE) BEGAMABAD [9070601102]",
+    "lat": 29.1363484,
+    "lon": 77.6328224
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070606601",
+    "school_name": "JN. H. S. (COMPOSITE) ALAMGIRPUR FARIDPUR [9070606601]",
+    "lat": 29.2466383,
+    "lon": 77.5731393
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604805",
+    "school_name": "JN. H. S. (COMPOSITE) GIRLS DADRI [9070604805]",
+    "lat": 29.2139564,
+    "lon": 77.7167959
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602402",
+    "school_name": "JN. H. S. (COMPOSITE) CHAKBANDI [9070602402]",
+    "lat": 29.1829172,
+    "lon": 77.6713291
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604103",
+    "school_name": "JN. H. S. (COMPOSITE) DASHRATHPUR [9070604103]",
+    "lat": 29.1793919,
+    "lon": 77.7184659
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070600602",
+    "school_name": "JN. H. S. (COMPOSITE) GIRLS SARDHANA [9070600602]",
+    "lat": 29.1447742,
+    "lon": 77.6111907
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602003",
+    "school_name": "JN. H. S. (COMPOSITE) DAULATPUR [9070602003]",
+    "lat": 29.1998151,
+    "lon": 77.6525081
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070606303",
+    "school_name": "JN. H. S. (COMPOSITE) BHAMAURI [9070606303]",
+    "lat": 29.2086883,
+    "lon": 77.6094954
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604402",
+    "school_name": "JN. H. S. (COMPOSITE) BHARAUTA [9070604402]",
+    "lat": 29.1692558,
+    "lon": 77.7167714
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603203",
+    "school_name": "JN. H. S. (COMPOSITE) CHHABARIYA [9070603203]",
+    "lat": 29.1566498,
+    "lon": 77.5780311
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070605002",
+    "school_name": "JN. H. S. (COMPOSITE) JEETPUR [9070605002]",
+    "lat": 29.1797931,
+    "lon": 77.71856
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603502",
+    "school_name": "JN. H. S. (COMPOSITE) JHITKARI [9070603502]",
+    "lat": 29.1729068,
+    "lon": 77.621221
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603903",
+    "school_name": "JN. H. S. (COMPOSITE) KAPSADH [9070603903]",
+    "lat": 29.1969374,
+    "lon": 77.6836762
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604702",
+    "school_name": "JN. H. S. (COMPOSITE) KANAURA [9070604702]",
+    "lat": 29.1609865,
+    "lon": 77.7161071
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602603",
+    "school_name": "JN. H. S. (COMPOSITE) KHERA [9070602603]",
+    "lat": 29.2289319,
+    "lon": 77.5938703
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603303",
+    "school_name": "JN. H. S. (COMPOSITE) JULEDHA [9070603303]",
+    "lat": 29.1335808,
+    "lon": 77.5934785
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601504",
+    "school_name": "JN. H. S. (COMPOSITE) MADHIYAI KHURD [9070601504]",
+    "lat": 29.1144365,
+    "lon": 77.6194251
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604902",
+    "school_name": "JN. H. S. (COMPOSITE) KAILI [9070604902]",
+    "lat": 29.227204,
+    "lon": 77.6805701
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601202",
+    "school_name": "JN. H. S. (COMPOSITE) KULANJAN [9070601202]",
+    "lat": 29.1514006,
+    "lon": 77.6569062
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601803",
+    "school_name": "JN. H. S. (COMPOSITE) KUSHAWALI [9070601803]",
+    "lat": 29.1883639,
+    "lon": 77.6388299
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070605303",
+    "school_name": "JN. H. S. (COMPOSITE) MAMURI [9070605303]",
+    "lat": 29.1597739,
+    "lon": 77.7495973
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603602",
+    "school_name": "JN. H. S. (COMPOSITE) NAGLA ORDER [9070603602]",
+    "lat": 29.158361,
+    "lon": 77.6297172
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601302",
+    "school_name": "JN. H. S. (COMPOSITE) MEHARMATI MEENA [9070601302]",
+    "lat": 29.143571,
+    "lon": 77.6433593
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602704",
+    "school_name": "JN. H. S. (COMPOSITE) RARDHANA [9070602704]",
+    "lat": 29.2367328,
+    "lon": 77.6111918
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601002",
+    "school_name": "JN. H. S. AHAMDABAD [9070601002]",
+    "lat": 29.1222107,
+    "lon": 77.6226092
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603704",
+    "school_name": "JN. H. S. (COMPOSITE) SAKAUTI [9070603704]",
+    "lat": 29.1914913,
+    "lon": 77.7161321
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603802",
+    "school_name": "JN. H. S. (COMPOSITE) TANDA [9070603802]",
+    "lat": 29.2003093,
+    "lon": 77.719991
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603402",
+    "school_name": "JN. H. S. CHANDNA [9070603402]",
+    "lat": 29.1418834,
+    "lon": 77.5574639
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070600804",
+    "school_name": "JN. H. S. ALIPUR [9070600804]",
+    "lat": 29.1350999,
+    "lon": 77.6619674
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070600603",
+    "school_name": "JN. H. S. (COMPOSITE) SARDHANA [9070600603]",
+    "lat": 29.1504002,
+    "lon": 77.6149523
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602302",
+    "school_name": "JN. H. S. ATERNA [9070602302]",
+    "lat": 29.1748658,
+    "lon": 77.6530455
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070605502",
+    "school_name": "JN. H. S. (COMPOSITE) SHAHPUR PEERPUR [9070605502]",
+    "lat": 29.2042888,
+    "lon": 77.7353299
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604804",
+    "school_name": "JN. H. S. DADRI [9070604804]",
+    "lat": 29.2109557,
+    "lon": 77.7199172
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602202",
+    "school_name": "JN. H. S. JWALAGARH [9070602202]",
+    "lat": 29.2277205,
+    "lon": 77.6380408
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604202",
+    "school_name": "JN. H. S. JAMALPUR GOMA [9070604202]",
+    "lat": 29.1742632,
+    "lon": 77.7307206
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601602",
+    "school_name": "JN. H. S. MADARPURA [9070601602]",
+    "lat": 29.1447466,
+    "lon": 77.6561809
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603103",
+    "school_name": "JN. H. S. MAHADEV [9070603103]",
+    "lat": 29.1745217,
+    "lon": 77.59621
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601503",
+    "school_name": "JN. H. S. MADHIYAI KALAN [9070601503]",
+    "lat": 29.1196703,
+    "lon": 77.6117428
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070605302",
+    "school_name": "JN. H. S. MANDAURA [9070605302]",
+    "lat": 29.1973572,
+    "lon": 77.7415009
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070605202",
+    "school_name": "JN. H. S. NAGLA RATHI [9070605202]",
+    "lat": 29.1891031,
+    "lon": 77.7533822
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070606802",
+    "school_name": "JN. H. S. RAJPUR MOMAN [9070606802]",
+    "lat": 29.2506399,
+    "lon": 77.5821655
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070605102",
+    "school_name": "JN. H. S. NAGLI SADHARAN [9070605102]",
+    "lat": 29.2011695,
+    "lon": 77.765053
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070600902",
+    "school_name": "JN. H. S. TEHARKI [9070600902]",
+    "lat": 29.1184655,
+    "lon": 77.6451629
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602901",
+    "school_name": "P. P. AKALPURA [9070602901]",
+    "lat": 29.2474653,
+    "lon": 77.6081474
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601909",
+    "school_name": "JN. H. S. SALAWA [9070601909]",
+    "lat": 29.2326975,
+    "lon": 77.6630409
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604004",
+    "school_name": "JN. H. S. RUHASA [9070604004]",
+    "lat": 29.1788361,
+    "lon": 77.6970259
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602802",
+    "school_name": "JN. H. S. NAHLI [9070602802]",
+    "lat": 29.2221745,
+    "lon": 77.5677948
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601001",
+    "school_name": "P. P. AHAMDABAD [9070601001]",
+    "lat": 29.1125569,
+    "lon": 77.614769
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070600801",
+    "school_name": "P. P. ALIPUR 1 [9070600801]",
+    "lat": 29.1344398,
+    "lon": 77.6574254
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070600802",
+    "school_name": "P. P. ALIPUR 2 [9070600802]",
+    "lat": 29.1338361,
+    "lon": 77.6473482
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602301",
+    "school_name": "P. P. ATERNA [9070602301]",
+    "lat": 29.1732817,
+    "lon": 77.6594651
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604801",
+    "school_name": "P. P. DADRI [9070604801]",
+    "lat": 29.2128812,
+    "lon": 77.7195791
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603401",
+    "school_name": "P. P. CHANDNA [9070603401]",
+    "lat": 29.1404221,
+    "lon": 77.568569
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070605601",
+    "school_name": "P. P. BAHADURGARH [9070605601]",
+    "lat": 29.2000332,
+    "lon": 77.7263302
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601701",
+    "school_name": "P. P. MAANPURI [9070601701]",
+    "lat": 29.1542847,
+    "lon": 77.6421922
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603902",
+    "school_name": "P. P. KAPSADH 2 [9070603902]",
+    "lat": 29.1986138,
+    "lon": 77.6764638
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602602",
+    "school_name": "P. P. KHERA 2 [9070602602]",
+    "lat": 29.2292075,
+    "lon": 77.5940509
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604201",
+    "school_name": "P. P. JAMALPUR GOMA [9070604201]",
+    "lat": 29.1741919,
+    "lon": 77.7307024
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602201",
+    "school_name": "P. P. JWALAGARH [9070602201]",
+    "lat": 29.2196695,
+    "lon": 77.6501646
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070600807",
+    "school_name": "P. P. ISLAMABAD [9070600807]",
+    "lat": 29.1382821,
+    "lon": 77.6107478
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602002",
+    "school_name": "P. P. DAULATPUR 2 [9070602002]",
+    "lat": 29.2020018,
+    "lon": 77.6510561
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070600201",
+    "school_name": "P. P. LASHKARGANJ [9070600201]",
+    "lat": 29.1446862,
+    "lon": 77.6082742
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070605401",
+    "school_name": "P. P. MADARIPUR [9070605401]",
+    "lat": 29.2000804,
+    "lon": 77.7262772
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601601",
+    "school_name": "P. P. MADARPURA [9070601601]",
+    "lat": 29.1482564,
+    "lon": 77.6557339
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601501",
+    "school_name": "P. P. MADHIYAI KALAN [9070601501]",
+    "lat": 29.1208937,
+    "lon": 77.6197818
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603102",
+    "school_name": "P. P. MAHADEV 2 [9070603102]",
+    "lat": 29.1772143,
+    "lon": 77.5957187
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603101",
+    "school_name": "P. P. MAHADEV 1 [9070603101]",
+    "lat": 29.1744454,
+    "lon": 77.5961337
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604301",
+    "school_name": "P. P. MOHINIPUR [9070604301]",
+    "lat": 29.1784417,
+    "lon": 77.7363836
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601401",
+    "school_name": "P. P. MILAK [9070601401]",
+    "lat": 29.1380792,
+    "lon": 77.6466051
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070605301",
+    "school_name": "P. P. MANDAURA [9070605301]",
+    "lat": 29.2016669,
+    "lon": 77.7427488
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070600701",
+    "school_name": "P. P. NAWABGARHI [9070600701]",
+    "lat": 29.1613391,
+    "lon": 77.6201398
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070606801",
+    "school_name": "P. P. RAJPUR MOMAN [9070606801]",
+    "lat": 29.2546233,
+    "lon": 77.5792467
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070605101",
+    "school_name": "P. P. NAGLI SADHARAN [9070605101]",
+    "lat": 29.2012029,
+    "lon": 77.765061
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070602801",
+    "school_name": "P. P. NAHLI [9070602801]",
+    "lat": 29.2235187,
+    "lon": 77.5662043
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070605201",
+    "school_name": "P. P. NAGLA RATHI [9070605201]",
+    "lat": 29.1891142,
+    "lon": 77.7532911
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604001",
+    "school_name": "P. P. RUHASA 1 [9070604001]",
+    "lat": 29.1765543,
+    "lon": 77.693264
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604006",
+    "school_name": "P. P. RUHASA 2 [9070604006]",
+    "lat": 29.1790665,
+    "lon": 77.6953049
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601901",
+    "school_name": "P. P. SALAWA 1 [9070601901]",
+    "lat": 29.2304043,
+    "lon": 77.6582024
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603701",
+    "school_name": "P. P. SAKAUTI [9070603701]",
+    "lat": 29.18408,
+    "lon": 77.7126587
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070603603",
+    "school_name": "P. P. SANSIPURA [9070603603]",
+    "lat": 29.1568304,
+    "lon": 77.6369669
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070604601",
+    "school_name": "P. P. SHAHPUR JADEED [9070604601]",
+    "lat": 29.1691688,
+    "lon": 77.7453606
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070601902",
+    "school_name": "P. P. SALAWA 2 [9070601902]",
+    "lat": 29.2278065,
+    "lon": 77.6594101
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARDHANA",
+    "school_id": "9070600901",
+    "school_name": "P. P. TEHARKI [9070600901]",
+    "lat": 29.1202567,
+    "lon": 77.6425638
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701902",
+    "school_name": "JN. H. S. (COMPOSITE) BHAWA NANGLA [9070701902]",
+    "lat": 29.0864891,
+    "lon": 77.5684776
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701503",
+    "school_name": "JN. H. S. (COMPOSITE) BHUNI [9070701503]",
+    "lat": 29.1355443,
+    "lon": 77.5671663
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702205",
+    "school_name": "JN. H. S. (COMPOSITE) DABTHUWA [9070702205]",
+    "lat": 29.076433,
+    "lon": 77.6172921
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700906",
+    "school_name": "JN. H. S. (COMPOSITE) DAHAR [9070700906]",
+    "lat": 29.1469892,
+    "lon": 77.5337813
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702215",
+    "school_name": "JN. H. S. (COMPOSITE) GARHI DABTHUWA [9070702215]",
+    "lat": 29.0641892,
+    "lon": 77.608898
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701704",
+    "school_name": "JN. H. S. (COMPOSITE) PAHTAULI [9070701704]",
+    "lat": 29.0843336,
+    "lon": 77.5556124
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702602",
+    "school_name": "JN. H. S. (COMPOSITE) NANU [9070702602]",
+    "lat": 29.0927757,
+    "lon": 77.5982967
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701306",
+    "school_name": "JN. H. S. (COMPOSITE) JASAD SULTANNAGAR [9070701306]",
+    "lat": 29.1436132,
+    "lon": 77.5208376
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700804",
+    "school_name": "JN. H. S. (COMPOSITE) PALI [9070700804]",
+    "lat": 29.2041305,
+    "lon": 77.583521
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703608",
+    "school_name": "JN. H. S. (COMPOSITE) KARNAWAL [9070703608]",
+    "lat": 29.1022988,
+    "lon": 77.5204968
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702905",
+    "school_name": "JN. H. S. (COMPOSITE) KHIRWA JALALPUR [9070702905]",
+    "lat": 29.1005584,
+    "lon": 77.6474523
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701404",
+    "school_name": "JN. H. S. (COMPOSITE) KAKKEPUR [9070701404]",
+    "lat": 29.1122584,
+    "lon": 77.5877461
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701202",
+    "school_name": "JN. H. S. (COMPOSITE) PANCHALI BUJURG [9070701202]",
+    "lat": 29.156405,
+    "lon": 77.4957741
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702703",
+    "school_name": "JN. H. S. BAHADAR PUR [9070702703]",
+    "lat": 29.0905779,
+    "lon": 77.628691
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702502",
+    "school_name": "JN. H. S. BUBAKPUR [9070702502]",
+    "lat": 29.0892283,
+    "lon": 77.6112165
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700402",
+    "school_name": "JN. H. S. (COMPOSITE) PITHLOKAR [9070700402]",
+    "lat": 29.2112028,
+    "lon": 77.5490469
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700302",
+    "school_name": "JN. H. S. BAPARSI [9070700302]",
+    "lat": 29.1813497,
+    "lon": 77.5005456
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700105",
+    "school_name": "JN. H. S. CHHUR [9070700105]",
+    "lat": 29.1832927,
+    "lon": 77.5470607
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703505",
+    "school_name": "JN. H. S. KHIWAI [9070703505]",
+    "lat": 29.0954281,
+    "lon": 77.4628472
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703004",
+    "school_name": "JN. H. S. SARURPUR [9070703004]",
+    "lat": 29.1245352,
+    "lon": 77.5402667
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701105",
+    "school_name": "JN. H. S. GOTKA [9070701105]",
+    "lat": 29.158464,
+    "lon": 77.5184658
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700704",
+    "school_name": "JN. H. S. KALAND [9070700704]",
+    "lat": 29.1728719,
+    "lon": 77.5828966
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700603",
+    "school_name": "JN. H. S. KALANDI [9070700603]",
+    "lat": 29.1916672,
+    "lon": 77.5655526
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702002",
+    "school_name": "JN. H. S. RATOLI [9070702002]",
+    "lat": 29.0816291,
+    "lon": 77.577982
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702702",
+    "school_name": "P. P. BAHADAR PUR 2 [9070702702]",
+    "lat": 29.0939339,
+    "lon": 77.6267527
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700301",
+    "school_name": "P. P. BAPARSI [9070700301]",
+    "lat": 29.1797063,
+    "lon": 77.4980771
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702701",
+    "school_name": "P. P. BAHADAR PUR 1 [9070702701]",
+    "lat": 29.0959239,
+    "lon": 77.626772
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701801",
+    "school_name": "P. P. BHALSONA 1 [9070701801]",
+    "lat": 29.0614736,
+    "lon": 77.5925667
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701802",
+    "school_name": "P. P. BHALSONA 2 [9070701802]",
+    "lat": 29.0681772,
+    "lon": 77.5933586
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701501",
+    "school_name": "P. P. BHUNI 1 [9070701501]",
+    "lat": 29.1302728,
+    "lon": 77.5656651
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700106",
+    "school_name": "P. P. CHHUR 1 [9070700106]",
+    "lat": 29.1818546,
+    "lon": 77.540973
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700102",
+    "school_name": "P. P. CHHUR 2 [9070700102]",
+    "lat": 29.1784722,
+    "lon": 77.5430071
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702203",
+    "school_name": "P. P. DABTHUWA 3 [9070702203]",
+    "lat": 29.0757105,
+    "lon": 77.6212754
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702501",
+    "school_name": "P. P. BUBAKPUR [9070702501]",
+    "lat": 29.0950093,
+    "lon": 77.6068912
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702213",
+    "school_name": "P. P. DABTHUWA 1 [9070702213]",
+    "lat": 29.0735018,
+    "lon": 77.6220988
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700103",
+    "school_name": "P. P. CHHUR 3 [9070700103]",
+    "lat": 29.1767343,
+    "lon": 77.5430155
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701101",
+    "school_name": "P. P. GOTKA 1 [9070701101]",
+    "lat": 29.1572654,
+    "lon": 77.5189737
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701102",
+    "school_name": "P. P. GOTKA 2 [9070701102]",
+    "lat": 29.1552633,
+    "lon": 77.5197429
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702801",
+    "school_name": "P. P. DURVESH PUR [9070702801]",
+    "lat": 29.1018704,
+    "lon": 77.6359484
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700901",
+    "school_name": "P. P. DAHAR 1 [9070700901]",
+    "lat": 29.147339,
+    "lon": 77.5356087
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703101",
+    "school_name": "P. P. DEVLI KHEDA [9070703101]",
+    "lat": 29.1307266,
+    "lon": 77.514408
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703301",
+    "school_name": "P. P. HARRA [9070703301]",
+    "lat": 29.117482,
+    "lon": 77.4789025
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701601",
+    "school_name": "P. P. IKDI 1 [9070701601]",
+    "lat": 29.0996861,
+    "lon": 77.5803894
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700701",
+    "school_name": "P. P. KALAND 1 [9070700701]",
+    "lat": 29.1713256,
+    "lon": 77.5796945
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700702",
+    "school_name": "P. P. KALAND 2 [9070700702]",
+    "lat": 29.1724164,
+    "lon": 77.5780247
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700602",
+    "school_name": "P. P. KALANDI 2 [9070700602]",
+    "lat": 29.1941,
+    "lon": 77.5648914
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700601",
+    "school_name": "P. P. KALANDI 1 [9070700601]",
+    "lat": 29.1909143,
+    "lon": 77.5659794
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701602",
+    "school_name": "P. P. IKDI 2 [9070701602]",
+    "lat": 29.0986387,
+    "lon": 77.5758901
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703603",
+    "school_name": "P. P. KARNAWAL 3 [9070703603]",
+    "lat": 29.1080657,
+    "lon": 77.5219228
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703401",
+    "school_name": "P. P. KHEDI KALA [9070703401]",
+    "lat": 29.116429,
+    "lon": 77.4771768
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703602",
+    "school_name": "P. P. KARNAWAL 2 [9070703602]",
+    "lat": 29.1076427,
+    "lon": 77.5241419
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703601",
+    "school_name": "P. P. KARNAWAL 1 [9070703601]",
+    "lat": 29.1018897,
+    "lon": 77.5190965
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703502",
+    "school_name": "P. P. KHIWAI 2 [9070703502]",
+    "lat": 29.1011062,
+    "lon": 77.4605483
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702101",
+    "school_name": "P. P. MAHARMATI [9070702101]",
+    "lat": 29.1277428,
+    "lon": 77.5990312
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703501",
+    "school_name": "P. P. KHIWAI 1 [9070703501]",
+    "lat": 29.1008603,
+    "lon": 77.4610142
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700201",
+    "school_name": "P. P. MULHEDA 1 [9070700201]",
+    "lat": 29.1880827,
+    "lon": 77.526741
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700202",
+    "school_name": "P. P. MULHEDA 2 [9070700202]",
+    "lat": 29.1867571,
+    "lon": 77.5258935
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703201",
+    "school_name": "P. P. MAINA PUTTHI [9070703201]",
+    "lat": 29.1248267,
+    "lon": 77.5015635
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700802",
+    "school_name": "P. P. PALI 2 [9070700802]",
+    "lat": 29.2036678,
+    "lon": 77.5840458
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702001",
+    "school_name": "P. P. RATOLI [9070702001]",
+    "lat": 29.0813773,
+    "lon": 77.5816897
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701001",
+    "school_name": "P. P. RITHALI [9070701001]",
+    "lat": 29.1575667,
+    "lon": 77.5396563
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070700501",
+    "school_name": "P. P. NAWADA [9070700501]",
+    "lat": 29.1977252,
+    "lon": 77.5696436
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070702401",
+    "school_name": "P. P. RATAN GARI [9070702401]",
+    "lat": 29.0921475,
+    "lon": 77.6068912
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703001",
+    "school_name": "P. P. SARURPUR 1 [9070703001]",
+    "lat": 29.1285328,
+    "lon": 77.5275261
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703002",
+    "school_name": "P. P. SARURPUR 2 [9070703002]",
+    "lat": 29.1284129,
+    "lon": 77.5300755
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070701702",
+    "school_name": "P. P. PATHAULI 2 [9070701702]",
+    "lat": 29.0854546,
+    "lon": 77.550657
+  },
+  {
+    "district": "MEERUT",
+    "block": "SARURPUR",
+    "school_id": "9070703003",
+    "school_name": "P. P. SARURPUR 3 [9070703003]",
+    "lat": 29.1253622,
+    "lon": 77.5379111
+  }
+]

@@ -1,0 +1,6938 @@
+[
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202803",
+    "school_name": "J.H.S ALIPUR KHURD [9020202803]",
+    "lat": 29.4807345,
+    "lon": 77.5917103
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202902",
+    "school_name": "JHS BUDINA KHURD [9020202902]",
+    "lat": 29.4901614,
+    "lon": 77.5986889
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202404",
+    "school_name": "JHS BAGHRA [9020202404]",
+    "lat": 29.4640105,
+    "lon": 77.5760373
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202103",
+    "school_name": "JHS AMIRNAGAR [9020202103]",
+    "lat": 29.4947036,
+    "lon": 77.5674232
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200403",
+    "school_name": "JHS CHARAULI NIWADA [9020200403]",
+    "lat": 29.4362218,
+    "lon": 77.4926587
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201002",
+    "school_name": "JHS CHHATELA [9020201002]",
+    "lat": 29.5041001,
+    "lon": 77.4793391
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201102",
+    "school_name": "JHS GUJARHERI [9020201102]",
+    "lat": 29.5118063,
+    "lon": 77.5142891
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201502",
+    "school_name": "JHS DHAULARI [9020201502]",
+    "lat": 29.4706968,
+    "lon": 77.5080926
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204203",
+    "school_name": "JHS DHINDHAWALI [9020204203]",
+    "lat": 29.4221406,
+    "lon": 77.5277034
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202702",
+    "school_name": "JHS GARI DESHRAJ [9020202702]",
+    "lat": 29.4553384,
+    "lon": 77.5917201
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203903",
+    "school_name": "JHS MANDI [9020203903]",
+    "lat": 29.4314316,
+    "lon": 77.5746584
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204403",
+    "school_name": "JHS KUTBI [9020204403]",
+    "lat": 29.4163752,
+    "lon": 77.5323838
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203103",
+    "school_name": "JHS KAJIKHERA [9020203103]",
+    "lat": 29.469428,
+    "lon": 77.62193
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204107",
+    "school_name": "JHS MUKUNDPUR [9020204107]",
+    "lat": 29.4249982,
+    "lon": 77.541347
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203003",
+    "school_name": "JHS HAIDER NAGAR [9020203003]",
+    "lat": 29.4501267,
+    "lon": 77.5499617
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201803",
+    "school_name": "JHS LADWA [9020201803]",
+    "lat": 29.5031235,
+    "lon": 77.5517318
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203503",
+    "school_name": "JHS KINONI [9020203503]",
+    "lat": 29.4529956,
+    "lon": 77.628672
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203404",
+    "school_name": "JHS KERIDUDHADHARI [9020203404]",
+    "lat": 29.4792976,
+    "lon": 77.6140701
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201303",
+    "school_name": "JHS NAGLA PITHORA [9020201303]",
+    "lat": 29.5146349,
+    "lon": 77.5008929
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204002",
+    "school_name": "JHS NAROTTAMPUR [9020204002]",
+    "lat": 29.4473384,
+    "lon": 77.6088693
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204303",
+    "school_name": "JHS NUNAKHERA [9020204303]",
+    "lat": 29.435608,
+    "lon": 77.5225493
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203702",
+    "school_name": "JHS TAWLI [9020203702]",
+    "lat": 29.418923,
+    "lon": 77.6267008
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203602",
+    "school_name": "JHS SANJHAK [9020203602]",
+    "lat": 29.4351253,
+    "lon": 77.6377988
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204602",
+    "school_name": "KANYA JHS KHATAULA KABEERPUR [9020204602]",
+    "lat": 29.4031133,
+    "lon": 77.5771658
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202002",
+    "school_name": "JHS NASEERPUR [9020202002]",
+    "lat": 29.4891123,
+    "lon": 77.5356087
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204803",
+    "school_name": "KANYA JHS KARWARA [9020204803]",
+    "lat": 29.4167869,
+    "lon": 77.5807533
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204903",
+    "school_name": "KANYA JHS HARSOLI [9020204903]",
+    "lat": 29.4086183,
+    "lon": 77.5905167
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203303",
+    "school_name": "JHS PINNA [9020203303]",
+    "lat": 29.46526,
+    "lon": 77.6371834
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201402",
+    "school_name": "JHS PIPALHEDA [9020201402]",
+    "lat": 29.5285841,
+    "lon": 77.4743201
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020205002",
+    "school_name": "JHS NIRMANA [9020205002]",
+    "lat": 29.3826165,
+    "lon": 77.6097559
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204404",
+    "school_name": "KANYA JHS KUTBI [9020204404]",
+    "lat": 29.4042065,
+    "lon": 77.5320254
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200703",
+    "school_name": "KANYA JHS SALHKHERI [9020200703]",
+    "lat": 29.4627583,
+    "lon": 77.45443
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200803",
+    "school_name": "KANYA JHS SOHANJANI JATAN [9020200803]",
+    "lat": 29.4843716,
+    "lon": 77.4641171
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200102",
+    "school_name": "PRIMARI  SCHOOL ALIPUR KALAN-2 [9020200102]",
+    "lat": 29.4654128,
+    "lon": 77.4613503
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201203",
+    "school_name": "KANYA KRAMOTTAR JASOI [9020201203]",
+    "lat": 29.5036056,
+    "lon": 77.5031771
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200301",
+    "school_name": "PRIMARI  SCHOOL BUDINA KALAN-1 [9020200301]",
+    "lat": 29.4577697,
+    "lon": 77.5022803
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200603",
+    "school_name": "KANYA JHS MOHAMMADPUR MODAN [9020200603]",
+    "lat": 29.4442862,
+    "lon": 77.4696912
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200101",
+    "school_name": "PRIMARI  SCHOOL ALIPUR KALAN-1 [9020200101]",
+    "lat": 29.4695118,
+    "lon": 77.4628957
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200201",
+    "school_name": "PRIMARI  SCHOOL  ATALI [9020200201]",
+    "lat": 29.4418681,
+    "lon": 77.5021734
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203803",
+    "school_name": "KANYA KRAMOTTAR BARAVALA [9020203803]",
+    "lat": 29.4302888,
+    "lon": 77.6067871
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200502",
+    "school_name": "KANYA JHS LALOOKHERI [9020200502]",
+    "lat": 29.476968,
+    "lon": 77.4603374
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200901",
+    "school_name": "PRIMARY SCHOOL   DHAULARA [9020200901]",
+    "lat": 29.4834205,
+    "lon": 77.5019219
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200802",
+    "school_name": "PRIMARY SCHOOL   SOHANJANI JATAN-2 [9020200802]",
+    "lat": 29.4857091,
+    "lon": 77.4679151
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202701",
+    "school_name": "PRIMARY SCHOOL  GARI DESRAJ [9020202701]",
+    "lat": 29.4550049,
+    "lon": 77.5916758
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203002",
+    "school_name": "PRIMARY SCHOOL  HAIDER NAGAR-2 [9020203002]",
+    "lat": 29.4728242,
+    "lon": 77.5478439
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202402",
+    "school_name": "PRIMARY SCHOOL  BAGHARA-2 [9020202402]",
+    "lat": 29.4629703,
+    "lon": 77.5760912
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201202",
+    "school_name": "PRIMARY SCHOOL  JASOI-2 [9020201202]",
+    "lat": 29.5038517,
+    "lon": 77.503135
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203201",
+    "school_name": "PRIMARY SCHOOL  JAGAHERI-1 [9020203201]",
+    "lat": 29.4678116,
+    "lon": 77.6090097
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203402",
+    "school_name": "PRIMARY SCHOOL  KHERI DUDHADAARI-2 [9020203402]",
+    "lat": 29.4823691,
+    "lon": 77.6158679
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203401",
+    "school_name": "PRIMARY SCHOOL  KHERI DUDHADAARI-1 [9020203401]",
+    "lat": 29.4800093,
+    "lon": 77.6144326
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203102",
+    "school_name": "PRIMARY SCHOOL  KAJIKERA-2 [9020203102]",
+    "lat": 29.46467,
+    "lon": 77.6079183
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201201",
+    "school_name": "PRIMARY SCHOOL  JASOI-1 [9020201201]",
+    "lat": 29.4985877,
+    "lon": 77.5001298
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202403",
+    "school_name": "PRIMARY SCHOOL  BAGHARA-3 [9020202403]",
+    "lat": 29.4674587,
+    "lon": 77.5707182
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204501",
+    "school_name": "PRIMARY SCHOOL  KUTABA [9020204501]",
+    "lat": 29.4042065,
+    "lon": 77.5320254
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203501",
+    "school_name": "PRIMARY SCHOOL  KINAONI-1 [9020203501]",
+    "lat": 29.4515309,
+    "lon": 77.6310277
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202601",
+    "school_name": "PRIMARY SCHOOL  PIRBAD [9020202601]",
+    "lat": 29.4718816,
+    "lon": 77.5571056
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203302",
+    "school_name": "PRIMARY SCHOOL  PINNA-2 [9020203302]",
+    "lat": 29.4657644,
+    "lon": 77.6374936
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203502",
+    "school_name": "PRIMARY SCHOOL  KINAONI-2 [9020203502]",
+    "lat": 29.4501007,
+    "lon": 77.6334489
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020205101",
+    "school_name": "PRIMARY SCHOOL  NIRMANI [9020205101]",
+    "lat": 29.3943619,
+    "lon": 77.6200963
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202501",
+    "school_name": "PRIMARY SCHOOL  MURADPURA [9020202501]",
+    "lat": 29.4720349,
+    "lon": 77.5891945
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200501",
+    "school_name": "PRIMARY SCHOOL  LALUKHERI [9020200501]",
+    "lat": 29.4750396,
+    "lon": 77.4775466
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201802",
+    "school_name": "PRIMARY SCHOOL  LADWA-2 [9020201802]",
+    "lat": 29.5040618,
+    "lon": 77.5518057
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200801",
+    "school_name": "PRIMARY SCHOOL  SOHANJANI JATAN-1 [9020200801]",
+    "lat": 29.4764478,
+    "lon": 77.473603
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204401",
+    "school_name": "PRIMARY SCHOOL  KUTABI-1 [9020204401]",
+    "lat": 29.4044278,
+    "lon": 77.5305921
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204202",
+    "school_name": "PRIMARY SCHOOL DHINDHAWALI-2 [9020204202]",
+    "lat": 29.420435,
+    "lon": 77.52625
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201501",
+    "school_name": "PRIMARY SCHOOL DHAULARI [9020201501]",
+    "lat": 29.4665364,
+    "lon": 77.5086033
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202401",
+    "school_name": "PRIMARY SCHOOL BAGHARA-1 [9020202401]",
+    "lat": 29.4633271,
+    "lon": 77.5760912
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203801",
+    "school_name": "PRIMARY SCHOOL BARVALA-1 [9020203801]",
+    "lat": 29.4329699,
+    "lon": 77.6149457
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201901",
+    "school_name": "PRIMARY SCHOOL DHANSAINI [9020201901]",
+    "lat": 29.4774543,
+    "lon": 77.5291703
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204701",
+    "school_name": "PRIMARY SCHOOL KABIRPUR [9020204701]",
+    "lat": 29.3987166,
+    "lon": 77.5801503
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204901",
+    "school_name": "PRIMARY SCHOOL HARSAULI-1 [9020204901]",
+    "lat": 29.4038713,
+    "lon": 77.5910982
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204601",
+    "school_name": "PRIMARY SCHOOL KHATAVLA [9020204601]",
+    "lat": 29.4056921,
+    "lon": 77.5865776
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204801",
+    "school_name": "PRIMARY SCHOOL KARWARA-1 [9020204801]",
+    "lat": 29.4153826,
+    "lon": 77.584693
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204902",
+    "school_name": "PRIMARY SCHOOL HARSAULI-2 [9020204902]",
+    "lat": 29.401135,
+    "lon": 77.5892083
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202201",
+    "school_name": "PRIMARY SCHOOL JAFARPUR [9020202201]",
+    "lat": 29.503784,
+    "lon": 77.5854739
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203901",
+    "school_name": "PRIMARY SCHOOL MANDI-1 [9020203901]",
+    "lat": 29.4379907,
+    "lon": 77.5760912
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200601",
+    "school_name": "PRIMARY SCHOOL MOHD.PUR MODAN-1 [9020200601]",
+    "lat": 29.4450276,
+    "lon": 77.4664523
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020203902",
+    "school_name": "PRIMARY SCHOOL MANDI-2 [9020203902]",
+    "lat": 29.4398524,
+    "lon": 77.5730497
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020205001",
+    "school_name": "PRIMARY SCHOOL NIRMANA [9020205001]",
+    "lat": 29.3944441,
+    "lon": 77.6201605
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201702",
+    "school_name": "PRIMARY SCHOOL LAKHAN-2 [9020201702]",
+    "lat": 29.4616394,
+    "lon": 77.5288548
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202001",
+    "school_name": "PRIMARY SCHOOL NASIRPUR [9020202001]",
+    "lat": 29.493568,
+    "lon": 77.5315178
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201701",
+    "school_name": "PRIMARY SCHOOL LAKHAN-1 [9020201701]",
+    "lat": 29.4629259,
+    "lon": 77.5276211
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204101",
+    "school_name": "PRIMARY SCHOOL MUKUNDPUR-1 [9020204101]",
+    "lat": 29.4300676,
+    "lon": 77.5488656
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200602",
+    "school_name": "PRIMARY SCHOOL MOHD.PUR MADAN-2 [9020200602]",
+    "lat": 29.4331395,
+    "lon": 77.4571103
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201302",
+    "school_name": "PRIMARY SCHOOL NANGLA PITHAORA-2 [9020201302]",
+    "lat": 29.5193804,
+    "lon": 77.4982676
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204102",
+    "school_name": "PRIMARY SCHOOL MUKUNDPUR-2 [9020204102]",
+    "lat": 29.4379205,
+    "lon": 77.5486238
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200302",
+    "school_name": "PRIMARI  SCHOOL BUDINA KALAN-2 [9020200302]",
+    "lat": 29.4546774,
+    "lon": 77.4997714
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020200702",
+    "school_name": "PRIMARY SCHOOL SALHAKHERI-2 [9020200702]",
+    "lat": 29.4625604,
+    "lon": 77.4598114
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020204301",
+    "school_name": "PRIMARY SCHOOL NUNA KHERA [9020204301]",
+    "lat": 29.4299496,
+    "lon": 77.5243784
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020202301",
+    "school_name": "PRIMARY SCHOOL SAIDPUR KHURD [9020202301]",
+    "lat": 29.471008,
+    "lon": 77.5743002
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601501",
+    "school_name": "ALIPUR ATERNA-1 [9020601501]",
+    "lat": 29.2931362,
+    "lon": 77.5166163
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020605501",
+    "school_name": "BAHARAMGARH [9020605501]",
+    "lat": 29.3655942,
+    "lon": 77.4786221
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201601",
+    "school_name": "PRIMARY SCHOOL TITAWI-1 [9020201601]",
+    "lat": 29.47606,
+    "lon": 77.5280952
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201603",
+    "school_name": "U.P.S. TITAWI [9020201603]",
+    "lat": 29.477494,
+    "lon": 77.5291563
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BAGHRA",
+    "school_id": "9020201602",
+    "school_name": "PRIMARY SCHOOL TITAWI-2 [9020201602]",
+    "lat": 29.4755405,
+    "lon": 77.5271318
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601502",
+    "school_name": "ALIPUR ATERNA-2 [9020601502]",
+    "lat": 29.2914838,
+    "lon": 77.515803
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601801",
+    "school_name": "BHASANA [9020601801]",
+    "lat": 29.299157,
+    "lon": 77.4984085
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603701",
+    "school_name": "BHALOLPUR [9020603701]",
+    "lat": 29.2615182,
+    "lon": 77.4216877
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602001",
+    "school_name": "BASI KHURD [9020602001]",
+    "lat": 29.2908475,
+    "lon": 77.496187
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020701701",
+    "school_name": "BIRAL-1 [9020701701]",
+    "lat": 29.2554253,
+    "lon": 77.3491324
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020702601",
+    "school_name": "FUGANA-1 [9020702601]",
+    "lat": 29.3342797,
+    "lon": 77.3887505
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020702602",
+    "school_name": "FUGANA-2 [9020702602]",
+    "lat": 29.3327302,
+    "lon": 77.386958
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600131",
+    "school_name": "COMPOJIT  SCHOOL BUDHANA [9020600131]",
+    "lat": 29.2816124,
+    "lon": 77.4766445
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020702702",
+    "school_name": "DUNGAR-2 [9020702702]",
+    "lat": 29.3212847,
+    "lon": 77.362052
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020701702",
+    "school_name": "BIRAL-2 [9020701702]",
+    "lat": 29.2512497,
+    "lon": 77.3577456
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020701401",
+    "school_name": "DURGANPUR [9020701401]",
+    "lat": 29.2695767,
+    "lon": 77.3365703
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020701703",
+    "school_name": "BIRAL-3 [9020701703]",
+    "lat": 29.2499176,
+    "lon": 77.3512857
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603902",
+    "school_name": "FATEHPUR KHERI-2 [9020603902]",
+    "lat": 29.2971597,
+    "lon": 77.3785583
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600106",
+    "school_name": "G.JHS BUDHANA [9020600106]",
+    "lat": 29.2905794,
+    "lon": 77.4707349
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602302",
+    "school_name": "G. JHS RASULPUR DABHERI [9020602302]",
+    "lat": 29.2872767,
+    "lon": 77.537615
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020703101",
+    "school_name": "GADMAL PURSAGARI [9020703101]",
+    "lat": 29.3336613,
+    "lon": 77.4300777
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603501",
+    "school_name": "GARHI SAKHAWATPUR-1 [9020603501]",
+    "lat": 29.2855283,
+    "lon": 77.4358967
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603502",
+    "school_name": "GARHI SAKHAWATPUR-2 [9020603502]",
+    "lat": 29.28885,
+    "lon": 77.4378867
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020605001",
+    "school_name": "GARHINOABAD-1 [9020605001]",
+    "lat": 29.3664642,
+    "lon": 77.4665819
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020605002",
+    "school_name": "GARHINOABAD-2 [9020605002]",
+    "lat": 29.3640116,
+    "lon": 77.4657155
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604301",
+    "school_name": "HABIBPUR SIKRI [9020604301]",
+    "lat": 29.3181385,
+    "lon": 77.4406741
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601503",
+    "school_name": "JHS ALIPUR ATERNA [9020601503]",
+    "lat": 29.2929041,
+    "lon": 77.5140431
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602802",
+    "school_name": "GIRLS JHS RIYAWALI NAGALA [9020602802]",
+    "lat": 29.2326247,
+    "lon": 77.5416999
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603101",
+    "school_name": "JAULA-1 [9020603101]",
+    "lat": 29.286525,
+    "lon": 77.4163033
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020701501",
+    "school_name": "HARIYA KHEDA [9020701501]",
+    "lat": 29.279032,
+    "lon": 77.3383649
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603105",
+    "school_name": "JAULA-3 [9020603105]",
+    "lat": 29.2761172,
+    "lon": 77.4102239
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604101",
+    "school_name": "HUSAINPUR KALA-1 [9020604101]",
+    "lat": 29.3289599,
+    "lon": 77.4626144
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603102",
+    "school_name": "JAULA-2 [9020603102]",
+    "lat": 29.2831202,
+    "lon": 77.4147921
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020605301",
+    "school_name": "JAITPUR [9020605301]",
+    "lat": 29.3681728,
+    "lon": 77.4531661
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601002",
+    "school_name": "JHS ATALI [9020601002]",
+    "lat": 29.2110205,
+    "lon": 77.5202845
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600602",
+    "school_name": "JHS BADKATA [9020600602]",
+    "lat": 29.2624489,
+    "lon": 77.4603374
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601302",
+    "school_name": "JHS CHANDHERI [9020601302]",
+    "lat": 29.2657448,
+    "lon": 77.4875841
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604402",
+    "school_name": "JHS BAWANA [9020604402]",
+    "lat": 29.3233229,
+    "lon": 77.4909223
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603503",
+    "school_name": "JHS GARHI SAKHAWATPUR [9020603503]",
+    "lat": 29.2848142,
+    "lon": 77.4354505
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600203",
+    "school_name": "JHS BITAWADHA [9020600203]",
+    "lat": 29.2457989,
+    "lon": 77.4658408
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020702703",
+    "school_name": "JHS DUNGAR [9020702703]",
+    "lat": 29.3197372,
+    "lon": 77.3669041
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600702",
+    "school_name": "JHS ETAWAH [9020600702]",
+    "lat": 29.2281744,
+    "lon": 77.4676667
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604104",
+    "school_name": "JHS HAUSAINPUIR KALA [9020604104]",
+    "lat": 29.3293553,
+    "lon": 77.462676
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600103",
+    "school_name": "JHS BUDHANA [9020600103]",
+    "lat": 29.2868224,
+    "lon": 77.4731554
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604302",
+    "school_name": "JHS HABEEBPUR SEEKRI [9020604302]",
+    "lat": 29.3139779,
+    "lon": 77.4426226
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603903",
+    "school_name": "JHS FATEHPUR KHERI [9020603903]",
+    "lat": 29.2967167,
+    "lon": 77.3971033
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602702",
+    "school_name": "JHS HUSAINABAD BHANWADA [9020602702]",
+    "lat": 29.2467327,
+    "lon": 77.5563077
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603402",
+    "school_name": "JHS LOI [9020603402]",
+    "lat": 29.3163912,
+    "lon": 77.4079767
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020605203",
+    "school_name": "JHS KURAWA [9020605203]",
+    "lat": 29.3449809,
+    "lon": 77.4345187
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601102",
+    "school_name": "JHS KUTUBPUR DAGANA [9020601102]",
+    "lat": 29.2479754,
+    "lon": 77.5112405
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602502",
+    "school_name": "JHS KALYANPUR [9020602502]",
+    "lat": 29.2845806,
+    "lon": 77.5660615
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602602",
+    "school_name": "JHS MANDAWLI KADEAR [9020602602]",
+    "lat": 29.2752476,
+    "lon": 77.5922085
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603802",
+    "school_name": "JHS JOGIYAKHERA [9020603802]",
+    "lat": 29.294117,
+    "lon": 77.3819685
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604702",
+    "school_name": "JHS MANDVARA [9020604702]",
+    "lat": 29.3028985,
+    "lon": 77.4431913
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020705803",
+    "school_name": "JHS KHEDA MASTAN [9020705803]",
+    "lat": 29.3460786,
+    "lon": 77.3804274
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020702903",
+    "school_name": "JHS KARUDA MAHAJAN [9020702903]",
+    "lat": 29.3589431,
+    "lon": 77.3923763
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604903",
+    "school_name": "JHS MO.PUR RAISINGH [9020604903]",
+    "lat": 29.3529964,
+    "lon": 77.457999
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600402",
+    "school_name": "JHS MINDKALI [9020600402]",
+    "lat": 29.2352037,
+    "lon": 77.4469784
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600906",
+    "school_name": "JHS NAGWA [9020600906]",
+    "lat": 29.2022331,
+    "lon": 77.499482
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603603",
+    "school_name": "JHS PARASAULI [9020603603]",
+    "lat": 29.2793213,
+    "lon": 77.3749702
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020702802",
+    "school_name": "JHS SHARNAWLI [9020702802]",
+    "lat": 29.3359956,
+    "lon": 77.3553286
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020701603",
+    "school_name": "JHS RAJPUR CHAHAJPUR [9020701603]",
+    "lat": 29.2997278,
+    "lon": 77.361993
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604003",
+    "school_name": "JHS SARAI [9020604003]",
+    "lat": 29.3045945,
+    "lon": 77.4154277
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601603",
+    "school_name": "JHS SHAH DABBAR [9020601603]",
+    "lat": 29.3187373,
+    "lon": 77.5186795
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601902",
+    "school_name": "JHS SULTANPUR [9020601902]",
+    "lat": 29.3248559,
+    "lon": 77.5083733
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604602",
+    "school_name": "JHS RAIPUR ATERNA [9020604602]",
+    "lat": 29.320592,
+    "lon": 77.4218099
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602203",
+    "school_name": "JHS TANDA MAJRA [9020602203]",
+    "lat": 29.2739364,
+    "lon": 77.5296901
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604803",
+    "school_name": "JHS SHAFIPUR PATTI [9020604803]",
+    "lat": 29.3051546,
+    "lon": 77.4795246
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604906",
+    "school_name": "JHS SIKARPUR [9020604906]",
+    "lat": 29.3701767,
+    "lon": 77.4888606
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602403",
+    "school_name": "JHS TODA [9020602403]",
+    "lat": 29.2718867,
+    "lon": 77.5514887
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602103",
+    "school_name": "JHS VAILEE [9020602103]",
+    "lat": 29.2694405,
+    "lon": 77.5191249
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601202",
+    "school_name": "JHS UKAWLI [9020601202]",
+    "lat": 29.2657268,
+    "lon": 77.4911687
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020702603",
+    "school_name": "KANYA JHS FUGAN [9020702603]",
+    "lat": 29.3290555,
+    "lon": 77.3835815
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020701801",
+    "school_name": "KAMARUDDIN NAGAR-1 [9020701801]",
+    "lat": 29.2688132,
+    "lon": 77.3740701
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602501",
+    "school_name": "KALYANPUR [9020602501]",
+    "lat": 29.2867288,
+    "lon": 77.5597397
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020702902",
+    "school_name": "KARUDAMAHAJAAN-2 [9020702902]",
+    "lat": 29.3602314,
+    "lon": 77.3886045
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604501",
+    "school_name": "KHANPUR [9020604501]",
+    "lat": 29.3414554,
+    "lon": 77.4849123
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603302",
+    "school_name": "JHS VIGYANA [9020603302]",
+    "lat": 29.2746941,
+    "lon": 77.4463529
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020705703",
+    "school_name": "KANYA JHS KHARAD [9020705703]",
+    "lat": 29.3635979,
+    "lon": 77.4126399
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020701502",
+    "school_name": "KANYA JHS HARIYA KHEDA [9020701502]",
+    "lat": 29.2757023,
+    "lon": 77.3408774
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020705701",
+    "school_name": "KHARAD-1 [9020705701]",
+    "lat": 29.3616541,
+    "lon": 77.4123608
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020705702",
+    "school_name": "KHARAD-2 [9020705702]",
+    "lat": 29.352352,
+    "lon": 77.4219658
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020703001",
+    "school_name": "KHARADMAJRA [9020703001]",
+    "lat": 29.3826219,
+    "lon": 77.4177107
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603202",
+    "school_name": "KURALSI-2 [9020603202]",
+    "lat": 29.2629476,
+    "lon": 77.4056491
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020605202",
+    "school_name": "KURAWA-2 [9020605202]",
+    "lat": 29.3490938,
+    "lon": 77.4327255
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600801",
+    "school_name": "KURTHAL-1 [9020600801]",
+    "lat": 29.2310232,
+    "lon": 77.4873378
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603401",
+    "school_name": "LOI [9020603401]",
+    "lat": 29.3155007,
+    "lon": 77.4051666
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020705801",
+    "school_name": "KHEDA MASTAN-1 [9020705801]",
+    "lat": 29.348447,
+    "lon": 77.3810699
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020605101",
+    "school_name": "KHERIGANI [9020605101]",
+    "lat": 29.342825,
+    "lon": 77.4460339
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020705802",
+    "school_name": "KHEDA MASTAN-2 [9020705802]",
+    "lat": 29.3460804,
+    "lon": 77.3797076
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600802",
+    "school_name": "KURTHAL-2 [9020600802]",
+    "lat": 29.2353449,
+    "lon": 77.4872257
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603201",
+    "school_name": "KURALSI-1 [9020603201]",
+    "lat": 29.2631088,
+    "lon": 77.4054679
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604202",
+    "school_name": "LUHSANA-2 [9020604202]",
+    "lat": 29.3126685,
+    "lon": 77.4589031
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601701",
+    "school_name": "MADINPUR [9020601701]",
+    "lat": 29.3092777,
+    "lon": 77.5103575
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604901",
+    "school_name": "MOHD.PUR RAISINGH-1 [9020604901]",
+    "lat": 29.3524583,
+    "lon": 77.45757
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604902",
+    "school_name": "MOHD.PUR RAISINGH-2 [9020604902]",
+    "lat": 29.3431283,
+    "lon": 77.4459015
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600601",
+    "school_name": "P.S.BADKATA [9020600601]",
+    "lat": 29.2540967,
+    "lon": 77.4664326
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603001",
+    "school_name": "NASIRPUR [9020603001]",
+    "lat": 29.2556925,
+    "lon": 77.5165442
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600101",
+    "school_name": "P.S.BUDHANA-1 [9020600101]",
+    "lat": 29.2856696,
+    "lon": 77.4778035
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600705",
+    "school_name": "P.S.ETAWA-2 [9020600705]",
+    "lat": 29.2192351,
+    "lon": 77.4793391
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601401",
+    "school_name": "P.S.MAHALJANA [9020601401]",
+    "lat": 29.2431279,
+    "lon": 77.5024638
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600107",
+    "school_name": "P.S. BUDHANA-3 [9020600107]",
+    "lat": 29.2886054,
+    "lon": 77.4711662
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602703",
+    "school_name": "P.S.-2 HUSAINABAD [9020602703]",
+    "lat": 29.2477121,
+    "lon": 77.5593473
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600201",
+    "school_name": "P.S.BITAWDHA-1 [9020600201]",
+    "lat": 29.2280405,
+    "lon": 77.467668
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600301",
+    "school_name": "P.S.BADAWDA-1 [9020600301]",
+    "lat": 29.2463063,
+    "lon": 77.4445599
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600202",
+    "school_name": "P.S.BITAWDHA-2 [9020600202]",
+    "lat": 29.2413382,
+    "lon": 77.4675082
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600302",
+    "school_name": "P.S.BADAWDA-2 [9020600302]",
+    "lat": 29.2474453,
+    "lon": 77.4377463
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603601",
+    "school_name": "PARASAULI-1 [9020603601]",
+    "lat": 29.2764161,
+    "lon": 77.3781995
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602301",
+    "school_name": "RASULPUR DABHERI [9020602301]",
+    "lat": 29.2872586,
+    "lon": 77.5376142
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020604802",
+    "school_name": "SHAFIPUR PATTI NO. 2 [9020604802]",
+    "lat": 29.2935255,
+    "lon": 77.4719638
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601601",
+    "school_name": "SHAHDABBAR-1 [9020601601]",
+    "lat": 29.3179315,
+    "lon": 77.5214398
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020601602",
+    "school_name": "SHAHDABBAR-2 [9020601602]",
+    "lat": 29.3152675,
+    "lon": 77.5186394
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602801",
+    "school_name": "RIYAVLI NAGLA [9020602801]",
+    "lat": 29.2311752,
+    "lon": 77.5452828
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602901",
+    "school_name": "RIYAWALI [9020602901]",
+    "lat": 29.2406323,
+    "lon": 77.5280838
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603602",
+    "school_name": "PARASAULI-2 [9020603602]",
+    "lat": 29.2820715,
+    "lon": 77.3805633
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020605401",
+    "school_name": "SHIKARPUR [9020605401]",
+    "lat": 29.371238,
+    "lon": 77.4854333
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020600501",
+    "school_name": "P.S.SATHERI [9020600501]",
+    "lat": 29.26234,
+    "lon": 77.450705
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020701601",
+    "school_name": "RAJPUR CHHAJPUR-1 [9020701601]",
+    "lat": 29.2922912,
+    "lon": 77.3528907
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020701602",
+    "school_name": "RAJPUR CHHAJPUR-2 [9020701602]",
+    "lat": 29.3100602,
+    "lon": 77.356669
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602201",
+    "school_name": "TANDAMAJRA-1 [9020602201]",
+    "lat": 29.2701227,
+    "lon": 77.5274847
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305401",
+    "school_name": "BALWAKHERI-1 [9020305401]",
+    "lat": 29.6127996,
+    "lon": 77.5039439
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602101",
+    "school_name": "VAILI-1 [9020602101]",
+    "lat": 29.2705159,
+    "lon": 77.5115989
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020603301",
+    "school_name": "VIGYANA [9020603301]",
+    "lat": 29.2722215,
+    "lon": 77.4364867
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300902",
+    "school_name": "BHADHAI KHUARD-2 [9020300902]",
+    "lat": 29.5460325,
+    "lon": 77.6557027
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020304301",
+    "school_name": "BIRALSI-1 [9020304301]",
+    "lat": 29.5638297,
+    "lon": 77.5112405
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602401",
+    "school_name": "TODA-1 [9020602401]",
+    "lat": 29.2719029,
+    "lon": 77.5515079
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602102",
+    "school_name": "VAILI-2 [9020602102]",
+    "lat": 29.2676055,
+    "lon": 77.5148244
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302003",
+    "school_name": "AMIGARH [9020302003]",
+    "lat": 29.5278222,
+    "lon": 77.6063492
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020304201",
+    "school_name": "AKBARGARH [9020304201]",
+    "lat": 29.5625389,
+    "lon": 77.5407104
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602202",
+    "school_name": "TANDAMAJRA-2 [9020602202]",
+    "lat": 29.2741994,
+    "lon": 77.529744
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "BUDHANA",
+    "school_id": "9020602402",
+    "school_name": "TODA-2 [9020602402]",
+    "lat": 29.270135,
+    "lon": 77.5492239
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302301",
+    "school_name": "HAKIM PURA [9020302301]",
+    "lat": 29.530085,
+    "lon": 77.5897862
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020304701",
+    "school_name": "HARNAKI [9020304701]",
+    "lat": 29.5599095,
+    "lon": 77.4813037
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300103",
+    "school_name": "JHS AAKHLOR [9020300103]",
+    "lat": 29.5772272,
+    "lon": 77.6658096
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020304503",
+    "school_name": "GYANAMAZRA-2 [9020304503]",
+    "lat": 29.586911,
+    "lon": 77.4975594
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020301101",
+    "school_name": "DEEDA HERI [9020301101]",
+    "lat": 29.5174816,
+    "lon": 77.6781176
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020301902",
+    "school_name": "JHS ALAWAL PUR [9020301902]",
+    "lat": 29.5599517,
+    "lon": 77.6191311
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302102",
+    "school_name": "DADHERU KALAN-2 [9020302102]",
+    "lat": 29.4951654,
+    "lon": 77.6281074
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302101",
+    "school_name": "DADHERU KALAN-1 [9020302101]",
+    "lat": 29.5039131,
+    "lon": 77.6274264
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020301201",
+    "school_name": "HOSHIAR PUR [9020301201]",
+    "lat": 29.5561426,
+    "lon": 77.6574869
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020303601",
+    "school_name": "GHISUKHERA [9020303601]",
+    "lat": 29.5770035,
+    "lon": 77.6016465
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305901",
+    "school_name": "INDRAGARH [9020305901]",
+    "lat": 29.6140042,
+    "lon": 77.4902689
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302201",
+    "school_name": "DADHERU KHURD [9020302201]",
+    "lat": 29.4976541,
+    "lon": 77.6348772
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020303504",
+    "school_name": "JHS CHOKRA [9020303504]",
+    "lat": 29.5908424,
+    "lon": 77.5818221
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305502",
+    "school_name": "JHS BUDHKHERA [9020305502]",
+    "lat": 29.6253458,
+    "lon": 77.5665355
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020301003",
+    "school_name": "JHS DEHCHAND [9020301003]",
+    "lat": 29.5793886,
+    "lon": 77.6176724
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305702",
+    "school_name": "JHS CHHIMAU [9020305702]",
+    "lat": 29.6154077,
+    "lon": 77.5588968
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305302",
+    "school_name": "JHS ALIPURA [9020305302]",
+    "lat": 29.6227324,
+    "lon": 77.494329
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300903",
+    "school_name": "JHS BADHAYEEKHURD [9020300903]",
+    "lat": 29.5598318,
+    "lon": 77.6652449
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300402",
+    "school_name": "JHS BANNAGAR [9020300402]",
+    "lat": 29.5304868,
+    "lon": 77.687075
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020304505",
+    "school_name": "JHS GYANAMAZRA [9020304505]",
+    "lat": 29.5872027,
+    "lon": 77.4975964
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300303",
+    "school_name": "JHS BARKALI [9020300303]",
+    "lat": 29.5546747,
+    "lon": 77.6803754
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020304402",
+    "school_name": "JHS BHAMELA [9020304402]",
+    "lat": 29.5224069,
+    "lon": 77.5166867
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020304602",
+    "school_name": "JHS GUNYAZUDDI [9020304602]",
+    "lat": 29.5772216,
+    "lon": 77.5183013
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020303004",
+    "school_name": "JHS HAIBAT PUR [9020303004]",
+    "lat": 29.5097096,
+    "lon": 77.6025941
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020301302",
+    "school_name": "JHS JAT NAGLA [9020301302]",
+    "lat": 29.5392126,
+    "lon": 77.6716425
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020303302",
+    "school_name": "JHS MAHABALIPUR [9020303302]",
+    "lat": 29.5418399,
+    "lon": 77.5690519
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020303103",
+    "school_name": "JHS KHUSRO PUR [9020303103]",
+    "lat": 29.5129329,
+    "lon": 77.5789678
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020303202",
+    "school_name": "JHS KULHERI [9020303202]",
+    "lat": 29.5306745,
+    "lon": 77.5537072
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302403",
+    "school_name": "JHS LAKADSANDHA [9020302403]",
+    "lat": 29.4877046,
+    "lon": 77.6504211
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020301602",
+    "school_name": "JHS KASIYARA [9020301602]",
+    "lat": 29.5433361,
+    "lon": 77.6389671
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020304003",
+    "school_name": "JHS NAGLA RAI [9020304003]",
+    "lat": 29.5523965,
+    "lon": 77.5681722
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020306002",
+    "school_name": "JHS KANHAHERI [9020306002]",
+    "lat": 29.5877407,
+    "lon": 77.5165484
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302604",
+    "school_name": "JHS KHANJA PUR [9020302604]",
+    "lat": 29.4685412,
+    "lon": 77.6695397
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020306103",
+    "school_name": "JHS KAYAMPUR [9020306103]",
+    "lat": 29.6276245,
+    "lon": 77.5438064
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302503",
+    "school_name": "JHS LUHARIKHURD [9020302503]",
+    "lat": 29.5242728,
+    "lon": 77.6251025
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300504",
+    "school_name": "JHS MALIRA [9020300504]",
+    "lat": 29.5406334,
+    "lon": 77.7078275
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020303402",
+    "school_name": "JHS NIRDHANA [9020303402]",
+    "lat": 29.5085189,
+    "lon": 77.6051008
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020301501",
+    "school_name": "KACHOLI [9020301501]",
+    "lat": 29.5245098,
+    "lon": 77.6558516
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020301803",
+    "school_name": "JHS SAIDPUR KALAN [9020301803]",
+    "lat": 29.5500957,
+    "lon": 77.6337449
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020304103",
+    "school_name": "JHS PAWTI KHURD [9020304103]",
+    "lat": 29.5938239,
+    "lon": 77.6323128
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020301401",
+    "school_name": "KALLAR PUR [9020301401]",
+    "lat": 29.5171682,
+    "lon": 77.6591604
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300703",
+    "school_name": "JHS SADPUR [9020300703]",
+    "lat": 29.5546907,
+    "lon": 77.709215
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020301703",
+    "school_name": "JHS RASULPUR [9020301703]",
+    "lat": 29.5358978,
+    "lon": 77.6359149
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305203",
+    "school_name": "JHS SIKANDER PUR [9020305203]",
+    "lat": 29.5679202,
+    "lon": 77.5475865
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020304903",
+    "school_name": "JHS NYAMU [9020304903]",
+    "lat": 29.5873317,
+    "lon": 77.5485073
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305102",
+    "school_name": "JHS RONI HARJIPUR [9020305102]",
+    "lat": 29.5459185,
+    "lon": 77.4951494
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302605",
+    "school_name": "JHS RUKANPUR [9020302605]",
+    "lat": 29.4759278,
+    "lon": 77.6603831
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305002",
+    "school_name": "JHS PIPALSHAH [9020305002]",
+    "lat": 29.5438594,
+    "lon": 77.5307126
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300803",
+    "school_name": "KANYA JHS BADHAYEEKALA [9020300803]",
+    "lat": 29.5623948,
+    "lon": 77.6410181
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305601",
+    "school_name": "PS BADH [9020305601]",
+    "lat": 29.6077353,
+    "lon": 77.4969039
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300401",
+    "school_name": "PS BANNAGAR [9020300401]",
+    "lat": 29.5250491,
+    "lon": 77.6864303
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302401",
+    "school_name": "LAKARSANDHA [9020302401]",
+    "lat": 29.491346,
+    "lon": 77.6513446
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305001",
+    "school_name": "PIPALSHAH [9020305001]",
+    "lat": 29.539694,
+    "lon": 77.5243551
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020303602",
+    "school_name": "KANYA JHS GHISSUKHERA [9020303602]",
+    "lat": 29.5754351,
+    "lon": 77.6036684
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305402",
+    "school_name": "PS BALWAKHERI-2 [9020305402]",
+    "lat": 29.6093695,
+    "lon": 77.5065813
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305803",
+    "school_name": "PS ALAMGEERPUR [9020305803]",
+    "lat": 29.6185843,
+    "lon": 77.5270504
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020303801",
+    "school_name": "KUTESRA [9020303801]",
+    "lat": 29.6047486,
+    "lon": 77.6059766
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020304303",
+    "school_name": "KANYA JHS BIRALSI [9020304303]",
+    "lat": 29.5694814,
+    "lon": 77.5069397
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020303905",
+    "school_name": "KANYA JHS MUTHURA [9020303905]",
+    "lat": 29.562594,
+    "lon": 77.5791915
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020304801",
+    "school_name": "MANGANPUR [9020304801]",
+    "lat": 29.5495409,
+    "lon": 77.4847163
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300101",
+    "school_name": "PS AAKHLAUR [9020300101]",
+    "lat": 29.5771721,
+    "lon": 77.6656356
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305802",
+    "school_name": "PS DUDHLI--2 [9020305802]",
+    "lat": 29.6065946,
+    "lon": 77.5347811
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020306401",
+    "school_name": "PS DALEEPPURA [9020306401]",
+    "lat": 29.552759,
+    "lon": 77.6239191
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020303701",
+    "school_name": "PS KASOLI-1 [9020303701]",
+    "lat": 29.6026296,
+    "lon": 77.5705485
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305801",
+    "school_name": "PS DUDHLI-1 [9020305801]",
+    "lat": 29.6063071,
+    "lon": 77.5347502
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300205",
+    "school_name": "PS BEGAMPUR [9020300205]",
+    "lat": 29.5738642,
+    "lon": 77.6927085
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300202",
+    "school_name": "PS BEHERI-2 [9020300202]",
+    "lat": 29.563049,
+    "lon": 77.6881485
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302001",
+    "school_name": "PS CHARTHAWAL-1 [9020302001]",
+    "lat": 29.5447795,
+    "lon": 77.5902187
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300501",
+    "school_name": "PS MALIRA-1 [9020300501]",
+    "lat": 29.5411701,
+    "lon": 77.7017942
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300201",
+    "school_name": "PS BEHERI-1 [9020300201]",
+    "lat": 29.5702587,
+    "lon": 77.6813495
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302204",
+    "school_name": "PS KISHANPURA DADHERU [9020302204]",
+    "lat": 29.5371178,
+    "lon": 77.6167606
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302002",
+    "school_name": "PS CHARTHAWA-2 [9020302002]",
+    "lat": 29.5459638,
+    "lon": 77.58612
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020303502",
+    "school_name": "PS CHOKRA -2 [9020303502]",
+    "lat": 29.5870609,
+    "lon": 77.5803583
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020306201",
+    "school_name": "PS PILAKHNI [9020306201]",
+    "lat": 29.5937739,
+    "lon": 77.5112405
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021208201",
+    "school_name": "AHARODA [9021208201]",
+    "lat": 29.2927236,
+    "lon": 77.8419096
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300602",
+    "school_name": "PS ROHANA KALAN-2 [9020300602]",
+    "lat": 29.5920932,
+    "lon": 77.6986555
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205302",
+    "school_name": "ALAMPUR [9021205302]",
+    "lat": 29.3221892,
+    "lon": 78.0075755
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302801",
+    "school_name": "SAID NAGLA [9020302801]",
+    "lat": 29.5234765,
+    "lon": 77.6423653
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300502",
+    "school_name": "PS MALIRA-2 [9020300502]",
+    "lat": 29.5371363,
+    "lon": 77.6964373
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302901",
+    "school_name": "SINGALPUR [9020302901]",
+    "lat": 29.5024263,
+    "lon": 77.6115227
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020302701",
+    "school_name": "SALEM PUR [9020302701]",
+    "lat": 29.4818195,
+    "lon": 77.6582559
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020300605",
+    "school_name": "PS ROHANA KHURD [9020300605]",
+    "lat": 29.5866236,
+    "lon": 77.7008738
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305106",
+    "school_name": "RONIHERJI PUR-2 [9020305106]",
+    "lat": 29.5448723,
+    "lon": 77.4908703
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020306301",
+    "school_name": "PS TANDA [9020306301]",
+    "lat": 29.5925518,
+    "lon": 77.4968869
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "CHARTHAWAL",
+    "school_id": "9020305101",
+    "school_name": "RONIHARJIPUR-1 [9020305101]",
+    "lat": 29.5460229,
+    "lon": 77.4938079
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202001",
+    "school_name": "CHUDIYALA [9021202001]",
+    "lat": 29.2955117,
+    "lon": 77.89634
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204201",
+    "school_name": "GANGDASPUR [9021204201]",
+    "lat": 29.3790303,
+    "lon": 77.9804674
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205203",
+    "school_name": "BAHADARPUR [9021205203]",
+    "lat": 29.2893211,
+    "lon": 78.0487799
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202201",
+    "school_name": "GADHI JANSATH [9021202201]",
+    "lat": 29.3124487,
+    "lon": 77.8565537
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205801",
+    "school_name": "ALLU WALA [9021205801]",
+    "lat": 29.3349838,
+    "lon": 78.0333774
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205902",
+    "school_name": "FARIDPUR [9021205902]",
+    "lat": 29.3018867,
+    "lon": 78.0599682
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202302",
+    "school_name": "DHASARI-2 [9021202302]",
+    "lat": 29.3574186,
+    "lon": 77.8808521
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204502",
+    "school_name": "BHOOMMA-2 [9021204502]",
+    "lat": 29.2618112,
+    "lon": 77.9389227
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201301",
+    "school_name": "BHALERI [9021201301]",
+    "lat": 29.3337214,
+    "lon": 77.8427531
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200401",
+    "school_name": "DAHKHERI [9021200401]",
+    "lat": 29.4053659,
+    "lon": 77.8181526
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021206401",
+    "school_name": "GHATAYAN-1 [9021206401]",
+    "lat": 29.2342069,
+    "lon": 77.8711898
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021206402",
+    "school_name": "GHATAYAN-2 [9021206402]",
+    "lat": 29.2344146,
+    "lon": 77.8741171
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201701",
+    "school_name": "GUJARHERI [9021201701]",
+    "lat": 29.3169867,
+    "lon": 77.865345
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021206501",
+    "school_name": "GHATAYAN-3 [9021206501]",
+    "lat": 29.2277438,
+    "lon": 77.869367
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204802",
+    "school_name": "HASHIMPUR-2 [9021204802]",
+    "lat": 29.2557829,
+    "lon": 77.9760741
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204001",
+    "school_name": "ISHAQWALA [9021204001]",
+    "lat": 29.3456276,
+    "lon": 78.0069848
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204002",
+    "school_name": "ISHAQWALA MATA FARM [9021204002]",
+    "lat": 29.34574,
+    "lon": 78.007015
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203602",
+    "school_name": "JARWAR KATIYA-2 [9021203602]",
+    "lat": 29.3564785,
+    "lon": 77.9415457
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021206001",
+    "school_name": "JEEVAN PURI [9021206001]",
+    "lat": 29.3694561,
+    "lon": 78.0575469
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021208401",
+    "school_name": "JANSATH-1 [9021208401]",
+    "lat": 29.3235044,
+    "lon": 77.850128
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200302",
+    "school_name": "GJHS BEHRHASSA [9021200302]",
+    "lat": 29.4076718,
+    "lon": 77.8085197
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203301",
+    "school_name": "JAMALPUR BANGAR [9021203301]",
+    "lat": 29.3184892,
+    "lon": 77.9711882
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205901",
+    "school_name": "HANSAWALA [9021205901]",
+    "lat": 29.3352597,
+    "lon": 78.0336882
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201001",
+    "school_name": "JANDHERI-1 [9021201001]",
+    "lat": 29.3481532,
+    "lon": 77.7970845
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201103",
+    "school_name": "JHAL CHITAURA [9021201103]",
+    "lat": 29.3592013,
+    "lon": 77.7981782
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202002",
+    "school_name": "JHS CHUDIYALA [9021202002]",
+    "lat": 29.2951426,
+    "lon": 77.8964501
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202303",
+    "school_name": "JHS DHASARI [9021202303]",
+    "lat": 29.3584579,
+    "lon": 77.8804949
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201102",
+    "school_name": "JHS CHITAURA [9021201102]",
+    "lat": 29.3579617,
+    "lon": 77.8101333
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203904",
+    "school_name": "JHS DEVAL [9021203904]",
+    "lat": 29.3468562,
+    "lon": 78.0040189
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207902",
+    "school_name": "JHS BAHADURPUR MANFORA [9021207902]",
+    "lat": 29.2513583,
+    "lon": 77.8630589
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204503",
+    "school_name": "JHS BHOOMA [9021204503]",
+    "lat": 29.263812,
+    "lon": 77.9401325
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205202",
+    "school_name": "JHS HUSAINPUR KHADAR [9021205202]",
+    "lat": 29.2920425,
+    "lon": 78.0495047
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021206803",
+    "school_name": "JHS KASAMPUR BHOOMMA [9021206803]",
+    "lat": 29.2447516,
+    "lon": 77.8997825
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201003",
+    "school_name": "JHS JANDHERI [9021201003]",
+    "lat": 29.3441233,
+    "lon": 77.7939943
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203002",
+    "school_name": "JHS JATWADA [9021203002]",
+    "lat": 29.3441649,
+    "lon": 77.9014748
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021208403",
+    "school_name": "JHS JANSATH [9021208403]",
+    "lat": 29.3345185,
+    "lon": 77.8493622
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205602",
+    "school_name": "JHS JALALPUR NEELA [9021205602]",
+    "lat": 29.2577588,
+    "lon": 78.0413347
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021206003",
+    "school_name": "JHS JEEVAN PURI [9021206003]",
+    "lat": 29.3732494,
+    "lon": 78.0585958
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207003",
+    "school_name": "JHG NAGALA KHEPAR [9021207003]",
+    "lat": 29.224043,
+    "lon": 77.9158529
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204703",
+    "school_name": "JHS KHERISARAY [9021204703]",
+    "lat": 29.2544412,
+    "lon": 77.9386295
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207603",
+    "school_name": "JHS NAGLI MAHASINGH [9021207603]",
+    "lat": 29.2459755,
+    "lon": 77.8473021
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201903",
+    "school_name": "JHS MEHLAKI [9021201903]",
+    "lat": 29.2937467,
+    "lon": 77.8641656
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207303",
+    "school_name": "JHS MEERAPUR DALPAT [9021207303]",
+    "lat": 29.2713686,
+    "lon": 77.8217602
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203103",
+    "school_name": "JHS KHUJERA [9021203103]",
+    "lat": 29.3627593,
+    "lon": 77.9107589
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207802",
+    "school_name": "JHS MANTORI [9021207802]",
+    "lat": 29.2607313,
+    "lon": 77.8320625
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207402",
+    "school_name": "JHS NAYA GANW FAIZABAD [9021207402]",
+    "lat": 29.2873995,
+    "lon": 77.8460718
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200502",
+    "school_name": "JHS KATKA [9021200502]",
+    "lat": 29.3816119,
+    "lon": 77.831082
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200702",
+    "school_name": "JHS NAGALA MUBARIK [9021200702]",
+    "lat": 29.3734097,
+    "lon": 77.8143421
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205402",
+    "school_name": "JHS RAHRWA LALPUR [9021205402]",
+    "lat": 29.2762698,
+    "lon": 78.0692231
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200804",
+    "school_name": "JHS KAWAL [9021200804]",
+    "lat": 29.3573609,
+    "lon": 77.8258283
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202902",
+    "school_name": "JHS SIKANDARPUR [9021202902]",
+    "lat": 29.3167995,
+    "lon": 77.9644066
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203202",
+    "school_name": "JHS SIKHREDA [9021203202]",
+    "lat": 29.3092265,
+    "lon": 77.96583
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201603",
+    "school_name": "JHS TALDA [9021201603]",
+    "lat": 29.3310903,
+    "lon": 77.8665629
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021208003",
+    "school_name": "JHS TIRAULA [9021208003]",
+    "lat": 29.266096,
+    "lon": 77.8712071
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205303",
+    "school_name": "JHS SYALI [9021205303]",
+    "lat": 29.315878,
+    "lon": 78.0353921
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207203",
+    "school_name": "JHS TISANG [9021207203]",
+    "lat": 29.2722546,
+    "lon": 77.8486987
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200202",
+    "school_name": "JHS SIKHERA [9021200202]",
+    "lat": 29.39359,
+    "lon": 77.7874283
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200902",
+    "school_name": "JHS RATAUR [9021200902]",
+    "lat": 29.347887,
+    "lon": 77.8130317
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207702",
+    "school_name": "JHS SAIDIPUR RAJU [9021207702]",
+    "lat": 29.2569056,
+    "lon": 77.8377071
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203503",
+    "school_name": "JHS TANDERA [9021203503]",
+    "lat": 29.37207,
+    "lon": 77.9354912
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205002",
+    "school_name": "JHS TIKAULA [9021205002]",
+    "lat": 29.2709899,
+    "lon": 77.9876048
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201202",
+    "school_name": "KANYA JHS PIMAURA [9021201202]",
+    "lat": 29.3641041,
+    "lon": 77.8488479
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204301",
+    "school_name": "KAITHORA [9021204301]",
+    "lat": 29.287461,
+    "lon": 77.960871
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200501",
+    "school_name": "KATKA [9021200501]",
+    "lat": 29.3840578,
+    "lon": 77.8276968
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200803",
+    "school_name": "KANYA JHS KAWAL [9021200803]",
+    "lat": 29.3573609,
+    "lon": 77.8258283
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021206902",
+    "school_name": "JHS TULHERI [9021206902]",
+    "lat": 29.2333754,
+    "lon": 77.902717
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202502",
+    "school_name": "KANYA JHS SAMBHALEHRA [9021202502]",
+    "lat": 29.3279711,
+    "lon": 77.9183525
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201503",
+    "school_name": "KANYA JHS SALARPUR [9021201503]",
+    "lat": 29.3151866,
+    "lon": 77.891925
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203404",
+    "school_name": "KANYA JHS KASAMPUR KHOLA [9021203404]",
+    "lat": 29.3389944,
+    "lon": 77.9922438
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203901",
+    "school_name": "KAILAPUR JASMOR [9021203901]",
+    "lat": 29.3352909,
+    "lon": 77.9874169
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200801",
+    "school_name": "KAWAL-1 [9021200801]",
+    "lat": 29.3554476,
+    "lon": 77.82833
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204803",
+    "school_name": "KANYA JHS HASHIMPUR [9021204803]",
+    "lat": 29.2366163,
+    "lon": 77.9911733
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200101",
+    "school_name": "MANDAURA [9021200101]",
+    "lat": 29.3858783,
+    "lon": 77.8102067
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204702",
+    "school_name": "KHERISARAY-2 [9021204702]",
+    "lat": 29.2501617,
+    "lon": 77.94104
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201801",
+    "school_name": "KHALWARA [9021201801]",
+    "lat": 29.3047924,
+    "lon": 77.8573192
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204701",
+    "school_name": "KHERISARAY-1 [9021204701]",
+    "lat": 29.2474109,
+    "lon": 77.9389112
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207101",
+    "school_name": "KUTUB PUR-1 [9021207101]",
+    "lat": 29.2675085,
+    "lon": 77.8983539
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207302",
+    "school_name": "MEERAPUR DALPAT-2 [9021207302]",
+    "lat": 29.271714,
+    "lon": 77.8238333
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200805",
+    "school_name": "MALAK PURA [9021200805]",
+    "lat": 29.3795331,
+    "lon": 77.8432082
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207102",
+    "school_name": "KUTUB PUR-2 [9021207102]",
+    "lat": 29.2866289,
+    "lon": 77.9158529
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021208301",
+    "school_name": "MIRAN PUR-1 [9021208301]",
+    "lat": 29.2896242,
+    "lon": 77.9369193
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205501",
+    "school_name": "MAHMOODPUR MUNGER [9021205501]",
+    "lat": 29.2953542,
+    "lon": 78.0308692
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021208302",
+    "school_name": "MIRAN PUR-2 [9021208302]",
+    "lat": 29.2914715,
+    "lon": 77.9441187
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021208303",
+    "school_name": "MIRAN PUR-3 [9021208303]",
+    "lat": 29.2792224,
+    "lon": 77.9483435
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202601",
+    "school_name": "MUJHERA [9021202601]",
+    "lat": 29.3006393,
+    "lon": 77.9285993
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207501",
+    "school_name": "MUSTFA BAD [9021207501]",
+    "lat": 29.2848234,
+    "lon": 77.8343434
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207602",
+    "school_name": "NAGALI MAHASINGH-2 [9021207602]",
+    "lat": 29.2465803,
+    "lon": 77.8484805
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202401",
+    "school_name": "NAI PURA [9021202401]",
+    "lat": 29.3606759,
+    "lon": 77.8653351
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200601",
+    "school_name": "NAGLA KABIR-1 [9021200601]",
+    "lat": 29.3727863,
+    "lon": 77.7993941
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204102",
+    "school_name": "NAYA GANV NIJAMPUR [9021204102]",
+    "lat": 29.4017388,
+    "lon": 77.9708312
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207601",
+    "school_name": "NAGALI MAHASINGH-1 [9021207601]",
+    "lat": 29.247315,
+    "lon": 77.8469631
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021200701",
+    "school_name": "NAGALA MUBARIK [9021200701]",
+    "lat": 29.3752132,
+    "lon": 77.8182867
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202101",
+    "school_name": "NARSINGHPUR [9021202101]",
+    "lat": 29.3022112,
+    "lon": 77.8870629
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204401",
+    "school_name": "MUKALLAM PURA -1 [9021204401]",
+    "lat": 29.2822656,
+    "lon": 77.9531439
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204601",
+    "school_name": "NAYAGAWAN BHUMA [9021204601]",
+    "lat": 29.261372,
+    "lon": 77.9251369
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204103",
+    "school_name": "JHS NIZAMPUR [9021204103]",
+    "lat": 29.3993676,
+    "lon": 77.9722589
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205601",
+    "school_name": "NILAJALAL PUR [9021205601]",
+    "lat": 29.2601992,
+    "lon": 78.0398491
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205701",
+    "school_name": "NAYAGAWAN KHADAR [9021205701]",
+    "lat": 29.2669894,
+    "lon": 78.029477
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205401",
+    "school_name": "RAHRWA LALPUR [9021205401]",
+    "lat": 29.2803271,
+    "lon": 78.0655255
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203603",
+    "school_name": "PS JARWAR [9021203603]",
+    "lat": 29.3519043,
+    "lon": 77.945255
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204101",
+    "school_name": "NIZAMPUR [9021204101]",
+    "lat": 29.3663552,
+    "lon": 78.0022349
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021204902",
+    "school_name": "PUTTHI IBRAHIMPUR-2 [9021204902]",
+    "lat": 29.2715267,
+    "lon": 77.9834667
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202503",
+    "school_name": "PS MAHMOODPUR [9021202503]",
+    "lat": 29.3304733,
+    "lon": 77.9183525
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021206101",
+    "school_name": "PRATHMIC VIDYALA AHAMADWALA [9021206101]",
+    "lat": 29.3369361,
+    "lon": 78.0283567
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021206701",
+    "school_name": "NOONI KHERA [9021206701]",
+    "lat": 29.2378337,
+    "lon": 77.8786018
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202501",
+    "school_name": "PS SAMBHALHERA [9021202501]",
+    "lat": 29.3242207,
+    "lon": 77.9220978
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205101",
+    "school_name": "RAM RAJ-1 [9021205101]",
+    "lat": 29.25558,
+    "lon": 78.0013617
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021208101",
+    "school_name": "RAJPUR KALAN-1 [9021208101]",
+    "lat": 29.2722585,
+    "lon": 77.8695863
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202801",
+    "school_name": "RASULPURGARHI [9021202801]",
+    "lat": 29.3015552,
+    "lon": 77.9540551
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021205102",
+    "school_name": "RAM RAJ-2 [9021205102]",
+    "lat": 29.2542424,
+    "lon": 78.0035273
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203502",
+    "school_name": "TENDERA-2 [9021203502]",
+    "lat": 29.3667419,
+    "lon": 77.9358482
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201502",
+    "school_name": "SALARPUR-2 [9021201502]",
+    "lat": 29.3194368,
+    "lon": 77.8881936
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203201",
+    "school_name": "SIKHRERA [9021203201]",
+    "lat": 29.3087193,
+    "lon": 77.965541
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203902",
+    "school_name": "RUMAL PURI [9021203902]",
+    "lat": 29.338935,
+    "lon": 77.9766733
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021208002",
+    "school_name": "TIROLA-2 [9021208002]",
+    "lat": 29.2631568,
+    "lon": 77.8682113
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021206601",
+    "school_name": "SOHANJHI-1 [9021206601]",
+    "lat": 29.2471007,
+    "lon": 77.8676545
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021203801",
+    "school_name": "SHIVPURI [9021203801]",
+    "lat": 29.321036,
+    "lon": 77.9816714
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201501",
+    "school_name": "SALARPUR-1 [9021201501]",
+    "lat": 29.3191602,
+    "lon": 77.8889313
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202901",
+    "school_name": "SIKENDERPUR [9021202901]",
+    "lat": 29.3265476,
+    "lon": 77.9494629
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201601",
+    "school_name": "TALRA-1 [9021201601]",
+    "lat": 29.333242,
+    "lon": 77.8722734
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207201",
+    "school_name": "TISANG-1 [9021207201]",
+    "lat": 29.2699511,
+    "lon": 77.8488095
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021207202",
+    "school_name": "TISANG-2 [9021207202]",
+    "lat": 29.2654925,
+    "lon": 77.8478142
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021409001",
+    "school_name": "ABHIPURA [9021409001]",
+    "lat": 29.3780212,
+    "lon": 77.7316502
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021201401",
+    "school_name": "WAZIDPUR KAWALI [9021201401]",
+    "lat": 29.3406295,
+    "lon": 77.856777
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "JANSATH",
+    "school_id": "9021202701",
+    "school_name": "WALI PURA [9021202701]",
+    "lat": 29.3018516,
+    "lon": 77.9403854
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407001",
+    "school_name": "BASAYACH [9021407001]",
+    "lat": 29.3042028,
+    "lon": 77.8283738
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400202",
+    "school_name": "BHAINSI-2 [9021400202]",
+    "lat": 29.3039478,
+    "lon": 77.7235682
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406701",
+    "school_name": "BHALWA [9021406701]",
+    "lat": 29.3026661,
+    "lon": 77.7992895
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402301",
+    "school_name": "BHAYANGI [9021402301]",
+    "lat": 29.2302844,
+    "lon": 77.7232105
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406802",
+    "school_name": "ANTWADA-2 [9021406802]",
+    "lat": 29.3125008,
+    "lon": 77.7887794
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400401",
+    "school_name": "AMBAR PUR [9021400401]",
+    "lat": 29.2981138,
+    "lon": 77.6747558
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406801",
+    "school_name": "ANTWADA-1 [9021406801]",
+    "lat": 29.3132571,
+    "lon": 77.7881418
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021401501",
+    "school_name": "BADSU [9021401501]",
+    "lat": 29.2676025,
+    "lon": 77.66865
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021405202",
+    "school_name": "ANTI-2 [9021405202]",
+    "lat": 29.2218003,
+    "lon": 77.8353544
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021409201",
+    "school_name": "BOPADA-1 [9021409201]",
+    "lat": 29.3541852,
+    "lon": 77.6985789
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407502",
+    "school_name": "BUADA KHURD [9021407502]",
+    "lat": 29.292025,
+    "lon": 77.7587131
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021401201",
+    "school_name": "DOODHLI [9021401201]",
+    "lat": 29.2463269,
+    "lon": 77.6997175
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406601",
+    "school_name": "CHINDAURA-1 [9021406601]",
+    "lat": 29.2840199,
+    "lon": 77.8172507
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408601",
+    "school_name": "DAULATPUR [9021408601]",
+    "lat": 29.3791249,
+    "lon": 77.7328116
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400702",
+    "school_name": "FULAT-2 [9021400702]",
+    "lat": 29.2816037,
+    "lon": 77.6943079
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408001",
+    "school_name": "DUDHAHERI-1 [9021408001]",
+    "lat": 29.3497463,
+    "lon": 77.7460728
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406201",
+    "school_name": "CHANDPURI [9021406201]",
+    "lat": 29.230167,
+    "lon": 77.7696875
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403301",
+    "school_name": "DAHAUR [9021403301]",
+    "lat": 29.2657271,
+    "lon": 77.7640085
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402002",
+    "school_name": "G. JHS BHOOP KHERI [9021402002]",
+    "lat": 29.2404232,
+    "lon": 77.6318659
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400801",
+    "school_name": "CHANDSINA [9021400801]",
+    "lat": 29.2905768,
+    "lon": 77.66607
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400403",
+    "school_name": "G. JHS AMBER PUR [9021400403]",
+    "lat": 29.3007331,
+    "lon": 77.673237
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408002",
+    "school_name": "DUDHAHERI-2 [9021408002]",
+    "lat": 29.3334758,
+    "lon": 77.7382427
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400710",
+    "school_name": "G. JHS FULAT [9021400710]",
+    "lat": 29.2810773,
+    "lon": 77.699396
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021401903",
+    "school_name": "G. JHS MUJAHID PUR [9021401903]",
+    "lat": 29.2467535,
+    "lon": 77.6351769
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403002",
+    "school_name": "GANGDHADI-2 [9021403002]",
+    "lat": 29.2764288,
+    "lon": 77.7582614
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408801",
+    "school_name": "GHSIPURA [9021408801]",
+    "lat": 29.3684415,
+    "lon": 77.7065401
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021405404",
+    "school_name": "J.H.S.CHHACHHARPUR [9021405404]",
+    "lat": 29.2218003,
+    "lon": 77.8353544
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408201",
+    "school_name": "JAHANGIR PUR [9021408201]",
+    "lat": 29.346173,
+    "lon": 77.7354556
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408901",
+    "school_name": "JAUHRA [9021408901]",
+    "lat": 29.3639471,
+    "lon": 77.7322109
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403402",
+    "school_name": "J.H.S. SHAHPUR [9021403402]",
+    "lat": 29.2629626,
+    "lon": 77.7325108
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021405901",
+    "school_name": "JASAULA [9021405901]",
+    "lat": 29.2184296,
+    "lon": 77.7922288
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021404701",
+    "school_name": "JANDHERI JATAAN [9021404701]",
+    "lat": 29.2339499,
+    "lon": 77.7782856
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406803",
+    "school_name": "JHS ANTWADA [9021406803]",
+    "lat": 29.3129193,
+    "lon": 77.7884065
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021401502",
+    "school_name": "JHS BADSU [9021401502]",
+    "lat": 29.2524919,
+    "lon": 77.6967361
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407003",
+    "school_name": "JHS BASAICH [9021407003]",
+    "lat": 29.3044967,
+    "lon": 77.8287763
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021409104",
+    "school_name": "JHS BEGARAJ PUR [9021409104]",
+    "lat": 29.3782707,
+    "lon": 77.6883199
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403802",
+    "school_name": "JHS BIHARIPUR [9021403802]",
+    "lat": 29.2596139,
+    "lon": 77.7697042
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406703",
+    "school_name": "JHS BHALWA [9021406703]",
+    "lat": 29.3012497,
+    "lon": 77.8046807
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400203",
+    "school_name": "JHS BHAINSI [9021400203]",
+    "lat": 29.3036771,
+    "lon": 77.7303668
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408402",
+    "school_name": "JHS BHATAURA [9021408402]",
+    "lat": 29.3718844,
+    "lon": 77.7857937
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407504",
+    "school_name": "JHS BUADA KALA [9021407504]",
+    "lat": 29.3085128,
+    "lon": 77.7563584
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406604",
+    "school_name": "JHS CHINDAURA [9021406604]",
+    "lat": 29.2860119,
+    "lon": 77.8143288
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021405703",
+    "school_name": "JHS CHAND SAMAND [9021405703]",
+    "lat": 29.2151107,
+    "lon": 77.7633064
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021409205",
+    "school_name": "JHS BOPADA [9021409205]",
+    "lat": 29.3542461,
+    "lon": 77.698301
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403303",
+    "school_name": "JHS DAHAUR [9021403303]",
+    "lat": 29.2631763,
+    "lon": 77.7618374
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400804",
+    "school_name": "JHS CHAND SINA [9021400804]",
+    "lat": 29.2723995,
+    "lon": 77.664887
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021404402",
+    "school_name": "JHS FAHEEM KURD [9021404402]",
+    "lat": 29.2489164,
+    "lon": 77.7894322
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408502",
+    "school_name": "JHS FAHEEMPUR KALAN [9021408502]",
+    "lat": 29.4089369,
+    "lon": 77.7693467
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021405302",
+    "school_name": "JHS GADAN PURA [9021405302]",
+    "lat": 29.2137328,
+    "lon": 77.843848
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402102",
+    "school_name": "JHS GHANSHYAM PURA [9021402102]",
+    "lat": 29.2793885,
+    "lon": 77.6297084
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407602",
+    "school_name": "JHS KHANJAHAN PUR [9021407602]",
+    "lat": 29.301095,
+    "lon": 77.771065
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406002",
+    "school_name": "JHS KADHLI [9021406002]",
+    "lat": 29.1966672,
+    "lon": 77.7897355
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021409302",
+    "school_name": "JHS KHANUPUR [9021409302]",
+    "lat": 29.3515778,
+    "lon": 77.7127726
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021404003",
+    "school_name": "JHS GALIB PUR [9021404003]",
+    "lat": 29.2463864,
+    "lon": 77.7929438
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021405102",
+    "school_name": "JHS KHANPUR [9021405102]",
+    "lat": 29.2312213,
+    "lon": 77.8332233
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021401003",
+    "school_name": "JHS LAHODADA [9021401003]",
+    "lat": 29.2568921,
+    "lon": 77.7015537
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403603",
+    "school_name": "JHS LAADPUR [9021403603]",
+    "lat": 29.2846085,
+    "lon": 77.7583971
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400502",
+    "school_name": "JHS KHEDI TAGAN [9021400502]",
+    "lat": 29.30724,
+    "lon": 77.6874194
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406902",
+    "school_name": "JHS MAKSUDABAD [9021406902]",
+    "lat": 29.3202726,
+    "lon": 77.8216846
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400602",
+    "school_name": "JHS MATHEDI [9021400602]",
+    "lat": 29.2949395,
+    "lon": 77.7189178
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408303",
+    "school_name": "JHS MANSURPUR [9021408303]",
+    "lat": 29.3643682,
+    "lon": 77.743241
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403503",
+    "school_name": "JHS MOHIUDDINPUR [9021403503]",
+    "lat": 29.2686371,
+    "lon": 77.7435986
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021404103",
+    "school_name": "JHS RASULPUR KAILORA [9021404103]",
+    "lat": 29.2796548,
+    "lon": 77.8086724
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408103",
+    "school_name": "JHS MOGHPUR [9021408103]",
+    "lat": 29.3586362,
+    "lon": 77.7700801
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407402",
+    "school_name": "JHS RASULPUR [9021407402]",
+    "lat": 29.33123,
+    "lon": 77.7630133
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400302",
+    "school_name": "JHS RAIPUR NAGALI [9021400302]",
+    "lat": 29.2930597,
+    "lon": 77.7155998
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406503",
+    "school_name": "JHS NIDHARI [9021406503]",
+    "lat": 29.3307042,
+    "lon": 77.8052037
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021401302",
+    "school_name": "JHS RAMPUR [9021401302]",
+    "lat": 29.2791254,
+    "lon": 77.6527175
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400104",
+    "school_name": "JHS NAVLA [9021400104]",
+    "lat": 29.3142827,
+    "lon": 77.6963783
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407803",
+    "school_name": "JHS SONTA [9021407803]",
+    "lat": 29.3377349,
+    "lon": 77.7423943
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407203",
+    "school_name": "JHS PALDI [9021407203]",
+    "lat": 29.2802225,
+    "lon": 77.7954462
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402803",
+    "school_name": "JHS TITAUDA [9021402803]",
+    "lat": 29.229875,
+    "lon": 77.7333313
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402402",
+    "school_name": "JHS TIGAI [9021402402]",
+    "lat": 29.2522349,
+    "lon": 77.7238532
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021405501",
+    "school_name": "KAILAWRA-1 [9021405501]",
+    "lat": 29.211771,
+    "lon": 77.8286874
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021900111",
+    "school_name": "KANYA JHS PAKKA BAGH [9021900111]",
+    "lat": 29.2828749,
+    "lon": 77.7291247
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021405502",
+    "school_name": "KAILAWRA-2 [9021405502]",
+    "lat": 29.211771,
+    "lon": 77.8286874
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021405801",
+    "school_name": "KAKRALA [9021405801]",
+    "lat": 29.214633,
+    "lon": 77.7639683
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021900112",
+    "school_name": "KANYA JHS KANOON GOYAN [9021900112]",
+    "lat": 29.2748166,
+    "lon": 77.7273417
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021405101",
+    "school_name": "KHANPUR [9021405101]",
+    "lat": 29.2312213,
+    "lon": 77.8332233
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400105",
+    "school_name": "KANYA JHS NAVLA [9021400105]",
+    "lat": 29.316593,
+    "lon": 77.6981673
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400903",
+    "school_name": "KANYA JHS SATHERI [9021400903]",
+    "lat": 29.2653591,
+    "lon": 77.6967361
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407702",
+    "school_name": "KANYA JHS TAJPUR [9021407702]",
+    "lat": 29.3247112,
+    "lon": 77.7721226
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021404601",
+    "school_name": "KHERI KURESH [9021404601]",
+    "lat": 29.2763326,
+    "lon": 77.8093753
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406501",
+    "school_name": "KHERA CHAUGAYAN [9021406501]",
+    "lat": 29.3283943,
+    "lon": 77.7868662
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402701",
+    "school_name": "KHERI RANGHDAN-1 [9021402701]",
+    "lat": 29.2307116,
+    "lon": 77.6980304
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408003",
+    "school_name": "LUHARA [9021408003]",
+    "lat": 29.3416904,
+    "lon": 77.7616912
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408301",
+    "school_name": "MANSURPUR-1 [9021408301]",
+    "lat": 29.3684414,
+    "lon": 77.7474151
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408701",
+    "school_name": "MANAVVARPUR KALAN [9021408701]",
+    "lat": 29.3699342,
+    "lon": 77.7339416
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403702",
+    "school_name": "LISAURA-2 [9021403702]",
+    "lat": 29.2777579,
+    "lon": 77.7764979
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021405601",
+    "school_name": "MEERAPUR KHURD [9021405601]",
+    "lat": 29.2321998,
+    "lon": 77.8397937
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406901",
+    "school_name": "MAKSUDABAD [9021406901]",
+    "lat": 29.3203902,
+    "lon": 77.8218662
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402501",
+    "school_name": "MADHKARIMPUR [9021402501]",
+    "lat": 29.2487314,
+    "lon": 77.7374391
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021404301",
+    "school_name": "KHOKNI [9021404301]",
+    "lat": 29.2581471,
+    "lon": 77.7918374
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402702",
+    "school_name": "KHERI RANGHDAN-2 [9021402702]",
+    "lat": 29.2300612,
+    "lon": 77.6955465
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021401401",
+    "school_name": "MOHAMMADPUR MAFI [9021401401]",
+    "lat": 29.2493877,
+    "lon": 77.6881952
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021408101",
+    "school_name": "MOGHPUR-1 [9021408101]",
+    "lat": 29.3594601,
+    "lon": 77.7700643
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021401901",
+    "school_name": "MUZAHID PUR-1 [9021401901]",
+    "lat": 29.2451733,
+    "lon": 77.6313533
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407202",
+    "school_name": "P S PALDHA [9021407202]",
+    "lat": 29.3360047,
+    "lon": 77.7725648
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400103",
+    "school_name": "NAVLA-3 [9021400103]",
+    "lat": 29.3142827,
+    "lon": 77.6963783
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021409401",
+    "school_name": "P S HAZIPUR [9021409401]",
+    "lat": 29.3278448,
+    "lon": 77.7886538
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021404005",
+    "school_name": "P.S SIKHEREDA [9021404005]",
+    "lat": 29.2421375,
+    "lon": 77.7546853
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021404201",
+    "school_name": "NAGLA RUDRA [9021404201]",
+    "lat": 29.2618756,
+    "lon": 77.8060957
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407301",
+    "school_name": "PAAL [9021407301]",
+    "lat": 29.33071,
+    "lon": 77.7859419
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021405001",
+    "school_name": "PAMNAVLI [9021405001]",
+    "lat": 29.2273841,
+    "lon": 77.8274091
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400102",
+    "school_name": "NAVLA-2 [9021400102]",
+    "lat": 29.313444,
+    "lon": 77.6988829
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407901",
+    "school_name": "NAUNA [9021407901]",
+    "lat": 29.3462076,
+    "lon": 77.740022
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021404004",
+    "school_name": "P.S AHEMADGARH [9021404004]",
+    "lat": 29.2466667,
+    "lon": 77.7797834
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021900105",
+    "school_name": "P.S.SATHERI ROAD [9021900105]",
+    "lat": 29.2748166,
+    "lon": 77.7273417
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406301",
+    "school_name": "PIPALHERA-1 [9021406301]",
+    "lat": 29.2469184,
+    "lon": 77.7509875
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403004",
+    "school_name": "PS KHATAULI GRAMIN GANGDHADI [9021403004]",
+    "lat": 29.286441,
+    "lon": 77.7384138
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403502",
+    "school_name": "PS BAHPUR [9021403502]",
+    "lat": 29.2599504,
+    "lon": 77.7676765
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402201",
+    "school_name": "PS KAILASH NAGAR [9021402201]",
+    "lat": 29.2793898,
+    "lon": 77.6297183
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406102",
+    "school_name": "PS ADAMPUR [9021406102]",
+    "lat": 29.2316212,
+    "lon": 77.7679692
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402302",
+    "school_name": "PS MUBARIKPUR BHAYANGI [9021402302]",
+    "lat": 29.2556472,
+    "lon": 77.7253333
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406504",
+    "school_name": "PS AHMAD GARH [9021406504]",
+    "lat": 29.3270522,
+    "lon": 77.8158005
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021404901",
+    "school_name": "RAMNAGAR [9021404901]",
+    "lat": 29.2779743,
+    "lon": 77.7774741
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403101",
+    "school_name": "PUTTHA [9021403101]",
+    "lat": 29.2905411,
+    "lon": 77.7483011
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403302",
+    "school_name": "PS NAYAGAON [9021403302]",
+    "lat": 29.2668687,
+    "lon": 77.7747101
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021409502",
+    "school_name": "PS ATARPUR [9021409502]",
+    "lat": 29.2637343,
+    "lon": 77.7460302
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021405002",
+    "school_name": "PS CHITAUDA PAMNAVLI [9021405002]",
+    "lat": 29.2303148,
+    "lon": 77.8086724
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021401701",
+    "school_name": "RATAN PURI [9021401701]",
+    "lat": 29.2724159,
+    "lon": 77.6115463
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402601",
+    "school_name": "RUKANPUR [9021402601]",
+    "lat": 29.2350267,
+    "lon": 77.7124567
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021401101",
+    "school_name": "SARDHAN-1 [9021401101]",
+    "lat": 29.2588689,
+    "lon": 77.7105385
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406401",
+    "school_name": "SIKANDARPUR KHURD [9021406401]",
+    "lat": 29.214463,
+    "lon": 77.7918713
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400901",
+    "school_name": "SATHERI-1 [9021400901]",
+    "lat": 29.2647671,
+    "lon": 77.7003205
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403901",
+    "school_name": "SHEKHPURA [9021403901]",
+    "lat": 29.2708875,
+    "lon": 77.7393198
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021401601",
+    "school_name": "SIKENDERPUR KALAN-1 [9021401601]",
+    "lat": 29.2673765,
+    "lon": 77.6570128
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407802",
+    "school_name": "SONTA-2 [9021407802]",
+    "lat": 29.3342106,
+    "lon": 77.7339416
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021401801",
+    "school_name": "SAMOLI [9021401801]",
+    "lat": 29.2809925,
+    "lon": 77.6344609
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021407101",
+    "school_name": "SAADPUR-1 [9021407101]",
+    "lat": 29.3282165,
+    "lon": 77.8320881
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021401602",
+    "school_name": "SIKENDERPUR KALAN-2 [9021401602]",
+    "lat": 29.2680142,
+    "lon": 77.6523596
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021404801",
+    "school_name": "SUSHILA PURI [9021404801]",
+    "lat": 29.2623611,
+    "lon": 77.7737914
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021400902",
+    "school_name": "SATHERI-2 [9021400902]",
+    "lat": 29.2639061,
+    "lon": 77.704048
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021406605",
+    "school_name": "TULSIPUR [9021406605]",
+    "lat": 29.2838628,
+    "lon": 77.8125239
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402901",
+    "school_name": "TABITA [9021402901]",
+    "lat": 29.2399233,
+    "lon": 77.7346233
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301018",
+    "school_name": "ATHAI JHS [9021301018]",
+    "lat": 29.4798273,
+    "lon": 77.8951395
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306201",
+    "school_name": "BAHUPURA [9021306201]",
+    "lat": 29.4897427,
+    "lon": 77.9604803
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402801",
+    "school_name": "TITAUDA-1 [9021402801]",
+    "lat": 29.2270572,
+    "lon": 77.7364386
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301601",
+    "school_name": "BAHDATHRU-1 [9021301601]",
+    "lat": 29.4906201,
+    "lon": 77.8618037
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021304601",
+    "school_name": "ALIPURA [9021304601]",
+    "lat": 29.4290928,
+    "lon": 77.9024719
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021402202",
+    "school_name": "UPS KAILASH NAGAR [9021402202]",
+    "lat": 29.2812383,
+    "lon": 77.6294487
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021305202",
+    "school_name": "BAHADASADAT-2 [9021305202]",
+    "lat": 29.4096119,
+    "lon": 77.9407021
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021404501",
+    "school_name": "VAZIDPUR KHURD [9021404501]",
+    "lat": 29.2638872,
+    "lon": 77.804383
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "KHATAULI",
+    "school_id": "9021403201",
+    "school_name": "YAHIYAPUR [9021403201]",
+    "lat": 29.2830881,
+    "lon": 77.7733502
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302001",
+    "school_name": "BAKAR NAGAR [9021302001]",
+    "lat": 29.4805676,
+    "lon": 77.8305308
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306601",
+    "school_name": "BOKERHADI DEHAT [9021306601]",
+    "lat": 29.5241273,
+    "lon": 77.9561576
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306504",
+    "school_name": "BHOKAR HADI-4 [9021306504]",
+    "lat": 29.5062818,
+    "lon": 77.9398044
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301002",
+    "school_name": "BHOPA-2 [9021301002]",
+    "lat": 29.4756832,
+    "lon": 77.879037
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306503",
+    "school_name": "BHOKAR HADI-3 [9021306503]",
+    "lat": 29.5030371,
+    "lon": 77.9340631
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306502",
+    "school_name": "BHOKAR HADI-2 [9021306502]",
+    "lat": 29.5108401,
+    "lon": 77.9322585
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021300701",
+    "school_name": "BIHARGAD [9021300701]",
+    "lat": 29.4674989,
+    "lon": 77.9895055
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301501",
+    "school_name": "BALRA-1 [9021301501]",
+    "lat": 29.5105194,
+    "lon": 77.8832297
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306505",
+    "school_name": "BHOKAR HADI-5 [9021306505]",
+    "lat": 29.5028815,
+    "lon": 77.9376938
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306501",
+    "school_name": "BHOKAR HADI-1 [9021306501]",
+    "lat": 29.5095621,
+    "lon": 77.9351342
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021300401",
+    "school_name": "BHADAHADI [9021300401]",
+    "lat": 29.4596402,
+    "lon": 77.9299258
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021304401",
+    "school_name": "BHANDOOR [9021304401]",
+    "lat": 29.4268115,
+    "lon": 77.809257
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301502",
+    "school_name": "BELDA-2 [9021301502]",
+    "lat": 29.5091677,
+    "lon": 77.8825183
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303601",
+    "school_name": "BROOKE [9021303601]",
+    "lat": 29.5064804,
+    "lon": 77.8155561
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021305601",
+    "school_name": "CHOURAVALA [9021305601]",
+    "lat": 29.4306043,
+    "lon": 77.9387044
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303102",
+    "school_name": "GADLA-2 [9021303102]",
+    "lat": 29.523588,
+    "lon": 77.8315464
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301603",
+    "school_name": "JHS BEHDATHRU [9021301603]",
+    "lat": 29.4915079,
+    "lon": 77.8629903
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303602",
+    "school_name": "JHS BAROOKI [9021303602]",
+    "lat": 29.4991048,
+    "lon": 77.8215396
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021304402",
+    "school_name": "JHS BHANDOOR [9021304402]",
+    "lat": 29.4272816,
+    "lon": 77.805956
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303101",
+    "school_name": "GADLA-1 [9021303101]",
+    "lat": 29.527975,
+    "lon": 77.8303308
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021300201",
+    "school_name": "DARIYA BAD [9021300201]",
+    "lat": 29.458058,
+    "lon": 77.9599936
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301503",
+    "school_name": "JHS BELDA [9021301503]",
+    "lat": 29.5137322,
+    "lon": 77.8833526
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302101",
+    "school_name": "DHIRAHADI [9021302101]",
+    "lat": 29.5112283,
+    "lon": 77.87462
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021305701",
+    "school_name": "DOULATPUR [9021305701]",
+    "lat": 29.4245664,
+    "lon": 77.9294962
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021305401",
+    "school_name": "DARIYAPUR [9021305401]",
+    "lat": 29.4094704,
+    "lon": 77.968166
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021300702",
+    "school_name": "JHS BIHARGARH [9021300702]",
+    "lat": 29.4700438,
+    "lon": 77.9847259
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303802",
+    "school_name": "JHS JAULI [9021303802]",
+    "lat": 29.4249543,
+    "lon": 77.8481036
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021304102",
+    "school_name": "JHS NAGLA BUJURG [9021304102]",
+    "lat": 29.4600389,
+    "lon": 77.8508426
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301003",
+    "school_name": "JHS BHOPA [9021301003]",
+    "lat": 29.4747017,
+    "lon": 77.8796
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021300302",
+    "school_name": "JHS BHUWAPUR [9021300302]",
+    "lat": 29.4477737,
+    "lon": 77.9699031
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021305002",
+    "school_name": "JHS KAMHEDA [9021305002]",
+    "lat": 29.3833605,
+    "lon": 77.8777295
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301403",
+    "school_name": "JHS MALPURA [9021301403]",
+    "lat": 29.458913,
+    "lon": 77.8877172
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301902",
+    "school_name": "JHS KISHANPUR [9021301902]",
+    "lat": 29.4577126,
+    "lon": 77.8982334
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301803",
+    "school_name": "JHS REAHKADA [9021301803]",
+    "lat": 29.4744237,
+    "lon": 77.854162
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021304506",
+    "school_name": "JHS NIVADA [9021304506]",
+    "lat": 29.4181424,
+    "lon": 77.9253755
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303103",
+    "school_name": "JHS GADLA [9021303103]",
+    "lat": 29.5280217,
+    "lon": 77.8254567
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302403",
+    "school_name": "JHS SEEKRI [9021302403]",
+    "lat": 29.5457805,
+    "lon": 77.9140672
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021304503",
+    "school_name": "JHS TISSA [9021304503]",
+    "lat": 29.4331201,
+    "lon": 77.8973854
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302703",
+    "school_name": "JHS. SIKANDARPUR [9021302703]",
+    "lat": 29.5376912,
+    "lon": 77.8982381
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021305127",
+    "school_name": "KAIDI JHS [9021305127]",
+    "lat": 29.4021928,
+    "lon": 77.9672742
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302407",
+    "school_name": "K JHS SEEKARI [9021302407]",
+    "lat": 29.5462706,
+    "lon": 77.9133344
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301701",
+    "school_name": "KADIPUR [9021301701]",
+    "lat": 29.4835823,
+    "lon": 77.8583457
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306506",
+    "school_name": "KANYA JHS BHOKARHEDI [9021306506]",
+    "lat": 29.5062983,
+    "lon": 77.9398067
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303801",
+    "school_name": "JOLI [9021303801]",
+    "lat": 29.4259339,
+    "lon": 77.8575708
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021305203",
+    "school_name": "JHS. BEHDA SADAT [9021305203]",
+    "lat": 29.4083593,
+    "lon": 77.9454875
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306002",
+    "school_name": "KANYA JHS CHHACHHARAULI [9021306002]",
+    "lat": 29.4848262,
+    "lon": 77.9340631
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021305102",
+    "school_name": "KAKROULI-2 [9021305102]",
+    "lat": 29.3905507,
+    "lon": 77.9285455
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302502",
+    "school_name": "KANYA JHS GADWADA [9021302502]",
+    "lat": 29.5271464,
+    "lon": 77.8933537
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021305101",
+    "school_name": "KAKROULI-1 [9021305101]",
+    "lat": 29.386553,
+    "lon": 77.9219233
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021300802",
+    "school_name": "KANYA JHS KHARPAUD [9021300802]",
+    "lat": 29.4194398,
+    "lon": 77.9669001
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301605",
+    "school_name": "KASAMPURA JHS [9021301605]",
+    "lat": 29.4685632,
+    "lon": 77.8380865
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303701",
+    "school_name": "KASOULI [9021303701]",
+    "lat": 29.499737,
+    "lon": 77.814258
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021304801",
+    "school_name": "KARHADA [9021304801]",
+    "lat": 29.4461495,
+    "lon": 77.9050788
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021305103",
+    "school_name": "KANYA JHS. KAKRAULI [9021305103]",
+    "lat": 29.389089,
+    "lon": 77.9237187
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021305901",
+    "school_name": "KHAI KHADA [9021305901]",
+    "lat": 29.3800209,
+    "lon": 77.9169242
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021300801",
+    "school_name": "KHARPOUD [9021300801]",
+    "lat": 29.4197196,
+    "lon": 77.9673758
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303303",
+    "school_name": "KANYA UPS NANHADA [9021303303]",
+    "lat": 29.5351733,
+    "lon": 77.8288133
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021305501",
+    "school_name": "KHOKANI [9021305501]",
+    "lat": 29.4237015,
+    "lon": 77.9286266
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303003",
+    "school_name": "KUPS MAJLISPUR TAUFEER [9021303003]",
+    "lat": 29.5732513,
+    "lon": 77.9827455
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302201",
+    "school_name": "MAHMOODPUR MAJRA [9021302201]",
+    "lat": 29.4871772,
+    "lon": 77.8779945
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301401",
+    "school_name": "MALPURA-1 [9021301401]",
+    "lat": 29.4589097,
+    "lon": 77.88771
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301402",
+    "school_name": "MALPURA-2 [9021301402]",
+    "lat": 29.4559137,
+    "lon": 77.8866642
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302404",
+    "school_name": "P S KHUSIPURA [9021302404]",
+    "lat": 29.5517723,
+    "lon": 77.9465526
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021300102",
+    "school_name": "P.S. MORNA-2 [9021300102]",
+    "lat": 29.464063,
+    "lon": 77.9371705
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303301",
+    "school_name": "NANHADA-1 [9021303301]",
+    "lat": 29.5452519,
+    "lon": 77.8265431
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301101",
+    "school_name": "PATOULI [9021301101]",
+    "lat": 29.4592007,
+    "lon": 77.8796586
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303401",
+    "school_name": "NANHADI [9021303401]",
+    "lat": 29.5295362,
+    "lon": 77.8379788
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021300901",
+    "school_name": "MEERAVALA [9021300901]",
+    "lat": 29.4325234,
+    "lon": 77.9674259
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021300101",
+    "school_name": "P.S. MORNA-1 [9021300101]",
+    "lat": 29.464211,
+    "lon": 77.9351342
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306012",
+    "school_name": "PRIMARY CHACHAROULI [9021306012]",
+    "lat": 29.4900528,
+    "lon": 77.9335939
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302501",
+    "school_name": "PS GADWADA [9021302501]",
+    "lat": 29.5257642,
+    "lon": 77.8930077
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303809",
+    "school_name": "MIRJATILLA JHS [9021303809]",
+    "lat": 29.4312397,
+    "lon": 77.829645
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306301",
+    "school_name": "PHIROJPUR [9021306301]",
+    "lat": 29.4928621,
+    "lon": 77.9672621
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306410",
+    "school_name": "PS SHUKARTARI [9021306410]",
+    "lat": 29.494452,
+    "lon": 77.9651205
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301801",
+    "school_name": "RAHKADA-1 [9021301801]",
+    "lat": 29.4746517,
+    "lon": 77.853895
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301802",
+    "school_name": "RAHKADA-2 [9021301802]",
+    "lat": 29.4790867,
+    "lon": 77.8558287
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021304001",
+    "school_name": "ROODKALI [9021304001]",
+    "lat": 29.4290645,
+    "lon": 77.880819
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302402",
+    "school_name": "SEEKERI-2 [9021302402]",
+    "lat": 29.538397,
+    "lon": 77.9129013
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302401",
+    "school_name": "SEEKERI-1 [9021302401]",
+    "lat": 29.5457149,
+    "lon": 77.9183606
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303001",
+    "school_name": "PS MAHARAJ NAGAR [9021303001]",
+    "lat": 29.5764583,
+    "lon": 77.9834067
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021300601",
+    "school_name": "PS ILAHABAS [9021300601]",
+    "lat": 29.4748227,
+    "lon": 77.971751
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302601",
+    "school_name": "RAHMATPUR [9021302601]",
+    "lat": 29.5253705,
+    "lon": 77.9009794
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303201",
+    "school_name": "SHAHDRA BANGER [9021303201]",
+    "lat": 29.5118417,
+    "lon": 77.8126042
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303002",
+    "school_name": "PS MAJLISPUR TOFIR [9021303002]",
+    "lat": 29.5611409,
+    "lon": 77.9803922
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306401",
+    "school_name": "SHUKARTAL [9021306401]",
+    "lat": 29.4855632,
+    "lon": 77.9890322
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021304501",
+    "school_name": "TISSA-1 [9021304501]",
+    "lat": 29.4301267,
+    "lon": 77.8955203
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021304502",
+    "school_name": "TISSA-2 [9021304502]",
+    "lat": 29.4311481,
+    "lon": 77.8963564
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302702",
+    "school_name": "SIKENDERPUR-2 [9021302702]",
+    "lat": 29.5302649,
+    "lon": 77.896211
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302701",
+    "school_name": "SIKANDARPUR-1 [9021302701]",
+    "lat": 29.5307817,
+    "lon": 77.894068
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303903",
+    "school_name": "UPS KHADI FIROJABAD [9021303903]",
+    "lat": 29.4102745,
+    "lon": 77.8613913
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021303502",
+    "school_name": "UPS RASULPUR [9021303502]",
+    "lat": 29.510414,
+    "lon": 77.8126042
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306408",
+    "school_name": "UPS SHUKRTARI [9021306408]",
+    "lat": 29.4897427,
+    "lon": 77.9604803
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021306101",
+    "school_name": "VAZIRABAD [9021306101]",
+    "lat": 29.4894401,
+    "lon": 77.9308659
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021304904",
+    "school_name": "UPS TAVDA [9021304904]",
+    "lat": 29.4021595,
+    "lon": 77.8876307
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021304201",
+    "school_name": "VILAYAT NAGAR [9021304201]",
+    "lat": 29.4453503,
+    "lon": 77.8521088
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302302",
+    "school_name": "UPS NIRGAJNI [9021302302]",
+    "lat": 29.5269787,
+    "lon": 77.8730467
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021300505",
+    "school_name": "UPS KAKARALA [9021300505]",
+    "lat": 29.4676182,
+    "lon": 77.9225099
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402101",
+    "school_name": "BASERA-1 [9020402101]",
+    "lat": 29.5538707,
+    "lon": 77.8540735
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400802",
+    "school_name": "BARALA-2 [9020400802]",
+    "lat": 29.6130866,
+    "lon": 77.7937193
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020405501",
+    "school_name": "CHANAKCHAK [9020405501]",
+    "lat": 29.6311997,
+    "lon": 77.9332131
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021302411",
+    "school_name": "YOGENDRA NAGAR JHS [9021302411]",
+    "lat": 29.5477138,
+    "lon": 77.9190667
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400102",
+    "school_name": "CHHAPAR-2 [9020400102]",
+    "lat": 29.5699417,
+    "lon": 77.7723283
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020403601",
+    "school_name": "BHURA HERI [9020403601]",
+    "lat": 29.6721737,
+    "lon": 77.8506228
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400101",
+    "school_name": "CHHAPAR-1 [9020400101]",
+    "lat": 29.5694156,
+    "lon": 77.7658767
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020405701",
+    "school_name": "BHADAULI [9020405701]",
+    "lat": 29.6722817,
+    "lon": 77.9370883
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "MORNA",
+    "school_id": "9021301301",
+    "school_name": "YOUSUF PUR [9021301301]",
+    "lat": 29.4690451,
+    "lon": 77.8904963
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402103",
+    "school_name": "BASERA-3 [9020402103]",
+    "lat": 29.5558772,
+    "lon": 77.8565593
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400501",
+    "school_name": "CHHAPRA [9020400501]",
+    "lat": 29.5747238,
+    "lon": 77.790911
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020403701",
+    "school_name": "DHAMAT [9020403701]",
+    "lat": 29.6761125,
+    "lon": 77.8636276
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402510",
+    "school_name": "DHUMMANPURI [9020402510]",
+    "lat": 29.6554017,
+    "lon": 77.9362333
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401602",
+    "school_name": "FALAUDA-2 [9020401602]",
+    "lat": 29.6292404,
+    "lon": 77.815734
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404105",
+    "school_name": "J.H.S. KALLANPUR [9020404105]",
+    "lat": 29.6953688,
+    "lon": 77.8722788
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402001",
+    "school_name": "HARENTI SALEMPUR [9020402001]",
+    "lat": 29.6520282,
+    "lon": 77.82011
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020405202",
+    "school_name": "HARINAGAR [9020405202]",
+    "lat": 29.6430459,
+    "lon": 77.8926394
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401802",
+    "school_name": "JHS ABDULPUR [9020401802]",
+    "lat": 29.6314164,
+    "lon": 77.8401229
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401601",
+    "school_name": "FALAUDA-1 [9020401601]",
+    "lat": 29.6293877,
+    "lon": 77.8143914
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402403",
+    "school_name": "J.H.S.BHENSARHERI [9020402403]",
+    "lat": 29.5817933,
+    "lon": 77.8551302
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404502",
+    "school_name": "GODHNA-2 [9020404502]",
+    "lat": 29.6207489,
+    "lon": 77.8790661
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020406002",
+    "school_name": "J.H.S. BUCHABASTI [9020406002]",
+    "lat": 29.6842449,
+    "lon": 77.8945257
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020403902",
+    "school_name": "J.H.S SUVAHERI [9020403902]",
+    "lat": 29.6539526,
+    "lon": 77.8794233
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020403002",
+    "school_name": "JHS ALMAWALA [9020403002]",
+    "lat": 29.5834844,
+    "lon": 77.9385962
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402605",
+    "school_name": "JHS BADIVALA [9020402605]",
+    "lat": 29.634863,
+    "lon": 77.973848
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401902",
+    "school_name": "JHS BHOJAHERI [9020401902]",
+    "lat": 29.6392333,
+    "lon": 77.84026
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020403602",
+    "school_name": "JHS BHURAHERI [9020403602]",
+    "lat": 29.6752689,
+    "lon": 77.8478429
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020405703",
+    "school_name": "JHS BHADALA [9020405703]",
+    "lat": 29.6825008,
+    "lon": 77.9415605
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400803",
+    "school_name": "JHS BARALA [9020400803]",
+    "lat": 29.6093641,
+    "lon": 77.7907988
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402802",
+    "school_name": "JHS CHAMRAWALA [9020402802]",
+    "lat": 29.6246266,
+    "lon": 77.937529
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402118",
+    "school_name": "JHS BASERI [9020402118]",
+    "lat": 29.5725852,
+    "lon": 77.8956633
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404702",
+    "school_name": "JHS GHUMAVATI [9020404702]",
+    "lat": 29.5888953,
+    "lon": 77.864572
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401303",
+    "school_name": "JHS BHASANI [9020401303]",
+    "lat": 29.638435,
+    "lon": 77.8004509
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400502",
+    "school_name": "JHS CHHAPRA [9020400502]",
+    "lat": 29.5854325,
+    "lon": 77.7904413
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402104",
+    "school_name": "JHS BASERA [9020402104]",
+    "lat": 29.5566335,
+    "lon": 77.8528638
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020405201",
+    "school_name": "JHS HARINAGAR [9020405201]",
+    "lat": 29.6398138,
+    "lon": 77.9001397
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400602",
+    "school_name": "JHS JAIBHAGWANPUR [9020400602]",
+    "lat": 29.58853,
+    "lon": 77.7709174
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400202",
+    "school_name": "JHS MAHRAYPUR [9020400202]",
+    "lat": 29.5777475,
+    "lon": 77.7538445
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401704",
+    "school_name": "JHS LAKHNAUTI [9020401704]",
+    "lat": 29.6481718,
+    "lon": 77.8242939
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400407",
+    "school_name": "JHS KHUDDA [9020400407]",
+    "lat": 29.5940991,
+    "lon": 77.7455071
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404002",
+    "school_name": "JHS NOORNAGAR [9020404002]",
+    "lat": 29.6931014,
+    "lon": 77.8925903
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404803",
+    "school_name": "JHS PURKAJI [9020404803]",
+    "lat": 29.6569101,
+    "lon": 77.8434155
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020403302",
+    "school_name": "JHS HUSENPUR [9020403302]",
+    "lat": 29.6583357,
+    "lon": 77.9206985
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400702",
+    "school_name": "JHS KASAMPUR [9020400702]",
+    "lat": 29.5508522,
+    "lon": 77.803904
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401403",
+    "school_name": "JHS MANDLA [9020401403]",
+    "lat": 29.6116044,
+    "lon": 77.8199035
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402902",
+    "school_name": "JHS KHEDKI [9020402902]",
+    "lat": 29.6589251,
+    "lon": 77.9372763
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404402",
+    "school_name": "JHS NAGLA DUHELI [9020404402]",
+    "lat": 29.5842436,
+    "lon": 77.8894248
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401202",
+    "school_name": "JHS KOLAKHERI [9020401202]",
+    "lat": 29.5989833,
+    "lon": 77.7249933
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020403102",
+    "school_name": "JHS RAJKALLAPUR [9020403102]",
+    "lat": 29.6514152,
+    "lon": 77.9549993
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020403702",
+    "school_name": "KANYA JHS DHAMAT [9020403702]",
+    "lat": 29.6757489,
+    "lon": 77.8634723
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404203",
+    "school_name": "JHS TUGLAKPUR [9020404203]",
+    "lat": 29.6043377,
+    "lon": 77.8890216
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400906",
+    "school_name": "KANYA JHS KUTUBPUR [9020400906]",
+    "lat": 29.6194133,
+    "lon": 77.7761403
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400302",
+    "school_name": "JHS TAZPUR [9020400302]",
+    "lat": 29.5895975,
+    "lon": 77.7956001
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404804",
+    "school_name": "KANYA JHS PURKAJI [9020404804]",
+    "lat": 29.65806,
+    "lon": 77.8430393
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404503",
+    "school_name": "KANYA JHS GODHNA [9020404503]",
+    "lat": 29.6206067,
+    "lon": 77.8929965
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404301",
+    "school_name": "KAMHERA [9020404301]",
+    "lat": 29.585243,
+    "lon": 77.8847814
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020405804",
+    "school_name": "JHS SIMARTHI [9020405804]",
+    "lat": 29.5625501,
+    "lon": 77.7990749
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402203",
+    "school_name": "JHS TEJLAHEDA [9020402203]",
+    "lat": 29.5757446,
+    "lon": 77.8303501
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400701",
+    "school_name": "KASAMPUR [9020400701]",
+    "lat": 29.5501873,
+    "lon": 77.7950887
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401503",
+    "school_name": "JHS RETA NAGLA [9020401503]",
+    "lat": 29.6008863,
+    "lon": 77.7727037
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404603",
+    "school_name": "KANYA JHS KHAYEEKHERI [9020404603]",
+    "lat": 29.5970618,
+    "lon": 77.8504853
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404602",
+    "school_name": "KHAIKHERI-2 [9020404602]",
+    "lat": 29.5969098,
+    "lon": 77.8565593
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020403401",
+    "school_name": "MIRZAPUR SHAHJAHANPUR [9020403401]",
+    "lat": 29.6368424,
+    "lon": 77.9376334
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400401",
+    "school_name": "KHUDDA-1 [9020400401]",
+    "lat": 29.5941126,
+    "lon": 77.7457445
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401201",
+    "school_name": "KOLAKHERI [9020401201]",
+    "lat": 29.5962043,
+    "lon": 77.7228573
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020403501",
+    "school_name": "MEGHA SHAKERPUR [9020403501]",
+    "lat": 29.6865088,
+    "lon": 77.8847187
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401701",
+    "school_name": "LAKHNAUTI-1 [9020401701]",
+    "lat": 29.6516679,
+    "lon": 77.8208826
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020405601",
+    "school_name": "PANCHALI [9020405601]",
+    "lat": 29.6643666,
+    "lon": 77.9535275
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402301",
+    "school_name": "KHINDARIA [9020402301]",
+    "lat": 29.558433,
+    "lon": 77.8147488
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400403",
+    "school_name": "KHUDDA-3 [9020400403]",
+    "lat": 29.597726,
+    "lon": 77.7521365
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400402",
+    "school_name": "KHUDDA-2 [9020400402]",
+    "lat": 29.5951976,
+    "lon": 77.7511824
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401001",
+    "school_name": "KHOJANAGALA [9020401001]",
+    "lat": 29.6104135,
+    "lon": 77.7537441
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020405001",
+    "school_name": "P.S. DADUPUR [9020405001]",
+    "lat": 29.6893308,
+    "lon": 77.9406016
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402604",
+    "school_name": "PS BHASALIVALA [9020402604]",
+    "lat": 29.6319915,
+    "lon": 77.9509352
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401606",
+    "school_name": "PS PURKAJI DEHAT [9020401606]",
+    "lat": 29.6466846,
+    "lon": 77.8330181
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402606",
+    "school_name": "PS UDIYAVALI [9020402606]",
+    "lat": 29.6349339,
+    "lon": 77.9736132
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020400303",
+    "school_name": "PS TAJPUR KHURD [9020400303]",
+    "lat": 29.5930734,
+    "lon": 77.799736
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020403103",
+    "school_name": "PS RAMNAGAR [9020403103]",
+    "lat": 29.6453995,
+    "lon": 77.9337061
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401703",
+    "school_name": "PS SETHPURA LAKHNAUTI [9020401703]",
+    "lat": 29.6612783,
+    "lon": 77.8564691
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020405101",
+    "school_name": "PS CHANDAN [9020405101]",
+    "lat": 29.6742766,
+    "lon": 77.8956963
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404901",
+    "school_name": "PS FARAKPUR [9020404901]",
+    "lat": 29.6639832,
+    "lon": 77.9592005
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020403205",
+    "school_name": "PS MARAKPUR [9020403205]",
+    "lat": 29.6767225,
+    "lon": 77.9336407
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402803",
+    "school_name": "PS JINDAWALA [9020402803]",
+    "lat": 29.5907501,
+    "lon": 77.9328679
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402117",
+    "school_name": "PS MALAK PURA [9020402117]",
+    "lat": 29.5742,
+    "lon": 77.9003892
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404802",
+    "school_name": "PURKAJI-2 [9020404802]",
+    "lat": 29.6572893,
+    "lon": 77.8391352
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020403801",
+    "school_name": "RANDAWALI [9020403801]",
+    "lat": 29.6573806,
+    "lon": 77.874065
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402502",
+    "school_name": "SHERPUR-2 [9020402502]",
+    "lat": 29.6444162,
+    "lon": 77.9322509
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020404202",
+    "school_name": "TUGALAKPUR-2 [9020404202]",
+    "lat": 29.6032194,
+    "lon": 77.8901392
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402202",
+    "school_name": "TEJALHEDA-2 [9020402202]",
+    "lat": 29.5834149,
+    "lon": 77.8384323
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402504",
+    "school_name": "SHERPUR NAGLA [9020402504]",
+    "lat": 29.6507583,
+    "lon": 77.9448033
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020402501",
+    "school_name": "SHERPUR-1 [9020402501]",
+    "lat": 29.6357726,
+    "lon": 77.9283335
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "PURKAJI",
+    "school_id": "9020401101",
+    "school_name": "SIMBHALKI [9020401101]",
+    "lat": 29.6042775,
+    "lon": 77.7263176
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500119",
+    "school_name": "BHAGAT SINGH P.S. [9021500119]",
+    "lat": 29.4720073,
+    "lon": 77.7142672
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500282",
+    "school_name": "COMPOSITE JUNIOUR SCHOOL [9021500282]",
+    "lat": 29.4860534,
+    "lon": 77.7042603
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500108",
+    "school_name": "DWARIKAPURI P.S. [9021500108]",
+    "lat": 29.4732961,
+    "lon": 77.714759
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500131",
+    "school_name": "GANDHI COLONY KANYA P.S. [9021500131]",
+    "lat": 29.4807051,
+    "lon": 77.7093058
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500210",
+    "school_name": "JHS MAHAVEER CHOWK [9021500210]",
+    "lat": 29.4669697,
+    "lon": 77.7047771
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500101",
+    "school_name": "JAWAHAR P.S [9021500101]",
+    "lat": 29.4787264,
+    "lon": 77.694153
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500127",
+    "school_name": "NAI MANDI KANYA P.S. [9021500127]",
+    "lat": 29.4639983,
+    "lon": 77.7085974
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500107",
+    "school_name": "KHADER WALA P.S. [9021500107]",
+    "lat": 29.468381,
+    "lon": 77.6900924
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500120",
+    "school_name": "OM PARKASH SOM LATA P.S. [9021500120]",
+    "lat": 29.4769995,
+    "lon": 77.6998743
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500129",
+    "school_name": "GANGA RAMPURA KANYA P.S. [9021500129]",
+    "lat": 29.4801941,
+    "lon": 77.7020455
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500114",
+    "school_name": "GANDHI COLONY-2 P.S. [9021500114]",
+    "lat": 29.4861766,
+    "lon": 77.7043757
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500104",
+    "school_name": "KHALAPAR -1 P.S [9021500104]",
+    "lat": 29.4675893,
+    "lon": 77.6969018
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500106",
+    "school_name": "GARVI P.S. [9021500106]",
+    "lat": 29.4727466,
+    "lon": 77.6900669
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500124",
+    "school_name": "LALITA KANYA P.S. [9021500124]",
+    "lat": 29.4777677,
+    "lon": 77.6958311
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500134",
+    "school_name": "PANCHMUKHI KANYA KRMOTTAR [9021500134]",
+    "lat": 29.4704562,
+    "lon": 77.6989548
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500132",
+    "school_name": "PATEL KANYA P.S. [9021500132]",
+    "lat": 29.4757727,
+    "lon": 77.6922928
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500113",
+    "school_name": "PATEL P.S [9021500113]",
+    "lat": 29.4703646,
+    "lon": 77.6986386
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500121",
+    "school_name": "QILA P.S. [9021500121]",
+    "lat": 29.4753232,
+    "lon": 77.6924424
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500133",
+    "school_name": "PTAEL KANYA KRMOTTAR [9021500133]",
+    "lat": 29.4761385,
+    "lon": 77.692638
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500802",
+    "school_name": "GJHS SHAHJUDDI [9020500802]",
+    "lat": 29.3068387,
+    "lon": 77.5682628
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500116",
+    "school_name": "REFUGEE CAMP P.S. [9021500116]",
+    "lat": 29.4559921,
+    "lon": 77.6971948
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500115",
+    "school_name": "TOWN HALL P.S. [9021500115]",
+    "lat": 29.4766266,
+    "lon": 77.7063964
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500102",
+    "school_name": "PURBI P.S. [9021500102]",
+    "lat": 29.4704815,
+    "lon": 77.698568
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500309",
+    "school_name": "PRA. SHASHTRI SHAKUNTALAM COLONY [9021500309]",
+    "lat": 29.4577615,
+    "lon": 77.7050361
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SADAR [TOWN AREA]",
+    "school_id": "9021500308",
+    "school_name": "SOUTH KHALAPAR KIDWAI NAGAR [9021500308]",
+    "lat": 29.4603887,
+    "lon": 77.689222
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502602",
+    "school_name": "GOYALA-2 [9020502602]",
+    "lat": 29.3028168,
+    "lon": 77.5943469
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502601",
+    "school_name": "GOYALA-1 [9020502601]",
+    "lat": 29.3045759,
+    "lon": 77.5925667
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502603",
+    "school_name": "GOYALA-3 [9020502603]",
+    "lat": 29.3083055,
+    "lon": 77.5950239
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500406",
+    "school_name": "JHS DHINDHAVALI [9020500406]",
+    "lat": 29.3481296,
+    "lon": 77.5061067
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502103",
+    "school_name": "JHS BHORA KALA [9020502103]",
+    "lat": 29.3894288,
+    "lon": 77.4402566
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501502",
+    "school_name": "JHS DULHARA [9020501502]",
+    "lat": 29.383839,
+    "lon": 77.5295353
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020504301",
+    "school_name": "JHS GOKULPUR [9020504301]",
+    "lat": 29.3559581,
+    "lon": 77.5427748
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501604",
+    "school_name": "JHS DINKARPUR [9020501604]",
+    "lat": 29.3643902,
+    "lon": 77.608949
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501402",
+    "school_name": "JHS GARI BAHADURPUR [9020501402]",
+    "lat": 29.375883,
+    "lon": 77.5473581
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500103",
+    "school_name": "JHS AADAMPUR [9020500103]",
+    "lat": 29.3661404,
+    "lon": 77.510452
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503802",
+    "school_name": "JHS BASDHADRA [9020503802]",
+    "lat": 29.3535435,
+    "lon": 77.6026472
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502502",
+    "school_name": "JHS HADOULEE [9020502502]",
+    "lat": 29.405843,
+    "lon": 77.5091286
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502604",
+    "school_name": "JHS GOYALA [9020502604]",
+    "lat": 29.3081352,
+    "lon": 77.5948865
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503202",
+    "school_name": "JHS DABAL [9020503202]",
+    "lat": 29.2919093,
+    "lon": 77.6324804
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501304",
+    "school_name": "JHS KAKRA [9020501304]",
+    "lat": 29.3767592,
+    "lon": 77.5705259
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502804",
+    "school_name": "JHS KITAS [9020502804]",
+    "lat": 29.2984558,
+    "lon": 77.6090497
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503302",
+    "school_name": "JHS HAJOOR NAGAR [9020503302]",
+    "lat": 29.3169483,
+    "lon": 77.618626
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500702",
+    "school_name": "JHS KASERVA [9020500702]",
+    "lat": 29.3333971,
+    "lon": 77.5362333
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503103",
+    "school_name": "JHS MORKUKKA [9020503103]",
+    "lat": 29.3071742,
+    "lon": 77.6469903
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500504",
+    "school_name": "JHS PALARA [9020500504]",
+    "lat": 29.3614004,
+    "lon": 77.5331828
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502203",
+    "school_name": "JHS MUNDBHAR [9020502203]",
+    "lat": 29.4193538,
+    "lon": 77.4434841
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020504102",
+    "school_name": "JHS NIZAMPUR [9020504102]",
+    "lat": 29.3492537,
+    "lon": 77.6285416
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502002",
+    "school_name": "JHS KHEREE SUNDIYAN [9020502002]",
+    "lat": 29.4252521,
+    "lon": 77.4819935
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503703",
+    "school_name": "JHS JEEVNA [9020503703]",
+    "lat": 29.3245087,
+    "lon": 77.6681081
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503603",
+    "school_name": "JHS SOHAJNEE TAGAN [9020503603]",
+    "lat": 29.3708007,
+    "lon": 77.6291697
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502902",
+    "school_name": "JHS MANDA VALI BANGAR [9020502902]",
+    "lat": 29.2803875,
+    "lon": 77.5746584
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502302",
+    "school_name": "JHS SADRDIN NAGAR [9020502302]",
+    "lat": 29.3941796,
+    "lon": 77.5145818
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501305",
+    "school_name": "KANYA JHS KAKRA [9020501305]",
+    "lat": 29.3797539,
+    "lon": 77.5793149
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502403",
+    "school_name": "JHS SAVTU [9020502403]",
+    "lat": 29.4214261,
+    "lon": 77.5031423
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501103",
+    "school_name": "KANYA JHS SHAHPUR [9020501103]",
+    "lat": 29.3706651,
+    "lon": 77.5700018
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501203",
+    "school_name": "KANYA JHS SHORON [9020501203]",
+    "lat": 29.3343124,
+    "lon": 77.5514856
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500302",
+    "school_name": "KANYA JHS KAMALPUR [9020500302]",
+    "lat": 29.3753474,
+    "lon": 77.5212751
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503003",
+    "school_name": "KANAY JHS MUBARIKPUR [9020503003]",
+    "lat": 29.3335148,
+    "lon": 77.6132641
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500203",
+    "school_name": "JHS UMARPUR [9020500203]",
+    "lat": 29.3293783,
+    "lon": 77.5108821
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020504204",
+    "school_name": "KANYA JHS BHORA KHURD [9020504204]",
+    "lat": 29.3963046,
+    "lon": 77.4675082
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020504501",
+    "school_name": "P.V BASIKALA [9020504501]",
+    "lat": 29.3588688,
+    "lon": 77.5338654
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503501",
+    "school_name": "P.V.ALIYARPUR [9020503501]",
+    "lat": 29.3314913,
+    "lon": 77.6244464
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502102",
+    "school_name": "P.V.BHORA KALA-2 [9020502102]",
+    "lat": 29.3891249,
+    "lon": 77.4445599
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500401",
+    "school_name": "P.V.DHINDHAVALI [9020500401]",
+    "lat": 29.3359432,
+    "lon": 77.5047893
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501001",
+    "school_name": "P.V.DHANAYAN [9020501001]",
+    "lat": 29.335128,
+    "lon": 77.5862279
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503201",
+    "school_name": "P.V.DABAL [9020503201]",
+    "lat": 29.2916493,
+    "lon": 77.632682
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501601",
+    "school_name": "P.V.DINKARPUR-1 [9020501601]",
+    "lat": 29.3660562,
+    "lon": 77.6075545
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502101",
+    "school_name": "P.V.BHORA KALA-1 [9020502101]",
+    "lat": 29.3898979,
+    "lon": 77.4453308
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501501",
+    "school_name": "P.V.DULHARA [9020501501]",
+    "lat": 29.3837818,
+    "lon": 77.5294485
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501602",
+    "school_name": "P.V.DINKARPUR-2 [9020501602]",
+    "lat": 29.3644679,
+    "lon": 77.606725
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501901",
+    "school_name": "P.V.ALVALPUR [9020501901]",
+    "lat": 29.4300804,
+    "lon": 77.4549589
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500901",
+    "school_name": "P.V.CHANDPUR [9020500901]",
+    "lat": 29.3533022,
+    "lon": 77.5912671
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502701",
+    "school_name": "P.V.INCHOURA [9020502701]",
+    "lat": 29.2903835,
+    "lon": 77.5982714
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503701",
+    "school_name": "P.V.JEEVNA-1 [9020503701]",
+    "lat": 29.321495,
+    "lon": 77.668233
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502001",
+    "school_name": "P.V.KHEREE SUNDIYAN [9020502001]",
+    "lat": 29.4258216,
+    "lon": 77.4821451
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503702",
+    "school_name": "P.V.JEEVNA-2 [9020503702]",
+    "lat": 29.3214361,
+    "lon": 77.6658708
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503401",
+    "school_name": "P.V.KHUBBAPUR [9020503401]",
+    "lat": 29.327137,
+    "lon": 77.6367449
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503101",
+    "school_name": "P.V.MORKUKKA [9020503101]",
+    "lat": 29.3055217,
+    "lon": 77.6484221
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502801",
+    "school_name": "P.V.KITAS-1 [9020502801]",
+    "lat": 29.2970714,
+    "lon": 77.6100038
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503001",
+    "school_name": "P.V.MUBARIKPUR-1 [9020503001]",
+    "lat": 29.3334947,
+    "lon": 77.6134597
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502901",
+    "school_name": "P.V.MANDA VALI BANGAR [9020502901]",
+    "lat": 29.2795017,
+    "lon": 77.5773317
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502201",
+    "school_name": "P.V.MUNDBHAR-1 [9020502201]",
+    "lat": 29.4095982,
+    "lon": 77.4384636
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501302",
+    "school_name": "P.V.KAKRA-2 [9020501302]",
+    "lat": 29.3770516,
+    "lon": 77.5707656
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502202",
+    "school_name": "P.V.MUNDBHAR-2 [9020502202]",
+    "lat": 29.4182763,
+    "lon": 77.4425023
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500301",
+    "school_name": "P.V.KAMALPUR [9020500301]",
+    "lat": 29.3755778,
+    "lon": 77.5202206
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503002",
+    "school_name": "P.V.MUBARIKPUR-2 [9020503002]",
+    "lat": 29.3330006,
+    "lon": 77.6123386
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503901",
+    "school_name": "P.V.PUR BALIYAN-1 [9020503901]",
+    "lat": 29.3591141,
+    "lon": 77.6681639
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503902",
+    "school_name": "P.V.PUR BALIYAN-2 [9020503902]",
+    "lat": 29.3596415,
+    "lon": 77.6698694
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020504001",
+    "school_name": "P.V.PURA [9020504001]",
+    "lat": 29.3440351,
+    "lon": 77.6376775
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501701",
+    "school_name": "P.V.RASULPUR-1 [9020501701]",
+    "lat": 29.3668448,
+    "lon": 77.5829864
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501702",
+    "school_name": "P.V.RASULPUR-2 [9020501702]",
+    "lat": 29.367444,
+    "lon": 77.5823498
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501101",
+    "school_name": "P.V.SHAHPUR-1 [9020501101]",
+    "lat": 29.3507546,
+    "lon": 77.5492067
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500601",
+    "school_name": "P.V.PALRI-1 [9020500601]",
+    "lat": 29.3557646,
+    "lon": 77.5355681
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500602",
+    "school_name": "P.V.PALRI-2 [9020500602]",
+    "lat": 29.3499444,
+    "lon": 77.5320254
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500801",
+    "school_name": "P.V.SHAHJUDDI [9020500801]",
+    "lat": 29.3104285,
+    "lon": 77.5687462
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501802",
+    "school_name": "P.V.SISOULI-2 [9020501802]",
+    "lat": 29.4158136,
+    "lon": 77.4700179
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020503601",
+    "school_name": "P.V.SOHAJNEE TAGAN-1 [9020503601]",
+    "lat": 29.3734289,
+    "lon": 77.6298067
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501801",
+    "school_name": "P.V.SISOULI-1 [9020501801]",
+    "lat": 29.4157681,
+    "lon": 77.4692757
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501201",
+    "school_name": "SHORON-1 [9020501201]",
+    "lat": 29.3338286,
+    "lon": 77.5554587
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501303",
+    "school_name": "P.VKAKRA-3 [9020501303]",
+    "lat": 29.3809275,
+    "lon": 77.5765624
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020501202",
+    "school_name": "SHORON-2 [9020501202]",
+    "lat": 29.3344514,
+    "lon": 77.5588864
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020500202",
+    "school_name": "P.V.UMARPUR-2 [9020500202]",
+    "lat": 29.3308978,
+    "lon": 77.5114465
+  },
+  {
+    "district": "MUZAFFARNAGAR",
+    "block": "SHAHPUR",
+    "school_id": "9020502402",
+    "school_name": "SAVTU-2 [9020502402]",
+    "lat": 29.425997,
+    "lon": 77.5012713
+  }
+]

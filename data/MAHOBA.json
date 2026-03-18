@@ -1,0 +1,6786 @@
+[
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101902",
+    "school_name": "G.P.S.AKATHOUHA [9390101902]",
+    "lat": 25.3976275,
+    "lon": 79.6843351
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102602",
+    "school_name": "G.P.S.ASTHOUN [9390102602]",
+    "lat": 25.3940591,
+    "lon": 79.719662
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104502",
+    "school_name": "G.P.S.BAMHOURI KALA [9390104502]",
+    "lat": 25.442712,
+    "lon": 79.8533617
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103902",
+    "school_name": "G.P.S.BAMRARA [9390103902]",
+    "lat": 25.4376057,
+    "lon": 79.8286496
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101002",
+    "school_name": "G.P.S.CHANDOULI [9390101002]",
+    "lat": 25.5222069,
+    "lon": 79.7044758
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103903",
+    "school_name": "GIRLS J.H.S.BAMARARA [9390103903]",
+    "lat": 25.4368184,
+    "lon": 79.8281341
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106802",
+    "school_name": "GIRLS J.H.S. BASAUTH [9390106802]",
+    "lat": 25.6083722,
+    "lon": 79.8021411
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390107404",
+    "school_name": "G.P.S.KHARELA PRACHEEN [9390107404]",
+    "lat": 25.5454675,
+    "lon": 79.8126445
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106503",
+    "school_name": "GIRLS J.H.S. DHAWARI [9390106503]",
+    "lat": 25.5743402,
+    "lon": 79.7772418
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106502",
+    "school_name": "G.P.S.DHAWARI [9390106502]",
+    "lat": 25.5761399,
+    "lon": 79.7760564
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102303",
+    "school_name": "GIRLS J.H.S.BHATEWARA KALA [9390102303]",
+    "lat": 25.4450867,
+    "lon": 79.5738733
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106602",
+    "school_name": "G.P.S.PUNNIYA [9390106602]",
+    "lat": 25.5840964,
+    "lon": 79.8438259
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100503",
+    "school_name": "GIRLS J.H.S.BARAYAN [9390100503]",
+    "lat": 25.5652482,
+    "lon": 79.9093768
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102204",
+    "school_name": "GIRLS J.H.S.GOURHARI [9390102204]",
+    "lat": 25.4448318,
+    "lon": 79.5984184
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102102",
+    "school_name": "GIRLS J.H.S.GORKHA [9390102102]",
+    "lat": 25.394365,
+    "lon": 79.642885
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106202",
+    "school_name": "GIRLS J.H.S.KHARELA [9390106202]",
+    "lat": 25.543909,
+    "lon": 79.8105883
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105904",
+    "school_name": "GIRLS J.H.S.RIWAI [9390105904]",
+    "lat": 25.4868554,
+    "lon": 79.7902722
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104503",
+    "school_name": "J.H.S. BAMHAURI KALA [9390104503]",
+    "lat": 25.4427113,
+    "lon": 79.8520313
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104402",
+    "school_name": "GIRLS J.H.S.SHIVHAR [9390104402]",
+    "lat": 25.4432607,
+    "lon": 79.8975533
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102604",
+    "school_name": "J.H.S. ASTHOUN [9390102604]",
+    "lat": 25.3933022,
+    "lon": 79.7142208
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103803",
+    "school_name": "J.H.S. BAGAROUN [9390103803]",
+    "lat": 25.3650863,
+    "lon": 79.8113431
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103205",
+    "school_name": "GIRLS J.H.S.SOOPA [9390103205]",
+    "lat": 25.3276113,
+    "lon": 79.7538317
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102902",
+    "school_name": "J.H.S. BAMHOURI BELDARAN [9390102902]",
+    "lat": 25.3694105,
+    "lon": 79.7211169
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106002",
+    "school_name": "J.H.S. BAIHARI [9390106002]",
+    "lat": 25.4947747,
+    "lon": 79.8574452
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390112701",
+    "school_name": "J.H.S. MAHARAJPURA [9390112701]",
+    "lat": 25.4092686,
+    "lon": 79.8907563
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100204",
+    "school_name": "J.H.S KUWAN KHODA [9390100204]",
+    "lat": 25.5785525,
+    "lon": 79.8766888
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102702",
+    "school_name": "J.H.S. TOLASOYAM [9390102702]",
+    "lat": 25.2208727,
+    "lon": 79.7279055
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101903",
+    "school_name": "J.H.S.AKATHOUHA [9390101903]",
+    "lat": 25.3970802,
+    "lon": 79.6795031
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106212",
+    "school_name": "J.H.S. SWAMIDAS KHARELA [9390106212]",
+    "lat": 25.5528375,
+    "lon": 79.8062785
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100702",
+    "school_name": "J.H.S.ANGHAURA [9390100702]",
+    "lat": 25.4990551,
+    "lon": 79.6649098
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106702",
+    "school_name": "J.H.S.BARDA [9390106702]",
+    "lat": 25.5660257,
+    "lon": 79.7412095
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104504",
+    "school_name": "J.H.S.BRIJPUR [9390104504]",
+    "lat": 25.421736,
+    "lon": 79.875342
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103210",
+    "school_name": "J.H.S.BALCHOUR COMPOSIT [9390103210]",
+    "lat": 25.2221701,
+    "lon": 79.7004648
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101202",
+    "school_name": "J.H.S.BAPRETHA [9390101202]",
+    "lat": 25.4706981,
+    "lon": 79.6284329
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103904",
+    "school_name": "J.H.S.FATEHPUR [9390103904]",
+    "lat": 25.4015416,
+    "lon": 79.7948529
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105907",
+    "school_name": "J.H.S.CHHANIKHURD [9390105907]",
+    "lat": 25.473236,
+    "lon": 79.7343012
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102203",
+    "school_name": "J.H.S.GOURHARI [9390102203]",
+    "lat": 25.4538599,
+    "lon": 79.6233652
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100907",
+    "school_name": "J.H.S.CHANDOULI [9390100907]",
+    "lat": 25.5212161,
+    "lon": 79.7027649
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100906",
+    "school_name": "J.H.S.BALLAYAN [9390100906]",
+    "lat": 25.5314537,
+    "lon": 79.6715711
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105908",
+    "school_name": "J.H.S.JATOURA [9390105908]",
+    "lat": 25.4592732,
+    "lon": 79.7805151
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100903",
+    "school_name": "J.H.S.GURHA [9390100903]",
+    "lat": 25.448109,
+    "lon": 79.6774377
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105502",
+    "school_name": "J.H.S.KAKUN [9390105502]",
+    "lat": 25.4790818,
+    "lon": 79.8355073
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105102",
+    "school_name": "J.H.S.KANERA [9390105102]",
+    "lat": 25.4551071,
+    "lon": 79.7621743
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103503",
+    "school_name": "J.H.S.NAUSARA [9390103503]",
+    "lat": 25.4421985,
+    "lon": 79.7759618
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100802",
+    "school_name": "J.H.S.KURHAR [9390100802]",
+    "lat": 25.5411497,
+    "lon": 79.7025371
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103703",
+    "school_name": "J.H.S.KUROURA DANG [9390103703]",
+    "lat": 25.3850784,
+    "lon": 79.788028
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105602",
+    "school_name": "J.H.S.NATARRA [9390105602]",
+    "lat": 25.4634117,
+    "lon": 79.8286222
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103211",
+    "school_name": "J.H.S.NARERI [9390103211]",
+    "lat": 25.2790602,
+    "lon": 79.7344419
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102208",
+    "school_name": "J.H.S.KARHRA KHURD [9390102208]",
+    "lat": 25.4732819,
+    "lon": 79.5960337
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104302",
+    "school_name": "J.H.S.KAMAL KHERA [9390104302]",
+    "lat": 25.4716251,
+    "lon": 79.9134981
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105402",
+    "school_name": "J.H.S.KEERATPURA [9390105402]",
+    "lat": 25.4836553,
+    "lon": 79.8178447
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102403",
+    "school_name": "J.H.S.LUHARI [9390102403]",
+    "lat": 25.4155857,
+    "lon": 79.6624522
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390107103",
+    "school_name": "J.H.S.PAROURA [9390107103]",
+    "lat": 25.5445095,
+    "lon": 79.9033525
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104803",
+    "school_name": "J.H.S.PATHA [9390104803]",
+    "lat": 25.4865522,
+    "lon": 79.8795411
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106402",
+    "school_name": "J.H.S.PERTHANIYA [9390106402]",
+    "lat": 25.5766868,
+    "lon": 79.8025237
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106603",
+    "school_name": "J.H.S.PUNNIYA [9390106603]",
+    "lat": 25.5843002,
+    "lon": 79.8437299
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106906",
+    "school_name": "J.H.S.PUPWARA [9390106906]",
+    "lat": 25.5253216,
+    "lon": 79.8713958
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104103",
+    "school_name": "J.H.S.ROSHANPURA [9390104103]",
+    "lat": 25.4159691,
+    "lon": 79.8087833
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102404",
+    "school_name": "J.H.S.RAMPURA KADEEM [9390102404]",
+    "lat": 25.3634794,
+    "lon": 79.6401722
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390110404",
+    "school_name": "J.H.S.SADRAY KHARELA [9390110404]",
+    "lat": 25.5358367,
+    "lon": 79.8141083
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105903",
+    "school_name": "J.H.S.RIWAI [9390105903]",
+    "lat": 25.4870498,
+    "lon": 79.78782
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390110401",
+    "school_name": "J.H.S.POONCHA KHARELA [9390110401]",
+    "lat": 25.5365634,
+    "lon": 79.8049844
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101602",
+    "school_name": "J.H.S.SABUAA [9390101602]",
+    "lat": 25.4748383,
+    "lon": 79.7048306
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103303",
+    "school_name": "J.H.S.SALAT [9390103303]",
+    "lat": 25.2821424,
+    "lon": 79.7091626
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104602",
+    "school_name": "J.H.S.SALUAA [9390104602]",
+    "lat": 25.4700715,
+    "lon": 79.9334361
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106102",
+    "school_name": "J.H.S.SIJOURA [9390106102]",
+    "lat": 25.4941722,
+    "lon": 79.8478643
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104002",
+    "school_name": "J.H.S.SOHJANA [9390104002]",
+    "lat": 25.4167486,
+    "lon": 79.7910674
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103204",
+    "school_name": "J.H.S.SOOPA [9390103204]",
+    "lat": 25.3344356,
+    "lon": 79.7503374
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103602",
+    "school_name": "NAVEEN P.S.VIKRAM KHORA [9390103602]",
+    "lat": 25.3611329,
+    "lon": 79.7610386
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106302",
+    "school_name": "J.H.S.TIKARI [9390106302]",
+    "lat": 25.5416506,
+    "lon": 79.7528062
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103004",
+    "school_name": "J.H.S.SWASA MAPH [9390103004]",
+    "lat": 25.2514282,
+    "lon": 79.7222847
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104903",
+    "school_name": "NAVEEN P.S.KUMHARAN KHORA [9390104903]",
+    "lat": 25.4045431,
+    "lon": 79.8663925
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106904",
+    "school_name": "J.HS.KUNAA [9390106904]",
+    "lat": 25.5480357,
+    "lon": 79.8799377
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100304",
+    "school_name": "P.S. ATRAULI [9390100304]",
+    "lat": 25.5044537,
+    "lon": 79.8252357
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101402",
+    "school_name": "J.H.S.UJNERI [9390101402]",
+    "lat": 25.4876175,
+    "lon": 79.7108882
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106216",
+    "school_name": "P.S. MANYAVER KASHIRAM KHARELA [9390106216]",
+    "lat": 25.5432523,
+    "lon": 79.800354
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103504",
+    "school_name": "P.S. IMILI KHERHA [9390103504]",
+    "lat": 25.4358723,
+    "lon": 79.7783606
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100803",
+    "school_name": "P.S. SC KURHAR [9390100803]",
+    "lat": 25.552845,
+    "lon": 79.7252817
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106217",
+    "school_name": "P.S. SWAMIDAS KHARELA [9390106217]",
+    "lat": 25.5482066,
+    "lon": 79.8103921
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106901",
+    "school_name": "P.S.AINCHANA [9390106901]",
+    "lat": 25.5476584,
+    "lon": 79.9012533
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100701",
+    "school_name": "P.S.ANGHOURA [9390100701]",
+    "lat": 25.4979034,
+    "lon": 79.6681444
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101901",
+    "school_name": "P.S.AKATHOUHA [9390101901]",
+    "lat": 25.3971768,
+    "lon": 79.6838388
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102601",
+    "school_name": "P.S.ASTHOUN [9390102601]",
+    "lat": 25.3949671,
+    "lon": 79.7222847
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102603",
+    "school_name": "P.S.ASTHOUN URDO MEADUM [9390102603]",
+    "lat": 25.3952886,
+    "lon": 79.7139169
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101801",
+    "school_name": "P.S.BAMHOURI KHURD [9390101801]",
+    "lat": 25.4787781,
+    "lon": 79.6984056
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100501",
+    "school_name": "P.S.BARAYAN [9390100501]",
+    "lat": 25.5688473,
+    "lon": 79.9120593
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106001",
+    "school_name": "P.S.BAIHARI [9390106001]",
+    "lat": 25.4920332,
+    "lon": 79.848756
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390110101",
+    "school_name": "P.S.BAMNETHA [9390110101]",
+    "lat": 25.4397362,
+    "lon": 79.7641393
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103801",
+    "school_name": "P.S.BAGROUN [9390103801]",
+    "lat": 25.3429705,
+    "lon": 79.8007811
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104501",
+    "school_name": "P.S.BAMHOURI KALA [9390104501]",
+    "lat": 25.4427831,
+    "lon": 79.853023
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106701",
+    "school_name": "P.S.BARDA [9390106701]",
+    "lat": 25.571273,
+    "lon": 79.740674
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106801",
+    "school_name": "P.S.BASAUTH [9390106801]",
+    "lat": 25.6039945,
+    "lon": 79.8008159
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102301",
+    "school_name": "P.S.BHATEWARA KALA [9390102301]",
+    "lat": 25.439112,
+    "lon": 79.5704184
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106210",
+    "school_name": "P.S.BIDAWAR [9390106210]",
+    "lat": 25.5318951,
+    "lon": 79.7631796
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101001",
+    "school_name": "P.S.CHANDOULI [9390101001]",
+    "lat": 25.523764,
+    "lon": 79.7040621
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102302",
+    "school_name": "P.S.DHANAWAN [9390102302]",
+    "lat": 25.4509251,
+    "lon": 79.609317
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102402",
+    "school_name": "P.S.CHHEDI MAU [9390102402]",
+    "lat": 25.3887361,
+    "lon": 79.6479682
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100601",
+    "school_name": "P.S.BARI [9390100601]",
+    "lat": 25.5424875,
+    "lon": 79.8953052
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103702",
+    "school_name": "P.S.BHAISAI [9390103702]",
+    "lat": 25.4046523,
+    "lon": 79.8158862
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105906",
+    "school_name": "P.S.DABAKA KHORHA [9390105906]",
+    "lat": 25.4748623,
+    "lon": 79.723687
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103601",
+    "school_name": "P.S.FATEHPUR [9390103601]",
+    "lat": 25.4005105,
+    "lon": 79.7932323
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104901",
+    "school_name": "P.S.BRAJPURA [9390104901]",
+    "lat": 25.4214423,
+    "lon": 79.875191
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106501",
+    "school_name": "P.S.DHAWARI [9390106501]",
+    "lat": 25.576049,
+    "lon": 79.7761072
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390111001",
+    "school_name": "P.S.GHUTBAI [9390111001]",
+    "lat": 25.43768,
+    "lon": 79.7178972
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104902",
+    "school_name": "P.S.GOPAL PURA [9390104902]",
+    "lat": 25.3895361,
+    "lon": 79.8530506
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390107201",
+    "school_name": "P.S.GARHARI [9390107201]",
+    "lat": 25.5070409,
+    "lon": 79.8892399
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102101",
+    "school_name": "P.S.GORKHA [9390102101]",
+    "lat": 25.3861666,
+    "lon": 79.6409046
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101101",
+    "school_name": "P.S.JAROULI [9390101101]",
+    "lat": 25.5136344,
+    "lon": 79.7005902
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105701",
+    "school_name": "P.S.JATOURA [9390105701]",
+    "lat": 25.4596647,
+    "lon": 79.7829455
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103209",
+    "school_name": "P.S.HARIJAN BASTI SOOPA [9390103209]",
+    "lat": 25.3951568,
+    "lon": 79.7141183
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104201",
+    "school_name": "P.S.IMILIYA DANG [9390104201]",
+    "lat": 25.4057934,
+    "lon": 79.8466883
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100908",
+    "school_name": "P.S.HARIJAN BASTI ANGHOURA [9390100908]",
+    "lat": 25.5012805,
+    "lon": 79.6654701
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100901",
+    "school_name": "P.S.GURHA [9390100901]",
+    "lat": 25.4514774,
+    "lon": 79.6731256
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102201",
+    "school_name": "P.S.GOURHARI [9390102201]",
+    "lat": 25.4528868,
+    "lon": 79.62512
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103802",
+    "school_name": "P.S.KACHHAN PURWA [9390103802]",
+    "lat": 25.3697208,
+    "lon": 79.828663
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104301",
+    "school_name": "P.S.KAMAL KHERA [9390104301]",
+    "lat": 25.4541433,
+    "lon": 79.9220411
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105101",
+    "school_name": "P.S.KANERA [9390105101]",
+    "lat": 25.4524608,
+    "lon": 79.7631328
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104701",
+    "school_name": "P.S.KANERI [9390104701]",
+    "lat": 25.4927488,
+    "lon": 79.9330864
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102001",
+    "school_name": "P.S.KARAHARA KHURD [9390102001]",
+    "lat": 25.4754932,
+    "lon": 79.5948635
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100801",
+    "school_name": "P.S.KURHAR [9390100801]",
+    "lat": 25.5459957,
+    "lon": 79.7057534
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100201",
+    "school_name": "P.S.KUWAN [9390100201]",
+    "lat": 25.5503611,
+    "lon": 79.8885666
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103701",
+    "school_name": "P.S.KUROURA DANG [9390103701]",
+    "lat": 25.3848174,
+    "lon": 79.7878651
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390110402",
+    "school_name": "P.S.KHARELA POONCHA [9390110402]",
+    "lat": 25.5426151,
+    "lon": 79.8077864
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390107401",
+    "school_name": "P.S.KHARELA PRACHEEN [9390107401]",
+    "lat": 25.5454675,
+    "lon": 79.8126445
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100202",
+    "school_name": "P.S.KUWAN KHORHA [9390100202]",
+    "lat": 25.5761378,
+    "lon": 79.878648
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101701",
+    "school_name": "P.S.KUSARMA [9390101701]",
+    "lat": 25.4779147,
+    "lon": 79.6994937
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390107403",
+    "school_name": "P.S.KHARELA THIRD [9390107403]",
+    "lat": 25.543909,
+    "lon": 79.8105883
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390112401",
+    "school_name": "P.S.MAJHOL [9390112401]",
+    "lat": 25.3917801,
+    "lon": 79.7742897
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103501",
+    "school_name": "P.S.NAUSARA [9390103501]",
+    "lat": 25.438703,
+    "lon": 79.7769592
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106905",
+    "school_name": "P.S.NADIYA PAR NAWADA [9390106905]",
+    "lat": 25.5521564,
+    "lon": 79.9025956
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105601",
+    "school_name": "P.S.NATRRA [9390105601]",
+    "lat": 25.4634244,
+    "lon": 79.828197
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100301",
+    "school_name": "P.S.PAHRETHA [9390100301]",
+    "lat": 25.5346632,
+    "lon": 79.8324141
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106201",
+    "school_name": "P.S.PACHU KA DERA [9390106201]",
+    "lat": 25.5859533,
+    "lon": 79.8278221
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104801",
+    "school_name": "P.S.PATHA [9390104801]",
+    "lat": 25.4721794,
+    "lon": 79.8844576
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390100401",
+    "school_name": "P.S.PUPWARA [9390100401]",
+    "lat": 25.5242411,
+    "lon": 79.8693153
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106601",
+    "school_name": "P.S.PUNNIYA [9390106601]",
+    "lat": 25.5837635,
+    "lon": 79.8435667
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105901",
+    "school_name": "P.S.RIWAI [9390105901]",
+    "lat": 25.4862933,
+    "lon": 79.7874697
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105801",
+    "school_name": "P.S.PANCHAM PURA [9390105801]",
+    "lat": 25.4616735,
+    "lon": 79.8095036
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104101",
+    "school_name": "P.S.ROSHAN PURA [9390104101]",
+    "lat": 25.4112732,
+    "lon": 79.8193438
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390107001",
+    "school_name": "P.S.RIHUNIYA [9390107001]",
+    "lat": 25.5013817,
+    "lon": 79.8600917
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101601",
+    "school_name": "P.S.SABUAA [9390101601]",
+    "lat": 25.4705761,
+    "lon": 79.7068034
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103301",
+    "school_name": "P.S.SALAT [9390103301]",
+    "lat": 25.2827384,
+    "lon": 79.7116483
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103302",
+    "school_name": "P.S.SALAT TAPRIYA [9390103302]",
+    "lat": 25.2951367,
+    "lon": 79.70356
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105905",
+    "school_name": "P.S.SANTOSH PURA [9390105905]",
+    "lat": 25.4919873,
+    "lon": 79.7453692
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390107301",
+    "school_name": "P.S.SATPURWA [9390107301]",
+    "lat": 25.402817,
+    "lon": 79.8312109
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390104401",
+    "school_name": "P.S.SHIV HAR [9390104401]",
+    "lat": 25.4445159,
+    "lon": 79.8974045
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390106301",
+    "school_name": "P.S.TIKARI [9390106301]",
+    "lat": 25.5416518,
+    "lon": 79.7526343
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390105201",
+    "school_name": "P.S.SUDAMA PURI [9390105201]",
+    "lat": 25.4512769,
+    "lon": 79.7576509
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101501",
+    "school_name": "P.S.TISOUNI [9390101501]",
+    "lat": 25.508362,
+    "lon": 79.6690558
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103001",
+    "school_name": "P.S.SWASA MAPH [9390103001]",
+    "lat": 25.2492851,
+    "lon": 79.7239307
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390102701",
+    "school_name": "P.S.TOLA SOYAM [9390102701]",
+    "lat": 25.2208727,
+    "lon": 79.7279055
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103201",
+    "school_name": "P.S.SOOPA PRACHEEN [9390103201]",
+    "lat": 25.3333141,
+    "lon": 79.7483842
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390103202",
+    "school_name": "P.S.SOOPA NAVEEN [9390103202]",
+    "lat": 25.3227773,
+    "lon": 79.7527804
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI",
+    "school_id": "9390101401",
+    "school_name": "P.S.UJNERI [9390101401]",
+    "lat": 25.4876175,
+    "lon": 79.7108882
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108507",
+    "school_name": "G.P.S.AMARGANJ [9390108507]",
+    "lat": 25.397546,
+    "lon": 79.7538317
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108504",
+    "school_name": "G.P.S.RAJMANDIR [9390108504]",
+    "lat": 25.4044275,
+    "lon": 79.748125
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108528",
+    "school_name": "J.H.S. TILWAPURA [9390108528]",
+    "lat": 25.3948969,
+    "lon": 79.7510448
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108505",
+    "school_name": "G.P.S.SADAR BAZAR [9390108505]",
+    "lat": 25.4013519,
+    "lon": 79.7469398
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108502",
+    "school_name": "G.P.S.SOHARYANV [9390108502]",
+    "lat": 25.4002802,
+    "lon": 79.7591251
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108529",
+    "school_name": "J.H.S. ADARSH CHARKHARI COMPOSIT [9390108529]",
+    "lat": 25.4100723,
+    "lon": 79.7403186
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108527",
+    "school_name": "J.H.S. MADWASAN [9390108527]",
+    "lat": 25.3936719,
+    "lon": 79.7443699
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108517",
+    "school_name": "GIRLS J.H.S.ROOP NAGAR [9390108517]",
+    "lat": 25.4098071,
+    "lon": 79.7510122
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108535",
+    "school_name": "J.H.S.AMARGANJ [9390108535]",
+    "lat": 25.3995463,
+    "lon": 79.751028
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108533",
+    "school_name": "J.H.S.KHANDIA NAGAR CHARKHARI [9390108533]",
+    "lat": 25.4076496,
+    "lon": 79.751729
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108537",
+    "school_name": "J.H.S.RAJMANDIR [9390108537]",
+    "lat": 25.4044275,
+    "lon": 79.748125
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108540",
+    "school_name": "J.H.S.DHANUSDHARI [9390108540]",
+    "lat": 25.4080153,
+    "lon": 79.7470068
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108534",
+    "school_name": "J.H.S.HATWARA [9390108534]",
+    "lat": 25.4092144,
+    "lon": 79.7472663
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108519",
+    "school_name": "JAYATI DEVI J.H.S.CHARKHARI [9390108519]",
+    "lat": 25.3961782,
+    "lon": 79.752743
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108526",
+    "school_name": "P.S. MAHAVEER NAGAR [9390108526]",
+    "lat": 25.3963113,
+    "lon": 79.7471174
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108518",
+    "school_name": "J.H.S.TAL KOTHI [9390108518]",
+    "lat": 25.4025485,
+    "lon": 79.7397901
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108550",
+    "school_name": "P.S. MANYAVER KASHI RAM JI CHRKHARI [9390108550]",
+    "lat": 25.3963463,
+    "lon": 79.7409702
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108536",
+    "school_name": "J.H.S.RAMNAGAR [9390108536]",
+    "lat": 25.3842011,
+    "lon": 79.7545924
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108545",
+    "school_name": "P.S. CHINTEYPURA [9390108545]",
+    "lat": 25.4044667,
+    "lon": 79.7402386
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108530",
+    "school_name": "P.S. GHUSIYANA [9390108530]",
+    "lat": 25.3984324,
+    "lon": 79.7492758
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108538",
+    "school_name": "J.H.S.SOHARYAV [9390108538]",
+    "lat": 25.4110541,
+    "lon": 79.7450941
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390107501",
+    "school_name": "P.S.AMARGANJ [9390107501]",
+    "lat": 25.4003276,
+    "lon": 79.751729
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390107701",
+    "school_name": "P.S.RAJMANDIR [9390107701]",
+    "lat": 25.4092312,
+    "lon": 79.7472692
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108503",
+    "school_name": "P.S.HATWARA [9390108503]",
+    "lat": 25.4092364,
+    "lon": 79.7472773
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108001",
+    "school_name": "P.S.NAVEEN CHARKHARI [9390108001]",
+    "lat": 25.4041969,
+    "lon": 79.7452367
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108201",
+    "school_name": "P.S.TILWAPURA [9390108201]",
+    "lat": 25.3979741,
+    "lon": 79.7530948
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390107801",
+    "school_name": "P.S.ROOPNAGAR [9390107801]",
+    "lat": 25.4072168,
+    "lon": 79.755587
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203502",
+    "school_name": "G.J.H.S.GURHA [9390203502]",
+    "lat": 25.2452213,
+    "lon": 79.473734
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201102",
+    "school_name": "G.P..S.SATARI [9390201102]",
+    "lat": 25.330076,
+    "lon": 79.5629472
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108301",
+    "school_name": "P.S.URDO MEAD.CHARKHARI [9390108301]",
+    "lat": 25.4017557,
+    "lon": 79.7526234
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201302",
+    "school_name": "G.P.S.AJANAR [9390201302]",
+    "lat": 25.1936471,
+    "lon": 79.5057136
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209305",
+    "school_name": "G.P.S.KULPAHAR [9390209305]",
+    "lat": 25.3187233,
+    "lon": 79.6387767
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207602",
+    "school_name": "G.P.S.LADPUR [9390207602]",
+    "lat": 25.3128837,
+    "lon": 79.7100205
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207002",
+    "school_name": "G.P.S.DHAWARRA [9390207002]",
+    "lat": 25.064829,
+    "lon": 79.4252673
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207302",
+    "school_name": "G.P.S.BUDHWARA [9390207302]",
+    "lat": 25.1542447,
+    "lon": 79.4404321
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108508",
+    "school_name": "P.S.RAVBAG [9390108508]",
+    "lat": 25.3967601,
+    "lon": 79.7426163
+  },
+  {
+    "district": "MAHOBA",
+    "block": "CHARKHARI URBAN",
+    "school_id": "9390108531",
+    "school_name": "P.S.TURKIYANA [9390108531]",
+    "lat": 25.4014872,
+    "lon": 79.7483259
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202402",
+    "school_name": "G.P.S.SYAWAN [9390202402]",
+    "lat": 25.1681352,
+    "lon": 79.5283259
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201003",
+    "school_name": "G.P.S.MUDHARI [9390201003]",
+    "lat": 25.295619,
+    "lon": 79.6352762
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209203",
+    "school_name": "G.P.S.SUGIRA [9390209203]",
+    "lat": 25.3384753,
+    "lon": 79.6083086
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200127",
+    "school_name": "GIRLS J.H.S. JAITPUR [9390200127]",
+    "lat": 25.2723645,
+    "lon": 79.5777274
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205302",
+    "school_name": "G.P.S.MAHUAA BANDH [9390205302]",
+    "lat": 25.1770858,
+    "lon": 79.6070777
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201307",
+    "school_name": "GIRLS J.H.S.AJANAR [9390201307]",
+    "lat": 25.1886959,
+    "lon": 79.512319
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390206102",
+    "school_name": "G.P.S.VIJOURI [9390206102]",
+    "lat": 25.1290943,
+    "lon": 79.4631812
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207802",
+    "school_name": "GIRLS J.H.S.BAGHOURA COMPOSITE  [9390207802]",
+    "lat": 25.1514289,
+    "lon": 79.4051507
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209506",
+    "school_name": "GIRLS J.H.S.KULPAHAR COMPOSIT [9390209506]",
+    "lat": 25.3159727,
+    "lon": 79.6591215
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207503",
+    "school_name": "J.H.S. AARI COMPOSITE [9390207503]",
+    "lat": 25.1636278,
+    "lon": 79.4738493
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201304",
+    "school_name": "J.H.S. AJANAR [9390201304]",
+    "lat": 25.212343,
+    "lon": 79.5317154
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203102",
+    "school_name": "GIRLS J.H.S.PACHARA [9390203102]",
+    "lat": 25.2827463,
+    "lon": 79.4964219
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201702",
+    "school_name": "J.H.S. BADKHERA [9390201702]",
+    "lat": 25.1905112,
+    "lon": 79.5440017
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205202",
+    "school_name": "J.H.S. BACHHECHAR KALA [9390205202]",
+    "lat": 25.2164939,
+    "lon": 79.5798343
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209102",
+    "school_name": "J.H.S. BAMHAURI KHURD COMPOSIT [9390209102]",
+    "lat": 25.3170541,
+    "lon": 79.6791256
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203702",
+    "school_name": "J.H.S. AKOUNA [9390203702]",
+    "lat": 25.2156221,
+    "lon": 79.6270778
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201903",
+    "school_name": "J.H.S. BARENDA KHURD COMPOSIT [9390201903]",
+    "lat": 25.1750426,
+    "lon": 79.567126
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390206604",
+    "school_name": "J.H.S. GANJ [9390206604]",
+    "lat": 25.0726883,
+    "lon": 79.3638913
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207003",
+    "school_name": "J.H.S. DHAWARRA [9390207003]",
+    "lat": 25.0344043,
+    "lon": 79.4195247
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200125",
+    "school_name": "J.H.S. JAITPUR [9390200125]",
+    "lat": 25.2740782,
+    "lon": 79.5812388
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200402",
+    "school_name": "J.H.S. BUDHOURA COMPOSITE [9390200402]",
+    "lat": 25.2392834,
+    "lon": 79.5298344
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205702",
+    "school_name": "J.H.S. INDRAHATA COMPOSIT [9390205702]",
+    "lat": 25.1386206,
+    "lon": 79.4697617
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204902",
+    "school_name": "J.H.S. KAITHORA [9390204902]",
+    "lat": 25.2025444,
+    "lon": 79.6093679
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204802",
+    "school_name": "J.H.S. LAMAURA [9390204802]",
+    "lat": 25.2312676,
+    "lon": 79.5895835
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205002",
+    "school_name": "J.H.S. LEWA [9390205002]",
+    "lat": 25.1874116,
+    "lon": 79.6546898
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205903",
+    "school_name": "J.H.S. NAGARA DANG COMPOSIT [9390205903]",
+    "lat": 25.1293465,
+    "lon": 79.4897528
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201004",
+    "school_name": "J.H.S. MUDHARI [9390201004]",
+    "lat": 25.291739,
+    "lon": 79.6289805
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203902",
+    "school_name": "J.H.S. NANWARA [9390203902]",
+    "lat": 25.2144634,
+    "lon": 79.6595797
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205303",
+    "school_name": "J.H.S. MAHUAA BANDH [9390205303]",
+    "lat": 25.180216,
+    "lon": 79.6001981
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200703",
+    "school_name": "J.H.S. MAGROUL KALA [9390200703]",
+    "lat": 25.230221,
+    "lon": 79.5604066
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201103",
+    "school_name": "J.H.S. SATARI [9390201103]",
+    "lat": 25.3266427,
+    "lon": 79.5636804
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390212106",
+    "school_name": "J.H.S. MOUHARI COMPOSIT [9390212106]",
+    "lat": 25.3219992,
+    "lon": 79.7064003
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200502",
+    "school_name": "J.H.S. MAHEBA COMPOSIT [9390200502]",
+    "lat": 25.2394915,
+    "lon": 79.5298513
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203202",
+    "school_name": "J.H.S. RAJAUNI COMPOSITE  [9390203202]",
+    "lat": 25.276161,
+    "lon": 79.4443549
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390212105",
+    "school_name": "J.H.S. SIRMOUR [9390212105]",
+    "lat": 25.3317892,
+    "lon": 79.6835435
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202102",
+    "school_name": "J.H.S. SAGUNIYA MAFF COMPOSITE  [9390202102]",
+    "lat": 25.1749337,
+    "lon": 79.4660217
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202403",
+    "school_name": "J.H.S. SYAWAN [9390202403]",
+    "lat": 25.1598575,
+    "lon": 79.5261292
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205502",
+    "school_name": "J.H.S.ARGHAT MOU [9390205502]",
+    "lat": 25.1863656,
+    "lon": 79.6256108
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204202",
+    "school_name": "J.H.S.BAGWAHA [9390204202]",
+    "lat": 25.2314112,
+    "lon": 79.6690034
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390212102",
+    "school_name": "J.H.S.BHATEWARA KHURD COPOSITE [9390212102]",
+    "lat": 25.3517889,
+    "lon": 79.6525744
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205905",
+    "school_name": "J.H.S.BHAGARI COMPOSITE [9390205905]",
+    "lat": 25.1138193,
+    "lon": 79.4492595
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202405",
+    "school_name": "J.H.S.BAMNOURA COMPOSITE [9390202405]",
+    "lat": 25.1620428,
+    "lon": 79.5346179
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207303",
+    "school_name": "J.H.S.BUDHWARA [9390207303]",
+    "lat": 25.1552825,
+    "lon": 79.4398836
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202702",
+    "school_name": "J.H.S.BASARIYA [9390202702]",
+    "lat": 25.2532354,
+    "lon": 79.4865908
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207103",
+    "school_name": "J.H.S.CHAMARUAA [9390207103]",
+    "lat": 25.1483316,
+    "lon": 79.3631954
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207702",
+    "school_name": "J.H.S. TIKARIYA JAITPUR [9390207702]",
+    "lat": 25.234908,
+    "lon": 79.4464812
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204302",
+    "school_name": "J.H.S.BHADARWARA [9390204302]",
+    "lat": 25.2383342,
+    "lon": 79.6480499
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202902",
+    "school_name": "J.H.S.CHHITARWARA [9390202902]",
+    "lat": 25.283561,
+    "lon": 79.5128169
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200137",
+    "school_name": "J.H.S.JAITPUR WARD 15 COMPOSITE  [9390200137]",
+    "lat": 25.2587286,
+    "lon": 79.5716505
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207402",
+    "school_name": "J.H.S.JAILWARA [9390207402]",
+    "lat": 25.2143308,
+    "lon": 79.4757287
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390206902",
+    "school_name": "J.H.S.GHISALLI [9390206902]",
+    "lat": 25.0437416,
+    "lon": 79.3915616
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202603",
+    "school_name": "J.H.S.KURAI COMPOSITE  [9390202603]",
+    "lat": 25.244948,
+    "lon": 79.4737456
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202802",
+    "school_name": "J.H.S.KHIRIYA KALA [9390202802]",
+    "lat": 25.2432754,
+    "lon": 79.5038706
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390206402",
+    "school_name": "J.H.S.KHAMA COMPOSIT [9390206402]",
+    "lat": 25.0703742,
+    "lon": 79.3965501
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390208002",
+    "school_name": "J.H.S.KAMALPURA [9390208002]",
+    "lat": 25.296299,
+    "lon": 79.6962366
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207604",
+    "school_name": "J.H.S.LADPURA COMPOSITE  [9390207604]",
+    "lat": 25.1968189,
+    "lon": 79.4375116
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390212103",
+    "school_name": "J.H.S.KHONARIYA [9390212103]",
+    "lat": 25.2764656,
+    "lon": 79.6862406
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209509",
+    "school_name": "J.H.S.LARPUR [9390209509]",
+    "lat": 25.3125016,
+    "lon": 79.7001951
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202004",
+    "school_name": "J.H.S.MAGARIYA [9390202004]",
+    "lat": 25.2067068,
+    "lon": 79.4937643
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200902",
+    "school_name": "J.H.S.MAGROUL KHURD [9390200902]",
+    "lat": 25.2410863,
+    "lon": 79.5508177
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205304",
+    "school_name": "J.H.S.MAJHGAVA KHURD [9390205304]",
+    "lat": 25.166404,
+    "lon": 79.6693307
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200802",
+    "school_name": "J.H.S.MAVAIYA COMPOSIT [9390200802]",
+    "lat": 25.2315768,
+    "lon": 79.525955
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207102",
+    "school_name": "J.H.S.NARWARA COMPOSIT [9390207102]",
+    "lat": 25.113221,
+    "lon": 79.3715063
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205802",
+    "school_name": "J.H.S.PASANABAD COMPOSITE  [9390205802]",
+    "lat": 25.1473222,
+    "lon": 79.4897479
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201402",
+    "school_name": "J.H.S.PURWA JAITPUR [9390201402]",
+    "lat": 25.1987078,
+    "lon": 79.5099306
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390206002",
+    "school_name": "J.H.S.RAJPURA [9390206002]",
+    "lat": 25.1350616,
+    "lon": 79.5305607
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390206702",
+    "school_name": "J.H.S.RAWATPURA KHALSA COMPOSIT [9390206702]",
+    "lat": 25.0726883,
+    "lon": 79.3638913
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209602",
+    "school_name": "J.H.S.SELAPURWA [9390209602]",
+    "lat": 25.1899536,
+    "lon": 79.6812157
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390206302",
+    "school_name": "J.H.S.SALAIYA MAFF COMPOSITE  [9390206302]",
+    "lat": 25.1130153,
+    "lon": 79.508131
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390208302",
+    "school_name": "J.H.S.RAWATPURA KHURD [9390208302]",
+    "lat": 25.2587525,
+    "lon": 79.6640584
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209507",
+    "school_name": "J.H.S.SUGIRA COMPOSITE [9390209507]",
+    "lat": 25.3401385,
+    "lon": 79.6081292
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202604",
+    "school_name": "J.H.S.THURAT [9390202604]",
+    "lat": 25.2646307,
+    "lon": 79.5159281
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207902",
+    "school_name": "J.H.S.SIGOUN COMPOSITE  [9390207902]",
+    "lat": 25.1313157,
+    "lon": 79.3819282
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205906",
+    "school_name": "J.H.S.VIJOURI [9390205906]",
+    "lat": 25.113398,
+    "lon": 79.4494903
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207803",
+    "school_name": "NAVEEN P.S. SAHU MUHAL BAGHURA [9390207803]",
+    "lat": 25.1453653,
+    "lon": 79.4109081
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205402",
+    "school_name": "J.HS.RAMUPURA [9390205402]",
+    "lat": 25.1672114,
+    "lon": 79.6197787
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390211101",
+    "school_name": "JHS BIHAR COMPOSIT [9390211101]",
+    "lat": 25.3056523,
+    "lon": 79.5435942
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207613",
+    "school_name": "M.SHRI KASHIRAM KALAUNI P.S. KULPAHAR [9390207613]",
+    "lat": 25.3083591,
+    "lon": 79.6374017
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209002",
+    "school_name": "P.S. DARIYA KA KHURHA [9390209002]",
+    "lat": 25.3127446,
+    "lon": 79.6984417
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202103",
+    "school_name": "P.S. BACHEWARA [9390202103]",
+    "lat": 25.1780889,
+    "lon": 79.4919282
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390208604",
+    "school_name": "J.HS. THATHEWARA [9390208604]",
+    "lat": 25.2488474,
+    "lon": 79.6802454
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207606",
+    "school_name": "P.S. GAHARA PAHADIYA [9390207606]",
+    "lat": 25.3182413,
+    "lon": 79.6465263
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207605",
+    "school_name": "P.S. GURAJA KHORHA [9390207605]",
+    "lat": 25.2910312,
+    "lon": 79.6824369
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201202",
+    "school_name": "P.S. JATEWARA [9390201202]",
+    "lat": 25.1999075,
+    "lon": 79.4758083
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205102",
+    "school_name": "P.S. KANTI [9390205102]",
+    "lat": 25.2271319,
+    "lon": 79.5594659
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201303",
+    "school_name": "P.S. KHOEE [9390201303]",
+    "lat": 25.204198,
+    "lon": 79.4941758
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200135",
+    "school_name": "P.S. KARWA PURA [9390200135]",
+    "lat": 25.2279682,
+    "lon": 79.4555213
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209312",
+    "school_name": "P.S. GOVINDNAGAR KULPAHAR [9390209312]",
+    "lat": 25.3178931,
+    "lon": 79.6480711
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209311",
+    "school_name": "P.S. KISHORE GANJ KULPAHAR [9390209311]",
+    "lat": 25.321451,
+    "lon": 79.6370583
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205904",
+    "school_name": "P.S. KARRA [9390205904]",
+    "lat": 25.1130153,
+    "lon": 79.508131
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390212107",
+    "school_name": "P.S. KATHWARIYA WARD-3 [9390212107]",
+    "lat": 25.3216049,
+    "lon": 79.6423156
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209310",
+    "school_name": "P.S. LOHIYA NAGAR KULPAHAR [9390209310]",
+    "lat": 25.3172654,
+    "lon": 79.6403074
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207609",
+    "school_name": "P.S. MOHAN SINGH KA KHORA [9390207609]",
+    "lat": 25.2920307,
+    "lon": 79.6279277
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209313",
+    "school_name": "P.S. NETAJI WARD KULPAHAR [9390209313]",
+    "lat": 25.3234791,
+    "lon": 79.6377539
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209309",
+    "school_name": "P.S. RAJA WARD KULPAHAR [9390209309]",
+    "lat": 25.3190054,
+    "lon": 79.6393622
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207607",
+    "school_name": "P.S. RATIYA KHORHA [9390207607]",
+    "lat": 25.3135159,
+    "lon": 79.6626208
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201301",
+    "school_name": "P.S.AJANAR [9390201301]",
+    "lat": 25.1895752,
+    "lon": 79.5122585
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203701",
+    "school_name": "P.S.AKOUNA [9390203701]",
+    "lat": 25.2291078,
+    "lon": 79.629288
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205501",
+    "school_name": "P.S.ARGHAT MOU [9390205501]",
+    "lat": 25.1865579,
+    "lon": 79.6173985
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390213601",
+    "school_name": "P.S. SELA KHALSA [9390213601]",
+    "lat": 25.3674683,
+    "lon": 79.6806084
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390208101",
+    "school_name": "P.S.ATAR PATHA [9390208101]",
+    "lat": 25.3154186,
+    "lon": 79.6972842
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203801",
+    "school_name": "P.S.AKOUNI [9390203801]",
+    "lat": 25.216106,
+    "lon": 79.6146556
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205101",
+    "school_name": "P.S.BACHHECHHAR KHURD [9390205101]",
+    "lat": 25.2157707,
+    "lon": 79.5804568
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204101",
+    "school_name": "P.S.BAMHOURIYA [9390204101]",
+    "lat": 25.194165,
+    "lon": 79.6317881
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205201",
+    "school_name": "P.S.BACHHECHHAR KALA [9390205201]",
+    "lat": 25.2157707,
+    "lon": 79.5804568
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204201",
+    "school_name": "P.S.BAGWAHA [9390204201]",
+    "lat": 25.2315665,
+    "lon": 79.668754
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202501",
+    "school_name": "P.S.BAMNOURA [9390202501]",
+    "lat": 25.1590012,
+    "lon": 79.5289127
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201701",
+    "school_name": "P.S.BARKHERA [9390201701]",
+    "lat": 25.1977578,
+    "lon": 79.5512163
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202701",
+    "school_name": "P.S.BASARIYA [9390202701]",
+    "lat": 25.2491684,
+    "lon": 79.4852514
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204301",
+    "school_name": "P.S.BHADARWARA [9390204301]",
+    "lat": 25.254001,
+    "lon": 79.6545962
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201801",
+    "school_name": "P.S.BERI [9390201801]",
+    "lat": 25.2103262,
+    "lon": 79.5651747
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207301",
+    "school_name": "P.S.BUDHWARA [9390207301]",
+    "lat": 25.1378868,
+    "lon": 79.4427867
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201902",
+    "school_name": "P.S.BARENDA KHURD [9390201902]",
+    "lat": 25.1790884,
+    "lon": 79.5996027
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202002",
+    "school_name": "P.S.BUDKHERA [9390202002]",
+    "lat": 25.2127937,
+    "lon": 79.476056
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201201",
+    "school_name": "P.S.BAURA [9390201201]",
+    "lat": 25.3231875,
+    "lon": 79.638859
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207101",
+    "school_name": "P.S.CHAMARUAA [9390207101]",
+    "lat": 25.1340778,
+    "lon": 79.3745381
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207001",
+    "school_name": "P.S.DHAWARRA [9390207001]",
+    "lat": 25.0377251,
+    "lon": 79.4228367
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202901",
+    "school_name": "P.S.CHHITARWARA [9390202901]",
+    "lat": 25.2685243,
+    "lon": 79.546267
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390206601",
+    "school_name": "P.S.GANJ COMPOSITE [9390206601]",
+    "lat": 25.0726883,
+    "lon": 79.3638913
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390206901",
+    "school_name": "P.S.GHISALLI [9390206901]",
+    "lat": 25.0438082,
+    "lon": 79.3913434
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201501",
+    "school_name": "P.S.GUND [9390201501]",
+    "lat": 25.1595585,
+    "lon": 79.5259624
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390206603",
+    "school_name": "P.S.GARHIYA [9390206603]",
+    "lat": 25.0723842,
+    "lon": 79.3963255
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201309",
+    "school_name": "P.S.HARIJAN BASTI AJANAR [9390201309]",
+    "lat": 25.1951086,
+    "lon": 79.5085971
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390208401",
+    "school_name": "P.S.INDOURA [9390208401]",
+    "lat": 25.2829969,
+    "lon": 79.6611358
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207401",
+    "school_name": "P.S.JAILWARA [9390207401]",
+    "lat": 25.1994885,
+    "lon": 79.4770735
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200104",
+    "school_name": "P.S.JAITPUR KHANDIA [9390200104]",
+    "lat": 25.2779257,
+    "lon": 79.5860245
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203601",
+    "school_name": "P.S.HANSALA [9390203601]",
+    "lat": 25.2591097,
+    "lon": 79.4830376
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200101",
+    "school_name": "P.S.JAITPUR KENDRA [9390200101]",
+    "lat": 25.2673057,
+    "lon": 79.5735136
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203501",
+    "school_name": "P.S.GURHA [9390203501]",
+    "lat": 25.2450013,
+    "lon": 79.4707383
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201006",
+    "school_name": "P.S.HARIJAN BASTI MURHARI [9390201006]",
+    "lat": 25.2487692,
+    "lon": 79.6219613
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200103",
+    "school_name": "P.S.JAITPUR PASHCHIM [9390200103]",
+    "lat": 25.2697855,
+    "lon": 79.5671924
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390208603",
+    "school_name": "P.S.KARAHARA DANG [9390208603]",
+    "lat": 25.2700936,
+    "lon": 79.6829068
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204901",
+    "school_name": "P.S.KAITHORA [9390204901]",
+    "lat": 25.221076,
+    "lon": 79.5928255
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200102",
+    "school_name": "P.S.JAITPUR UTTAR [9390200102]",
+    "lat": 25.2665984,
+    "lon": 79.5738647
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204401",
+    "school_name": "P.S.KHAIRARI [9390204401]",
+    "lat": 25.233263,
+    "lon": 79.6239278
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390208701",
+    "school_name": "P.S.KHONRIYA [9390208701]",
+    "lat": 25.2797365,
+    "lon": 79.6862403
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202801",
+    "school_name": "P.S.KHIRIYA KALA [9390202801]",
+    "lat": 25.2432433,
+    "lon": 79.5038052
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204801",
+    "school_name": "P.S.LAMOURA [9390204801]",
+    "lat": 25.2310413,
+    "lon": 79.5924722
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203401",
+    "school_name": "P.S.KHIRIYA KHURD [9390203401]",
+    "lat": 25.2760487,
+    "lon": 79.4443366
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205001",
+    "school_name": "P.S.LEWA [9390205001]",
+    "lat": 25.1838298,
+    "lon": 79.6189512
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202301",
+    "school_name": "P.S.LALOUNI [9390202301]",
+    "lat": 25.1647763,
+    "lon": 79.4603684
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200601",
+    "school_name": "P.S.KUTRA [9390200601]",
+    "lat": 25.2757844,
+    "lon": 79.5640316
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207603",
+    "school_name": "P.S.LARPUR [9390207603]",
+    "lat": 25.310224,
+    "lon": 79.7356059
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205301",
+    "school_name": "P.S.MAHUAA BANDH [9390205301]",
+    "lat": 25.1769957,
+    "lon": 79.6068878
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205601",
+    "school_name": "P.S.MAJHGWA KHURD [9390205601]",
+    "lat": 25.166404,
+    "lon": 79.6693307
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209403",
+    "school_name": "P.S.MANSAI KA KHURHA [9390209403]",
+    "lat": 25.3222224,
+    "lon": 79.6994213
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202001",
+    "school_name": "P.S.MAGARIYA [9390202001]",
+    "lat": 25.2093154,
+    "lon": 79.4836284
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200901",
+    "school_name": "P.S.MAGROUL KHURD [9390200901]",
+    "lat": 25.2413156,
+    "lon": 79.5492965
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203901",
+    "school_name": "P.S.NANWARA [9390203901]",
+    "lat": 25.2038205,
+    "lon": 79.6805553
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201001",
+    "school_name": "P.S.MURHARI PRACHEEN [9390201001]",
+    "lat": 25.2903489,
+    "lon": 79.6300334
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201002",
+    "school_name": "P.S.MUDHARI NAVEEN [9390201002]",
+    "lat": 25.2708656,
+    "lon": 79.6176778
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390208201",
+    "school_name": "P.S.NATTHU KA DERA [9390208201]",
+    "lat": 25.316649,
+    "lon": 79.6654719
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203101",
+    "school_name": "P.S.PACHARA [9390203101]",
+    "lat": 25.2842751,
+    "lon": 79.4983333
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203301",
+    "school_name": "P.S.PARAWARI [9390203301]",
+    "lat": 25.2575579,
+    "lon": 79.422379
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209516",
+    "school_name": "P.S.NAVEEN SONAK PURA [9390209516]",
+    "lat": 25.3211769,
+    "lon": 79.6317044
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209302",
+    "school_name": "P.S.NAVEEN KULPAHAR [9390209302]",
+    "lat": 25.3201653,
+    "lon": 79.6426665
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390206501",
+    "school_name": "P.S.PATHARI [9390206501]",
+    "lat": 25.0806247,
+    "lon": 79.3868027
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201401",
+    "school_name": "P.S.PURWA JAITPUR [9390201401]",
+    "lat": 25.1888159,
+    "lon": 79.5201209
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204601",
+    "school_name": "P.S.RAGOULIYA BUJURG [9390204601]",
+    "lat": 25.2182225,
+    "lon": 79.6404448
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204001",
+    "school_name": "P.S.RAGOULIYA KHURD [9390204001]",
+    "lat": 25.2023033,
+    "lon": 79.6729935
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209303",
+    "school_name": "P.S.RAILWAY KULPAHAR [9390209303]",
+    "lat": 25.2952137,
+    "lon": 79.6367011
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201601",
+    "school_name": "P.S.RAGOULI [9390201601]",
+    "lat": 25.1500083,
+    "lon": 79.5268086
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390206001",
+    "school_name": "P.S.RAJPURA [9390206001]",
+    "lat": 25.1287251,
+    "lon": 79.489892
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200136",
+    "school_name": "P.S.RAILWAY STATION JAITPUR [9390200136]",
+    "lat": 25.2679639,
+    "lon": 79.5624566
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390205401",
+    "school_name": "P.S.RAMUPURA [9390205401]",
+    "lat": 25.1672114,
+    "lon": 79.6197787
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390208301",
+    "school_name": "P.S.RAWATPURA KHURD [9390208301]",
+    "lat": 25.262668,
+    "lon": 79.6623791
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202201",
+    "school_name": "P.S.SAITHWARA [9390202201]",
+    "lat": 25.2001378,
+    "lon": 79.4754299
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202602",
+    "school_name": "P.S.SARANG PURA [9390202602]",
+    "lat": 25.269112,
+    "lon": 79.5121575
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390201101",
+    "school_name": "P.S.SATARI [9390201101]",
+    "lat": 25.3231536,
+    "lon": 79.6388461
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209001",
+    "school_name": "P.S.SIRMOUR [9390209001]",
+    "lat": 25.3313703,
+    "lon": 79.6837803
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209308",
+    "school_name": "P.S.SATIYAN PURA KULPAHAR [9390209308]",
+    "lat": 25.3151916,
+    "lon": 79.6385733
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204701",
+    "school_name": "P.S.RIKHWAHA [9390204701]",
+    "lat": 25.2374934,
+    "lon": 79.6475454
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209202",
+    "school_name": "P.S.SUGIRA NAVEEN [9390209202]",
+    "lat": 25.3399369,
+    "lon": 79.606517
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209601",
+    "school_name": "P.S.SELAPURWA PANWARI [9390209601]",
+    "lat": 25.1931318,
+    "lon": 79.6952856
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390203001",
+    "school_name": "P.S.THURAT [9390203001]",
+    "lat": 25.2641531,
+    "lon": 79.5194677
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390202401",
+    "school_name": "P.S.SYAWAN [9390202401]",
+    "lat": 25.1608961,
+    "lon": 79.5394442
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390207701",
+    "school_name": "P.S.TIKARIYA JAITPUR [9390207701]",
+    "lat": 25.230236,
+    "lon": 79.4481595
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390208601",
+    "school_name": "P.S.THATHEWARA [9390208601]",
+    "lat": 25.247046,
+    "lon": 79.6805557
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390204501",
+    "school_name": "P.S.TIKARIYA PANWARI [9390204501]",
+    "lat": 25.259182,
+    "lon": 79.6345956
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209501",
+    "school_name": "RAJKEYA ADARSH JHS KULPAHAR COMPOSIT [9390209501]",
+    "lat": 25.3161569,
+    "lon": 79.6590486
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209304",
+    "school_name": "P.S.URDO MEAD.KULPAHAR [9390209304]",
+    "lat": 25.3138422,
+    "lon": 79.6412629
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302705",
+    "school_name": "G.J.H.S.BHANDRA [9390302705]",
+    "lat": 25.1580338,
+    "lon": 79.8499182
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390206101",
+    "school_name": "P.S.VIJOURI [9390206101]",
+    "lat": 25.113398,
+    "lon": 79.4494903
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390200133",
+    "school_name": "PS ANUSUCHIT JATI BASTI JAITPUR [9390200133]",
+    "lat": 25.3032898,
+    "lon": 79.5628947
+  },
+  {
+    "district": "MAHOBA",
+    "block": "JAITPUR",
+    "school_id": "9390209517",
+    "school_name": "P.S.TORIAPURA KULPAHAR [9390209517]",
+    "lat": 25.3284669,
+    "lon": 79.6309881
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301202",
+    "school_name": "G.J.H.S.BILKHI COMPOSIT [9390301202]",
+    "lat": 25.2197089,
+    "lon": 79.7523166
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304105",
+    "school_name": "G.J.H.S.BILWAI [9390304105]",
+    "lat": 25.3545748,
+    "lon": 79.8922567
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301304",
+    "school_name": "G.J.H.S.BILRAHI [9390301304]",
+    "lat": 25.1625009,
+    "lon": 79.7912062
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302702",
+    "school_name": "G.P.S.BHANDRA [9390302702]",
+    "lat": 25.1596608,
+    "lon": 79.8512832
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311404",
+    "school_name": "G.J.H.S.KABRAI [9390311404]",
+    "lat": 25.40325,
+    "lon": 79.9972967
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307002",
+    "school_name": "G.P.S.CHHANI KALA [9390307002]",
+    "lat": 25.4698583,
+    "lon": 80.0031467
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302502",
+    "school_name": "G.J.H.S.TINDOULI [9390302502]",
+    "lat": 25.2272219,
+    "lon": 79.8417847
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311502",
+    "school_name": "G.P.S.GOUHARI [9390311502]",
+    "lat": 25.4050839,
+    "lon": 80.0045852
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304103",
+    "school_name": "G.P.S.BILWAI [9390304103]",
+    "lat": 25.3548069,
+    "lon": 79.893902
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301701",
+    "school_name": "G.P.S.BHAIRAV GANJ [9390301701]",
+    "lat": 25.1554295,
+    "lon": 79.7587381
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304302",
+    "school_name": "G.P.S.GAHARA [9390304302]",
+    "lat": 25.4276975,
+    "lon": 79.9139234
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301603",
+    "school_name": "G.J.H.S.SHRINAGAR [9390301603]",
+    "lat": 25.1767235,
+    "lon": 79.7804628
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311402",
+    "school_name": "G.P.S.KABRAI [9390311402]",
+    "lat": 25.4017971,
+    "lon": 80.0005622
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390312902",
+    "school_name": "G.P.S.KAHARA [9390312902]",
+    "lat": 25.4869168,
+    "lon": 80.0725252
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307602",
+    "school_name": "G.P.S.KALI PAHARI [9390307602]",
+    "lat": 25.3436217,
+    "lon": 79.9320371
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313902",
+    "school_name": "G.P.S.MAWAI KHURD Composit [9390313902]",
+    "lat": 25.5405011,
+    "lon": 80.0197576
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303202",
+    "school_name": "G.P.S.KARHARA KALA [9390303202]",
+    "lat": 25.3383567,
+    "lon": 79.8004611
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310702",
+    "school_name": "G.P.S.PAHRA Composit [9390310702]",
+    "lat": 25.3610021,
+    "lon": 80.1014814
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314502",
+    "school_name": "G.P.S.PRACHEEN GYOURHI [9390314502]",
+    "lat": 25.6017982,
+    "lon": 79.9676105
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300603",
+    "school_name": "G.P.S.NANOURA [9390300603]",
+    "lat": 25.1890186,
+    "lon": 79.7177811
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300902",
+    "school_name": "G.P.S.PIPRA MAPH [9390300902]",
+    "lat": 25.1546111,
+    "lon": 79.6669841
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306102",
+    "school_name": "G.P.S.MAKARWAIComposit [9390306102]",
+    "lat": 25.3593496,
+    "lon": 79.9990249
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309002",
+    "school_name": "G.P.S.SIJHARI [9390309002]",
+    "lat": 25.2380187,
+    "lon": 79.8103763
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301602",
+    "school_name": "G.P.S.SHRI NAGAR [9390301602]",
+    "lat": 25.1808759,
+    "lon": 79.7737804
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314202",
+    "school_name": "G.P.S.KHANNA Composit [9390314202]",
+    "lat": 25.5633751,
+    "lon": 80.0665507
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314505",
+    "school_name": "G.P.S.NAVEEN GYOURHI [9390314505]",
+    "lat": 25.5926439,
+    "lon": 79.9643314
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303102",
+    "school_name": "G.P.S.SIJWAHA [9390303102]",
+    "lat": 25.1320215,
+    "lon": 79.8357986
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390312903",
+    "school_name": "GIRLS J.H.S. KAHARA [9390312903]",
+    "lat": 25.4767827,
+    "lon": 80.0850952
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314103",
+    "school_name": "J.H.S. AKAWAI [9390314103]",
+    "lat": 25.5075774,
+    "lon": 80.2041914
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313202",
+    "school_name": "J.H.S. ATAGHAR [9390313202]",
+    "lat": 25.5078405,
+    "lon": 80.1365366
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314802",
+    "school_name": "J.H.S. BAHINGA [9390314802]",
+    "lat": 25.5157769,
+    "lon": 80.0966741
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302602",
+    "school_name": "J.H.S. BARA [9390302602]",
+    "lat": 25.203949,
+    "lon": 79.8098208
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301703",
+    "school_name": "J.H.S. BHAIRAV GANJ [9390301703]",
+    "lat": 25.1686159,
+    "lon": 79.7745066
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308902",
+    "school_name": "J.H.S. BEEJANAGAR [9390308902]",
+    "lat": 25.297083,
+    "lon": 79.8998538
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304802",
+    "school_name": "G.P.S.SURHA [9390304802]",
+    "lat": 25.5036276,
+    "lon": 79.9421794
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305304",
+    "school_name": "GIRLS J.H.S.DHAROUN [9390305304]",
+    "lat": 25.4194021,
+    "lon": 79.9638808
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307902",
+    "school_name": "J.H.S. CHURBARA [9390307902]",
+    "lat": 25.2653122,
+    "lon": 79.9326445
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308303",
+    "school_name": "J.H.S. DAMAURA COMPOSIT [9390308303]",
+    "lat": 25.2758744,
+    "lon": 79.9721179
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301610",
+    "school_name": "J.H.S. DAUPURA [9390301610]",
+    "lat": 25.1773103,
+    "lon": 79.7783606
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304106",
+    "school_name": "J.H.S. DISRA PUR Composit Kabrai [9390304106]",
+    "lat": 25.3023685,
+    "lon": 79.8990869
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301902",
+    "school_name": "J.H.S. KAIMAHA [9390301902]",
+    "lat": 25.1561622,
+    "lon": 79.7587381
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313402",
+    "school_name": "J.H.S. KHAMHARIYA Composit Kabrai [9390313402]",
+    "lat": 25.5083439,
+    "lon": 80.1365543
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307802",
+    "school_name": "J.H.S. KUMHROURA MAPH [9390307802]",
+    "lat": 25.2523438,
+    "lon": 79.9100898
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301003",
+    "school_name": "J.H.S. LUHERI [9390301003]",
+    "lat": 25.1447026,
+    "lon": 79.635867
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309402",
+    "school_name": "J.H.S. MAJHALWARA [9390309402]",
+    "lat": 25.268901,
+    "lon": 79.7873061
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390312908",
+    "school_name": "J.H.S. GHANDUWA [9390312908]",
+    "lat": 25.4544377,
+    "lon": 80.1356903
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302902",
+    "school_name": "J.H.S. DIGIRIYA [9390302902]",
+    "lat": 25.1272369,
+    "lon": 79.8172426
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303203",
+    "school_name": "J.H.S. KARAHARA KALA COMPOSITE [9390303203]",
+    "lat": 25.3429217,
+    "lon": 79.8000806
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308203",
+    "school_name": "J.H.S. KIRHARI [9390308203]",
+    "lat": 25.3191915,
+    "lon": 79.917696
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306104",
+    "school_name": "J.H.S. MAKARWAI [9390306104]",
+    "lat": 25.3583557,
+    "lon": 79.9974168
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309602",
+    "school_name": "J.H.S. MAMNA [9390309602]",
+    "lat": 25.2467027,
+    "lon": 79.858276
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300607",
+    "school_name": "J.H.S. NANAURA [9390300607]",
+    "lat": 25.1931318,
+    "lon": 79.6952856
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304402",
+    "school_name": "J.H.S. PARSAHA Composit Kabrai [9390304402]",
+    "lat": 25.5050908,
+    "lon": 79.9847176
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305702",
+    "school_name": "J.H.S. RAIPURA KHURD [9390305702]",
+    "lat": 25.3952056,
+    "lon": 79.8913167
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310603",
+    "school_name": "J.H.S. RAIWARA Composit Kabrai [9390310603]",
+    "lat": 25.3980373,
+    "lon": 80.1272391
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309203",
+    "school_name": "J.H.S. PAWA [9390309203]",
+    "lat": 25.2606997,
+    "lon": 79.7592027
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304805",
+    "school_name": "J.H.S. SURHA [9390304805]",
+    "lat": 25.5135084,
+    "lon": 79.947425
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310903",
+    "school_name": "J.H.S. SUNAICHA [9390310903]",
+    "lat": 25.4152515,
+    "lon": 80.1192197
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306502",
+    "school_name": "J.H.S.ALIPURA COMPOSIT [9390306502]",
+    "lat": 25.3647956,
+    "lon": 79.9735782
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300102",
+    "school_name": "J.H.S.ATARAR MAPH [9390300102]",
+    "lat": 25.1482981,
+    "lon": 79.7142208
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309010",
+    "school_name": "J.H.S.AMRAIYA (SIJHAR) [9390309010]",
+    "lat": 25.2400075,
+    "lon": 79.7961565
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304705",
+    "school_name": "J.H.S. SINGHANPUR BAGHARI COMPOSIT [9390304705]",
+    "lat": 25.4870192,
+    "lon": 79.9361301
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304806",
+    "school_name": "J.H.S.BABERI [9390304806]",
+    "lat": 25.5420877,
+    "lon": 79.9513586
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309011",
+    "school_name": "J.H.S.BAMHOURIGUSAI Composit Kabrai [9390309011]",
+    "lat": 25.2735792,
+    "lon": 79.8336841
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303909",
+    "school_name": "J.H.S.BARATPAHARI [9390303909]",
+    "lat": 25.3694858,
+    "lon": 79.888539
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313806",
+    "school_name": "J.H.S.BARBHOULI COMPOSIT [9390313806]",
+    "lat": 25.53393,
+    "lon": 80.0709017
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307202",
+    "school_name": "J.H.S.BEELA DACHIN [9390307202]",
+    "lat": 25.3774644,
+    "lon": 80.0210244
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302703",
+    "school_name": "J.H.S.BHANDRA COMPOSIT [9390302703]",
+    "lat": 25.1671378,
+    "lon": 79.8320292
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310402",
+    "school_name": "J.H.S.BEELA UTTAR [9390310402]",
+    "lat": 25.4204571,
+    "lon": 80.0469113
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308102",
+    "school_name": "J.H.S.BARIPURA Composit [9390308102]",
+    "lat": 25.3272167,
+    "lon": 79.9343167
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305306",
+    "school_name": "J.H.S.BHATEWER [9390305306]",
+    "lat": 25.4119711,
+    "lon": 79.8870877
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314302",
+    "school_name": "J.H.S.BANNI [9390314302]",
+    "lat": 25.5599574,
+    "lon": 80.0266364
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310104",
+    "school_name": "J.H.S.BANIYATALA [9390310104]",
+    "lat": 25.2782365,
+    "lon": 79.8041935
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307003",
+    "school_name": "J.H.S.CHHANI KALA [9390307003]",
+    "lat": 25.4670133,
+    "lon": 80.0054767
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303402",
+    "school_name": "J.H.S.CHANDPURA COMPOSIT [9390303402]",
+    "lat": 25.2880454,
+    "lon": 79.8270254
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303503",
+    "school_name": "J.H.S.CHHIKAHARA Composit Kabrai [9390303503]",
+    "lat": 25.3599412,
+    "lon": 79.8633001
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313803",
+    "school_name": "J.H.S.CHICHARA (COMPOSIT) [9390313803]",
+    "lat": 25.5144679,
+    "lon": 80.0517592
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301402",
+    "school_name": "J.H.S.DHIKWAHA [9390301402]",
+    "lat": 25.1527724,
+    "lon": 79.8063607
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314514",
+    "school_name": "J.H.S.CHURAININ PURWA [9390314514]",
+    "lat": 25.5864133,
+    "lon": 80.0060783
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301306",
+    "school_name": "J.H.S.GUPTA KHORA [9390301306]",
+    "lat": 25.173021,
+    "lon": 79.8070956
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305103",
+    "school_name": "J.H.S.GANJ KABRAI COMPOSIT [9390305103]",
+    "lat": 25.3917385,
+    "lon": 79.9379726
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308604",
+    "school_name": "J.H.S.GUGOURA Composit Kabrai [9390308604]",
+    "lat": 25.3623055,
+    "lon": 79.9694529
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306002",
+    "school_name": "J.H.S.DAHARRA [9390306002]",
+    "lat": 25.3652766,
+    "lon": 79.975396
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305303",
+    "school_name": "J.H.S.DHAROUN [9390305303]",
+    "lat": 25.4234644,
+    "lon": 79.9586144
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314503",
+    "school_name": "J.H.S.GYOURHI [9390314503]",
+    "lat": 25.5925588,
+    "lon": 79.9642875
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300907",
+    "school_name": "J.H.S.HILUA [9390300907]",
+    "lat": 25.1401873,
+    "lon": 79.6084877
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300502",
+    "school_name": "J.H.S.DHUDAIYAN [9390300502]",
+    "lat": 25.1887966,
+    "lon": 79.7338253
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305602",
+    "school_name": "J.H.S.JUJHAR [9390305602]",
+    "lat": 25.3960966,
+    "lon": 79.9147735
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304202",
+    "school_name": "J.H.S.KOUHARI [9390304202]",
+    "lat": 25.5825733,
+    "lon": 79.9509218
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310706",
+    "school_name": "J.H.S.KHARKA [9390310706]",
+    "lat": 25.3616905,
+    "lon": 80.100813
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302302",
+    "school_name": "J.H.S.JYOURAIYA Composit Kabrai [9390302302]",
+    "lat": 25.1302798,
+    "lon": 79.8035379
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307402",
+    "school_name": "J.H.S.LILWAHI COMPOSIT [9390307402]",
+    "lat": 25.4662168,
+    "lon": 79.9874986
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309012",
+    "school_name": "J.H.S.MIRTALA Composit K [9390309012]",
+    "lat": 25.2596122,
+    "lon": 79.8391468
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303602",
+    "school_name": "J.H.S.KUMHARAN KHORA Composit Kabrai [9390303602]",
+    "lat": 25.3675204,
+    "lon": 79.8664175
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313903",
+    "school_name": "J.H.S.MAWAI KHURD [9390313903]",
+    "lat": 25.5410353,
+    "lon": 80.019303
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313602",
+    "school_name": "J.H.S.KULKUWAN [9390313602]",
+    "lat": 25.4908816,
+    "lon": 80.1138257
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308605",
+    "school_name": "J.H.S.KALIPAHARI [9390308605]",
+    "lat": 25.3452125,
+    "lon": 79.9279214
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314203",
+    "school_name": "J.H.S.KHANNA [9390314203]",
+    "lat": 25.5666867,
+    "lon": 80.0660833
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307302",
+    "school_name": "J.H.S.MAHEBA COMPOSIT [9390307302]",
+    "lat": 25.4278021,
+    "lon": 79.9844846
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309204",
+    "school_name": "J.H.S.MURANI [9390309204]",
+    "lat": 25.2460146,
+    "lon": 79.7564939
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303910",
+    "school_name": "J.H.S.PREMNAGAR Composit kabrai [9390303910]",
+    "lat": 25.3173918,
+    "lon": 79.8224132
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303908",
+    "school_name": "J.H.S.PACHAPAHARA (SHAHID GRAM) COMPOSIT [9390303908]",
+    "lat": 25.298483,
+    "lon": 79.8088371
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313102",
+    "school_name": "J.H.S.PACHAPAHARA COMPOSIT [9390313102]",
+    "lat": 25.466094,
+    "lon": 80.1626122
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310704",
+    "school_name": "J.H.S.PAHRA [9390310704]",
+    "lat": 25.36836,
+    "lon": 80.0619933
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313804",
+    "school_name": "J.H.S.PURA [9390313804]",
+    "lat": 25.5522765,
+    "lon": 80.0009515
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300905",
+    "school_name": "J.H.S.PIPRA MAPH COMPOSIT [9390300905]",
+    "lat": 25.1467371,
+    "lon": 79.665832
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308606",
+    "school_name": "J.H.S.PACHAHARA [9390308606]",
+    "lat": 25.2772639,
+    "lon": 79.9866053
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309014",
+    "school_name": "J.H.S.PALKA Composit Kabrai [9390309014]",
+    "lat": 25.2601202,
+    "lon": 79.8118782
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308802",
+    "school_name": "J.H.S.SHAH PAHARI [9390308802]",
+    "lat": 25.2731416,
+    "lon": 79.894334
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302402",
+    "school_name": "J.H.S.SALARPURA Composit Kabrai [9390302402]",
+    "lat": 25.2149113,
+    "lon": 79.8503452
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306303",
+    "school_name": "J.H.S.RATOULI [9390306303]",
+    "lat": 25.3128732,
+    "lon": 79.995921
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310803",
+    "school_name": "J.H.S.RIWAI COMPOSIT [9390310803]",
+    "lat": 25.4191961,
+    "lon": 80.0807559
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313805",
+    "school_name": "J.H.S.SIRSIKHURD [9390313805]",
+    "lat": 25.527289,
+    "lon": 80.1209883
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307502",
+    "school_name": "J.H.S.SICHOURA [9390307502]",
+    "lat": 25.4601024,
+    "lon": 79.9887776
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311002",
+    "school_name": "J.H.S.SUKOURA [9390311002]",
+    "lat": 25.4140467,
+    "lon": 80.0728744
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314002",
+    "school_name": "J.H.S.TAMOURA [9390314002]",
+    "lat": 25.499741,
+    "lon": 80.0029886
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311202",
+    "school_name": "J.H.S.UDAIPURA [9390311202]",
+    "lat": 25.1695776,
+    "lon": 79.6675767
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303002",
+    "school_name": "J.H.S.SIJARIYA [9390303002]",
+    "lat": 25.1032559,
+    "lon": 79.8396282
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313004",
+    "school_name": "J.H.S.SIRISI KALA COMPOSIT [9390313004]",
+    "lat": 25.4670588,
+    "lon": 80.0875391
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305305",
+    "school_name": "J.H.S.UTIYAN [9390305305]",
+    "lat": 25.4131552,
+    "lon": 79.9418297
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309006",
+    "school_name": "J.H.S.SIJAHARI [9390309006]",
+    "lat": 25.2365428,
+    "lon": 79.8109986
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303103",
+    "school_name": "J.H.S.SIJWAHA [9390303103]",
+    "lat": 25.1199146,
+    "lon": 79.8386029
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306106",
+    "school_name": "J.H.S.TEEKAMAOU [9390306106]",
+    "lat": 25.3240414,
+    "lon": 79.9490821
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300302",
+    "school_name": "J.H.S.URWARA [9390300302]",
+    "lat": 25.1763305,
+    "lon": 79.7349318
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310103",
+    "school_name": "JHS RAIPURA KALAN Composit Kabrai [9390310103]",
+    "lat": 25.292074,
+    "lon": 79.7780935
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310708",
+    "school_name": "NEW J.H.S. KAIMAHA [9390310708]",
+    "lat": 25.4305683,
+    "lon": 80.0575017
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301502",
+    "school_name": "J.HS.MAWAI Composit [9390301502]",
+    "lat": 25.1558275,
+    "lon": 79.8259295
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300606",
+    "school_name": "P.S. HARIJAN BASTI NANAURA [9390300606]",
+    "lat": 25.1930336,
+    "lon": 79.6938828
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390312904",
+    "school_name": "P.S. BALUAA KA DERA [9390312904]",
+    "lat": 25.5078405,
+    "lon": 80.1365366
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309009",
+    "school_name": "P.S. SUBHASH NAGAR [9390309009]",
+    "lat": 25.2380176,
+    "lon": 79.8104087
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311417",
+    "school_name": "P.S. VIVEK NAGAR WARD NO.7 [9390311417]",
+    "lat": 25.4276358,
+    "lon": 80.0141908
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301611",
+    "school_name": "P.S. BAS PAHARIYA [9390301611]",
+    "lat": 25.182415,
+    "lon": 79.770225
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303204",
+    "school_name": "P.S. SYODHARI [9390303204]",
+    "lat": 25.3418661,
+    "lon": 79.8021546
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301612",
+    "school_name": "P.S. KACHHIN KHORHA [9390301612]",
+    "lat": 25.1855193,
+    "lon": 79.7699515
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390315101",
+    "school_name": "P.S. NURIYA [9390315101]",
+    "lat": 25.4343929,
+    "lon": 80.1353565
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306702",
+    "school_name": "P.S. MOCHI PURA [9390306702]",
+    "lat": 25.4006684,
+    "lon": 80.0011519
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313201",
+    "school_name": "P.S.ATAGHAR [9390313201]",
+    "lat": 25.5078405,
+    "lon": 80.1365366
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309004",
+    "school_name": "P.S.AMRAIYA [9390309004]",
+    "lat": 25.2367574,
+    "lon": 79.796202
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314101",
+    "school_name": "P.S.AKAWAI [9390314101]",
+    "lat": 25.5074941,
+    "lon": 80.2042018
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309003",
+    "school_name": "P.S.BAMHROURA [9390309003]",
+    "lat": 25.2456428,
+    "lon": 79.8006487
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305401",
+    "school_name": "P.S.BAMHOURI KAJI [9390305401]",
+    "lat": 25.4325098,
+    "lon": 79.9051452
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301607",
+    "school_name": "P.S.BAJRANG NAGAR [9390301607]",
+    "lat": 25.1784581,
+    "lon": 79.7790614
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311601",
+    "school_name": "P.S.BAGHAWA [9390311601]",
+    "lat": 25.3953784,
+    "lon": 80.0059167
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310201",
+    "school_name": "P.S.BANIYA TALA [9390310201]",
+    "lat": 25.2782364,
+    "lon": 79.8054835
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304601",
+    "school_name": "P.S.BABERI [9390304601]",
+    "lat": 25.5423064,
+    "lon": 79.951447
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300101",
+    "school_name": "P.S.ATARAR MAPH [9390300101]",
+    "lat": 25.1510007,
+    "lon": 79.7176261
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311415",
+    "school_name": "P.S.BAGHWAKHORA [9390311415]",
+    "lat": 25.4050479,
+    "lon": 80.0553826
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314801",
+    "school_name": "P.S.BAHINGA [9390314801]",
+    "lat": 25.5138184,
+    "lon": 80.0973354
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304001",
+    "school_name": "P.S.BARAT PAHARI [9390304001]",
+    "lat": 25.3694858,
+    "lon": 79.888539
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310401",
+    "school_name": "P.S.BEELA UTTAR [9390310401]",
+    "lat": 25.4214767,
+    "lon": 80.044765
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305501",
+    "school_name": "P.S.BARI [9390305501]",
+    "lat": 25.3884869,
+    "lon": 79.8974045
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307101",
+    "school_name": "P.S.BARWAI [9390307101]",
+    "lat": 25.48027,
+    "lon": 80.05306
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302601",
+    "school_name": "P.S.BARA [9390302601]",
+    "lat": 25.199876,
+    "lon": 79.8125795
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309101",
+    "school_name": "P.S.BASOURA [9390309101]",
+    "lat": 25.2398952,
+    "lon": 79.8244538
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314301",
+    "school_name": "P.S.BANNI [9390314301]",
+    "lat": 25.5598217,
+    "lon": 80.0235586
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311421",
+    "school_name": "P.S.BHAGAT SINGH NAGAR KABRAI [9390311421]",
+    "lat": 25.3981649,
+    "lon": 80.0117448
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301702",
+    "school_name": "P.S.BHAIRAV GANJ [9390301702]",
+    "lat": 25.1736932,
+    "lon": 79.767906
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307201",
+    "school_name": "P.S.BEELA DACHIN [9390307201]",
+    "lat": 25.3932037,
+    "lon": 79.997724
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308901",
+    "school_name": "P.S.BEEJA NAGAR [9390308901]",
+    "lat": 25.2805398,
+    "lon": 79.8830578
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304804",
+    "school_name": "P.S.BHAISTA MAPH [9390304804]",
+    "lat": 25.4978276,
+    "lon": 79.98029
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302701",
+    "school_name": "P.S.BHANDRA [9390302701]",
+    "lat": 25.1651052,
+    "lon": 79.8563185
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303301",
+    "school_name": "P.S.CHANDO [9390303301]",
+    "lat": 25.2947703,
+    "lon": 79.8285714
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304101",
+    "school_name": "P.S.BILWAI PRACHEEN [9390304101]",
+    "lat": 25.3495562,
+    "lon": 79.8922743
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300401",
+    "school_name": "P.S.CHITAIYAN [9390300401]",
+    "lat": 25.1861781,
+    "lon": 79.7368519
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307001",
+    "school_name": "P.S.CHHANI KALA [9390307001]",
+    "lat": 25.4601024,
+    "lon": 79.9887776
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307901",
+    "school_name": "P.S.CHURBARA [9390307901]",
+    "lat": 25.2632599,
+    "lon": 79.9344335
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306001",
+    "school_name": "P.S.DAHARRA [9390306001]",
+    "lat": 25.3470272,
+    "lon": 79.9569731
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303501",
+    "school_name": "P.S.CHHIKAHARA [9390303501]",
+    "lat": 25.3616385,
+    "lon": 79.8602877
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304102",
+    "school_name": "P.S.BILWAI NAVEEN [9390304102]",
+    "lat": 25.3547666,
+    "lon": 79.8878216
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305801",
+    "school_name": "P.S.BHATEWAR [9390305801]",
+    "lat": 25.3952064,
+    "lon": 79.8913317
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301201",
+    "school_name": "P.S.BILKHI [9390301201]",
+    "lat": 25.2242551,
+    "lon": 79.7527804
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308001",
+    "school_name": "P.S.DARHAT MAPH [9390308001]",
+    "lat": 25.3231931,
+    "lon": 79.9354745
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301608",
+    "school_name": "P.S.DAUPURA [9390301608]",
+    "lat": 25.1768467,
+    "lon": 79.7769592
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305301",
+    "school_name": "P.S.DHAROUN Composit [9390305301]",
+    "lat": 25.422435,
+    "lon": 79.9809891
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311419",
+    "school_name": "P.S.GANDHI NAGAR [9390311419]",
+    "lat": 25.4024071,
+    "lon": 79.9918257
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300501",
+    "school_name": "P.S.DHUDAIYAN [9390300501]",
+    "lat": 25.1833296,
+    "lon": 79.7703216
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304301",
+    "school_name": "P.S.GAHARA [9390304301]",
+    "lat": 25.4508533,
+    "lon": 79.9371333
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311501",
+    "school_name": "P.S.GOUHARI [9390311501]",
+    "lat": 25.3998644,
+    "lon": 80.0034031
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313301",
+    "school_name": "P.S.GHANDUA [9390313301]",
+    "lat": 25.45436,
+    "lon": 80.1357275
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302901",
+    "school_name": "P.S.DIGRIYA [9390302901]",
+    "lat": 25.129166,
+    "lon": 79.8186434
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301401",
+    "school_name": "P.S.DHIKWAHA [9390301401]",
+    "lat": 25.1530598,
+    "lon": 79.8055004
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300908",
+    "school_name": "P.S.FUTERA [9390300908]",
+    "lat": 25.1494061,
+    "lon": 79.7001254
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308501",
+    "school_name": "P.S.GHUTWAI [9390308501]",
+    "lat": 25.272684,
+    "lon": 79.9550719
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311504",
+    "school_name": "P.S.GADARIYAN KA DERA [9390311504]",
+    "lat": 25.6053332,
+    "lon": 79.9795036
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306601",
+    "school_name": "P.S.GOUHARI KHORHA [9390306601]",
+    "lat": 25.4050017,
+    "lon": 80.055355
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307702",
+    "school_name": "P.S.GUGOURA CHOWKI [9390307702]",
+    "lat": 25.3539662,
+    "lon": 79.960013
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302201",
+    "school_name": "P.S.IMILIYA [9390302201]",
+    "lat": 25.1478124,
+    "lon": 79.7287005
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311401",
+    "school_name": "P.S.KABRAI [9390311401]",
+    "lat": 25.4103417,
+    "lon": 79.99669
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302707",
+    "school_name": "P.S.KACHIN KHORA BHANDRA [9390302707]",
+    "lat": 25.1703456,
+    "lon": 79.8680772
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313905",
+    "school_name": "P.S.HARIJAN BASTI MAWAI KHURD [9390313905]",
+    "lat": 25.5394717,
+    "lon": 79.988774
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301101",
+    "school_name": "P.S.HILUAA [9390301101]",
+    "lat": 25.1392551,
+    "lon": 79.6114314
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305601",
+    "school_name": "P.S.JUJHAR [9390305601]",
+    "lat": 25.39565,
+    "lon": 79.9136017
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314601",
+    "school_name": "P.S.JOGINNARA [9390314601]",
+    "lat": 25.574425,
+    "lon": 79.9312183
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314511",
+    "school_name": "P.S.ILAHAIPURA GYOURHI [9390314511]",
+    "lat": 25.589013,
+    "lon": 80.0135148
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301901",
+    "school_name": "P.S.KAIMAHA [9390301901]",
+    "lat": 25.1413137,
+    "lon": 79.758058
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390312901",
+    "school_name": "P.S.KAHARA [9390312901]",
+    "lat": 25.5006631,
+    "lon": 80.0969651
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310301",
+    "school_name": "P.S.KAIMHA [9390310301]",
+    "lat": 25.434495,
+    "lon": 80.0606117
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307601",
+    "school_name": "P.S.KALI PAHARI [9390307601]",
+    "lat": 25.3454344,
+    "lon": 79.9477747
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300801",
+    "school_name": "P.S.KARPAHRIYA [9390300801]",
+    "lat": 25.1677923,
+    "lon": 79.6630162
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300904",
+    "school_name": "P.S.KANCHAN PURA [9390300904]",
+    "lat": 25.1628859,
+    "lon": 79.6930863
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308201",
+    "school_name": "P.S.KIRARI [9390308201]",
+    "lat": 25.3227049,
+    "lon": 79.9208442
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314509",
+    "school_name": "P.S.KHORH (GYOURHI) [9390314509]",
+    "lat": 25.6472375,
+    "lon": 79.97059
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313601",
+    "school_name": "P.S.KULKUWAN [9390313601]",
+    "lat": 25.4925139,
+    "lon": 80.1136246
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304201",
+    "school_name": "P.S.KOUHARI [9390304201]",
+    "lat": 25.574586,
+    "lon": 79.9311784
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310501",
+    "school_name": "P.S.KHARKA [9390310501]",
+    "lat": 25.3610021,
+    "lon": 80.1014814
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313501",
+    "school_name": "P.S.KHIRUHI [9390313501]",
+    "lat": 25.4937828,
+    "lon": 80.1330922
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301801",
+    "school_name": "P.S.KULLAI PAHARIYA [9390301801]",
+    "lat": 25.1854067,
+    "lon": 79.7883831
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307801",
+    "school_name": "P.S.KUMHROURA MAPH [9390307801]",
+    "lat": 25.250205,
+    "lon": 79.9131519
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301303",
+    "school_name": "P.S.KISHOR GANJ [9390301303]",
+    "lat": 25.1782586,
+    "lon": 79.7963523
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302706",
+    "school_name": "P.S.LODHI KHORHA [9390302706]",
+    "lat": 25.1524461,
+    "lon": 79.8646667
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301001",
+    "school_name": "P.S.LUHERI [9390301001]",
+    "lat": 25.1447786,
+    "lon": 79.6357413
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310102",
+    "school_name": "P.S.MAHAN PURA [9390310102]",
+    "lat": 25.2998763,
+    "lon": 79.8025325
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306201",
+    "school_name": "P.S.MAKARWAI KHORA [9390306201]",
+    "lat": 25.3540859,
+    "lon": 80.0452655
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309401",
+    "school_name": "P.S.MAJHALWARA [9390309401]",
+    "lat": 25.2902346,
+    "lon": 79.7745066
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309601",
+    "school_name": "P.S.MAMNA [9390309601]",
+    "lat": 25.2467753,
+    "lon": 79.8541525
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306901",
+    "school_name": "P.S.MARATHI PURA [9390306901]",
+    "lat": 25.4116269,
+    "lon": 80.0029713
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309701",
+    "school_name": "P.S.MURHAHARA [9390309701]",
+    "lat": 25.2465363,
+    "lon": 79.8553791
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306701",
+    "school_name": "P.S.MOCHIPURA NAVEEN [9390306701]",
+    "lat": 25.3889959,
+    "lon": 80.0050575
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303504",
+    "school_name": "P.S.MULLA KA KHORA [9390303504]",
+    "lat": 25.3227864,
+    "lon": 79.8745834
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309301",
+    "school_name": "P.S.MURANI [9390309301]",
+    "lat": 25.2458338,
+    "lon": 79.7564679
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311101",
+    "school_name": "P.S.NAHDOURAMAPH [9390311101]",
+    "lat": 25.4092131,
+    "lon": 80.0718269
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306401",
+    "school_name": "P.S.NAIGWA [9390306401]",
+    "lat": 25.3315964,
+    "lon": 80.003343
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300602",
+    "school_name": "P.S.NANOURA PASHACHIM [9390300602]",
+    "lat": 25.192301,
+    "lon": 79.6938828
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300604",
+    "school_name": "P.S.NANOURA PRAMUKH [9390300604]",
+    "lat": 25.192301,
+    "lon": 79.6938828
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303701",
+    "school_name": "P.S.NATHU PURA [9390303701]",
+    "lat": 25.3392174,
+    "lon": 79.8291996
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314504",
+    "school_name": "P.S.NAVEEN GYOURHI [9390314504]",
+    "lat": 25.5923235,
+    "lon": 79.9643072
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314501",
+    "school_name": "P.S.PRACHEEN GYOURHI [9390314501]",
+    "lat": 25.5962303,
+    "lon": 79.9646099
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308401",
+    "school_name": "P.S.PACHAHARA [9390308401]",
+    "lat": 25.2795346,
+    "lon": 79.9878536
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314401",
+    "school_name": "P.S.PURA [9390314401]",
+    "lat": 25.5547951,
+    "lon": 80.0036298
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305701",
+    "school_name": "P.S.RAIPURA KHURD [9390305701]",
+    "lat": 25.3905407,
+    "lon": 79.895278
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304501",
+    "school_name": "P.S.PINDARI [9390304501]",
+    "lat": 25.4890835,
+    "lon": 79.9685683
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314512",
+    "school_name": "P.S.PALWAR GYOURHI [9390314512]",
+    "lat": 25.6057397,
+    "lon": 79.9665396
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309901",
+    "school_name": "P.S.RAHELIYA [9390309901]",
+    "lat": 25.2828321,
+    "lon": 79.8841309
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309201",
+    "school_name": "P.S.PAWA Composit [9390309201]",
+    "lat": 25.2552465,
+    "lon": 79.7589922
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310602",
+    "school_name": "P.S.RAIWARA KHORA [9390310602]",
+    "lat": 25.3980373,
+    "lon": 80.1272391
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311420",
+    "school_name": "P.S.RANI LAXMI BAI NAGAR KABRAI [9390311420]",
+    "lat": 25.3946686,
+    "lon": 80.0141908
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300903",
+    "school_name": "P.S.SANKAT MOCHAN [9390300903]",
+    "lat": 25.1295676,
+    "lon": 79.6587491
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306301",
+    "school_name": "P.S.RATOULI [9390306301]",
+    "lat": 25.3117005,
+    "lon": 79.9896945
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300701",
+    "school_name": "P.S.SELA MAPH [9390300701]",
+    "lat": 25.1931318,
+    "lon": 79.6952856
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300906",
+    "school_name": "P.S.SHAMSHERA [9390300906]",
+    "lat": 25.1523777,
+    "lon": 79.7201811
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308801",
+    "school_name": "P.S.SHAH PAHARI [9390308801]",
+    "lat": 25.2636164,
+    "lon": 79.9023416
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390307501",
+    "school_name": "P.S.SICHOURA [9390307501]",
+    "lat": 25.45341,
+    "lon": 79.9822633
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390309001",
+    "school_name": "P.S.SIJHARI [9390309001]",
+    "lat": 25.2334744,
+    "lon": 79.811639
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304701",
+    "school_name": "P.S.SINGHANPUR BAGHARI [9390304701]",
+    "lat": 25.485585,
+    "lon": 79.9369667
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314701",
+    "school_name": "P.S.SIRISI KHURD [9390314701]",
+    "lat": 25.5286024,
+    "lon": 80.115207
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304801",
+    "school_name": "P.S.SURHA [9390304801]",
+    "lat": 25.5168334,
+    "lon": 79.945953
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311001",
+    "school_name": "P.S.SUKOURA [9390311001]",
+    "lat": 25.4140467,
+    "lon": 80.0728744
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390303001",
+    "school_name": "P.S.SIJARIYA [9390303001]",
+    "lat": 25.1027435,
+    "lon": 79.841552
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390310901",
+    "school_name": "P.S.SUNAICHA [9390310901]",
+    "lat": 25.418225,
+    "lon": 80.1212933
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390301601",
+    "school_name": "P.S.SHRI NAGAR KILA [9390301601]",
+    "lat": 25.179676,
+    "lon": 79.7742447
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390304901",
+    "school_name": "P.S.SURHA KHORA [9390304901]",
+    "lat": 25.4978276,
+    "lon": 79.98029
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308701",
+    "school_name": "P.S.THANA [9390308701]",
+    "lat": 25.2985955,
+    "lon": 79.935009
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302501",
+    "school_name": "P.S.TINDOULI [9390302501]",
+    "lat": 25.2363323,
+    "lon": 79.8361575
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390313701",
+    "school_name": "P.S.TINDUHI [9390313701]",
+    "lat": 25.490066,
+    "lon": 80.1678014
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302101",
+    "school_name": "P.S.TAPRIYA UTTAR [9390302101]",
+    "lat": 25.1402553,
+    "lon": 79.7793962
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390302001",
+    "school_name": "P.S.TAPRIYA DAKACHHIN [9390302001]",
+    "lat": 25.1320128,
+    "lon": 79.7764582
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314001",
+    "school_name": "P.S.TAMAURA [9390314001]",
+    "lat": 25.4963074,
+    "lon": 80.0032443
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311201",
+    "school_name": "P.S.UDAIPURA [9390311201]",
+    "lat": 25.1696871,
+    "lon": 79.6807936
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305901",
+    "school_name": "P.S.TEEKAMOU [9390305901]",
+    "lat": 25.3231502,
+    "lon": 79.9446347
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390305001",
+    "school_name": "P.S.UTIYAN [9390305001]",
+    "lat": 25.4332497,
+    "lon": 79.9411303
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390300301",
+    "school_name": "P.S.URWARA [9390300301]",
+    "lat": 25.171895,
+    "lon": 79.7247433
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390306103",
+    "school_name": "P.S.VINDRAWAN KHORHA [9390306103]",
+    "lat": 25.371999,
+    "lon": 80.0309616
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390311418",
+    "school_name": "P.S.VISHAL NAGAR [9390311418]",
+    "lat": 25.4024895,
+    "lon": 79.9918228
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390314513",
+    "school_name": "P.S.YADAV KA DERA [9390314513]",
+    "lat": 25.5809755,
+    "lon": 79.9649079
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390500701",
+    "school_name": "G.P.S. SARAFIPURA [9390500701]",
+    "lat": 25.2902654,
+    "lon": 79.8637143
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390500601",
+    "school_name": "G.P.S.BHATIPURA [9390500601]",
+    "lat": 25.2779076,
+    "lon": 79.8767584
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390500806",
+    "school_name": "J.H.S.NAVEEN BAJARIYA COMPOSIT [9390500806]",
+    "lat": 25.3091099,
+    "lon": 79.8520133
+  },
+  {
+    "district": "MAHOBA",
+    "block": "KABRAI",
+    "school_id": "9390308603",
+    "school_name": "U.P.S. PASWARA COMPOSITE [9390308603]",
+    "lat": 25.2989692,
+    "lon": 79.9379827
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390500967",
+    "school_name": "P.S. MANYVER KANSIRAM BICCHU PAHARIYA [9390500967]",
+    "lat": 25.2718883,
+    "lon": 79.8889433
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390500968",
+    "school_name": "P.S. MANYVER KANSIRAM SUBHASH NAGAR [9390500968]",
+    "lat": 25.2994066,
+    "lon": 79.8963549
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390500105",
+    "school_name": "GIRLS J.H.S. NAIKANA COMPOSIT [9390500105]",
+    "lat": 25.2906013,
+    "lon": 79.8784773
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390500301",
+    "school_name": "P.S.GRANT GANJ [9390500301]",
+    "lat": 25.3013993,
+    "lon": 79.845351
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390503101",
+    "school_name": "P.S. HAMIRPUR CHUNGI [9390503101]",
+    "lat": 25.2996586,
+    "lon": 79.8911999
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390500954",
+    "school_name": "J.H.S.ALAMPURA COMPOSIT [9390500954]",
+    "lat": 25.3000686,
+    "lon": 79.8634584
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390500970",
+    "school_name": "P.S.MULTISTORY POLICE LINE MAHOBA [9390500970]",
+    "lat": 25.2685984,
+    "lon": 79.8610072
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390500101",
+    "school_name": "P.S.NAIKANA [9390500101]",
+    "lat": 25.2644729,
+    "lon": 79.8785083
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390500969",
+    "school_name": "P.S.MULTISTORY RATH ROAD MAHOBA [9390500969]",
+    "lat": 25.2949018,
+    "lon": 79.8470055
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390502301",
+    "school_name": "P.S.SUBHASH NAGAR [9390502301]",
+    "lat": 25.2987407,
+    "lon": 79.9005743
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390500201",
+    "school_name": "P.S.SANT SAHU [9390500201]",
+    "lat": 25.285426,
+    "lon": 79.8767155
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390407301",
+    "school_name": "G.P.S.ANDWARA [9390407301]",
+    "lat": 25.4118495,
+    "lon": 79.5935277
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408802",
+    "school_name": "G.P.S.BYARJO [9390408802]",
+    "lat": 25.3596675,
+    "lon": 79.4838935
+  },
+  {
+    "district": "MAHOBA",
+    "block": "NAGAR PALIKA MAHOBA",
+    "school_id": "9390500401",
+    "school_name": "P.S.VANDHAN WARD [9390500401]",
+    "lat": 25.2863888,
+    "lon": 79.8621771
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390407902",
+    "school_name": "G.P.S.BHARWARA COMPOSITE [9390407902]",
+    "lat": 25.3698924,
+    "lon": 79.5587272
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406502",
+    "school_name": "G.P.S.DEOGAN PURA COMPOSITE [9390406502]",
+    "lat": 25.4261983,
+    "lon": 79.4668609
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390411002",
+    "school_name": "G.P.S,DWASI [9390411002]",
+    "lat": 25.3471672,
+    "lon": 79.5794831
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405302",
+    "school_name": "G.P.S.DIDWARA COMPOSITE [9390405302]",
+    "lat": 25.3806604,
+    "lon": 79.4488051
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409502",
+    "school_name": "G.P.S.BAINDO [9390409502]",
+    "lat": 25.416209,
+    "lon": 79.4097241
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409702",
+    "school_name": "G.P.S.MASOOD PURA MASOODPURA [9390409702]",
+    "lat": 25.4567002,
+    "lon": 79.4002977
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405502",
+    "school_name": "G.P.S.RIWAI COMPOSITE [9390405502]",
+    "lat": 25.339743,
+    "lon": 79.4705642
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410302",
+    "school_name": "G.P.S.SYODHI COMPOSITE [9390410302]",
+    "lat": 25.4792563,
+    "lon": 79.4065579
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409002",
+    "school_name": "G.P.S.PAHARIYA [9390409002]",
+    "lat": 25.370142,
+    "lon": 79.491304
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409505",
+    "school_name": "GIRLS J.H.S. BAINDO [9390409505]",
+    "lat": 25.421696,
+    "lon": 79.4097241
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401602",
+    "school_name": "G.P.S.NAGARA GHAT COMPOSITE [9390401602]",
+    "lat": 25.4476,
+    "lon": 79.3738324
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402304",
+    "school_name": "GIRLS J.H.S. KANKUAA COMPOSITE [9390402304]",
+    "lat": 25.3307322,
+    "lon": 79.405128
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400402",
+    "school_name": "G.P.S.NAKARA [9390400402]",
+    "lat": 25.4778962,
+    "lon": 79.4990362
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406702",
+    "school_name": "G.P.S.PANWARI [9390406702]",
+    "lat": 25.4337038,
+    "lon": 79.4704936
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403103",
+    "school_name": "GIRLS J.H.S. MAHOBKANTH MAHOBKANTH [9390403103]",
+    "lat": 25.3351876,
+    "lon": 79.4023361
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400104",
+    "school_name": "GIRLS J.H.S.KILHOUWA COMPOSITE [9390400104]",
+    "lat": 25.4186276,
+    "lon": 79.5204962
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400403",
+    "school_name": "GIRLS J.H.S.NAKARA [9390400403]",
+    "lat": 25.4772292,
+    "lon": 79.5004091
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406708",
+    "school_name": "GIRLS J.H.S.PANWARI COMPOSITE [9390406708]",
+    "lat": 25.4245399,
+    "lon": 79.4642359
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409902",
+    "school_name": "J.H.S. ALIPURA [9390409902]",
+    "lat": 25.4280242,
+    "lon": 79.4719705
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403202",
+    "school_name": "J.H.S. CHAMARRA [9390403202]",
+    "lat": 25.3503514,
+    "lon": 79.3607422
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410902",
+    "school_name": "J.H.S. CHURHARI COMPOSITE [9390410902]",
+    "lat": 25.3453502,
+    "lon": 79.533472
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410602",
+    "school_name": "J.H.S. GOUN GURHA [9390410602]",
+    "lat": 25.458681,
+    "lon": 79.4002252
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408404",
+    "school_name": "J.H.S. DADARI [9390408404]",
+    "lat": 25.3197978,
+    "lon": 79.4812713
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408102",
+    "school_name": "J.H.S. KUNATA COMPOSIT [9390408102]",
+    "lat": 25.359804,
+    "lon": 79.5150296
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406402",
+    "school_name": "J.H.S. DIDOURA COMPOSIT [9390406402]",
+    "lat": 25.2834396,
+    "lon": 79.4037528
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402203",
+    "school_name": "J.H.S. LUHAR GAO COMPOSIT [9390402203]",
+    "lat": 25.4014632,
+    "lon": 79.3678512
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402703",
+    "school_name": "J.H.S. CHOUKA [9390402703]",
+    "lat": 25.2440218,
+    "lon": 79.300316
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410003",
+    "school_name": "J.H.S. LAULARA COMPOSIT [9390410003]",
+    "lat": 25.4337476,
+    "lon": 79.418158
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408602",
+    "school_name": "J.H.S. DULARA [9390408602]",
+    "lat": 25.3177225,
+    "lon": 79.4849771
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402402",
+    "school_name": "J.H.S. GADAU [9390402402]",
+    "lat": 25.277126,
+    "lon": 79.3458684
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401604",
+    "school_name": "J.H.S. NAGARA GHAT [9390401604]",
+    "lat": 25.444038,
+    "lon": 79.37768
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400702",
+    "school_name": "J.H.S. NAIGAO [9390400702]",
+    "lat": 25.455049,
+    "lon": 79.5354962
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401502",
+    "school_name": "J.H.S. TIKARIYA COMPOSIT [9390401502]",
+    "lat": 25.3583873,
+    "lon": 79.3720976
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403403",
+    "school_name": "J.H.S. UMARAI [9390403403]",
+    "lat": 25.3347831,
+    "lon": 79.3716868
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400108",
+    "school_name": "J.H.S.AFATPURA (NAKRA) [9390400108]",
+    "lat": 25.4793341,
+    "lon": 79.4986848
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402802",
+    "school_name": "J.H.S. RAWATPURA KALA [9390402802]",
+    "lat": 25.2677359,
+    "lon": 79.2913303
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403002",
+    "school_name": "J.H.S. TELIPAHARI COMPOSITE [9390403002]",
+    "lat": 25.3116848,
+    "lon": 79.35601
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409509",
+    "school_name": "J.H.S.ALIPURA [9390409509]",
+    "lat": 25.4471335,
+    "lon": 79.4085768
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390411302",
+    "school_name": "J.H.S.BAGAUL COMPOSITE [9390411302]",
+    "lat": 25.3562768,
+    "lon": 79.6288875
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400602",
+    "school_name": "J.H.S. NATRRA [9390400602]",
+    "lat": 25.4685988,
+    "lon": 79.5478749
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408302",
+    "school_name": "J.H.S. TOLA PANTAR COMPOSITE [9390408302]",
+    "lat": 25.3356631,
+    "lon": 79.4613202
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404902",
+    "school_name": "J.H.S.AMANPURA [9390404902]",
+    "lat": 25.2815038,
+    "lon": 79.5037045
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406902",
+    "school_name": "J.H.S.BAHADUR PUR KALA [9390406902]",
+    "lat": 25.387638,
+    "lon": 79.4478225
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404302",
+    "school_name": "J.H.S.BAMHOURI KURMIN COMPOSIT [9390404302]",
+    "lat": 25.3564786,
+    "lon": 79.4111124
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404202",
+    "school_name": "J.H.S.BASARIYA [9390404202]",
+    "lat": 25.3720084,
+    "lon": 79.4375464
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409402",
+    "school_name": "J.H.S.BUDERA [9390409402]",
+    "lat": 25.4486699,
+    "lon": 79.4185185
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400902",
+    "school_name": "J.H.S.BUDAURA COMPOSITE [9390400902]",
+    "lat": 25.4414909,
+    "lon": 79.5218777
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409007",
+    "school_name": "J.H.S.BIYARJO COMPOSIT [9390409007]",
+    "lat": 25.3608754,
+    "lon": 79.4829847
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405102",
+    "school_name": "J.H.S.BHARWARA [9390405102]",
+    "lat": 25.3565101,
+    "lon": 79.6287313
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404402",
+    "school_name": "J.H.S.BHOORA COMPOSIT [9390404402]",
+    "lat": 25.33037,
+    "lon": 79.4369317
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401302",
+    "school_name": "J.H.S.BEEHAT COMPOSIT [9390401302]",
+    "lat": 25.4265505,
+    "lon": 79.3570747
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409102",
+    "school_name": "J.H.S.BIJRARI COMPOSIT [9390409102]",
+    "lat": 25.4100764,
+    "lon": 79.5021992
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403904",
+    "school_name": "J.H.S.DHARWAR COMPOSIT [9390403904]",
+    "lat": 25.3752002,
+    "lon": 79.3337055
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405902",
+    "school_name": "J.H.S.CHHATESAR [9390405902]",
+    "lat": 25.4137477,
+    "lon": 79.497279
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406503",
+    "school_name": "J.H.S.DEOGAN PURA [9390406503]",
+    "lat": 25.4288176,
+    "lon": 79.4677517
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404002",
+    "school_name": "J.H.S.DHAWAR [9390404002]",
+    "lat": 25.3725545,
+    "lon": 79.421125
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405305",
+    "school_name": "J.H.S.DIDWARA [9390405305]",
+    "lat": 25.3784742,
+    "lon": 79.4494682
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400502",
+    "school_name": "J.H.S.KHANGARRA [9390400502]",
+    "lat": 25.4524475,
+    "lon": 79.4758375
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405205",
+    "school_name": "J.H.S.GHUTAI [9390405205]",
+    "lat": 25.2826443,
+    "lon": 79.4151848
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406718",
+    "school_name": "J.H.S.JAKHA [9390406718]",
+    "lat": 25.4619947,
+    "lon": 79.4712673
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405002",
+    "school_name": "J.H.S.GADAURA [9390405002]",
+    "lat": 25.2979034,
+    "lon": 79.4940645
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405702",
+    "school_name": "J.H.S.KANOURA [9390405702]",
+    "lat": 25.2964716,
+    "lon": 79.4563537
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410702",
+    "school_name": "J.H.S.HAIWATPURA KHANGARAN [9390410702]",
+    "lat": 25.458681,
+    "lon": 79.4002252
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405104",
+    "school_name": "J.H.S.DWASI [9390405104]",
+    "lat": 25.3513684,
+    "lon": 79.5819411
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400202",
+    "school_name": "J.H.S.GUGOURA [9390400202]",
+    "lat": 25.4317011,
+    "lon": 79.5528344
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400302",
+    "school_name": "J.H.S.KHERA NANKARI COMPOSIT [9390400302]",
+    "lat": 25.4218027,
+    "lon": 79.5478076
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403602",
+    "school_name": "J.H.S.KASHIPURA [9390403602]",
+    "lat": 25.3550513,
+    "lon": 79.3021356
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409202",
+    "school_name": "J.H.S.ITOURA BUJURG [9390409202]",
+    "lat": 25.3722607,
+    "lon": 79.5106334
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401403",
+    "school_name": "J.H.S.KOHANIYA COMPOSIT [9390401403]",
+    "lat": 25.3827783,
+    "lon": 79.352364
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409802",
+    "school_name": "J.H.S.LIDHOURA KHURD [9390409802]",
+    "lat": 25.4390513,
+    "lon": 79.4026062
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406719",
+    "school_name": "J.H.S.KONIYA COMPOSIT [9390406719]",
+    "lat": 25.4199663,
+    "lon": 79.4870861
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404603",
+    "school_name": "J.H.S.LILWA COMPOSIT [9390404603]",
+    "lat": 25.3754041,
+    "lon": 79.3164519
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410202",
+    "school_name": "J.H.S.MARAGPURA COMPOSIT [9390410202]",
+    "lat": 25.403983,
+    "lon": 79.4253261
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401202",
+    "school_name": "J.H.S.KOTRA [9390401202]",
+    "lat": 25.4252098,
+    "lon": 79.3714053
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401205",
+    "school_name": "J.H.S.MARWARI [9390401205]",
+    "lat": 25.3802057,
+    "lon": 79.3908922
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390407002",
+    "school_name": "J.H.S.LODHIPURA [9390407002]",
+    "lat": 25.4338809,
+    "lon": 79.4664663
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408004",
+    "school_name": "J.H.S.MAHUAA COMPOSITE [9390408004]",
+    "lat": 25.4098745,
+    "lon": 79.4993877
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403802",
+    "school_name": "J.H.S.MADHAV GANJ [9390403802]",
+    "lat": 25.32699,
+    "lon": 79.3146912
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401206",
+    "school_name": "J.H.S.NAIKPURA [9390401206]",
+    "lat": 25.4547193,
+    "lon": 79.393991
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401802",
+    "school_name": "J.H.S.NAIPURA [9390401802]",
+    "lat": 25.4062901,
+    "lon": 79.4176855
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409003",
+    "school_name": "J.H.S.PAHARIYA [9390409003]",
+    "lat": 25.3909607,
+    "lon": 79.4856801
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401103",
+    "school_name": "J.H.S.PANARA COMPOSITE [9390401103]",
+    "lat": 25.3912319,
+    "lon": 79.5999227
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405402",
+    "school_name": "J.H.S.PIPARI COMPOSITE [9390405402]",
+    "lat": 25.2851335,
+    "lon": 79.459559
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405105",
+    "school_name": "J.H.S.RICHHA [9390405105]",
+    "lat": 25.3872532,
+    "lon": 79.5513875
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408702",
+    "school_name": "J.H.S.PARAPANTAR [9390408702]",
+    "lat": 25.3475035,
+    "lon": 79.4716189
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405603",
+    "school_name": "J.H.S.ROORI KALA [9390405603]",
+    "lat": 25.3172158,
+    "lon": 79.4414837
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408202",
+    "school_name": "J.H.S.RICHHARA COMPOSITE [9390408202]",
+    "lat": 25.3801029,
+    "lon": 79.3910181
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410503",
+    "school_name": "J.H.S.SILAL PURA COMPOSITE [9390410503]",
+    "lat": 25.4693719,
+    "lon": 79.396355
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390407602",
+    "school_name": "J.H.S.PATHARI [9390407602]",
+    "lat": 25.3452455,
+    "lon": 79.5987939
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405503",
+    "school_name": "J.H.S.RIWAI [9390405503]",
+    "lat": 25.3425813,
+    "lon": 79.4642359
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406717",
+    "school_name": "J.H.S.SIMARIYA [9390406717]",
+    "lat": 25.4424847,
+    "lon": 79.4401232
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410303",
+    "school_name": "J.H.S.SYODHI [9390410303]",
+    "lat": 25.4984575,
+    "lon": 79.4001372
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403302",
+    "school_name": "J.H.S.SOURA [9390403302]",
+    "lat": 25.2421214,
+    "lon": 79.3354006
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406202",
+    "school_name": "J.H.S.TURRA MUHAR [9390406202]",
+    "lat": 25.4854705,
+    "lon": 79.4772436
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403903",
+    "school_name": "J.H.S.TEIYA COMPOSITE [9390403903]",
+    "lat": 25.3116848,
+    "lon": 79.35601
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403905",
+    "school_name": "P.S. AFATPURA CHAMARRA [9390403905]",
+    "lat": 25.3381443,
+    "lon": 79.3720127
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404602",
+    "school_name": "P.S. CHOTA LILWA [9390404602]",
+    "lat": 25.3704797,
+    "lon": 79.3041259
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402705",
+    "school_name": "P.S. CHOUKA DACHHIN [9390402705]",
+    "lat": 25.2431957,
+    "lon": 79.2998292
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406504",
+    "school_name": "NAVEEN  P.S.ALIPURA [9390406504]",
+    "lat": 25.4288176,
+    "lon": 79.4677517
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401002",
+    "school_name": "J.H.S.VIJAYPUR [9390401002]",
+    "lat": 25.4141678,
+    "lon": 79.5995637
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409508",
+    "school_name": "J.HS.SALAIYA KHALSA [9390409508]",
+    "lat": 25.508462,
+    "lon": 79.4138348
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409006",
+    "school_name": "NAVEEN J.H.S.BHUJPURA [9390409006]",
+    "lat": 25.3043408,
+    "lon": 79.4978744
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406713",
+    "school_name": "P.S. HARIJAN BASTI PANWARI [9390406713]",
+    "lat": 25.4406034,
+    "lon": 79.4790013
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408603",
+    "school_name": "P.S. GURAR PURA [9390408603]",
+    "lat": 25.3199098,
+    "lon": 79.47215
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402902",
+    "school_name": "J.HS.MANKI [9390402902]",
+    "lat": 25.2180256,
+    "lon": 79.3395233
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390412701",
+    "school_name": "P.S. NISWARA [9390412701]",
+    "lat": 25.4277205,
+    "lon": 79.4212372
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405802",
+    "school_name": "P.S. JAMALA [9390405802]",
+    "lat": 25.4138864,
+    "lon": 79.5144988
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403303",
+    "school_name": "P.S. SOURA DACHHIN [9390403303]",
+    "lat": 25.2504027,
+    "lon": 79.326498
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400404",
+    "school_name": "P.S.AFAT PURA (NAKARA) [9390400404]",
+    "lat": 25.4842324,
+    "lon": 79.5015908
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390413401",
+    "school_name": "P.S. SANTHAR [9390413401]",
+    "lat": 25.2823357,
+    "lon": 79.5417842
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401605",
+    "school_name": "P.S.BARANA [9390401605]",
+    "lat": 25.4476,
+    "lon": 79.3738324
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409501",
+    "school_name": "P.S.BAINDO [9390409501]",
+    "lat": 25.4245371,
+    "lon": 79.4135937
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402501",
+    "school_name": "P.S.BAGROUNI [9390402501]",
+    "lat": 25.2994482,
+    "lon": 79.3483977
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404201",
+    "school_name": "P.S.BASARIYA [9390404201]",
+    "lat": 25.3797484,
+    "lon": 79.4038932
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409901",
+    "school_name": "P.S.ALIPURA [9390409901]",
+    "lat": 25.4425541,
+    "lon": 79.4047988
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404901",
+    "school_name": "P.S.AMANPURA [9390404901]",
+    "lat": 25.2806696,
+    "lon": 79.504563
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402601",
+    "school_name": "P.S.BARENDA BUJURG [9390402601]",
+    "lat": 25.2914045,
+    "lon": 79.3539528
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405101",
+    "school_name": "P.S.BHADWARA [9390405101]",
+    "lat": 25.287295,
+    "lon": 79.4638843
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409301",
+    "school_name": "P.S.BHUJPURA [9390409301]",
+    "lat": 25.303434,
+    "lon": 79.5000906
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409401",
+    "school_name": "P.S.BUDERA [9390409401]",
+    "lat": 25.4486699,
+    "lon": 79.4185185
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390411301",
+    "school_name": "P.S.BURHI [9390411301]",
+    "lat": 25.37121,
+    "lon": 79.61018
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402701",
+    "school_name": "P.S.CHOUKA [9390402701]",
+    "lat": 25.2479149,
+    "lon": 79.2980072
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408401",
+    "school_name": "P.S.DADARI [9390408401]",
+    "lat": 25.3264517,
+    "lon": 79.5112167
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403201",
+    "school_name": "P.S.CHAMARRA [9390403201]",
+    "lat": 25.3367552,
+    "lon": 79.3886141
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408403",
+    "school_name": "P.S.CHAPAKA [9390408403]",
+    "lat": 25.2998308,
+    "lon": 79.531111
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400701",
+    "school_name": "P.S.FADANA [9390400701]",
+    "lat": 25.4510873,
+    "lon": 79.5228564
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408601",
+    "school_name": "P.S.DULARA [9390408601]",
+    "lat": 25.3232314,
+    "lon": 79.4781249
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390407701",
+    "school_name": "P.S.CHARUAA [9390407701]",
+    "lat": 25.3509564,
+    "lon": 79.5681491
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410002",
+    "school_name": "P.S.CHHANCHHARI [9390410002]",
+    "lat": 25.4278933,
+    "lon": 79.4149017
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405901",
+    "school_name": "P.S.CHHATESAR [9390405901]",
+    "lat": 25.4062661,
+    "lon": 79.5000906
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404001",
+    "school_name": "P.S.DHAWAR [9390404001]",
+    "lat": 25.371906,
+    "lon": 79.4210884
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402401",
+    "school_name": "P.S.GADAU [9390402401]",
+    "lat": 25.2780933,
+    "lon": 79.3606549
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409601",
+    "school_name": "P.S.GARROLI [9390409601]",
+    "lat": 25.4180635,
+    "lon": 79.4100759
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408501",
+    "school_name": "P.S.GHATERA [9390408501]",
+    "lat": 25.327828,
+    "lon": 79.5085249
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405108",
+    "school_name": "P.S.GOLAPURA MAHUA [9390405108]",
+    "lat": 25.3941528,
+    "lon": 79.5148502
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405001",
+    "school_name": "P.S.GADAURA [9390405001]",
+    "lat": 25.3012279,
+    "lon": 79.4642359
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405201",
+    "school_name": "P.S.GHUTAI [9390405201]",
+    "lat": 25.2828397,
+    "lon": 79.4153241
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400201",
+    "school_name": "P.S.GUGOURA [9390400201]",
+    "lat": 25.4316394,
+    "lon": 79.5530042
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410101",
+    "school_name": "P.S.JAGPURA BUJURG [9390410101]",
+    "lat": 25.4047673,
+    "lon": 79.3931883
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405203",
+    "school_name": "P.S.IMILIYA [9390405203]",
+    "lat": 25.2793175,
+    "lon": 79.4316445
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410601",
+    "school_name": "P.S.GOUN GURHA [9390410601]",
+    "lat": 25.458681,
+    "lon": 79.4002252
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406001",
+    "school_name": "P.S.HAIWATPURA BRAHMANAN [9390406001]",
+    "lat": 25.4214921,
+    "lon": 79.482868
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409201",
+    "school_name": "P.S.ITOURA BUJURG [9390409201]",
+    "lat": 25.3722607,
+    "lon": 79.5106334
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406101",
+    "school_name": "P.S.JAKHA [9390406101]",
+    "lat": 25.4711079,
+    "lon": 79.464792
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402702",
+    "school_name": "P.S.KARAHARA KHURD [9390402702]",
+    "lat": 25.1957611,
+    "lon": 79.3064698
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401401",
+    "school_name": "P.S.KOHANIYA [9390401401]",
+    "lat": 25.3694306,
+    "lon": 79.3727248
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403601",
+    "school_name": "P.S.KASHIPURA [9390403601]",
+    "lat": 25.3521908,
+    "lon": 79.3041259
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400501",
+    "school_name": "P.S.KHANGRRA [9390400501]",
+    "lat": 25.4668324,
+    "lon": 79.4927099
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403701",
+    "school_name": "P.S.KAR PAHARIYA [9390403701]",
+    "lat": 25.3582954,
+    "lon": 79.2875714
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403501",
+    "school_name": "P.S.KHERO KALA [9390403501]",
+    "lat": 25.3348452,
+    "lon": 79.377555
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405106",
+    "school_name": "P.S.JAMUNPURA [9390405106]",
+    "lat": 25.375403,
+    "lon": 79.5581003
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400101",
+    "school_name": "P.S.KILHOUWA [9390400101]",
+    "lat": 25.4481595,
+    "lon": 79.5047471
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401201",
+    "school_name": "P.S.KOTRA [9390401201]",
+    "lat": 25.4152104,
+    "lon": 79.3696115
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390407001",
+    "school_name": "P.S.LODHI PURA [9390407001]",
+    "lat": 25.4537099,
+    "lon": 79.4573688
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402704",
+    "school_name": "P.S.KUNWA KHEDA [9390402704]",
+    "lat": 25.2257021,
+    "lon": 79.3151745
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404102",
+    "school_name": "P.S.LOHAGARH [9390404102]",
+    "lat": 25.3971151,
+    "lon": 79.4171624
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410502",
+    "school_name": "P.S.MADAIYA [9390410502]",
+    "lat": 25.4834227,
+    "lon": 79.398466
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403801",
+    "school_name": "P.S.MADHAV GANJ [9390403801]",
+    "lat": 25.3409026,
+    "lon": 79.3326336
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403101",
+    "school_name": "P.S.MAHOB KANTH [9390403101]",
+    "lat": 25.3377486,
+    "lon": 79.4013738
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401801",
+    "school_name": "P.S.NAIPURA [9390401801]",
+    "lat": 25.3857739,
+    "lon": 79.4181862
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408701",
+    "school_name": "P.S.PARAPANTAR [9390408701]",
+    "lat": 25.3493407,
+    "lon": 79.4772105
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400801",
+    "school_name": "P.S.NOUGAO [9390400801]",
+    "lat": 25.455049,
+    "lon": 79.5354962
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402901",
+    "school_name": "P.S.MANKI [9390402901]",
+    "lat": 25.2181453,
+    "lon": 79.3425072
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410801",
+    "school_name": "P.S.MARWARI [9390410801]",
+    "lat": 25.4022204,
+    "lon": 79.3682032
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400401",
+    "school_name": "P.S.NAKARA [9390400401]",
+    "lat": 25.4813402,
+    "lon": 79.5011449
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390400601",
+    "school_name": "P.S.NATRRA [9390400601]",
+    "lat": 25.4659089,
+    "lon": 79.5485211
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409001",
+    "school_name": "P.S.PAHARIYA [9390409001]",
+    "lat": 25.3733334,
+    "lon": 79.510282
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406801",
+    "school_name": "P.S.PATHAK PURA [9390406801]",
+    "lat": 25.4334104,
+    "lon": 79.4705642
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390409510",
+    "school_name": "P.S.RAIPURA [9390409510]",
+    "lat": 25.4797086,
+    "lon": 79.4329136
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406720",
+    "school_name": "P.S.RAHUNIYAPURA PANWARI [9390406720]",
+    "lat": 25.4325803,
+    "lon": 79.4793528
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390407601",
+    "school_name": "P.S.PATHARI KADEEM [9390407601]",
+    "lat": 25.3626123,
+    "lon": 79.5650852
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401203",
+    "school_name": "P.S.RIPNAUL [9390401203]",
+    "lat": 25.4342982,
+    "lon": 79.3717226
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390405601",
+    "school_name": "P.S.ROORI KALA [9390405601]",
+    "lat": 25.3132869,
+    "lon": 79.4442528
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406601",
+    "school_name": "P.S.SARAGPURA [9390406601]",
+    "lat": 25.4044428,
+    "lon": 79.4671804
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390410401",
+    "school_name": "P.S.SALAIYA KHALSA [9390410401]",
+    "lat": 25.5089521,
+    "lon": 79.4174891
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401901",
+    "school_name": "P.S.SATOURA [9390401901]",
+    "lat": 25.384162,
+    "lon": 79.4080458
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404101",
+    "school_name": "P.S.ROORI KHURD [9390404101]",
+    "lat": 25.3968444,
+    "lon": 79.4117661
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406301",
+    "school_name": "P.S.SHER GARH [9390406301]",
+    "lat": 25.4890154,
+    "lon": 79.4715704
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408201",
+    "school_name": "P.S.RICHHA [9390408201]",
+    "lat": 25.3953057,
+    "lon": 79.5719677
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390402801",
+    "school_name": "P.S.RAWAT PURA KALA [9390402801]",
+    "lat": 25.2677295,
+    "lon": 79.2927435
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404701",
+    "school_name": "P.S.TAPRA [9390404701]",
+    "lat": 25.3560504,
+    "lon": 79.3319451
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390404501",
+    "school_name": "P.S.THALOURA [9390404501]",
+    "lat": 25.3577031,
+    "lon": 79.4074046
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390408901",
+    "school_name": "P.S.TINGURA [9390408901]",
+    "lat": 25.3628865,
+    "lon": 79.4870861
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390413001",
+    "school_name": "P.S.TUNDER [9390413001]",
+    "lat": 25.3297651,
+    "lon": 79.4257627
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390407101",
+    "school_name": "P.S.SIMARIYA [9390407101]",
+    "lat": 25.421218,
+    "lon": 79.4536878
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390406201",
+    "school_name": "P.S.TURRA MUHAR [9390406201]",
+    "lat": 25.4905824,
+    "lon": 79.4661349
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403401",
+    "school_name": "P.S.UMARAI [9390403401]",
+    "lat": 25.3342625,
+    "lon": 79.3794649
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390407201",
+    "school_name": "P.S.ULDAN [9390407201]",
+    "lat": 25.4403161,
+    "lon": 79.4218336
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390403301",
+    "school_name": "P.S.SOURA [9390403301]",
+    "lat": 25.2523996,
+    "lon": 79.3303211
+  },
+  {
+    "district": "MAHOBA",
+    "block": "PANWARI",
+    "school_id": "9390401001",
+    "school_name": "P.S.VIJAY PUR [9390401001]",
+    "lat": 25.4173218,
+    "lon": 79.5987788
+  }
+]

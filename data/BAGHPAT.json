@@ -1,0 +1,4250 @@
+[
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080105103",
+    "school_name": "J.H.S BAGHU [9080105103]",
+    "lat": 28.9707651,
+    "lon": 77.2539856
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104502",
+    "school_name": "J.H.S CHAUHALDA [9080104502]",
+    "lat": 28.938561,
+    "lon": 77.2847736
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104704",
+    "school_name": "J.H.S BALI [9080104704]",
+    "lat": 28.9651859,
+    "lon": 77.278496
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103504",
+    "school_name": "J.H.S FATEHPUR POOTHI [9080103504]",
+    "lat": 29.0633166,
+    "lon": 77.3423283
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103102",
+    "school_name": "J.H.S CHOPRA MAHESHPUR [9080103102]",
+    "lat": 28.9975442,
+    "lon": 77.3080042
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103302",
+    "school_name": "J.H.S KANAULI [9080103302]",
+    "lat": 29.0200087,
+    "lon": 77.300202
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101603",
+    "school_name": "J.H.S NAITHLA [9080101603]",
+    "lat": 29.0020985,
+    "lon": 77.2027739
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100403",
+    "school_name": "J.H.S GAURIPUR JAWAHARNAGAR [9080100403]",
+    "lat": 28.9913814,
+    "lon": 77.2241509
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100502",
+    "school_name": "J.H.S NIWARA [9080100502]",
+    "lat": 28.9785088,
+    "lon": 77.210123
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100503",
+    "school_name": "P.S KHUBIPURA [9080100503]",
+    "lat": 28.9773649,
+    "lon": 77.2184204
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104701",
+    "school_name": "P.S. BALI-1 [9080104701]",
+    "lat": 28.9714783,
+    "lon": 77.2913355
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104702",
+    "school_name": "P.S. BALI-2 [9080104702]",
+    "lat": 28.9698904,
+    "lon": 77.2859492
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100701",
+    "school_name": "P.S. BAGHOO [9080100701]",
+    "lat": 28.9715395,
+    "lon": 77.2550689
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104902",
+    "school_name": "P.S. BAGPAT-2 [9080104902]",
+    "lat": 28.9382056,
+    "lon": 77.2202815
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103201",
+    "school_name": "P.S. BICHPADI [9080103201]",
+    "lat": 29.018148,
+    "lon": 77.2982979
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080102504",
+    "school_name": "P.S GANDHI 2 [9080102504]",
+    "lat": 29.0000024,
+    "lon": 77.2766113
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103601",
+    "school_name": "P.S. BUDHERA [9080103601]",
+    "lat": 29.0258032,
+    "lon": 77.3097185
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104101",
+    "school_name": "P.S. DUDBHA [9080104101]",
+    "lat": 28.9348788,
+    "lon": 77.2515779
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103402",
+    "school_name": "P.S. DHANAURA-2 [9080103402]",
+    "lat": 29.0354666,
+    "lon": 77.33611
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101501",
+    "school_name": "P.S. FAIJULLAPUR [9080101501]",
+    "lat": 29.0198831,
+    "lon": 77.2048881
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103401",
+    "school_name": "P.S. DHANAURA-1 [9080103401]",
+    "lat": 29.0369571,
+    "lon": 77.3345033
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103501",
+    "school_name": "P.S. FATEHPUR POOTHI-1 [9080103501]",
+    "lat": 29.0616129,
+    "lon": 77.337721
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103101",
+    "school_name": "P.S. CHOPRA MAHESHPUR [9080103101]",
+    "lat": 28.9988926,
+    "lon": 77.3127656
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103502",
+    "school_name": "P.S. FATEHPUR POOTHI-2 [9080103502]",
+    "lat": 29.0599761,
+    "lon": 77.3423088
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103503",
+    "school_name": "P.S. FATEHPUR POOTHI-3 [9080103503]",
+    "lat": 29.0624903,
+    "lon": 77.3403965
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104501",
+    "school_name": "P.S. CHAUHALDA [9080104501]",
+    "lat": 28.9381251,
+    "lon": 77.2851831
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080102501",
+    "school_name": "P.S. GANDHI [9080102501]",
+    "lat": 28.9938623,
+    "lon": 77.2748168
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104601",
+    "school_name": "P.S. GAURIPUR HABIBPUR [9080104601]",
+    "lat": 28.9477399,
+    "lon": 77.3070807
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103802",
+    "school_name": "P.S. GWALIKHERA-2 [9080103802]",
+    "lat": 29.0157896,
+    "lon": 77.3433899
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103801",
+    "school_name": "P.S. GWALIKHERA-1 [9080103801]",
+    "lat": 29.0307095,
+    "lon": 77.3377939
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101001",
+    "school_name": "P.S. KHERA  ISLAMPUR [9080101001]",
+    "lat": 29.0478818,
+    "lon": 77.1875711
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101701",
+    "school_name": "P.S. KHERKEE [9080101701]",
+    "lat": 29.0347561,
+    "lon": 77.2388987
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103901",
+    "school_name": "P.S. MEETLI-1 [9080103901]",
+    "lat": 28.9657106,
+    "lon": 77.3021072
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080102101",
+    "school_name": "P.S. KYAMPUR-1 [9080102101]",
+    "lat": 29.0154524,
+    "lon": 77.276565
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100402",
+    "school_name": "P.S. GAURIPUR JAWAHARNAGAR [9080100402]",
+    "lat": 28.9897569,
+    "lon": 77.2225235
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101103",
+    "school_name": "P.S. KHAMPUR [9080101103]",
+    "lat": 29.0509909,
+    "lon": 77.1921888
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103301",
+    "school_name": "P.S. KANAULI [9080103301]",
+    "lat": 29.019855,
+    "lon": 77.30072
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080102102",
+    "school_name": "P.S. KYAMPUR-2 [9080102102]",
+    "lat": 29.0188513,
+    "lon": 77.2781944
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103902",
+    "school_name": "P.S. MEETLI-2 [9080103902]",
+    "lat": 28.9630694,
+    "lon": 77.3006711
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104801",
+    "school_name": "P.S. MEWALA [9080104801]",
+    "lat": 28.9613576,
+    "lon": 77.2817313
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101202",
+    "school_name": "P.S. NINANA-2 [9080101202]",
+    "lat": 29.034723,
+    "lon": 77.1968085
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100501",
+    "school_name": "P.S. NIWARA [9080100501]",
+    "lat": 28.9839901,
+    "lon": 77.2068863
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100203",
+    "school_name": "P.S. NOROJPUR GURJER-1 [9080100203]",
+    "lat": 28.9921212,
+    "lon": 77.2468869
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080102801",
+    "school_name": "P.S. PADRA [9080102801]",
+    "lat": 28.9816295,
+    "lon": 77.318981
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101201",
+    "school_name": "P.S. NINANA-1 [9080101201]",
+    "lat": 29.0239681,
+    "lon": 77.2011492
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101601",
+    "school_name": "P.S. NAITHLA [9080101601]",
+    "lat": 29.0054614,
+    "lon": 77.2013092
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103001",
+    "school_name": "P.S. NANGLA JAFRABAD [9080103001]",
+    "lat": 29.0091079,
+    "lon": 77.3027697
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080102702",
+    "school_name": "P.S. NIWALI-2 [9080102702]",
+    "lat": 28.9717132,
+    "lon": 77.2863083
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100102",
+    "school_name": "P.S. NOROJPUR GURJER-2 [9080100102]",
+    "lat": 28.9982676,
+    "lon": 77.2516954
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101101",
+    "school_name": "P.S. RAJPUR-1 [9080101101]",
+    "lat": 29.0578166,
+    "lon": 77.1925481
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104302",
+    "school_name": "P.S. PAWALA-2 [9080104302]",
+    "lat": 28.9207142,
+    "lon": 77.2992349
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101102",
+    "school_name": "P.S. RAJPUR-2 [9080101102]",
+    "lat": 29.0578166,
+    "lon": 77.1925481
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080102401",
+    "school_name": "P.S. SADULLAPUR [9080102401]",
+    "lat": 29.0301983,
+    "lon": 77.2748367
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101401",
+    "school_name": "P.S. SAROORPUR KALA-1 [9080101401]",
+    "lat": 29.0275154,
+    "lon": 77.2330118
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101801",
+    "school_name": "P.S. TAYODI [9080101801]",
+    "lat": 29.0514848,
+    "lon": 77.2397068
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080102002",
+    "school_name": "P.S. SOOJRA [9080102002]",
+    "lat": 29.0160483,
+    "lon": 77.2704683
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080105202",
+    "school_name": "P.S. TATEERI-2 [9080105202]",
+    "lat": 28.9467168,
+    "lon": 77.2568591
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080105201",
+    "school_name": "P.S. TATEERI-1 [9080105201]",
+    "lat": 28.9506374,
+    "lon": 77.2663354
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080102301",
+    "school_name": "P.S. THODRA [9080102301]",
+    "lat": 29.0323714,
+    "lon": 77.3035434
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101402",
+    "school_name": "P.S. SAROORPUR KALA-2 [9080101402]",
+    "lat": 29.0319549,
+    "lon": 77.232073
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101403",
+    "school_name": "P.S. SAROORPUR KALA-3 [9080101403]",
+    "lat": 29.0247355,
+    "lon": 77.2313545
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100801",
+    "school_name": "P.S. SANTOSHPUR [9080100801]",
+    "lat": 28.9756547,
+    "lon": 77.2547126
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100302",
+    "school_name": "P.S. SISANA-2 [9080100302]",
+    "lat": 28.9642247,
+    "lon": 77.2172581
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080102201",
+    "school_name": "UPS AHAMADPUR GATHINA Composite [9080102201]",
+    "lat": 29.0125565,
+    "lon": 77.2830566
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104203",
+    "school_name": "UPS AHAIRA Composite [9080104203]",
+    "lat": 28.9317034,
+    "lon": 77.2663519
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104904",
+    "school_name": "UPS BAGHPAT Composite [9080104904]",
+    "lat": 28.9483276,
+    "lon": 77.2158039
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104303",
+    "school_name": "UPS PAWALA Composite [9080104303]",
+    "lat": 28.9163017,
+    "lon": 77.3022562
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104905",
+    "school_name": "UPS GIRL BAGPAT Composite [9080104905]",
+    "lat": 28.9431633,
+    "lon": 77.21579
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080105002",
+    "school_name": "UPS KARAMALI PUR GARI Composite [9080105002]",
+    "lat": 29.0099094,
+    "lon": 77.3211412
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101303",
+    "school_name": "UPS BIHARIPUR Composite [9080101303]",
+    "lat": 29.0410117,
+    "lon": 77.2139283
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100602",
+    "school_name": "UPS LADHWARI Composite [9080100602]",
+    "lat": 29.0069253,
+    "lon": 77.2401342
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080103702",
+    "school_name": "UPS DAUJHA Composite [9080103702]",
+    "lat": 29.0433102,
+    "lon": 77.3141953
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104004",
+    "school_name": "UPS HAMIDABAD Composite [9080104004]",
+    "lat": 28.9471161,
+    "lon": 77.2436134
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100202",
+    "school_name": "UPS PALI Composite [9080100202]",
+    "lat": 28.9146394,
+    "lon": 77.2396879
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080102703",
+    "school_name": "UPS NIWALI Composite [9080102703]",
+    "lat": 28.9792203,
+    "lon": 77.2900473
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100303",
+    "school_name": "UPS SISANA Composite [9080100303]",
+    "lat": 28.9639137,
+    "lon": 77.217858
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204503",
+    "school_name": "G.J.H.S. BADKA [9080204503]",
+    "lat": 29.0764398,
+    "lon": 77.2745501
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080102602",
+    "school_name": "UPS PUTTHI BRAHMNAN Composite [9080102602]",
+    "lat": 28.982146,
+    "lon": 77.2730972
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080101906",
+    "school_name": "UPS SHIKOHPUR Composite [9080101906]",
+    "lat": 29.0484448,
+    "lon": 77.249098
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080100904",
+    "school_name": "UPS SULTANPUR HATANA Composite [9080100904]",
+    "lat": 29.0408683,
+    "lon": 77.2139551
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203102",
+    "school_name": "J.H.S AUDAPUR COMPOSITE [9080203102]",
+    "lat": 29.1332112,
+    "lon": 77.183072
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080205002",
+    "school_name": "J.H.S ALAWALPUR COMPOSITE [9080205002]",
+    "lat": 29.0443977,
+    "lon": 77.2723029
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080104402",
+    "school_name": "UPS SURAJPUR MAHANWA Composite [9080104402]",
+    "lat": 28.9535869,
+    "lon": 77.2837946
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200502",
+    "school_name": "J.H.S ASHERFABAD THAL [9080200502]",
+    "lat": 29.184302,
+    "lon": 77.3201195
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAGPAT",
+    "school_id": "9080105206",
+    "school_name": "UPS TATIRI Composite [9080105206]",
+    "lat": 28.954593,
+    "lon": 77.2625965
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204203",
+    "school_name": "J.H.S  BADAVAD [9080204203]",
+    "lat": 29.081018,
+    "lon": 77.3253354
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200305",
+    "school_name": "J.H.S  IBRAHIMPUR MAJRA COMPOSITE [9080200305]",
+    "lat": 29.2052254,
+    "lon": 77.315015
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204802",
+    "school_name": "J.H.S BAAM COMPOSITE [9080204802]",
+    "lat": 29.0396492,
+    "lon": 77.2825472
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203704",
+    "school_name": "J.H.S BARWALA COMPSITE [9080203704]",
+    "lat": 29.1604345,
+    "lon": 77.2525489
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200404",
+    "school_name": "J.H.S BOODHPUR COMPOSITE [9080200404]",
+    "lat": 29.2141714,
+    "lon": 77.2967981
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200102",
+    "school_name": "J.H.S FATEHPUR CHUCK COMPOSITE [9080200102]",
+    "lat": 29.2075476,
+    "lon": 77.2986411
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201503",
+    "school_name": "J.H.S CHACHARAPUR COMPOSITE [9080201503]",
+    "lat": 29.1476759,
+    "lon": 77.2850138
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202103",
+    "school_name": "J.H.S DHIKANA COMPOSITE [9080202103]",
+    "lat": 29.0840018,
+    "lon": 77.2185835
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200202",
+    "school_name": "J.H.S GOPALPUR KHADANA COMPOSITE [9080200202]",
+    "lat": 29.215213,
+    "lon": 77.3156143
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202302",
+    "school_name": "J.H.S BOHLA COMPOSITE [9080202302]",
+    "lat": 29.0954491,
+    "lon": 77.2042544
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080205105",
+    "school_name": "J.H.S BADOLLY COMPOSITE [9080205105]",
+    "lat": 29.0745498,
+    "lon": 77.2520975
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202902",
+    "school_name": "J.H.S CHOBHLI [9080202902]",
+    "lat": 29.1309384,
+    "lon": 77.2133902
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201203",
+    "school_name": "J.H.S GUNGA KHERI COMPSITE [9080201203]",
+    "lat": 29.1505242,
+    "lon": 77.2946571
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204303",
+    "school_name": "J.H.S GURANA [9080204303]",
+    "lat": 29.0788838,
+    "lon": 77.2995988
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204902",
+    "school_name": "J.H.S IDREESHPUR [9080204902]",
+    "lat": 29.053624,
+    "lon": 77.2674329
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200902",
+    "school_name": "J.H.S HASANPUR JIWANI COMPOSITE [9080200902]",
+    "lat": 29.1681916,
+    "lon": 77.2893478
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201105",
+    "school_name": "J.H.S KANDERA  [9080201105]",
+    "lat": 29.1619802,
+    "lon": 77.32538
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202203",
+    "school_name": "J.H.S JAUNMANA [9080202203]",
+    "lat": 29.0912989,
+    "lon": 77.2194088
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203002",
+    "school_name": "J.H.S JAGOS [9080203002]",
+    "lat": 29.1383665,
+    "lon": 77.1609188
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201905",
+    "school_name": "J.H.S LOHADDA COMPOSITE [9080201905]",
+    "lat": 29.1086309,
+    "lon": 77.2823582
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203903",
+    "school_name": "J.H.S LOYAN [9080203903]",
+    "lat": 29.12395,
+    "lon": 77.2255099
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200603",
+    "school_name": "J.H.S KASIMPUR KHERI COMPSITE [9080200603]",
+    "lat": 29.1833749,
+    "lon": 77.2937332
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204103",
+    "school_name": "J.H.S JOHDI [9080204103]",
+    "lat": 29.103165,
+    "lon": 77.3399784
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201802",
+    "school_name": "J.H.S JALALPUR COMPOSITE [9080201802]",
+    "lat": 29.1233549,
+    "lon": 77.2959533
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204703",
+    "school_name": "J.H.S OSIKA COMPOSITE [9080204703]",
+    "lat": 29.048386,
+    "lon": 77.2766124
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203505",
+    "school_name": "J.H.S MALAKPUR [9080203505]",
+    "lat": 29.1158087,
+    "lon": 77.230636
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204402",
+    "school_name": "J.H.S SABHAKHERI COMPOSITE [9080204402]",
+    "lat": 29.0861908,
+    "lon": 77.2906173
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203802",
+    "school_name": "J.H.S RUSTAMPUR COMPOSITE [9080203802]",
+    "lat": 29.1375564,
+    "lon": 77.2629319
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202003",
+    "school_name": "J.H.S WAZIDPUR [9080202003]",
+    "lat": 29.0995815,
+    "lon": 77.3035434
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201103",
+    "school_name": "P.S KANDERA-3. [9080201103]",
+    "lat": 29.1532489,
+    "lon": 77.3153911
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080205501",
+    "school_name": "P.S MANGATPUR [9080205501]",
+    "lat": 29.110485,
+    "lon": 77.1801533
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201301",
+    "school_name": "P.S. ACHARAJ KHERA [9080201301]",
+    "lat": 29.1500507,
+    "lon": 77.2947563
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203201",
+    "school_name": "P.S. ADALABAD [9080203201]",
+    "lat": 29.1156317,
+    "lon": 77.1747367
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202004",
+    "school_name": "P.S WAZIDPUR-3 [9080202004]",
+    "lat": 29.1004267,
+    "lon": 77.2974396
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204004",
+    "school_name": "J.H.S. ANGADPUR COMPOSITE [9080204004]",
+    "lat": 29.1018742,
+    "lon": 77.3316287
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203606",
+    "school_name": "J.H.S. LUHARI COMPOSITE [9080203606]",
+    "lat": 29.0753739,
+    "lon": 77.1893137
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204001",
+    "school_name": "P.S. ANGADPUR-1 [9080204001]",
+    "lat": 29.1003693,
+    "lon": 77.3304682
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080205301",
+    "school_name": "P.S. ARIFPUR KHERI [9080205301]",
+    "lat": 29.0986017,
+    "lon": 77.3344166
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204202",
+    "school_name": "P.S. BADAVAD-2 [9080204202]",
+    "lat": 29.0709157,
+    "lon": 77.3238579
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201701",
+    "school_name": "P.S. ASAFPUR KHARKHARI [9080201701]",
+    "lat": 29.1241633,
+    "lon": 77.2910558
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200501",
+    "school_name": "P.S. ASHERFABAD THAL [9080200501]",
+    "lat": 29.1848768,
+    "lon": 77.3204625
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204501",
+    "school_name": "P.S. BADKA-1 [9080204501]",
+    "lat": 29.0760987,
+    "lon": 77.2742283
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200801",
+    "school_name": "P.S. BARAL NEW [9080200801]",
+    "lat": 29.1914157,
+    "lon": 77.2811357
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080205102",
+    "school_name": "P.S. BADOLLY-2 [9080205102]",
+    "lat": 29.0765333,
+    "lon": 77.2508355
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203702",
+    "school_name": "P.S. BARWALA-2 [9080203702]",
+    "lat": 29.1596855,
+    "lon": 77.2521897
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203302",
+    "school_name": "P.S. BAWALI-2 [9080203302]",
+    "lat": 29.1417598,
+    "lon": 77.2719159
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203303",
+    "school_name": "P.S. BAWALI-3 [9080203303]",
+    "lat": 29.1366699,
+    "lon": 77.2718399
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080205103",
+    "school_name": "P.S. BADOLLY-3 [9080205103]",
+    "lat": 29.0732435,
+    "lon": 77.2483459
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201601",
+    "school_name": "P.S. BIJRAUL-1 [9080201601]",
+    "lat": 29.121723,
+    "lon": 77.3109247
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203301",
+    "school_name": "P.S. BAWALI-1 [9080203301]",
+    "lat": 29.1380851,
+    "lon": 77.2668402
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201602",
+    "school_name": "P.S. BIJRAUL-2 [9080201602]",
+    "lat": 29.125361,
+    "lon": 77.3165598
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201603",
+    "school_name": "P.S. BIJRAUL-3 [9080201603]",
+    "lat": 29.1241803,
+    "lon": 77.3103649
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202102",
+    "school_name": "P.S. DHIKANA-2 [9080202102]",
+    "lat": 29.0804725,
+    "lon": 77.2187294
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201202",
+    "school_name": "P.S. GUNGA KHERI-2 [9080201202]",
+    "lat": 29.1400339,
+    "lon": 77.3042615
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200402",
+    "school_name": "P.S. BOODHPUR-2 [9080200402]",
+    "lat": 29.2172514,
+    "lon": 77.2955944
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204601",
+    "school_name": "P.S. HILWARI-1 [9080204601]",
+    "lat": 29.0642378,
+    "lon": 77.2908557
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204302",
+    "school_name": "P.S. GURANA-2 [9080204302]",
+    "lat": 29.0810907,
+    "lon": 77.2970805
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202901",
+    "school_name": "P.S. CHOBHLI [9080202901]",
+    "lat": 29.1232097,
+    "lon": 77.2045341
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201502",
+    "school_name": "P.S. CHACHARAPUR-2 [9080201502]",
+    "lat": 29.1481683,
+    "lon": 77.2875158
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200301",
+    "school_name": "P.S. IBRAHIMPUR MAJRA-1 [9080200301]",
+    "lat": 29.2067646,
+    "lon": 77.3171979
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204602",
+    "school_name": "P.S. HILWARI-2 [9080204602]",
+    "lat": 29.0637926,
+    "lon": 77.2880093
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204301",
+    "school_name": "P.S. GURANA-1 [9080204301]",
+    "lat": 29.0822454,
+    "lon": 77.294208
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204901",
+    "school_name": "P.S. IDREESHPUR [9080204901]",
+    "lat": 29.0571636,
+    "lon": 77.2722427
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203001",
+    "school_name": "P.S. JAGOS [9080203001]",
+    "lat": 29.126738,
+    "lon": 77.1506638
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202201",
+    "school_name": "P.S. JAUNMANA-1 [9080202201]",
+    "lat": 29.0904213,
+    "lon": 77.2263788
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201401",
+    "school_name": "P.S. JIWANA-1 [9080201401]",
+    "lat": 29.1663669,
+    "lon": 77.2896491
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204101",
+    "school_name": "P.S. JOHDI-1 [9080204101]",
+    "lat": 29.1036233,
+    "lon": 77.3393933
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202202",
+    "school_name": "P.S. JAUNMANA-2 [9080202202]",
+    "lat": 29.0901206,
+    "lon": 77.2263584
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201402",
+    "school_name": "P.S. JIWANA-2 [9080201402]",
+    "lat": 29.1649585,
+    "lon": 77.2884628
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201101",
+    "school_name": "P.S. KANDERA-1 [9080201101]",
+    "lat": 29.1635633,
+    "lon": 77.3252126
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201001",
+    "school_name": "P.S. KARIMPUR [9080201001]",
+    "lat": 29.1666315,
+    "lon": 77.2895577
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080204102",
+    "school_name": "P.S. JOHDI-2 [9080204102]",
+    "lat": 29.1015445,
+    "lon": 77.331545
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202401",
+    "school_name": "P.S. KHERI PRADHAN [9080202401]",
+    "lat": 29.0769681,
+    "lon": 77.169127
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200602",
+    "school_name": "P.S. KASIMPUR KHERI-2 [9080200602]",
+    "lat": 29.1837033,
+    "lon": 77.2961633
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201102",
+    "school_name": "P.S. KANDERA-2 [9080201102]",
+    "lat": 29.1580589,
+    "lon": 77.3283144
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200701",
+    "school_name": "P.S. KISANPUR-1 [9080200701]",
+    "lat": 29.1925116,
+    "lon": 77.285231
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080200702",
+    "school_name": "P.S. KISANPUR-2 [9080200702]",
+    "lat": 29.1940094,
+    "lon": 77.2859492
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201902",
+    "school_name": "P.S. LOHADDA-2 [9080201902]",
+    "lat": 29.1038277,
+    "lon": 77.2906276
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203601",
+    "school_name": "P.S. LUHARI-1 [9080203601]",
+    "lat": 29.0791936,
+    "lon": 77.2029696
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202502",
+    "school_name": "P.S. KOTANA-2 [9080202502]",
+    "lat": 29.1040334,
+    "lon": 77.1586624
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203902",
+    "school_name": "P.S. LOYAN-2 [9080203902]",
+    "lat": 29.1201502,
+    "lon": 77.2246455
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203401",
+    "school_name": "P.S. MAHAWATPUR-1 [9080203401]",
+    "lat": 29.118907,
+    "lon": 77.2665566
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203602",
+    "school_name": "P.S. LUHARI-2 [9080203602]",
+    "lat": 29.0806442,
+    "lon": 77.1957825
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203901",
+    "school_name": "P.S. LOYAN-1 [9080203901]",
+    "lat": 29.1214839,
+    "lon": 77.2285943
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080201903",
+    "school_name": "P.S. LOHADDA-3 [9080201903]",
+    "lat": 29.1045701,
+    "lon": 77.2910423
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202501",
+    "school_name": "P.S. KOTANA-1 [9080202501]",
+    "lat": 29.1023267,
+    "lon": 77.1560558
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202801",
+    "school_name": "P.S. MAANDI [9080202801]",
+    "lat": 29.1581883,
+    "lon": 77.1527017
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203402",
+    "school_name": "P.S. MAHAWATPUR-2 [9080203402]",
+    "lat": 29.1328883,
+    "lon": 77.2693267
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080203501",
+    "school_name": "P.S. MALAKPUR [9080203501]",
+    "lat": 29.1167869,
+    "lon": 77.2242738
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202702",
+    "school_name": "P.S. SHAVGA-2 [9080202702]",
+    "lat": 29.1463732,
+    "lon": 77.1634766
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT URBAN",
+    "school_id": "9080400701",
+    "school_name": "P.S. BALVIDYA MANDIR [9080400701]",
+    "lat": 29.0992422,
+    "lon": 77.2590142
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT URBAN",
+    "school_id": "9080400501",
+    "school_name": "P.S. GANDHI BALVIDYALAYA [9080400501]",
+    "lat": 29.0896337,
+    "lon": 77.2528664
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202601",
+    "school_name": "P.S. SINOLI-1 [9080202601]",
+    "lat": 29.1469034,
+    "lon": 77.1752968
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT URBAN",
+    "school_id": "9080401003",
+    "school_name": "P.S. KASTOOR BA [9080401003]",
+    "lat": 29.0994225,
+    "lon": 77.2639635
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT URBAN",
+    "school_id": "9080402303",
+    "school_name": "P.S PHATHAN KORT [9080402303]",
+    "lat": 29.0910824,
+    "lon": 77.2653889
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202602",
+    "school_name": "P.S. SINOLI-2 [9080202602]",
+    "lat": 29.1448467,
+    "lon": 77.2094376
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202701",
+    "school_name": "P.S. SHAVGA-1 [9080202701]",
+    "lat": 29.1504708,
+    "lon": 77.1659959
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT URBAN",
+    "school_id": "9080400901",
+    "school_name": "P.S. BALVEER [9080400901]",
+    "lat": 29.1100255,
+    "lon": 77.260635
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT",
+    "school_id": "9080202002",
+    "school_name": "P.S. WAZIDPUR-2 [9080202002]",
+    "lat": 29.0981823,
+    "lon": 77.3045588
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT URBAN",
+    "school_id": "9080400301",
+    "school_name": "P.S.  NAVEEN [9080400301]",
+    "lat": 29.0987689,
+    "lon": 77.2615284
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT URBAN",
+    "school_id": "9080400601",
+    "school_name": "P.S. KAMLA  NEHRU [9080400601]",
+    "lat": 29.0984929,
+    "lon": 77.258655
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT URBAN",
+    "school_id": "9080400102",
+    "school_name": "P.S. LAKSHMI BAYEE [9080400102]",
+    "lat": 29.1045039,
+    "lon": 77.2607902
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT URBAN",
+    "school_id": "9080400302",
+    "school_name": "P.S. PATTI CHAUDHRAN [9080400302]",
+    "lat": 29.0992422,
+    "lon": 77.2590142
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT URBAN",
+    "school_id": "9080400401",
+    "school_name": "P.S. PATTI MEHER [9080400401]",
+    "lat": 29.0984929,
+    "lon": 77.258655
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305802",
+    "school_name": "J.H.S BHAGWANPUR [9080305802]",
+    "lat": 29.1749728,
+    "lon": 77.3520035
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300108",
+    "school_name": "J.H.S BINAULI [9080300108]",
+    "lat": 29.0926128,
+    "lon": 77.4044966
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301702",
+    "school_name": "J.H.S BEGMABAD GARHI  (1 to 8 COMPOSITE) [9080301702]",
+    "lat": 29.1455543,
+    "lon": 77.3957797
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301402",
+    "school_name": "J.H.S CHANDAYAN (1 to 8 COMPOSITE) [9080301402]",
+    "lat": 29.1408256,
+    "lon": 77.4212485
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305405",
+    "school_name": "GUPS BHADAL [9080305405]",
+    "lat": 29.2211959,
+    "lon": 77.4284217
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT URBAN",
+    "school_id": "9080400801",
+    "school_name": "P.S. SHISHU SHIKSHALYA [9080400801]",
+    "lat": 29.0923234,
+    "lon": 77.26512
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301104",
+    "school_name": "J.H.S BARNAWA  (1 to 8 COMPOSITE) [9080301104]",
+    "lat": 29.1110183,
+    "lon": 77.4273458
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT URBAN",
+    "school_id": "9080400101",
+    "school_name": "P.S. WAZIDPUR [9080400101]",
+    "lat": 29.1020241,
+    "lon": 77.262509
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BAROUT URBAN",
+    "school_id": "9080400201",
+    "school_name": "P.S. PRACHEEN [9080400201]",
+    "lat": 29.0997441,
+    "lon": 77.2625
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302902",
+    "school_name": "J.H.S CHIRCHITA [9080302902]",
+    "lat": 29.0499704,
+    "lon": 77.4359532
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303102",
+    "school_name": "J.H.S HAZOORABAD GARHI (1 to 8 COMPOSITE) [9080303102]",
+    "lat": 29.0294288,
+    "lon": 77.4037969
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302402",
+    "school_name": "J.H.S MAKHER (1 to 8 COMPOSITE) [9080302402]",
+    "lat": 29.0887381,
+    "lon": 77.3581704
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301202",
+    "school_name": "J.H.S MANGRAULI [9080301202]",
+    "lat": 29.146971,
+    "lon": 77.3902261
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305605",
+    "school_name": "J.H.S GANGNAULI [9080305605]",
+    "lat": 29.2026684,
+    "lon": 77.331545
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302504",
+    "school_name": "J.H.S MAVIKALA [9080302504]",
+    "lat": 29.0270148,
+    "lon": 77.4449549
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304607",
+    "school_name": "J.H.S DAHA [9080304607]",
+    "lat": 29.1991263,
+    "lon": 77.4104877
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300902",
+    "school_name": "J.H.S DADRI (1 to 8 COMPOSITE) [9080300902]",
+    "lat": 29.1082264,
+    "lon": 77.3889337
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300502",
+    "school_name": "J.H.S GARIDULLA [9080300502]",
+    "lat": 29.0762292,
+    "lon": 77.4089568
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304502",
+    "school_name": "J.H.S JHUNDPUR [9080304502]",
+    "lat": 29.1857322,
+    "lon": 77.4546784
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302202",
+    "school_name": "J.H.S NANGLARAVA (1 to 8 COMPOSITE) [9080302202]",
+    "lat": 29.0423024,
+    "lon": 77.3570018
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303002",
+    "school_name": "J.H.S GALHAITA [9080303002]",
+    "lat": 29.0737464,
+    "lon": 77.430215
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304302",
+    "school_name": "J.H.S PALRA [9080304302]",
+    "lat": 29.167202,
+    "lon": 77.3979323
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301602",
+    "school_name": "J.H.S SHAHPUR BANGANGA [9080301602]",
+    "lat": 29.1388137,
+    "lon": 77.440091
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305506",
+    "school_name": "J.H.S. DHANAURA TEEKRI(1 to 8 COMPOSITE) [9080305506]",
+    "lat": 29.2222116,
+    "lon": 77.4506102
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302003",
+    "school_name": "J.H.S TITRODA [9080302003]",
+    "lat": 29.0407289,
+    "lon": 77.3754686
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302802",
+    "school_name": "J.H.S RAJPAUR KAIDWA [9080302802]",
+    "lat": 29.0160679,
+    "lon": 77.3990085
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303404",
+    "school_name": "J.H.S SIRSALI [9080303404]",
+    "lat": 29.1165582,
+    "lon": 77.3445676
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302302",
+    "school_name": "J.H.S POIS [9080302302]",
+    "lat": 29.0460253,
+    "lon": 77.3462945
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301903",
+    "school_name": "J.H.S. FAJALPUR (1 to 8 COMPOSITE) [9080301903]",
+    "lat": 29.0639243,
+    "lon": 77.3832227
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303903",
+    "school_name": "J.H.S. AZAMPUR MULSAM (1 to 8 COMPOSITE) [9080303903]",
+    "lat": 29.1647628,
+    "lon": 77.42062
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305403",
+    "school_name": "J.H.S. BHADAL (1 to 8 COMPOSITE) [9080305403]",
+    "lat": 29.2204473,
+    "lon": 77.4280631
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305903",
+    "school_name": "J.H.S SOOJTI(1 to 8 COMPOSITE) [9080305903]",
+    "lat": 29.2219566,
+    "lon": 77.331545
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080306003",
+    "school_name": "J.H.S. IDREESHPUR (1 to 8 COMPOSITE) [9080306003]",
+    "lat": 29.1723407,
+    "lon": 77.3571656
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303803",
+    "school_name": "J.H.S. ADAMPUR (1 to 8 COMPOSITE) [9080303803]",
+    "lat": 29.1682453,
+    "lon": 77.3721439
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080306502",
+    "school_name": "J.H.S.SARORA (1 to 8 COMPOSITE) [9080306502]",
+    "lat": 29.1912538,
+    "lon": 77.4933195
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305102",
+    "school_name": "J.H.S.BOPURA (1 to 8 COMPOSITE) [9080305102]",
+    "lat": 29.1931231,
+    "lon": 77.4413325
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304906",
+    "school_name": "P.S PATTI BAGJARAN TAWELA GARI [9080304906]",
+    "lat": 29.1873697,
+    "lon": 77.4560346
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300302",
+    "school_name": "P.S DATKAVDA-2 [9080300302]",
+    "lat": 29.0709018,
+    "lon": 77.3860085
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303201",
+    "school_name": "P.S. BAMNAULI-1 [9080303201]",
+    "lat": 29.1425877,
+    "lon": 77.3459022
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304904",
+    "school_name": "J.H.S. TAWELAGARHI(1 to 8 COMPOSITE) [9080304904]",
+    "lat": 29.2149183,
+    "lon": 77.4563932
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303202",
+    "school_name": "P.S. BAMNOLI-2 [9080303202]",
+    "lat": 29.1489075,
+    "lon": 77.3498502
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305402",
+    "school_name": "P.S. BHADAL-2 [9080305402]",
+    "lat": 29.2252279,
+    "lon": 77.4294977
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304402",
+    "school_name": "J.H.S. MU PUR KANAWARA (1 to 8 COMPOSITE) [9080304402]",
+    "lat": 29.1705422,
+    "lon": 77.4194191
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300604",
+    "school_name": "J.H.S. JIWANA (1 to 8 COMPOSITE) [9080300604]",
+    "lat": 29.0935267,
+    "lon": 77.3666356
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303702",
+    "school_name": "J.H.S. KAHANAD (1 to 8 COMPOSITE) [9080303702]",
+    "lat": 29.1897119,
+    "lon": 77.3929751
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300202",
+    "school_name": "J.H.S. SIRSAL GARH (1 to 8 COMPOSITE) [9080300202]",
+    "lat": 29.0636635,
+    "lon": 77.4006988
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301803",
+    "school_name": "P.S. BIJWARA-3 [9080301803]",
+    "lat": 29.0752773,
+    "lon": 77.3600064
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304701",
+    "school_name": "P.S. CHITTAM KHERI [9080304701]",
+    "lat": 29.2037394,
+    "lon": 77.3909114
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300301",
+    "school_name": "P.S. DARKAVDA-1 [9080300301]",
+    "lat": 29.0742437,
+    "lon": 77.384111
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302901",
+    "school_name": "P.S. CHIRCHITA [9080302901]",
+    "lat": 29.0511112,
+    "lon": 77.4366704
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304601",
+    "school_name": "P.S. DAHA-1 [9080304601]",
+    "lat": 29.199313,
+    "lon": 77.4086942
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304602",
+    "school_name": "P.S. DAHA-2 [9080304602]",
+    "lat": 29.2038576,
+    "lon": 77.4127791
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300102",
+    "school_name": "P.S. BINAULI-2 [9080300102]",
+    "lat": 29.0939998,
+    "lon": 77.3996963
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305501",
+    "school_name": "P.S. DHANAURA TEEKRI-1 [9080305501]",
+    "lat": 29.2165182,
+    "lon": 77.450656
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301801",
+    "school_name": "P.S. BIJWARA-1 [9080301801]",
+    "lat": 29.075479,
+    "lon": 77.3581045
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300101",
+    "school_name": "P.S. BINAULI-1 [9080300101]",
+    "lat": 29.0931617,
+    "lon": 77.4030033
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301802",
+    "school_name": "P.S. BIJWARA-2 [9080301802]",
+    "lat": 29.0646129,
+    "lon": 77.3491324
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305801",
+    "school_name": "P.S. BHAGWANPUR [9080305801]",
+    "lat": 29.1824778,
+    "lon": 77.3333398
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305201",
+    "school_name": "P.S. FOLADNAGAR [9080305201]",
+    "lat": 29.185568,
+    "lon": 77.4370291
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302701",
+    "school_name": "P.S. GAVDI [9080302701]",
+    "lat": 29.0369155,
+    "lon": 77.3774819
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080306302",
+    "school_name": "P.S. DOGHAT-2 [9080306302]",
+    "lat": 29.1967597,
+    "lon": 77.4043895
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080306301",
+    "school_name": "P.S. DOGHAT-1 [9080306301]",
+    "lat": 29.1967766,
+    "lon": 77.3670759
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300501",
+    "school_name": "P.S. GARIDULLA [9080300501]",
+    "lat": 29.0762263,
+    "lon": 77.4089849
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305601",
+    "school_name": "P.S. GANGNAULI-1 [9080305601]",
+    "lat": 29.2012923,
+    "lon": 77.3303732
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304801",
+    "school_name": "P.S. GARI KANGRAN [9080304801]",
+    "lat": 29.192561,
+    "lon": 77.4241178
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305602",
+    "school_name": "P.S. GANGNAULI-2 [9080305602]",
+    "lat": 29.2077192,
+    "lon": 77.3293272
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305001",
+    "school_name": "P.S. GEDBRA [9080305001]",
+    "lat": 29.2073308,
+    "lon": 77.4366704
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304501",
+    "school_name": "P.S. JHUNDPUR [9080304501]",
+    "lat": 29.1867066,
+    "lon": 77.4528075
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303001",
+    "school_name": "P.S. GALHAITA [9080303001]",
+    "lat": 29.0840161,
+    "lon": 77.4216071
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080306303",
+    "school_name": "P.S. DOGHAT-3 [9080306303]",
+    "lat": 29.1960768,
+    "lon": 77.3634874
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302502",
+    "school_name": "P.S. MAVIKALA-2 [9080302502]",
+    "lat": 29.0261558,
+    "lon": 77.4413325
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300701",
+    "school_name": "P.S. MALMAJRA [9080300701]",
+    "lat": 29.0892254,
+    "lon": 77.3661829
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304101",
+    "school_name": "P.S. MILANA-1 [9080304101]",
+    "lat": 29.1736317,
+    "lon": 77.4543804
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302501",
+    "school_name": "P.S. MAVIKALA-1 [9080302501]",
+    "lat": 29.0164251,
+    "lon": 77.4481459
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300602",
+    "school_name": "P.S. JIWANA-2 [9080300602]",
+    "lat": 29.0996583,
+    "lon": 77.3717408
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302801",
+    "school_name": "P.S. KAIDWA [9080302801]",
+    "lat": 29.0219612,
+    "lon": 77.4008022
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304201",
+    "school_name": "P.S. KHAPRANA [9080304201]",
+    "lat": 29.1525757,
+    "lon": 77.4673088
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301201",
+    "school_name": "P.S. MANGRAULI [9080301201]",
+    "lat": 29.1461127,
+    "lon": 77.3907207
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302601",
+    "school_name": "P.S. KAMALA [9080302601]",
+    "lat": 29.0450395,
+    "lon": 77.3990085
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303902",
+    "school_name": "P.S. MULSAM-2 [9080303902]",
+    "lat": 29.1653849,
+    "lon": 77.4201724
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304001",
+    "school_name": "P.S. MOHD. PUR KHUNTI [9080304001]",
+    "lat": 29.1701502,
+    "lon": 77.4251938
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300401",
+    "school_name": "P.S. MUKEEMPURA [9080300401]",
+    "lat": 29.0643824,
+    "lon": 77.4219658
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305701",
+    "school_name": "P.S. NANGAL [9080305701]",
+    "lat": 29.1848134,
+    "lon": 77.3390828
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302301",
+    "school_name": "P.S. POIS [9080302301]",
+    "lat": 29.0575115,
+    "lon": 77.3459022
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301001",
+    "school_name": "P.S. PICHOKRA [9080301001]",
+    "lat": 29.0964446,
+    "lon": 77.3868106
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303602",
+    "school_name": "P.S. PALRI-2 [9080303602]",
+    "lat": 29.1737974,
+    "lon": 77.4097172
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303501",
+    "school_name": "P.S. PUSAR-1 [9080303501]",
+    "lat": 29.1632846,
+    "lon": 77.3868106
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305302",
+    "school_name": "P.S. NIRPURA-2 [9080305302]",
+    "lat": 29.2353603,
+    "lon": 77.3923151
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303601",
+    "school_name": "P.S. PALRI-1 [9080303601]",
+    "lat": 29.1779081,
+    "lon": 77.4101357
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304301",
+    "school_name": "P.S. PALRA [9080304301]",
+    "lat": 29.1667441,
+    "lon": 77.4043895
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305301",
+    "school_name": "P.S. NIRPURA-1 [9080305301]",
+    "lat": 29.2291675,
+    "lon": 77.4033133
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080305303",
+    "school_name": "P.S. NIRPURA-3 [9080305303]",
+    "lat": 29.2304398,
+    "lon": 77.4004055
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080306601",
+    "school_name": "P.S. RAMGADH [9080306601]",
+    "lat": 29.1390629,
+    "lon": 77.342672
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303503",
+    "school_name": "P.S. PUSAR-2 [9080303503]",
+    "lat": 29.1645587,
+    "lon": 77.3814287
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303302",
+    "school_name": "P.S. RANCHAD-2 [9080303302]",
+    "lat": 29.1207301,
+    "lon": 77.3677936
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301501",
+    "school_name": "P.S. SHAHJAHANPUR [9080301501]",
+    "lat": 29.1517694,
+    "lon": 77.4131791
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303402",
+    "school_name": "P.S. SIRSALI-2 [9080303402]",
+    "lat": 29.1212479,
+    "lon": 77.3456277
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301601",
+    "school_name": "P.S. SHAHPUR BANGANGA [9080301601]",
+    "lat": 29.1367605,
+    "lon": 77.4464085
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302101",
+    "school_name": "P.S. TEDA-1 [9080302101]",
+    "lat": 29.0210222,
+    "lon": 77.3570279
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302102",
+    "school_name": "P.S. TEDA-2 [9080302102]",
+    "lat": 29.0241135,
+    "lon": 77.3570009
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303301",
+    "school_name": "P.S. RANCHAD-1 [9080303301]",
+    "lat": 29.126953,
+    "lon": 77.3705772
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080304902",
+    "school_name": "P.S. TAWELA GARI-2 [9080304902]",
+    "lat": 29.211496,
+    "lon": 77.4693008
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301103",
+    "school_name": "P.S. SANT NAGAR [9080301103]",
+    "lat": 29.1310053,
+    "lon": 77.4163658
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080301301",
+    "school_name": "P.S. REHTNA [9080301301]",
+    "lat": 29.1312108,
+    "lon": 77.3890506
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080303401",
+    "school_name": "P.S. SIRSALI-1 [9080303401]",
+    "lat": 29.1171157,
+    "lon": 77.3446877
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080300801",
+    "school_name": "P.S. SHEKHPURA [9080300801]",
+    "lat": 29.0954414,
+    "lon": 77.4176617
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080306203",
+    "school_name": "P.S. TEEKRI-3 [9080306203]",
+    "lat": 29.2300206,
+    "lon": 77.3523624
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302001",
+    "school_name": "P.S. TITRODA-1 [9080302001]",
+    "lat": 29.0411275,
+    "lon": 77.3762276
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502603",
+    "school_name": "J.H.S BACHAUR COMPOSITE [9080502603]",
+    "lat": 29.1668105,
+    "lon": 77.1800165
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501203",
+    "school_name": "J.H.S BASAULI COMPOSITE [9080501203]",
+    "lat": 29.1766592,
+    "lon": 77.2615284
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080306202",
+    "school_name": "P.S. TEEKRI-2 [9080306202]",
+    "lat": 29.2277109,
+    "lon": 77.3521496
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500207",
+    "school_name": "J.H.S ASARA COMPOSITE [9080500207]",
+    "lat": 29.2459986,
+    "lon": 77.2992349
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502003",
+    "school_name": "J.H.S BODHA [9080502003]",
+    "lat": 29.2841424,
+    "lon": 77.1662305
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502202",
+    "school_name": "J.H.S CHANDAN HEDI  COMPOSITE [9080502202]",
+    "lat": 29.1750192,
+    "lon": 77.2000948
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080306201",
+    "school_name": "P.S. TEEKRI-1 [9080306201]",
+    "lat": 29.2311091,
+    "lon": 77.354998
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500109",
+    "school_name": "G.J.H.S. RAMALA [9080500109]",
+    "lat": 29.2217729,
+    "lon": 77.2747725
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "BINOLY",
+    "school_id": "9080302002",
+    "school_name": "P.S. TITRODA-2 [9080302002]",
+    "lat": 29.0341051,
+    "lon": 77.3742525
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502303",
+    "school_name": "J.H.S BADARKHA [9080502303]",
+    "lat": 29.1897325,
+    "lon": 77.156605
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502813",
+    "school_name": "J.H.S CHHAPRAULI COMPOSITE [9080502813]",
+    "lat": 29.2091285,
+    "lon": 77.1758124
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500903",
+    "school_name": "J.H.S HALALPUR COMPOSITE [9080500903]",
+    "lat": 29.1940661,
+    "lon": 77.1902035
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500307",
+    "school_name": "J.H.S KAKRIPUR [9080500307]",
+    "lat": 29.253786,
+    "lon": 77.2762533
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500606",
+    "school_name": "J.H.S RATHORA COMPOSITE [9080500606]",
+    "lat": 29.1941088,
+    "lon": 77.1903339
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501402",
+    "school_name": "J.H.S SONTHI [9080501402]",
+    "lat": 29.2095626,
+    "lon": 77.2471608
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501303",
+    "school_name": "J.H.S MUKUNDPUR COMPOSITE [9080501303]",
+    "lat": 29.2041581,
+    "lon": 77.2272703
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500108",
+    "school_name": "J.H.S RAMALA [9080500108]",
+    "lat": 29.225635,
+    "lon": 77.2694298
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502102",
+    "school_name": "J.H.S TANDA COMPOSITE [9080502102]",
+    "lat": 29.2704939,
+    "lon": 77.1456034
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501106",
+    "school_name": "J.H.S SOOP [9080501106]",
+    "lat": 29.2037661,
+    "lon": 77.2593454
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500703",
+    "school_name": "J.H.S HEWA COMPOSITE [9080500703]",
+    "lat": 29.2436296,
+    "lon": 77.2020084
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501003",
+    "school_name": "J.H.S SILANA COMPOSITE [9080501003]",
+    "lat": 29.1914942,
+    "lon": 77.2201916
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501503",
+    "school_name": "J.H.S SHERPUR LUHARA [9080501503]",
+    "lat": 29.1667892,
+    "lon": 77.2184204
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501201",
+    "school_name": "P.S. BASAULI-1 [9080501201]",
+    "lat": 29.1771201,
+    "lon": 77.2602795
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502602",
+    "school_name": "P.S. BACHAUR-2 [9080502602]",
+    "lat": 29.1692108,
+    "lon": 77.178358
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502802",
+    "school_name": "P.S. CHAPRAULI-2 [9080502802]",
+    "lat": 29.2071013,
+    "lon": 77.169077
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502301",
+    "school_name": "P.S. BADARKHA-1 [9080502301]",
+    "lat": 29.2075439,
+    "lon": 77.1745779
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502302",
+    "school_name": "P.S. BADARKHA-2 [9080502302]",
+    "lat": 29.191615,
+    "lon": 77.1588017
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500802",
+    "school_name": "J.H.S TILWARA [9080500802]",
+    "lat": 29.2238428,
+    "lon": 77.1840325
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502801",
+    "school_name": "P.S. CHAPRAULI-1 [9080502801]",
+    "lat": 29.2161308,
+    "lon": 77.1782676
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500205",
+    "school_name": "P.S. ASARA-2 [9080500205]",
+    "lat": 29.2501533,
+    "lon": 77.3079708
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501903",
+    "school_name": "J.H.S TUGANA COMPOSITE [9080501903]",
+    "lat": 29.2600405,
+    "lon": 77.1968606
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502002",
+    "school_name": "P.S. BODHA-2 [9080502002]",
+    "lat": 29.283745,
+    "lon": 77.1658697
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502001",
+    "school_name": "P.S. BODHA-1 [9080502001]",
+    "lat": 29.281725,
+    "lon": 77.1668893
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500206",
+    "school_name": "P.S. ASARA-3 [9080500206]",
+    "lat": 29.245832,
+    "lon": 77.3152028
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502501",
+    "school_name": "P.S. KAKAUR KHURD [9080502501]",
+    "lat": 29.1688274,
+    "lon": 77.1472944
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502804",
+    "school_name": "P.S. CHAPRAULI-4 [9080502804]",
+    "lat": 29.2084364,
+    "lon": 77.1725783
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500302",
+    "school_name": "P.S. KAKRIPUR-2 [9080500302]",
+    "lat": 29.253786,
+    "lon": 77.2762533
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500902",
+    "school_name": "P.S. HALALPUR-2 [9080500902]",
+    "lat": 29.1960708,
+    "lon": 77.1898195
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502805",
+    "school_name": "P.S. CHAPRAULI-5 [9080502805]",
+    "lat": 29.2134393,
+    "lon": 77.1727808
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500301",
+    "school_name": "P.S. KAKRIPUR-1 [9080500301]",
+    "lat": 29.2537285,
+    "lon": 77.2806259
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502401",
+    "school_name": "P.S. KAKAUR-1 [9080502401]",
+    "lat": 29.17316975,
+    "lon": 77.15010658
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500303",
+    "school_name": "P.S. KAKRIPUR-3 [9080500303]",
+    "lat": 29.2524529,
+    "lon": 77.274531
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502806",
+    "school_name": "P.S. CHAPRAULI-6 [9080502806]",
+    "lat": 29.2053018,
+    "lon": 77.1720201
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500401",
+    "school_name": "P.S. KIRTHAL-1 [9080500401]",
+    "lat": 29.2461128,
+    "lon": 77.245194
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500702",
+    "school_name": "P.S. HEWA-2 [9080500702]",
+    "lat": 29.2457909,
+    "lon": 77.2078577
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502402",
+    "school_name": "P.S. KAKAUR-2 [9080502402]",
+    "lat": 29.1689216,
+    "lon": 77.1474864
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501801",
+    "school_name": "P.S. NANGAL-1 [9080501801]",
+    "lat": 29.2547207,
+    "lon": 77.1617801
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500403",
+    "school_name": "P.S. KIRTHAL-3 [9080500403]",
+    "lat": 29.242511,
+    "lon": 77.2429729
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500402",
+    "school_name": "P.S. KIRTHAL-2 [9080500402]",
+    "lat": 29.2417997,
+    "lon": 77.2371025
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501802",
+    "school_name": "P.S. NANGAL-2 [9080501802]",
+    "lat": 29.2550258,
+    "lon": 77.1628357
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500503",
+    "school_name": "P.S. LOOMB-3 [9080500503]",
+    "lat": 29.2582613,
+    "lon": 77.222732
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501701",
+    "school_name": "P.S. KURDI-1 [9080501701]",
+    "lat": 29.2429183,
+    "lon": 77.1581128
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500501",
+    "school_name": "P.S. LOOM-1 [9080500501]",
+    "lat": 29.2623521,
+    "lon": 77.2244745
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502701",
+    "school_name": "P.S. NANGLA-1 [9080502701]",
+    "lat": 29.1580242,
+    "lon": 77.2011474
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500502",
+    "school_name": "P.S. LOOMB-2 [9080500502]",
+    "lat": 29.2654571,
+    "lon": 77.2196607
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501602",
+    "school_name": "P.S. LUHARA-2 [9080501602]",
+    "lat": 29.1711794,
+    "lon": 77.2194983
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501601",
+    "school_name": "P.S. LUHARA-1 [9080501601]",
+    "lat": 29.1697957,
+    "lon": 77.2162646
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501702",
+    "school_name": "P.S. KURDI-2 [9080501702]",
+    "lat": 29.2401684,
+    "lon": 77.1612782
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500603",
+    "school_name": "P.S. RATHORA-3 [9080500603]",
+    "lat": 29.2115831,
+    "lon": 77.2015322
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500602",
+    "school_name": "P.S. RATHORA-2 [9080500602]",
+    "lat": 29.208281,
+    "lon": 77.2080003
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500102",
+    "school_name": "P.S. RAMALA-2 [9080500102]",
+    "lat": 29.2278797,
+    "lon": 77.2814996
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501101",
+    "school_name": "P.S. SOOP-1 [9080501101]",
+    "lat": 29.1996862,
+    "lon": 77.2580992
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501001",
+    "school_name": "P.S. SILANA-1 [9080501001]",
+    "lat": 29.1897327,
+    "lon": 77.2162782
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502702",
+    "school_name": "P.S. NANGLA-2 [9080502702]",
+    "lat": 29.1546625,
+    "lon": 77.2006651
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501401",
+    "school_name": "P.S. SONTHI [9080501401]",
+    "lat": 29.2095626,
+    "lon": 77.2471608
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501501",
+    "school_name": "P.S. SHERPUR [9080501501]",
+    "lat": 29.1685301,
+    "lon": 77.2216541
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500104",
+    "school_name": "P.S. RAMALA-4 [9080500104]",
+    "lat": 29.2173754,
+    "lon": 77.272662
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500604",
+    "school_name": "P.S. RATHORA-4 [9080500604]",
+    "lat": 29.2115893,
+    "lon": 77.2126715
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500103",
+    "school_name": "P.S. RAMALA-3 [9080500103]",
+    "lat": 29.2297012,
+    "lon": 77.2819991
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500101",
+    "school_name": "P.S. RAMALA-1 [9080500101]",
+    "lat": 29.2221447,
+    "lon": 77.2744331
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603704",
+    "school_name": "J.H.S BHAGAUT [9080603704]",
+    "lat": 28.8088453,
+    "lon": 77.3602934
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600303",
+    "school_name": "G.J.H.S. SUNHEDA [9080600303]",
+    "lat": 28.9021633,
+    "lon": 77.285387
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502703",
+    "school_name": "U.P.S.ADRASH NAGLA [9080502703]",
+    "lat": 29.1551266,
+    "lon": 77.2011227
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602702",
+    "school_name": "J.H.S GONA [9080602702]",
+    "lat": 28.8476679,
+    "lon": 77.3591811
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602405",
+    "school_name": "J.H.S LALIANA [9080602405]",
+    "lat": 28.8588702,
+    "lon": 77.3950125
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501901",
+    "school_name": "P.S. TUGANA-1 [9080501901]",
+    "lat": 29.2635612,
+    "lon": 77.1907495
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600103",
+    "school_name": "G.J.H.S.KATHA [9080600103]",
+    "lat": 28.9008555,
+    "lon": 77.2427378
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603003",
+    "school_name": "J.H.S DAGARPUR [9080603003]",
+    "lat": 28.7992365,
+    "lon": 77.3516954
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501103",
+    "school_name": "P.S. SOOP-3 [9080501103]",
+    "lat": 29.198643,
+    "lon": 77.2672749
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080501102",
+    "school_name": "P.S. SOOP-2 [9080501102]",
+    "lat": 29.2120515,
+    "lon": 77.2507529
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080500801",
+    "school_name": "P.S. TILWARA [9080500801]",
+    "lat": 29.229828,
+    "lon": 77.1871574
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "CHHAPROLI",
+    "school_id": "9080502101",
+    "school_name": "P.S. TANDA-1 [9080502101]",
+    "lat": 29.2705291,
+    "lon": 77.1452431
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602301",
+    "school_name": "P.S. AHMAD NAGAR [9080602301]",
+    "lat": 28.8213083,
+    "lon": 77.3157833
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080604403",
+    "school_name": "P.S BANDPUR-2 [9080604403]",
+    "lat": 28.9005279,
+    "lon": 77.2657081
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600803",
+    "school_name": "J.H.S SUBHANPUR [9080600803]",
+    "lat": 28.8339667,
+    "lon": 77.2629442
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080604137",
+    "school_name": "P.S KASHIRAM AWASH KALONI NANU -2 [9080604137]",
+    "lat": 28.8477714,
+    "lon": 77.2661975
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080604142",
+    "school_name": "P.S KASHIRAM AWASH BEHIND TEHSIL KHAKRA [9080604142]",
+    "lat": 28.872002,
+    "lon": 77.2622076
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602905",
+    "school_name": "P.S KHARAK [9080602905]",
+    "lat": 28.8093933,
+    "lon": 77.3415
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601604",
+    "school_name": "J.H.S MUBARIKPUR [9080601604]",
+    "lat": 28.8514117,
+    "lon": 77.3275267
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601201",
+    "school_name": "P.S. BASI-1 [9080601201]",
+    "lat": 28.8928361,
+    "lon": 77.2944833
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080604002",
+    "school_name": "J.H.S SHARFABAD [9080604002]",
+    "lat": 28.8138463,
+    "lon": 77.3965688
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601703",
+    "school_name": "J.H.S NOROJPUR AMMA [9080601703]",
+    "lat": 28.8412215,
+    "lon": 77.3186178
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602104",
+    "school_name": "P.S GHITORA-3 [9080602104]",
+    "lat": 28.8037133,
+    "lon": 77.3035434
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603903",
+    "school_name": "P.S CHOTI SINGOLI [9080603903]",
+    "lat": 28.8237044,
+    "lon": 77.3761161
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601202",
+    "school_name": "P.S. BASI-2 [9080601202]",
+    "lat": 28.8986511,
+    "lon": 77.3020149
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603602",
+    "school_name": "P.S. GADIKALANJARI-2 [9080603602]",
+    "lat": 28.7885567,
+    "lon": 77.39704
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602102",
+    "school_name": "P.S. GHITORA-2 [9080602102]",
+    "lat": 28.8016846,
+    "lon": 77.3085698
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601203",
+    "school_name": "P.S. BASI-3 [9080601203]",
+    "lat": 28.8945007,
+    "lon": 77.2953465
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603002",
+    "school_name": "P.S. DAGARPUR-2 [9080603002]",
+    "lat": 28.7995057,
+    "lon": 77.3419841
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602001",
+    "school_name": "P.S. GOTHARA-1 [9080602001]",
+    "lat": 28.8172723,
+    "lon": 77.2994339
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603001",
+    "school_name": "P.S. DAGARPUR-1 [9080603001]",
+    "lat": 28.7993263,
+    "lon": 77.3397196
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603401",
+    "school_name": "P.S. FULERA [9080603401]",
+    "lat": 28.8111078,
+    "lon": 77.3888226
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602002",
+    "school_name": "P.S. GOTHARA-2 [9080602002]",
+    "lat": 28.8154826,
+    "lon": 77.2943722
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602701",
+    "school_name": "P.S. GONA [9080602701]",
+    "lat": 28.8360504,
+    "lon": 77.3764054
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601902",
+    "school_name": "P.S. FAKHERPUR-2 [9080601902]",
+    "lat": 28.8430008,
+    "lon": 77.2977297
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603701",
+    "school_name": "P.S. BHAGAUT [9080603701]",
+    "lat": 28.8054325,
+    "lon": 77.357004
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080604101",
+    "school_name": "P.S. KHEKRA-1 [9080604101]",
+    "lat": 28.8641841,
+    "lon": 77.2842057
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602401",
+    "school_name": "P.S. LALIANA-1 [9080602401]",
+    "lat": 28.8598935,
+    "lon": 77.3867599
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602902",
+    "school_name": "P.S. RATAUL-2 [9080602902]",
+    "lat": 28.8327023,
+    "lon": 77.3380531
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600201",
+    "school_name": "P.S. NURPURKHALSA [9080600201]",
+    "lat": 28.8432497,
+    "lon": 77.2424143
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601701",
+    "school_name": "P.S. NOROJPUR [9080601701]",
+    "lat": 28.842402,
+    "lon": 77.3150321
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600501",
+    "school_name": "P.S. MAVIKALA-1 [9080600501]",
+    "lat": 28.8822958,
+    "lon": 77.2419257
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601002",
+    "school_name": "P.S. NOORPUR MUJVIDA [9080601002]",
+    "lat": 28.8525067,
+    "lon": 77.254295
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080604501",
+    "school_name": "P.S. NAGLA BEHLOLPUR [9080604501]",
+    "lat": 28.8915913,
+    "lon": 77.2421356
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602201",
+    "school_name": "P.S. NANGLABARI [9080602201]",
+    "lat": 28.8348645,
+    "lon": 77.3035434
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600502",
+    "school_name": "P.S. MAVIKALA-2 [9080600502]",
+    "lat": 28.8806002,
+    "lon": 77.2464424
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602402",
+    "school_name": "P.S. LALIANA-2 [9080602402]",
+    "lat": 28.85857912,
+    "lon": 77.40022864
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600601",
+    "school_name": "P.S. SAKRODH-1 [9080600601]",
+    "lat": 28.8633504,
+    "lon": 77.2392596
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600602",
+    "school_name": "P.S. SAKRODH-2 [9080600602]",
+    "lat": 28.8669215,
+    "lon": 77.2380642
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080604001",
+    "school_name": "P.S. SHARFABAD [9080604001]",
+    "lat": 28.8130154,
+    "lon": 77.3972743
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601602",
+    "school_name": "PS Mubarikpur (Composite ) [9080601602]",
+    "lat": 28.8485633,
+    "lon": 77.3207417
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600902",
+    "school_name": "UPS Abdulpur (Composite 1 to 8) [9080600902]",
+    "lat": 28.8333312,
+    "lon": 77.2461607
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600301",
+    "school_name": "P.S. SUNHEDA-1 [9080600301]",
+    "lat": 28.899078,
+    "lon": 77.2835793
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080604402",
+    "school_name": "UPS Bandpur (Composite 1 to 8) [9080604402]",
+    "lat": 28.901553,
+    "lon": 77.2668782
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601103",
+    "school_name": "UPS Baragaon (Composite 1 to 8) [9080601103]",
+    "lat": 28.871943,
+    "lon": 77.3331587
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080604201",
+    "school_name": "P.S. TUKALI [9080604201]",
+    "lat": 28.8158923,
+    "lon": 77.389322
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600802",
+    "school_name": "P.S. SUBHANPUR-2 [9080600802]",
+    "lat": 28.8339859,
+    "lon": 77.2629477
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600102",
+    "school_name": "PS Katha (Composite) [9080600102]",
+    "lat": 28.8967106,
+    "lon": 77.2443429
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601802",
+    "school_name": "PS Firojpur (Composite) [9080601802]",
+    "lat": 28.839356,
+    "lon": 77.3062942
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600302",
+    "school_name": "P.S. SUNHEDA-2 [9080600302]",
+    "lat": 28.8957255,
+    "lon": 77.2848719
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603302",
+    "school_name": "UPS Bhaidapur (Composite 1 to 8) [9080603302]",
+    "lat": 28.8201636,
+    "lon": 77.3598988
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080604302",
+    "school_name": "UPS Dunda Heda (Composite 1 to 8) [9080604302]",
+    "lat": 28.8477177,
+    "lon": 77.2618875
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601903",
+    "school_name": "UPS Fakharpur (Composite 1 to 8) [9080601903]",
+    "lat": 28.8400217,
+    "lon": 77.29526
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601003",
+    "school_name": "UPS Hasanpur Masoori (Composite 1 to 8) [9080601003]",
+    "lat": 28.8523838,
+    "lon": 77.2590311
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600402",
+    "school_name": "UPS Harchandpur (Composite 1 to 8) [9080600402]",
+    "lat": 28.9218433,
+    "lon": 77.278762
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080604106",
+    "school_name": "UPS No. 2 Khekra (Composite 1 to 8) [9080604106]",
+    "lat": 28.86318,
+    "lon": 77.2862944
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601502",
+    "school_name": "UPS Khaila (Composite 1 to 8) [9080601502]",
+    "lat": 28.8614963,
+    "lon": 77.3502091
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602602",
+    "school_name": "UPS Lehchora (Composite 1 to 8) [9080602602]",
+    "lat": 28.8454213,
+    "lon": 77.3615581
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080604132",
+    "school_name": "UPS No. 3 Khekra (Composite 1 to 8) [9080604132]",
+    "lat": 28.8692358,
+    "lon": 77.2744103
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602502",
+    "school_name": "UPS Mansoorpur (Composite 1 to 8) [9080602502]",
+    "lat": 28.8612774,
+    "lon": 77.3901439
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602103",
+    "school_name": "UPS Ghitora (Composite 1 to 8) [9080602103]",
+    "lat": 28.8004444,
+    "lon": 77.3032583
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601302",
+    "school_name": "UPS Mehrampur (Composite 1 to 8) [9080601302]",
+    "lat": 28.89876,
+    "lon": 77.3239203
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603604",
+    "school_name": "UPS Gari Kalanjari (Composite 1 to 8) [9080603604]",
+    "lat": 28.7881801,
+    "lon": 77.3931183
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080604105",
+    "school_name": "UPS No.1 Khekra (Composite 1 to 8) [9080604105]",
+    "lat": 28.8714189,
+    "lon": 77.2879391
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080600804",
+    "school_name": "UPS No.2 Subhanpur (Composite 1 to 8) [9080600804]",
+    "lat": 28.8257691,
+    "lon": 77.2432357
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602803",
+    "school_name": "UPS Sehwanpur (Composite 1 to 8) [9080602803]",
+    "lat": 28.840035,
+    "lon": 77.3882457
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603802",
+    "school_name": "UPS Pooranpur Nawada (Composite 1 to 8) [9080603802]",
+    "lat": 28.7936281,
+    "lon": 77.3847022
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603202",
+    "school_name": "UPS Vinaipur (Composite 1 to 8) [9080603202]",
+    "lat": 28.8131734,
+    "lon": 77.3573048
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703602",
+    "school_name": "COMPOSITE SCHOOL   AUGHTI [9080703602]",
+    "lat": 28.9103398,
+    "lon": 77.3875742
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703403",
+    "school_name": "COMPOSITE SCHOOL  CHAMRAWAL [9080703403]",
+    "lat": 28.8754582,
+    "lon": 77.3893772
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603102",
+    "school_name": "UPS Tigri (Composite 1 to 8) [9080603102]",
+    "lat": 28.8113326,
+    "lon": 77.3321057
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080602906",
+    "school_name": "UPS Rataul (Composite 1 to 8) [9080602906]",
+    "lat": 28.8331789,
+    "lon": 77.3444999
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080603902",
+    "school_name": "UPS Singoli Taga (Composite 1 to 8) [9080603902]",
+    "lat": 28.8282935,
+    "lon": 77.3827234
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "KHEKRA",
+    "school_id": "9080601403",
+    "school_name": "UPS Saidpur Kala (Composite 1 to 8) [9080601403]",
+    "lat": 28.8861159,
+    "lon": 77.3235703
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080702402",
+    "school_name": "COMPOSITE PRIMARY SCHOOL MUKARI [9080702402]",
+    "lat": 28.9098277,
+    "lon": 77.4248424
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080705202",
+    "school_name": "COMPOSITE SCHOOL BASAUD [9080705202]",
+    "lat": 28.9823791,
+    "lon": 77.31934
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700902",
+    "school_name": "COMPOSITE SCHOOL  TILPANI [9080700902]",
+    "lat": 29.0159779,
+    "lon": 77.3967748
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080702602",
+    "school_name": "COMPOSITE SCHOOL  SAHAJAHANPAU TISOTRA [9080702602]",
+    "lat": 28.9817092,
+    "lon": 77.4366704
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703702",
+    "school_name": "COMPOSITE SCHOOL  PATAULI [9080703702]",
+    "lat": 28.9222097,
+    "lon": 77.3814991
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700502",
+    "school_name": "COMPOSITE SCHOOL  FATEHPUR [9080700502]",
+    "lat": 28.9980533,
+    "lon": 77.3578633
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080704502",
+    "school_name": "COMPOSITE SCHOOL BASA TEEKRI [9080704502]",
+    "lat": 28.9408465,
+    "lon": 77.3120241
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700107",
+    "school_name": "COMPOSITE SCHOOL AMINAGAR SARAI [9080700107]",
+    "lat": 28.988988,
+    "lon": 77.3943433
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700303",
+    "school_name": "COMPOSITE SCHOOL  HISAVDA [9080700303]",
+    "lat": 28.9733495,
+    "lon": 77.3629605
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080702002",
+    "school_name": "COMPOSITE SCHOOL  NAGLA HABIBPUR [9080702002]",
+    "lat": 28.9478483,
+    "lon": 77.4426031
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701704",
+    "school_name": "COMPOSITE SCHOOL  PURA MAH DEV [9080701704]",
+    "lat": 28.997715,
+    "lon": 77.4503329
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701002",
+    "school_name": "COMPOSITE SCHOOL BARISIYA [9080701002]",
+    "lat": 29.005835,
+    "lon": 77.4045067
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080702902",
+    "school_name": "COMPOSITE SCHOOL DAULATPUR [9080702902]",
+    "lat": 28.9353661,
+    "lon": 77.3876948
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701204",
+    "school_name": "COMPOSITE SCHOOL SINGHAWALI [9080701204]",
+    "lat": 28.9680839,
+    "lon": 77.404367
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703302",
+    "school_name": "COMPOSITE SCHOOL PANCHI [9080703302]",
+    "lat": 28.889466,
+    "lon": 77.3608751
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080704802",
+    "school_name": "COMPOSITE SCHOOL GAUSPUR [9080704802]",
+    "lat": 28.9803414,
+    "lon": 77.3478417
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080702202",
+    "school_name": "COMPOSITE SCHOOL GHITAULI [9080702202]",
+    "lat": 28.9217542,
+    "lon": 77.4348574
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701305",
+    "school_name": "COMPOSITE SCHOOL SADBHAR [9080701305]",
+    "lat": 28.9818169,
+    "lon": 77.4203953
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703107",
+    "school_name": "COMPOSITE SCHOOL DHIKOLI [9080703107]",
+    "lat": 28.8994449,
+    "lon": 77.3682092
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080704304",
+    "school_name": "COMPOSITE SCHOOL KHATTA PRAHLADPUR [9080704304]",
+    "lat": 28.9141808,
+    "lon": 77.3283144
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080702803",
+    "school_name": "COMPOSITE SCHOOL ROSHAN GARH [9080702803]",
+    "lat": 28.9508357,
+    "lon": 77.3864518
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703904",
+    "school_name": "COMPOSITE SCHOOL DOLLA [9080703904]",
+    "lat": 28.9571004,
+    "lon": 77.3362397
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080704103",
+    "school_name": "COMPOSITE SCHOOL SANKAL POOTHI [9080704103]",
+    "lat": 28.9323156,
+    "lon": 77.3534391
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080702702",
+    "school_name": "COMPOSITE SCHOOL PILANA [9080702702]",
+    "lat": 28.9421666,
+    "lon": 77.3694421
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080704402",
+    "school_name": "COMPOSITE SCHOOL SALAWAT KHERI [9080704402]",
+    "lat": 28.9100349,
+    "lon": 77.311083
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700603",
+    "school_name": "J.H.S BILOCHPURA [9080700603]",
+    "lat": 29.0095726,
+    "lon": 77.3419542
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703002",
+    "school_name": "J.H.S SIKHERA [9080703002]",
+    "lat": 28.9191304,
+    "lon": 77.3726425
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080705002",
+    "school_name": "J.H.S KHASPUR [9080705002]",
+    "lat": 28.8679537,
+    "lon": 77.3692289
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701303",
+    "school_name": "G.J.H.S. SADBHAR [9080701303]",
+    "lat": 28.9808831,
+    "lon": 77.4247266
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080704403",
+    "school_name": "P.S SALAWATPUR KHERI-2 [9080704403]",
+    "lat": 28.910835,
+    "lon": 77.3094535
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080704201",
+    "school_name": "P.S. ABDULLAPUR MEWLA [9080704201]",
+    "lat": 28.925209,
+    "lon": 77.3652817
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701807",
+    "school_name": "P.S BALANI-3 [9080701807]",
+    "lat": 28.9549503,
+    "lon": 77.4482615
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701603",
+    "school_name": "J.H.S MAVI KHURD [9080701603]",
+    "lat": 29.0107695,
+    "lon": 77.4464259
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700304",
+    "school_name": "P.S HISAVDA-3 [9080700304]",
+    "lat": 28.9711692,
+    "lon": 77.3692662
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700702",
+    "school_name": "G.J.H.S. KHINDORA [9080700702]",
+    "lat": 28.9911651,
+    "lon": 77.3703054
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703104",
+    "school_name": "KANYA COMPOSITE SCHOOL DHIKOLI [9080703104]",
+    "lat": 28.9024786,
+    "lon": 77.3638977
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080704702",
+    "school_name": "J.H.S AMARPUR GARI [9080704702]",
+    "lat": 28.9775723,
+    "lon": 77.3324812
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080705203",
+    "school_name": "P.S. BASAUD-2 [9080705203]",
+    "lat": 28.9823791,
+    "lon": 77.31934
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701802",
+    "school_name": "P.S. BALAINI-2 [9080701802]",
+    "lat": 28.9563927,
+    "lon": 77.4528075
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080705201",
+    "school_name": "P.S. BASAUD-1 [9080705201]",
+    "lat": 28.9829765,
+    "lon": 77.3218529
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701901",
+    "school_name": "P.S. BAKHERPUR BALAINI [9080701901]",
+    "lat": 28.9550218,
+    "lon": 77.4559005
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700602",
+    "school_name": "P.S. BILOCHPURA-2 [9080700602]",
+    "lat": 29.0052621,
+    "lon": 77.338006
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701401",
+    "school_name": "P.S. BUDHSAINI [9080701401]",
+    "lat": 28.9971476,
+    "lon": 77.4334427
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700102",
+    "school_name": "P.S. AMINAGAR SARAI-2 [9080700102]",
+    "lat": 28.9838715,
+    "lon": 77.392847
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080704701",
+    "school_name": "P.S. AMARPUR GARI [9080704701]",
+    "lat": 28.9789376,
+    "lon": 77.3295852
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700601",
+    "school_name": "P.S. BILOCHPURA-1 [9080700601]",
+    "lat": 29.0095726,
+    "lon": 77.3419542
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701801",
+    "school_name": "P.S. BALAINI-1 [9080701801]",
+    "lat": 28.9574127,
+    "lon": 77.4560346
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703402",
+    "school_name": "P.S. CHAMRAWAL-2 [9080703402]",
+    "lat": 28.8767584,
+    "lon": 77.3848644
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700604",
+    "school_name": "P.S. BILOCHPURA-3 [9080700604]",
+    "lat": 29.0079317,
+    "lon": 77.3358233
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080702101",
+    "school_name": "P.S. DAULCHA-1 [9080702101]",
+    "lat": 28.9352304,
+    "lon": 77.4477275
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703902",
+    "school_name": "P.S. DOLLA-2 [9080703902]",
+    "lat": 28.9594275,
+    "lon": 77.3299452
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080702501",
+    "school_name": "P.S. HARIA KHERA [9080702501]",
+    "lat": 28.9688312,
+    "lon": 77.4556761
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701602",
+    "school_name": "P.S. KANSA PUTTHI [9080701602]",
+    "lat": 29.0045353,
+    "lon": 77.4358453
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703501",
+    "school_name": "P.S. KAHARKA [9080703501]",
+    "lat": 28.9000148,
+    "lon": 77.3947869
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700301",
+    "school_name": "P.S. HISAVDA-1 [9080700301]",
+    "lat": 28.968865,
+    "lon": 77.3667402
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703101",
+    "school_name": "P.S. DHIKOLI-1 [9080703101]",
+    "lat": 28.9016767,
+    "lon": 77.3589117
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080702102",
+    "school_name": "P.S. DAULCHA-2 [9080702102]",
+    "lat": 28.9336143,
+    "lon": 77.4617716
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703102",
+    "school_name": "P.S. DHIKOLI-2 [9080703102]",
+    "lat": 28.9063034,
+    "lon": 77.3665997
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080702301",
+    "school_name": "P.S. DUTTANAGAR [9080702301]",
+    "lat": 28.9183808,
+    "lon": 77.4035896
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080705101",
+    "school_name": "P.S. HARSIA [9080705101]",
+    "lat": 28.8869717,
+    "lon": 77.4035517
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080705001",
+    "school_name": "P.S. KHASPUR [9080705001]",
+    "lat": 28.8711933,
+    "lon": 77.3569821
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080704302",
+    "school_name": "P.S. KHATTA PRAHLADPUR-2 [9080704302]",
+    "lat": 28.9173063,
+    "lon": 77.3301459
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700201",
+    "school_name": "P.S. POOTHAD [9080700201]",
+    "lat": 28.9709191,
+    "lon": 77.3891889
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700801",
+    "school_name": "P.S. RAMNAGAR [9080700801]",
+    "lat": 29.0218428,
+    "lon": 77.3824191
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701601",
+    "school_name": "P.S. MAVI KHURD [9080701601]",
+    "lat": 29.0133212,
+    "lon": 77.4452848
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700701",
+    "school_name": "P.S. KHINDORA [9080700701]",
+    "lat": 29.0067508,
+    "lon": 77.3649228
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701102",
+    "school_name": "P.S. LUHARA-2 [9080701102]",
+    "lat": 28.9924588,
+    "lon": 77.3914746
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080704303",
+    "school_name": "P.S. KHATTA PRAHLADPUR-3 [9080704303]",
+    "lat": 28.916268,
+    "lon": 77.3313706
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701501",
+    "school_name": "P.S. MATANAT NAGAR [9080701501]",
+    "lat": 29.0045449,
+    "lon": 77.4358341
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701101",
+    "school_name": "P.S. LUHARA-1 [9080701101]",
+    "lat": 28.994536,
+    "lon": 77.398291
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080704901",
+    "school_name": "P.S. RATANPURI [9080704901]",
+    "lat": 28.9483673,
+    "lon": 77.356669
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080702802",
+    "school_name": "P.S. ROSHAN GARH-2 [9080702802]",
+    "lat": 28.9418141,
+    "lon": 77.3869584
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701301",
+    "school_name": "P.S. SADBHAR-1 [9080701301]",
+    "lat": 28.978956,
+    "lon": 77.4226831
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701304",
+    "school_name": "P.S. SADBHAR-3 [9080701304]",
+    "lat": 28.9789418,
+    "lon": 77.418853
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703801",
+    "school_name": "P.S. SAIDPUR [9080703801]",
+    "lat": 28.9228818,
+    "lon": 77.3957574
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080704101",
+    "school_name": "P.S. SANKAL POOTHI-1 [9080704101]",
+    "lat": 28.9326393,
+    "lon": 77.3530802
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701203",
+    "school_name": "P.S. SINGHAWALI-3 [9080701203]",
+    "lat": 28.9671017,
+    "lon": 77.4108464
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080703001",
+    "school_name": "P.S. SIKHERA [9080703001]",
+    "lat": 28.9070241,
+    "lon": 77.3659994
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080700401",
+    "school_name": "P.S. SHOBHAPUR [9080700401]",
+    "lat": 28.9897903,
+    "lon": 77.3631726
+  },
+  {
+    "district": "BAGHPAT",
+    "block": "PILANA",
+    "school_id": "9080701202",
+    "school_name": "P.S. SINGHAWALI-2 [9080701202]",
+    "lat": 28.9738692,
+    "lon": 77.4092587
+  }
+]

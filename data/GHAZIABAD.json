@@ -1,0 +1,3562 @@
+[
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090406902",
+    "school_name": "COMPOSITE SCHOOL  JAGATPURI [9090406902]",
+    "lat": 28.849704,
+    "lon": 77.5714347
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405802",
+    "school_name": "COMPOSITE SCHOOL AMIPUR [9090405802]",
+    "lat": 28.7466333,
+    "lon": 77.6853567
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403903",
+    "school_name": "COMPOSITE SCHOOL CHURIYALA [9090403903]",
+    "lat": 28.8568417,
+    "lon": 77.6717415
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090404605",
+    "school_name": "COMPOSITE SCHOOL BHOJPUR [9090404605]",
+    "lat": 28.7970537,
+    "lon": 77.6293578
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405303",
+    "school_name": "COMPOSITE SCHOOL FARID NAGAR [9090405303]",
+    "lat": 28.7732725,
+    "lon": 77.6217835
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400108",
+    "school_name": "COMPOSITE SCHOOL BEGAMABAD [9090400108]",
+    "lat": 28.8303941,
+    "lon": 77.5703665
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403402",
+    "school_name": "COMPOSITE SCHOOL AURANGABAD DATORI [9090403402]",
+    "lat": 28.7348165,
+    "lon": 77.6467749
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090406002",
+    "school_name": "COMPOSITE SCHOOL ISAPUR [9090406002]",
+    "lat": 28.7847312,
+    "lon": 77.6518723
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090404002",
+    "school_name": "COMPOSITE SCHOOL DEELNA [9090404002]",
+    "lat": 28.8688751,
+    "lon": 77.6689409
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405402",
+    "school_name": "COMPOSITE SCHOOL BHADOLA [9090405402]",
+    "lat": 28.7811962,
+    "lon": 77.6713291
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400802",
+    "school_name": "COMPOSITE SCHOOL GADANA [9090400802]",
+    "lat": 28.8304523,
+    "lon": 77.5885264
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090406202",
+    "school_name": "COMPOSITE SCHOOL ISHAHAK NAGAR [9090406202]",
+    "lat": 28.76402,
+    "lon": 77.6418008
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401105",
+    "school_name": "COMPOSITE SCHOOL KADARABAD [9090401105]",
+    "lat": 28.8652083,
+    "lon": 77.5970975
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090404902",
+    "school_name": "COMPOSITE SCHOOL JAHANGIRPUR [9090404902]",
+    "lat": 28.7944352,
+    "lon": 77.6022609
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401302",
+    "school_name": "COMPOSITE SCHOOL MAKARMATPUR SIKHERA [9090401302]",
+    "lat": 28.8610095,
+    "lon": 77.5735839
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405202",
+    "school_name": "COMPOSITE SCHOOL KALCHHINA [9090405202]",
+    "lat": 28.7676623,
+    "lon": 77.5791019
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405602",
+    "school_name": "COMPOSITE SCHOOL KILHORA [9090405602]",
+    "lat": 28.7756537,
+    "lon": 77.6695397
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090404502",
+    "school_name": "COMPOSITE SCHOOL MACHARI [9090404502]",
+    "lat": 28.8020795,
+    "lon": 77.62193
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400503",
+    "school_name": "COMPOSITE SCHOOL LATIFPUR TIBADA [9090400503]",
+    "lat": 28.8181453,
+    "lon": 77.5826679
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090404703",
+    "school_name": "COMPOSITE SCHOOL KHANJARPUR [9090404703]",
+    "lat": 28.807789,
+    "lon": 77.6002886
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090404102",
+    "school_name": "COMPOSITE SCHOOL MURADABAD [9090404102]",
+    "lat": 28.840715,
+    "lon": 77.6468617
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405903",
+    "school_name": "COMPOSITE SCHOOL NAHALI [9090405903]",
+    "lat": 28.7651238,
+    "lon": 77.6671977
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090402104",
+    "school_name": "COMPOSITE SCHOOL MUKIMPUR [9090402104]",
+    "lat": 28.7347318,
+    "lon": 77.6659374
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090406335",
+    "school_name": "COMPOSITE SCHOOL MODINAGAR [9090406335]",
+    "lat": 28.847571,
+    "lon": 77.5863634
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405103",
+    "school_name": "COMPOSITE SCHOOL NANGLA BER [9090405103]",
+    "lat": 28.7862702,
+    "lon": 77.5840881
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401603",
+    "school_name": "COMPOSITE SCHOOL RORI [9090401603]",
+    "lat": 28.8520293,
+    "lon": 77.6105069
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403704",
+    "school_name": "COMPOSITE SCHOOL TALHATA [9090403704]",
+    "lat": 28.8323017,
+    "lon": 77.6424294
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090406801",
+    "school_name": "COMPOSITE SCHOOL SUJANPUR AKHARA [9090406801]",
+    "lat": 28.7528561,
+    "lon": 77.599802
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401002",
+    "school_name": "COMPOSITE SCHOOL SHERPUR NAGLA [9090401002]",
+    "lat": 28.8507314,
+    "lon": 77.5415082
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400603",
+    "school_name": "COMPOSITE SCHOOL SIKARI KHURD [9090400603]",
+    "lat": 28.8147502,
+    "lon": 77.5692854
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403803",
+    "school_name": "COMPOSITE SCHOOL SAIDPUR [9090403803]",
+    "lat": 28.8670012,
+    "lon": 77.6465272
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090406701",
+    "school_name": "P.S. ABALPUR [9090406701]",
+    "lat": 28.750372,
+    "lon": 77.6278751
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401202",
+    "school_name": "COMPOSITE SCHOOL SARA [9090401202]",
+    "lat": 28.870201,
+    "lon": 77.5758985
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090404402",
+    "school_name": "COMPOSITE SCHOOL SHAKURPUR [9090404402]",
+    "lat": 28.8416776,
+    "lon": 77.6381412
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090402601",
+    "school_name": "P.S. ATAROLI [9090402601]",
+    "lat": 28.735385,
+    "lon": 77.632895
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405001",
+    "school_name": "P.S. AMARALA [9090405001]",
+    "lat": 28.7789111,
+    "lon": 77.6090364
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090402901",
+    "school_name": "P.S. BADAYALA [9090402901]",
+    "lat": 28.7504051,
+    "lon": 77.5890946
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400102",
+    "school_name": "P.S. BEGAMABAD-II [9090400102]",
+    "lat": 28.8346252,
+    "lon": 77.5694023
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400701",
+    "school_name": "P.S. BAKHARVA [9090400701]",
+    "lat": 28.8562327,
+    "lon": 77.6093745
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090404201",
+    "school_name": "P.S. BHATJAN [9090404201]",
+    "lat": 28.832425,
+    "lon": 77.6418718
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403902",
+    "school_name": "P.S. CHURIYALA-II [9090403902]",
+    "lat": 28.8603813,
+    "lon": 77.6670611
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405501",
+    "school_name": "P.S. FAZAL GARH-I [9090405501]",
+    "lat": 28.8050101,
+    "lon": 77.6434273
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401501",
+    "school_name": "P.S. BHANDOLA [9090401501]",
+    "lat": 28.8441134,
+    "lon": 77.6269425
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400201",
+    "school_name": "P.S. BUDANA [9090400201]",
+    "lat": 28.8430483,
+    "lon": 77.5621717
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400301",
+    "school_name": "P.S. FAFARANA [9090400301]",
+    "lat": 28.8332135,
+    "lon": 77.5600319
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401401",
+    "school_name": "P.S. BISOKHER [9090401401]",
+    "lat": 28.8537037,
+    "lon": 77.5836129
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405302",
+    "school_name": "P.S. FARID NAGAR-II [9090405302]",
+    "lat": 28.7723167,
+    "lon": 77.6217117
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405502",
+    "school_name": "P.S. FAZAL GARH-II [9090405502]",
+    "lat": 28.7943913,
+    "lon": 77.6424182
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400803",
+    "school_name": "P.S. GHARI GADANA [9090400803]",
+    "lat": 28.8222182,
+    "lon": 77.5830081
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403301",
+    "school_name": "P.S. JAUYA [9090403301]",
+    "lat": 28.7563688,
+    "lon": 77.6509278
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090404702",
+    "school_name": "P.S. KHANJARPUR-II [9090404702]",
+    "lat": 28.8094155,
+    "lon": 77.6018836
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403201",
+    "school_name": "P.S. KANAKPUR [9090403201]",
+    "lat": 28.7438167,
+    "lon": 77.6416675
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401901",
+    "school_name": "P.S. GOVINDPURI [9090401901]",
+    "lat": 28.8597689,
+    "lon": 77.5871945
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403001",
+    "school_name": "P.S. KINHAPUR [9090403001]",
+    "lat": 28.7578264,
+    "lon": 77.5993005
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403501",
+    "school_name": "P.S. MAHMADPUR [9090403501]",
+    "lat": 28.7526798,
+    "lon": 77.5999426
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401801",
+    "school_name": "P.S. MAVI [9090401801]",
+    "lat": 28.8537646,
+    "lon": 77.5568366
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090404301",
+    "school_name": "P.S. PALOTA [9090404301]",
+    "lat": 28.8222737,
+    "lon": 77.6532088
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400901",
+    "school_name": "P.S. NAGLA MUSA [9090400901]",
+    "lat": 28.8448542,
+    "lon": 77.5342988
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403802",
+    "school_name": "P.S. SAIDPUR-II [9090403802]",
+    "lat": 28.8678924,
+    "lon": 77.6387838
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090404801",
+    "school_name": "P.S. PATTI [9090404801]",
+    "lat": 28.7997158,
+    "lon": 77.6066885
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405701",
+    "school_name": "P.S. RAGHUNATHPUR KHERA [9090405701]",
+    "lat": 28.7842369,
+    "lon": 77.6806642
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400112",
+    "school_name": "P.S. SANJAY PURI [9090400112]",
+    "lat": 28.8487873,
+    "lon": 77.5692854
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401201",
+    "school_name": "P.S. SARA-1 [9090401201]",
+    "lat": 28.8759968,
+    "lon": 77.5700195
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401406",
+    "school_name": "P.S. SUDAMAPURI [9090401406]",
+    "lat": 28.8462053,
+    "lon": 77.5800312
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401701",
+    "school_name": "P.S. SHAHJAHANPUR [9090401701]",
+    "lat": 28.8399659,
+    "lon": 77.6208559
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403101",
+    "school_name": "P.S. SHAMLI [9090403101]",
+    "lat": 28.7339036,
+    "lon": 77.6157349
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400602",
+    "school_name": "P.S. SIKARI KHURD-II [9090400602]",
+    "lat": 28.8224131,
+    "lon": 77.5677921
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090406601",
+    "school_name": "P.S. TALHATA KI MADAIYA [9090406601]",
+    "lat": 28.8088793,
+    "lon": 77.6659089
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090406501",
+    "school_name": "P.S. TYODI-13 BISWA [9090406501]",
+    "lat": 28.7976283,
+    "lon": 77.6819192
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090406101",
+    "school_name": "P.S. TYODI-7 [9090406101]",
+    "lat": 28.7969253,
+    "lon": 77.6902955
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401605",
+    "school_name": "P.S. VIJAI NAGAR [9090401605]",
+    "lat": 28.8497163,
+    "lon": 77.5914127
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400502",
+    "school_name": "P.S. TIBADA-II [9090400502]",
+    "lat": 28.8114848,
+    "lon": 77.5867139
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090401602",
+    "school_name": "P.S.RORI-II [9090401602]",
+    "lat": 28.8563602,
+    "lon": 77.609129
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090400401",
+    "school_name": "P.S. VIDHYAPUR [9090400401]",
+    "lat": 28.8357518,
+    "lon": 77.6070285
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405203",
+    "school_name": "P.S.SUKHANGARHI [9090405203]",
+    "lat": 28.7593566,
+    "lon": 77.5825384
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090402902",
+    "school_name": "U.P.S. AMIRPUR BADAYALA [9090402902]",
+    "lat": 28.7530281,
+    "lon": 77.5942034
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403302",
+    "school_name": "U.P.S. JAUYA [9090403302]",
+    "lat": 28.7512455,
+    "lon": 77.6402842
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090405002",
+    "school_name": "U.P.S. AMARALA [9090405002]",
+    "lat": 28.7986587,
+    "lon": 77.6152123
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090404202",
+    "school_name": "U.P.S. BHATJAN [9090404202]",
+    "lat": 28.8338166,
+    "lon": 77.6419571
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090402602",
+    "school_name": "U.P.S. ATAROLI [9090402602]",
+    "lat": 28.7504833,
+    "lon": 77.627935
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090406502",
+    "school_name": "U.P.S. TYODI-13 [9090406502]",
+    "lat": 28.7972837,
+    "lon": 77.6821301
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403102",
+    "school_name": "U.P.S. SHAMLI [9090403102]",
+    "lat": 28.7422325,
+    "lon": 77.6337449
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090403703",
+    "school_name": "U.P.S. TALHATA [9090403703]",
+    "lat": 28.8314367,
+    "lon": 77.6672151
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "BHOJPUR",
+    "school_id": "9090406102",
+    "school_name": "U.P.S. TYODI-7 [9090406102]",
+    "lat": 28.7963073,
+    "lon": 77.6913689
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901301",
+    "school_name": "B.P.S. AMBEDKAR NAGAR [9090901301]",
+    "lat": 28.6385278,
+    "lon": 77.4300265
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903513",
+    "school_name": ".P.S.PASONDA -2 [9090903513]",
+    "lat": 28.6911436,
+    "lon": 77.3555924
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900804",
+    "school_name": "B.P.S. BAJARIA [9090900804]",
+    "lat": 28.6590418,
+    "lon": 77.4272526
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901501",
+    "school_name": "B.P.S. BHOVAPUR [9090901501]",
+    "lat": 28.6404238,
+    "lon": 77.3203541
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900401",
+    "school_name": "B.P.S. KALA GENERAL [9090900401]",
+    "lat": 28.6662668,
+    "lon": 77.4191136
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900601",
+    "school_name": "B.P.S. SADDIK NAGAR SIHANI-I [9090900601]",
+    "lat": 28.6915236,
+    "lon": 77.4212366
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901702",
+    "school_name": "B.P.S. SARAI HINDUSTANI [9090901702]",
+    "lat": 28.666045,
+    "lon": 77.4284996
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900301",
+    "school_name": "B.P.S. RAJ NAGAR [9090900301]",
+    "lat": 28.6820762,
+    "lon": 77.4448264
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900603",
+    "school_name": "B.P.S. SHYAM PARK [9090900603]",
+    "lat": 28.6779649,
+    "lon": 77.369173
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900201",
+    "school_name": "B.P.S. PATEL MARG [9090900201]",
+    "lat": 28.6725042,
+    "lon": 77.4251885
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901302",
+    "school_name": "B.P.S. KRISHIAN NAGAR BAGU [9090901302]",
+    "lat": 28.6318198,
+    "lon": 77.4202382
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900604",
+    "school_name": "B.P.S. SIHANI -II [9090900604]",
+    "lat": 28.6896345,
+    "lon": 77.4194551
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900802",
+    "school_name": "B.P.S.GOVIND PURAM [9090900802]",
+    "lat": 28.6897947,
+    "lon": 77.4922497
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901701",
+    "school_name": "B.P.S.SARAI NAZAR ALI [9090901701]",
+    "lat": 28.6609802,
+    "lon": 77.4244158
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901002",
+    "school_name": "B.P.S. NASIRPUR -I [9090901002]",
+    "lat": 28.6554914,
+    "lon": 77.4453903
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900613",
+    "school_name": "COMPOSITE SCHOOL  KAZIPURA [9090900613]",
+    "lat": 28.6677554,
+    "lon": 77.490722
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903601",
+    "school_name": "COMPOSITE SCHOOL ARTHALA [9090903601]",
+    "lat": 28.6749491,
+    "lon": 77.3934191
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902804",
+    "school_name": "COMPOSITE SCHOOL AKBARPUR BEHRAMPUR [9090902804]",
+    "lat": 28.6371514,
+    "lon": 77.4046295
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900505",
+    "school_name": "COMPOSITE SCHOOL BAL VIDYA BAISAKHI RAM [9090900505]",
+    "lat": 28.6805078,
+    "lon": 77.3367039
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900302",
+    "school_name": "COMPOSITE SCHOOL CHARAN SINGH COLONY [9090900302]",
+    "lat": 28.6468381,
+    "lon": 77.4160434
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901901",
+    "school_name": "COMPOSITE SCHOOL  SUDAMA PURI [9090901901]",
+    "lat": 28.6275204,
+    "lon": 77.4223245
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902801",
+    "school_name": "COMPOSITE SCHOOL DOONDA HEDA [9090902801]",
+    "lat": 28.6364357,
+    "lon": 77.437722
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902802",
+    "school_name": "COMPOSITE SCHOOL BIHARI PURA [9090902802]",
+    "lat": 28.6339559,
+    "lon": 77.4248726
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900108",
+    "school_name": "COMPOSITE SCHOOL DASNA GATE [9090900108]",
+    "lat": 28.6638378,
+    "lon": 77.430251
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902212",
+    "school_name": "COMPOSITE SCHOOL BHOPURA [9090902212]",
+    "lat": 28.6891901,
+    "lon": 77.355319
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902902",
+    "school_name": "COMPOSITE SCHOOL BAYANA [9090902902]",
+    "lat": 28.6640482,
+    "lon": 77.503756
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900902",
+    "school_name": "COMPOSITE SCHOOL GANDHI NAGAR [9090900902]",
+    "lat": 28.6550623,
+    "lon": 77.4365625
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903401",
+    "school_name": "COMPOSITE SCHOOL KARHEDA [9090903401]",
+    "lat": 28.6854759,
+    "lon": 77.3846371
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900606",
+    "school_name": "COMPOSITE SCHOOL JAGRITI VIHAR(SECTOR 23) [9090900606]",
+    "lat": 28.698191,
+    "lon": 77.45288
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901402",
+    "school_name": "COMPOSITE SCHOOL DUHAI [9090901402]",
+    "lat": 28.7313196,
+    "lon": 77.4779051
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902301",
+    "school_name": "COMPOSITE SCHOOL KAILA [9090902301]",
+    "lat": 28.6659183,
+    "lon": 77.4198293
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900822",
+    "school_name": "COMPOSITE SCHOOL MADHUBAN BAPUDHAM [9090900822]",
+    "lat": 28.7015812,
+    "lon": 77.4943319
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900112",
+    "school_name": "COMPOSITE SCHOOL LATHA MAR COLONY [9090900112]",
+    "lat": 28.6337299,
+    "lon": 77.4191643
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903201",
+    "school_name": "COMPOSITE SCHOOL KARKAR MADAL [9090903201]",
+    "lat": 28.6711927,
+    "lon": 77.3454572
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900605",
+    "school_name": "COMPOSITE SCHOOL LAL QUARTER [9090900605]",
+    "lat": 28.6761733,
+    "lon": 77.4339387
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902904",
+    "school_name": "COMPOSITE SCHOOL MEHRAULI [9090902904]",
+    "lat": 28.6596322,
+    "lon": 77.483272
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900303",
+    "school_name": "COMPOSITE SCHOOL LAJPAT NAGAR [9090900303]",
+    "lat": 28.6850868,
+    "lon": 77.3726803
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090904402",
+    "school_name": "COMPOSITE SCHOOL MAHARAJPUR [9090904402]",
+    "lat": 28.6578396,
+    "lon": 77.3312566
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903806",
+    "school_name": "COMPOSITE SCHOOL MAKANPUR [9090903806]",
+    "lat": 28.6451478,
+    "lon": 77.3571788
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901902",
+    "school_name": "COMPOSITE SCHOOL PAPPU COLONY [9090901902]",
+    "lat": 28.6944934,
+    "lon": 77.3362656
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900705",
+    "school_name": "COMPOSITE SCHOOL NAND GRAM [9090900705]",
+    "lat": 28.6928308,
+    "lon": 77.4000847
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900405",
+    "school_name": "COMPOSITE SCHOOL NOOR NAGAR SIHANI [9090900405]",
+    "lat": 28.6995024,
+    "lon": 77.4176617
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903701",
+    "school_name": "COMPOSITE SCHOOL MORTA [9090903701]",
+    "lat": 28.723872,
+    "lon": 77.4560079
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900815",
+    "school_name": "COMPOSITE SCHOOL RAZAPUR [9090900815]",
+    "lat": 28.6664421,
+    "lon": 77.4623098
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903303",
+    "school_name": "COMPOSITE SCHOOL RAISPUR  [9090903303]",
+    "lat": 28.6924178,
+    "lon": 77.4664806
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903302",
+    "school_name": "COMPOSITE SCHOOL RAISPUR [9090903302]",
+    "lat": 28.6937741,
+    "lon": 77.4662567
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090905007",
+    "school_name": "COMPOSITE SCHOOL SAHIBABAD [9090905007]",
+    "lat": 28.6725516,
+    "lon": 77.3692176
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903501",
+    "school_name": "Composite School Pasonda Navin [9090903501]",
+    "lat": 28.6943886,
+    "lon": 77.3541512
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900809",
+    "school_name": "COMPOSITE SCHOOL SUBHASH NAGAR [9090900809]",
+    "lat": 28.6851758,
+    "lon": 77.4184411
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902601",
+    "school_name": "COMPOSITE SCHOOL SHAHPUR BEMHATA [9090902601]",
+    "lat": 28.6503968,
+    "lon": 77.4789806
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900306",
+    "school_name": "COMPOSITE SCHOOL VAISHALI [9090900306]",
+    "lat": 28.6444348,
+    "lon": 77.3448548
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900702",
+    "school_name": "P.S,HINDON VIHAR [9090900702]",
+    "lat": 28.6751514,
+    "lon": 77.3934214
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900101",
+    "school_name": "P.S SARAI  PUKTHA [9090900101]",
+    "lat": 28.6665222,
+    "lon": 77.4286655
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090904407",
+    "school_name": "P. S. SALIMAR GARDEN [9090904407]",
+    "lat": 28.6863044,
+    "lon": 77.3423131
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901601",
+    "school_name": "P.S. DAULATPURA [9090901601]",
+    "lat": 28.6504367,
+    "lon": 77.4449185
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090905109",
+    "school_name": "P.S. BAMHETA-2 [9090905109]",
+    "lat": 28.6514921,
+    "lon": 77.4868672
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902001",
+    "school_name": "P.S. BAUNJHA [9090902001]",
+    "lat": 28.6701756,
+    "lon": 77.418379
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901401",
+    "school_name": "P.S. GARHI GULDHAR [9090901401]",
+    "lat": 28.7040822,
+    "lon": 77.443159
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900701",
+    "school_name": "P,S, GHOOKHNA [9090900701]",
+    "lat": 28.6827782,
+    "lon": 77.4152726
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903515",
+    "school_name": "P.S. GARIMA GARDEN [9090903515]",
+    "lat": 28.6878647,
+    "lon": 77.3588222
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903902",
+    "school_name": "P.S. GULDHAR [9090903902]",
+    "lat": 28.7040006,
+    "lon": 77.4502974
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901707",
+    "school_name": "P.S. HARSAW [9090901707]",
+    "lat": 28.679375,
+    "lon": 77.4742517
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902101",
+    "school_name": "P.S. KAVI NAGAR [9090902101]",
+    "lat": 28.6712218,
+    "lon": 77.4383148
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901101",
+    "school_name": "P.S. INDRA COLONY [9090901101]",
+    "lat": 28.6769936,
+    "lon": 77.3810949
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900403",
+    "school_name": "P.S. KALA SUNDERPURI [9090900403]",
+    "lat": 28.6587463,
+    "lon": 77.4112051
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900106",
+    "school_name": "P.S. LAL KUAN [9090900106]",
+    "lat": 28.6372993,
+    "lon": 77.4693008
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090905002",
+    "school_name": "P.S. JHANDAPUR [9090905002]",
+    "lat": 28.670905,
+    "lon": 77.3568462
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090906607",
+    "school_name": "P.S. MA. SRI KASHI RAM JI [9090906607]",
+    "lat": 28.6610327,
+    "lon": 77.4051706
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902009",
+    "school_name": "P.S. MILAK DUHAI [9090902009]",
+    "lat": 28.7440098,
+    "lon": 77.4718105
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903406",
+    "school_name": "P.S. MIRZAPUR BHOOD [9090903406]",
+    "lat": 28.6476614,
+    "lon": 77.4209279
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900612",
+    "school_name": "P.S. MAHRAULI-II [9090900612]",
+    "lat": 28.6608079,
+    "lon": 77.4800934
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903807",
+    "school_name": "P.S. MAKANPUR-2 [9090903807]",
+    "lat": 28.6368874,
+    "lon": 77.3545929
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902008",
+    "school_name": "P.S. MAINAPUR [9090902008]",
+    "lat": 28.7118108,
+    "lon": 77.4576974
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902507",
+    "school_name": "P.S. MORTA-II [9090902507]",
+    "lat": 28.7252611,
+    "lon": 77.4531186
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900104",
+    "school_name": "P.S. PRAHLAD GARHI [9090900104]",
+    "lat": 28.656392,
+    "lon": 77.3510538
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901703",
+    "school_name": "P.S. RAHUL VIHAR [9090901703]",
+    "lat": 28.6332657,
+    "lon": 77.4148826
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090904904",
+    "school_name": "P.S. SADARPUR-I [9090904904]",
+    "lat": 28.70988,
+    "lon": 77.4786221
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900814",
+    "school_name": "P.S. RAZAPUR-I [9090900814]",
+    "lat": 28.6647025,
+    "lon": 77.4618587
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090904905",
+    "school_name": "P.S. SADARPUR-II [9090904905]",
+    "lat": 28.704245,
+    "lon": 77.4796976
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090905112",
+    "school_name": "P.S. NAIPHAL [9090905112]",
+    "lat": 28.6516192,
+    "lon": 77.5108907
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900501",
+    "school_name": "P.S. SHAHID NAGAR-1 [9090900501]",
+    "lat": 28.6787833,
+    "lon": 77.3335745
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900805",
+    "school_name": "P.S. SIHANI GATE [9090900805]",
+    "lat": 28.6668547,
+    "lon": 77.4232523
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900504",
+    "school_name": "P.S. SHAHID NAGAR-2 [9090900504]",
+    "lat": 28.6788178,
+    "lon": 77.3336173
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090902508",
+    "school_name": "P.S. SIKRAUD [9090902508]",
+    "lat": 28.709718,
+    "lon": 77.4368522
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903102",
+    "school_name": "P.S.ASHRAM YOJNA NAND GRAM [9090903102]",
+    "lat": 28.6970288,
+    "lon": 77.4016412
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090904805",
+    "school_name": "P.S. SIHANI NO.4 [9090904805]",
+    "lat": 28.6901188,
+    "lon": 77.4190209
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900602",
+    "school_name": "P.S. SIKANDERPUR [9090900602]",
+    "lat": 28.7050899,
+    "lon": 77.3453343
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090901203",
+    "school_name": "P.S.JANAKPURI [9090901203]",
+    "lat": 28.6801162,
+    "lon": 77.3404141
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090903512",
+    "school_name": "P.S.PASONDA -1 [9090903512]",
+    "lat": 28.6910536,
+    "lon": 77.3584592
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900402",
+    "school_name": "P.S.ISLAM NAGAR [9090900402]",
+    "lat": 28.6659834,
+    "lon": 77.4139848
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090900806",
+    "school_name": "U.P.S. WRIGHT GANJ [9090900806]",
+    "lat": 28.6615811,
+    "lon": 77.4279911
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "GHAZIABAD (MUN.AREA)",
+    "school_id": "9090904804",
+    "school_name": "P.S. SIHANI NO.3 [9090904804]",
+    "lat": 28.6869954,
+    "lon": 77.4180345
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090101902",
+    "school_name": "COMPOSITE SCHOOL  AFZALPUR [9090101902]",
+    "lat": 28.7262845,
+    "lon": 77.3433478
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105103",
+    "school_name": "COMPOSITE SCHOOL AGROLA [9090105103]",
+    "lat": 28.7883079,
+    "lon": 77.2771787
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090104302",
+    "school_name": "COMPOSITE SCHOOL ALIPUR [9090104302]",
+    "lat": 28.8318158,
+    "lon": 77.2601317
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090107103",
+    "school_name": "COMPOSITE SCHOOL DHAROTI KHURD [9090107103]",
+    "lat": 28.7334886,
+    "lon": 77.2921493
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106703",
+    "school_name": "COMPOSITE SCHOOL BANTHALA [9090106703]",
+    "lat": 28.741405,
+    "lon": 77.3125484
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105502",
+    "school_name": "COMPOSITE SCHOOL BAGH RANAP [9090105502]",
+    "lat": 28.7503314,
+    "lon": 77.2995939
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090107301",
+    "school_name": "COMPOSITE SCHOOL HAQIQATPUR KHUDAWAS [9090107301]",
+    "lat": 28.7697433,
+    "lon": 77.2646196
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106301",
+    "school_name": "COMPOSITE SCHOOL KHANPUR JAPTI [9090106301]",
+    "lat": 28.7704515,
+    "lon": 77.2504751
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090101603",
+    "school_name": "COMPOSITE SCHOOL JAWALI [9090101603]",
+    "lat": 28.7444097,
+    "lon": 77.3400063
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105402",
+    "school_name": "COMPOSITE SCHOOL GARHI KATAIYA [9090105402]",
+    "lat": 28.7549364,
+    "lon": 77.2769416
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106903",
+    "school_name": "COMPOSITE SCHOOL BEHATA HAZIPUR [9090106903]",
+    "lat": 28.7200606,
+    "lon": 77.2997134
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090101102",
+    "school_name": "COMPOSITE SCHOOL MAHMOODPUR [9090101102]",
+    "lat": 28.7564198,
+    "lon": 77.3692027
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100502",
+    "school_name": "COMPOSITE SCHOOL KOTWALPUR [9090100502]",
+    "lat": 28.785715,
+    "lon": 77.3354127
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090104001",
+    "school_name": "COMPOSITE SCHOOL MANDOLA [9090104001]",
+    "lat": 28.8182165,
+    "lon": 77.2705607
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090104401",
+    "school_name": "COMPOSITE SCHOOL NAURASPUR [9090104401]",
+    "lat": 28.824383,
+    "lon": 77.2750727
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090104601",
+    "school_name": "COMPOSITE SCHOOL MEERPUR HINDU [9090104601]",
+    "lat": 28.7802824,
+    "lon": 77.2493161
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090102503",
+    "school_name": "COMPOSITE SCHOOL MAKANPUR COLONY [9090102503]",
+    "lat": 28.6265034,
+    "lon": 77.3394007
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090102262",
+    "school_name": "COMPOSITE SCHOOL PRAGATI VIHAR [9090102262]",
+    "lat": 28.6105387,
+    "lon": 77.3463707
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090104101",
+    "school_name": "COMPOSITE SCHOOL PANCHLOK [9090104101]",
+    "lat": 28.7981474,
+    "lon": 77.2751759
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100803",
+    "school_name": "COMPOSITE SCHOOL NITHORA [9090100803]",
+    "lat": 28.7675417,
+    "lon": 77.311083
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106303",
+    "school_name": "COMPOSITE SCHOOL NASEEB VIHAR [9090106303]",
+    "lat": 28.7578989,
+    "lon": 77.2427539
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106002",
+    "school_name": "COMPOSITE SCHOOL SADULLABAD [9090106002]",
+    "lat": 28.7502958,
+    "lon": 77.2781565
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106502",
+    "school_name": "COMPOSITE SCHOOL PABHI SADAKPUR [9090106502]",
+    "lat": 28.7743554,
+    "lon": 77.2813364
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106009",
+    "school_name": "COMPOSITE SCHOOL PREM VIHAR [9090106009]",
+    "lat": 28.7363848,
+    "lon": 77.266424
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105901",
+    "school_name": "COMPOSITE SCHOOL SALEH NAGAR [9090105901]",
+    "lat": 28.7498807,
+    "lon": 77.2781178
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090101003",
+    "school_name": "COMPOSITE SCHOOL RISTAL [9090101003]",
+    "lat": 28.7622031,
+    "lon": 77.3681524
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090101201",
+    "school_name": "P.S. AFAZAL NAGAR SITI [9090101201]",
+    "lat": 28.7576432,
+    "lon": 77.3588559
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106914",
+    "school_name": "P S RAHUL GARDEN [9090106914]",
+    "lat": 28.7183628,
+    "lon": 77.309052
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090104701",
+    "school_name": "P.S. BADARPUR [9090104701]",
+    "lat": 28.7920129,
+    "lon": 77.2318101
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106915",
+    "school_name": "P S MADHUVAN CHOUK [9090106915]",
+    "lat": 28.7179458,
+    "lon": 77.3122805
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106901",
+    "school_name": "P.S. BEHATA NO. 1 [9090106901]",
+    "lat": 28.7199641,
+    "lon": 77.2996758
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090107001",
+    "school_name": "P.S. ANOOP VIHAR [9090107001]",
+    "lat": 28.7162565,
+    "lon": 77.3037921
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105241",
+    "school_name": "P.S. ASHOK VIHAR [9090105241]",
+    "lat": 28.761502,
+    "lon": 77.285231
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090101301",
+    "school_name": "P.S. BHOOP KHEDI [9090101301]",
+    "lat": 28.7666269,
+    "lon": 77.3826764
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090101701",
+    "school_name": "P.S. BHENEDA KHURD [9090101701]",
+    "lat": 28.7328565,
+    "lon": 77.3817016
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105243",
+    "school_name": "P.S. CHAMAN VIHAR [9090105243]",
+    "lat": 28.7454033,
+    "lon": 77.259085
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106701",
+    "school_name": "P.S. BANTHALA NO. 1 [9090106701]",
+    "lat": 28.7414244,
+    "lon": 77.3127153
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090101401",
+    "school_name": "P.S. DHARIPUR [9090101401]",
+    "lat": 28.7781902,
+    "lon": 77.3758481
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100101",
+    "school_name": "P.S. CHIRAURI NO.1 [9090100101]",
+    "lat": 28.781567,
+    "lon": 77.3391756
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090102102",
+    "school_name": "P.S. FARRUKH NAGAR NO. 2 [9090102102]",
+    "lat": 28.7374315,
+    "lon": 77.3594226
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100102",
+    "school_name": "P.S. CHIRAURI NO. 2 [9090100102]",
+    "lat": 28.7779263,
+    "lon": 77.3336987
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100201",
+    "school_name": "P.S. GANAULI [9090100201]",
+    "lat": 28.754797,
+    "lon": 77.331545
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100802",
+    "school_name": "P.S. FATIHABAD [9090100802]",
+    "lat": 28.7675417,
+    "lon": 77.311083
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106601",
+    "school_name": "P.S. DURGAWALI [9090106601]",
+    "lat": 28.7805527,
+    "lon": 77.2785611
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090102101",
+    "school_name": "P.S. FARRUKH NAGAR NO. 1 [9090102101]",
+    "lat": 28.7274885,
+    "lon": 77.3738662
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090107201",
+    "school_name": "P.S. GARHI JASSI [9090107201]",
+    "lat": 28.7674703,
+    "lon": 77.2802036
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105301",
+    "school_name": "P.S. GARHI SABLOO [9090105301]",
+    "lat": 28.7528047,
+    "lon": 77.2992349
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106916",
+    "school_name": "P.S. GULAB VATIKA [9090106916]",
+    "lat": 28.7155637,
+    "lon": 77.3008011
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106401",
+    "school_name": "P.S. ILAYCHIPUR [9090106401]",
+    "lat": 28.7617003,
+    "lon": 77.2525312
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106201",
+    "school_name": "P.S. INDRA ENCLAVE [9090106201]",
+    "lat": 28.7116838,
+    "lon": 77.2897978
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090101602",
+    "school_name": "P.S. JAWALI NO. 2 [9090101602]",
+    "lat": 28.7447082,
+    "lon": 77.3405704
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105242",
+    "school_name": "P.S. LAL BAGH [9090105242]",
+    "lat": 28.7365652,
+    "lon": 77.2804367
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090102201",
+    "school_name": "P.S. KHODA [9090102201]",
+    "lat": 28.6209123,
+    "lon": 77.3524138
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105202",
+    "school_name": "P.S. LONI NO. 2 [9090105202]",
+    "lat": 28.7496034,
+    "lon": 77.2936536
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105201",
+    "school_name": "P.S. LONI NO. 1 [9090105201]",
+    "lat": 28.7494259,
+    "lon": 77.2894193
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100901",
+    "school_name": "P.S. KHAR KHARI [9090100901]",
+    "lat": 28.7660394,
+    "lon": 77.3254427
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090104901",
+    "school_name": "P.S. LUTFULLAPUR [9090104901]",
+    "lat": 28.793384,
+    "lon": 77.2505448
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100402",
+    "school_name": "P.S. MEWALA BATTI NO. 2 [9090100402]",
+    "lat": 28.779835,
+    "lon": 77.3537933
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105601",
+    "school_name": "P.S. MAADLA [9090105601]",
+    "lat": 28.7471232,
+    "lon": 77.318622
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090104002",
+    "school_name": "P.S. MANDOLA NO. 2 [9090104002]",
+    "lat": 28.8142322,
+    "lon": 77.270932
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100401",
+    "school_name": "P.S. MEWLA BATTI NO. 1 [9090100401]",
+    "lat": 28.7798664,
+    "lon": 77.3537516
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090104201",
+    "school_name": "P.S. NANOO [9090104201]",
+    "lat": 28.8142797,
+    "lon": 77.2709678
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "090901052s9",
+    "school_name": "P.S. MUSTAFABAD [090901052s9]",
+    "lat": 28.7540276,
+    "lon": 77.2997348
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105244",
+    "school_name": "P.S. NAI PURA [9090105244]",
+    "lat": 28.7416875,
+    "lon": 77.2957868
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105701",
+    "school_name": "P.S. MILAK [9090105701]",
+    "lat": 28.7482754,
+    "lon": 77.2791273
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090102001",
+    "school_name": "P.S. NISTOLI NO. 1 [9090102001]",
+    "lat": 28.7204967,
+    "lon": 77.3473233
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090104801",
+    "school_name": "P.S. NAWADA [9090104801]",
+    "lat": 28.7938562,
+    "lon": 77.2501671
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090102002",
+    "school_name": "P.S. NISTOLI NO. 2 [9090102002]",
+    "lat": 28.7206537,
+    "lon": 77.3455433
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105001",
+    "school_name": "P.S. PACHAYARA [9090105001]",
+    "lat": 28.808128,
+    "lon": 77.2176735
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "090901052t1",
+    "school_name": "P.S. POORVI JAWAHAR NAGAR [090901052t1]",
+    "lat": 28.7180533,
+    "lon": 77.292259
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106101",
+    "school_name": "P.S. RAJEEV GARDEN [9090106101]",
+    "lat": 28.7357839,
+    "lon": 77.2985388
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105246",
+    "school_name": "P.S. PREM NAGAR [9090105246]",
+    "lat": 28.7449632,
+    "lon": 77.291459
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090101801",
+    "school_name": "P.S. RAJPUR [9090101801]",
+    "lat": 28.7396878,
+    "lon": 77.355075
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100301",
+    "school_name": "P.S. SARAULI NO. 1 [9090100301]",
+    "lat": 28.7754639,
+    "lon": 77.3376898
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100302",
+    "school_name": "P.S. SARAULI NO. 2 [9090100302]",
+    "lat": 28.7907088,
+    "lon": 77.3447344
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100601",
+    "school_name": "P.S. SHAKALPURA NO. 1 [9090100601]",
+    "lat": 28.785715,
+    "lon": 77.3354127
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106802",
+    "school_name": "P.S. TEELLA NO. 2 [9090106802]",
+    "lat": 28.7255837,
+    "lon": 77.3224892
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090104501",
+    "school_name": "P.S. SOONGARPUR [9090104501]",
+    "lat": 28.8109093,
+    "lon": 77.2254046
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100602",
+    "school_name": "P.S. SHAKALPURA NO. 2 [9090100602]",
+    "lat": 28.785715,
+    "lon": 77.3354127
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100701",
+    "school_name": "P.S. SIKHRANI [9090100701]",
+    "lat": 28.7513197,
+    "lon": 77.3175451
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105801",
+    "school_name": "P.S. VIKAS NAGAR [9090105801]",
+    "lat": 28.7521066,
+    "lon": 77.2814025
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090101501",
+    "school_name": "P.S. SIRAURA [9090101501]",
+    "lat": 28.7741255,
+    "lon": 77.401414
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090104702",
+    "school_name": "U.P.S. BADARPUR [9090104702]",
+    "lat": 28.7912637,
+    "lon": 77.233746
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090102103",
+    "school_name": "U.P.S. FARRUKH NAGAR [9090102103]",
+    "lat": 28.7275716,
+    "lon": 77.372337
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100103",
+    "school_name": "U.P.S. CHIRAURI [9090100103]",
+    "lat": 28.767369,
+    "lon": 77.3278477
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105203",
+    "school_name": "U.P.S. LONI [9090105203]",
+    "lat": 28.749493,
+    "lon": 77.2894122
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105302",
+    "school_name": "U.P.S. GARHI SABLOO [9090105302]",
+    "lat": 28.7590642,
+    "lon": 77.2934899
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090102202",
+    "school_name": "U.P.S. KHODA(BANDANA ENCLAVE) [9090102202]",
+    "lat": 28.6106281,
+    "lon": 77.3460952
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090105245",
+    "school_name": "U.P.S. NAI PURA [9090105245]",
+    "lat": 28.7421435,
+    "lon": 77.2963624
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106803",
+    "school_name": "U.P.S. TEELA SHAHVAZPUR [9090106803]",
+    "lat": 28.7296785,
+    "lon": 77.3246732
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090101502",
+    "school_name": "U.P.S.SIRAURA SALEMPUR [9090101502]",
+    "lat": 28.7885575,
+    "lon": 77.396856
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090101802",
+    "school_name": "U.P.S. SHARIFABAD RAJPUR [9090101802]",
+    "lat": 28.7398751,
+    "lon": 77.3552057
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106203",
+    "school_name": "U.P.S.INDRA ENCLAVE [9090106203]",
+    "lat": 28.71324,
+    "lon": 77.2882963
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090106913",
+    "school_name": "U.P.S.AMIT VIHAR [9090106913]",
+    "lat": 28.7166845,
+    "lon": 77.3127741
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090102003",
+    "school_name": "UPS NISTOLI [9090102003]",
+    "lat": 28.7264884,
+    "lon": 77.3733664
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "LONI",
+    "school_id": "9090100902",
+    "school_name": "UPS KHAR KHARI [9090100902]",
+    "lat": 28.7660394,
+    "lon": 77.3254427
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302203",
+    "school_name": "COMPOSITE SCHOOL ASALAT NAGAR [9090302203]",
+    "lat": 28.7529915,
+    "lon": 77.4941093
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303105",
+    "school_name": "COMPOSITE SCHOOL ABUPUR [9090303105]",
+    "lat": 28.7937012,
+    "lon": 77.5193963
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304501",
+    "school_name": "COMPOSITE SCHOOL ASADPUR NANGAL [9090304501]",
+    "lat": 28.8780159,
+    "lon": 77.4796976
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303702",
+    "school_name": "COMPOSITE SCHOOL KAITHWARI [9090303702]",
+    "lat": 28.8381636,
+    "lon": 77.4848882
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090301101",
+    "school_name": "COMPOSITE SCHOOL HUSAINPUR [9090301101]",
+    "lat": 28.7957479,
+    "lon": 77.4427669
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303002",
+    "school_name": "COMPOSITE SCHOOL DADAULI NO. 2 [9090303002]",
+    "lat": 28.8215192,
+    "lon": 77.5149325
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300203",
+    "school_name": "COMPOSITE SCHOOL  NEKPUR [9090300203]",
+    "lat": 28.8161608,
+    "lon": 77.4122812
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303202",
+    "school_name": "COMPOSITE SCHOOL DABANA [9090303202]",
+    "lat": 28.840925,
+    "lon": 77.50562
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302901",
+    "school_name": "COMPOSITE SCHOOL BARAKA [9090302901]",
+    "lat": 28.7505511,
+    "lon": 77.5354058
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303301",
+    "school_name": "COMPOSITE SCHOOL KAKARA [9090303301]",
+    "lat": 28.8098767,
+    "lon": 77.4844359
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300403",
+    "school_name": "COMPOSITE SCHOOL KHORAJPUR [9090300403]",
+    "lat": 28.8177327,
+    "lon": 77.4346399
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303903",
+    "school_name": "COMPOSITE SCHOOL PAINGA [9090303903]",
+    "lat": 28.8493518,
+    "lon": 77.5331004
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305301",
+    "school_name": "COMPOSITE SCHOOL MATOUR [9090305301]",
+    "lat": 28.9172237,
+    "lon": 77.4571597
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090301701",
+    "school_name": "COMPOSITE SCHOOL MILAK CHAKARPUR [9090301701]",
+    "lat": 28.7659938,
+    "lon": 77.4504901
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300801",
+    "school_name": "COMPOSITE SCHOOL MILAK RAVLI [9090300801]",
+    "lat": 28.7951114,
+    "lon": 77.4474287
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302503",
+    "school_name": "COMPOSITE SCHOOL SENTHLI [9090302503]",
+    "lat": 28.7513401,
+    "lon": 77.4810205
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304202",
+    "school_name": "COMPOSITE SCHOOL SIKHEDA HAJARI [9090304202]",
+    "lat": 28.8192879,
+    "lon": 77.5449245
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300103",
+    "school_name": "COMPOSITE SCHOOL RAVLI KALAN [9090300103]",
+    "lat": 28.8374919,
+    "lon": 77.4418003
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300903",
+    "school_name": "COMPOSITE SCHOOL SULTANPUR [9090300903]",
+    "lat": 28.7795874,
+    "lon": 77.4627005
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304703",
+    "school_name": "COMPOSITE SCHOOL SUHANA [9090304703]",
+    "lat": 28.8623953,
+    "lon": 77.4926026
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303003",
+    "school_name": "GIRLS U.P.S. DIDAULI [9090303003]",
+    "lat": 28.8143012,
+    "lon": 77.5141352
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304003",
+    "school_name": "COMPOSITE SCHOOL UJAIDA [9090304003]",
+    "lat": 28.8560596,
+    "lon": 77.5205584
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300702",
+    "school_name": "COMPOSITE SCHOOL SUTHARI [9090300702]",
+    "lat": 28.8467064,
+    "lon": 77.418669
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305401",
+    "school_name": "P.S MOHD.PUR A. BAGPAT [9090305401]",
+    "lat": 28.9067236,
+    "lon": 77.4309323
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303401",
+    "school_name": "P.S. BANDEEPUR [9090303401]",
+    "lat": 28.821327,
+    "lon": 77.4845534
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305101",
+    "school_name": "P.S. AMEERPUR GADI [9090305101]",
+    "lat": 28.8389119,
+    "lon": 77.4513517
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090301801",
+    "school_name": "P.S. BHADAULI [9090301801]",
+    "lat": 28.7679386,
+    "lon": 77.4312485
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304802",
+    "school_name": "P.S. BHANEDA NO. 2 [9090304802]",
+    "lat": 28.8747471,
+    "lon": 77.4753956
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304801",
+    "school_name": "P.S. BHANEDA NO. 1 [9090304801]",
+    "lat": 28.8622945,
+    "lon": 77.4915272
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300501",
+    "school_name": "P.S. DHINDAR NO. 1 [9090300501]",
+    "lat": 28.8015416,
+    "lon": 77.4624886
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090301301",
+    "school_name": "P.S. CHHAJJUPUR [9090301301]",
+    "lat": 28.7953011,
+    "lon": 77.4456357
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300502",
+    "school_name": "P.S. DHINDAR NO. 2 [9090300502]",
+    "lat": 28.8187919,
+    "lon": 77.4592617
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303001",
+    "school_name": "P.S. DIDAULI NO.1 [9090303001]",
+    "lat": 28.8213924,
+    "lon": 77.5151324
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304101",
+    "school_name": "P.S. FATHAPUR [9090304101]",
+    "lat": 28.825781,
+    "lon": 77.537208
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302701",
+    "school_name": "P.S. HISALEE [9090302701]",
+    "lat": 28.7395243,
+    "lon": 77.4988142
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305703",
+    "school_name": "P.S. HARIJAN BASTI, SURANA 3 [9090305703]",
+    "lat": 28.855442,
+    "lon": 77.4262698
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303601",
+    "school_name": "P.S. FIROZPUR [9090303601]",
+    "lat": 28.8334656,
+    "lon": 77.4991507
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305501",
+    "school_name": "P.S. GYASPUR [9090305501]",
+    "lat": 28.8654198,
+    "lon": 77.4599788
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302401",
+    "school_name": "P.S. JALALPUR [9090302401]",
+    "lat": 28.768829,
+    "lon": 77.4923321
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304601",
+    "school_name": "P.S. JHALAVA [9090304601]",
+    "lat": 28.8841138,
+    "lon": 77.4583087
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300601",
+    "school_name": "P.S. KHIMAVATI NO. 1 [9090300601]",
+    "lat": 28.8251937,
+    "lon": 77.4694409
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302001",
+    "school_name": "P.S. KHURAMPUR NO. 1 [9090302001]",
+    "lat": 28.7924751,
+    "lon": 77.4804145
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305202",
+    "school_name": "P.S. KHINDORA NO. 2 [9090305202]",
+    "lat": 28.8910924,
+    "lon": 77.4664326
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300602",
+    "school_name": "P.S. KHIMAVATI NO. 2 [9090300602]",
+    "lat": 28.819744,
+    "lon": 77.4617716
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305201",
+    "school_name": "P.S. KHINDORA NO. 1 [9090305201]",
+    "lat": 28.8893388,
+    "lon": 77.4704105
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302002",
+    "school_name": "P.S. KHURAMPUR NO. 2 [9090302002]",
+    "lat": 28.7890663,
+    "lon": 77.4733625
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305602",
+    "school_name": "P.S. KUNHAIRA [9090305602]",
+    "lat": 28.8835936,
+    "lon": 77.460029
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305001",
+    "school_name": "P.S. KUMHADA NO. 1 [9090305001]",
+    "lat": 28.8457587,
+    "lon": 77.4600629
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305002",
+    "school_name": "P.S. KUMHEDA NO. 2 [9090305002]",
+    "lat": 28.8480189,
+    "lon": 77.465357
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090301201",
+    "school_name": "P.S. MANAULI [9090301201]",
+    "lat": 28.7829781,
+    "lon": 77.4377025
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302101",
+    "school_name": "P.S. MANGAVALI [9090302101]",
+    "lat": 28.8029659,
+    "lon": 77.48149
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300202",
+    "school_name": "P.S. NEKPUR NO. 2 [9090300202]",
+    "lat": 28.82561,
+    "lon": 77.412665
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304301",
+    "school_name": "P.S. MOH.PUR KADIM [9090304301]",
+    "lat": 28.8150083,
+    "lon": 77.5257324
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090306001",
+    "school_name": "P.S. NIWARI NO. 1 [9090306001]",
+    "lat": 28.8769214,
+    "lon": 77.5291588
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090301001",
+    "school_name": "P.S. NAVIPUR [9090301001]",
+    "lat": 28.7640495,
+    "lon": 77.4713731
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304401",
+    "school_name": "P.S. NANGLA AKKHU [9090304401]",
+    "lat": 28.8668887,
+    "lon": 77.4974042
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305801",
+    "school_name": "P.S. MURDNAGAR NO. 1 [9090305801]",
+    "lat": 28.7790673,
+    "lon": 77.4984699
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305902",
+    "school_name": "P.S. PATLA NO. 2 [9090305902]",
+    "lat": 28.8845329,
+    "lon": 77.5033556
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090306002",
+    "school_name": "P.S. NIWARI NO. 2 [9090306002]",
+    "lat": 28.8762593,
+    "lon": 77.5374002
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305901",
+    "school_name": "P.S. PATLA NO. 1 [9090305901]",
+    "lat": 28.8835596,
+    "lon": 77.4986516
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303902",
+    "school_name": "P.S. PAINGA NO. 2 [9090303902]",
+    "lat": 28.8493518,
+    "lon": 77.5331004
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304902",
+    "school_name": "P.S. PUTHRI [9090304902]",
+    "lat": 28.8689345,
+    "lon": 77.4974647
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302801",
+    "school_name": "P.S. PURSI [9090302801]",
+    "lat": 28.7396313,
+    "lon": 77.5169747
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090301401",
+    "school_name": "P.S. SALEMABAD PATTI JIRAM [9090301401]",
+    "lat": 28.7938994,
+    "lon": 77.4718116
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090301602",
+    "school_name": "P.S. REBARI REBARA NO. 2 [9090301602]",
+    "lat": 28.7747572,
+    "lon": 77.4481459
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090301601",
+    "school_name": "P.S. REBARI REBARA NO. 1 [9090301601]",
+    "lat": 28.7870515,
+    "lon": 77.4226831
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300102",
+    "school_name": "P.S. RAVLI KALAN NO.2 [9090300102]",
+    "lat": 28.8373872,
+    "lon": 77.439898
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090301901",
+    "school_name": "P.S. SARNA [9090301901]",
+    "lat": 28.7862624,
+    "lon": 77.4937858
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302301",
+    "school_name": "P.S. SHOBHAPUR [9090302301]",
+    "lat": 28.7618409,
+    "lon": 77.4847523
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303802",
+    "school_name": "P.S. SAUNDA NO 2 [9090303802]",
+    "lat": 28.8343817,
+    "lon": 77.5233733
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303801",
+    "school_name": "P.S. SAUNDA NO.1 [9090303801]",
+    "lat": 28.8334793,
+    "lon": 77.5280838
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303501",
+    "school_name": "P.S. SHAHJADPUR [9090303501]",
+    "lat": 28.8015167,
+    "lon": 77.5022972
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302502",
+    "school_name": "P.S. SENTHLI NO. 2 [9090302502]",
+    "lat": 28.7526941,
+    "lon": 77.478589
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305701",
+    "school_name": "P.S. SURANA NO. 1 [9090305701]",
+    "lat": 28.8599287,
+    "lon": 77.4184264
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300902",
+    "school_name": "P.S. SULTANPUR NO. 2 [9090300902]",
+    "lat": 28.7844337,
+    "lon": 77.4658565
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304002",
+    "school_name": "P.S. UJAIDA NO. 2 [9090304002]",
+    "lat": 28.8530265,
+    "lon": 77.5187665
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090306101",
+    "school_name": "P.S. UKHLARSI NO. 1 [9090306101]",
+    "lat": 28.7687888,
+    "lon": 77.5086364
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305702",
+    "school_name": "P.S. SURANA NO. 2 [9090305702]",
+    "lat": 28.855442,
+    "lon": 77.4262698
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090306102",
+    "school_name": "P.S. UKHLARSI NO. 2 [9090306102]",
+    "lat": 28.7636817,
+    "lon": 77.5063236
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300301",
+    "school_name": "P.S. VIHANG [9090300301]",
+    "lat": 28.8008125,
+    "lon": 77.4090529
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300302",
+    "school_name": "U.P. S. VIHANG [9090300302]",
+    "lat": 28.8138286,
+    "lon": 77.4065419
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303102",
+    "school_name": "P.S.ABUPUR NO. 2 [9090303102]",
+    "lat": 28.793606,
+    "lon": 77.5195125
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090301802",
+    "school_name": "U.P.S. BHADAULI [9090301802]",
+    "lat": 28.7706737,
+    "lon": 77.432804
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302601",
+    "school_name": "P.S.MOH.PUR  DHEHDA [9090302601]",
+    "lat": 28.7536093,
+    "lon": 77.5047386
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305502",
+    "school_name": "U.P.S. GYASPUR [9090305502]",
+    "lat": 28.8664267,
+    "lon": 77.4592617
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305603",
+    "school_name": "U.P.S. KUNHAIDA [9090305603]",
+    "lat": 28.8788428,
+    "lon": 77.4328343
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300503",
+    "school_name": "U.P.S. DHINDAR [9090300503]",
+    "lat": 28.8032715,
+    "lon": 77.4620803
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302403",
+    "school_name": "U.P.S. JALALPUR [9090302403]",
+    "lat": 28.7688026,
+    "lon": 77.4922693
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090301202",
+    "school_name": "U.P.S. MANAULI [9090301202]",
+    "lat": 28.7835341,
+    "lon": 77.4365979
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305402",
+    "school_name": "U.P.S. MOHD.PUR A.BAGPAT [9090305402]",
+    "lat": 28.9071883,
+    "lon": 77.4244765
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305003",
+    "school_name": "U.P.S. KUMHEDA [9090305003]",
+    "lat": 28.8452766,
+    "lon": 77.4630294
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305822",
+    "school_name": "U.P.S. MURAD NAGAR [9090305822]",
+    "lat": 28.7772226,
+    "lon": 77.5012051
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090301604",
+    "school_name": "U.P.S. REVRI REVARA [9090301604]",
+    "lat": 28.7998593,
+    "lon": 77.4065419
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090306004",
+    "school_name": "U.P.S. NIWARI [9090306004]",
+    "lat": 28.8778826,
+    "lon": 77.5356087
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304403",
+    "school_name": "U.P.S. NANGLA AKKHU [9090304403]",
+    "lat": 28.8690731,
+    "lon": 77.4975967
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090300604",
+    "school_name": "U.P.S.KHIMAWATI [9090300604]",
+    "lat": 28.8223723,
+    "lon": 77.4700731
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305205",
+    "school_name": "U.P.S.KHINDORA [9090305205]",
+    "lat": 28.8788976,
+    "lon": 77.4330264
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090304302",
+    "school_name": "U.P.S.MOH.PUR KADIM [9090304302]",
+    "lat": 28.8151598,
+    "lon": 77.5258975
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090302702",
+    "school_name": "U.P.S.HISALEE [9090302702]",
+    "lat": 28.7292744,
+    "lon": 77.5058645
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090305903",
+    "school_name": "U.P.S.PATLA [9090305903]",
+    "lat": 28.8750865,
+    "lon": 77.5248586
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201802",
+    "school_name": "COMPOSITE SCHOOL BHOOR GARHI [9090201802]",
+    "lat": 28.6778021,
+    "lon": 77.5305921
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090202103",
+    "school_name": "COMPOSITE SCHOOL BAHADURPUR [9090202103]",
+    "lat": 28.7551584,
+    "lon": 77.4175886
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "MURAD NAGAR",
+    "school_id": "9090303502",
+    "school_name": "U.P.S.SHAHJADPUR [9090303502]",
+    "lat": 28.8016759,
+    "lon": 77.5018529
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090202401",
+    "school_name": "COMPOSITE SCHOOL BHOVAPUR [9090202401]",
+    "lat": 28.7287057,
+    "lon": 77.4309323
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201202",
+    "school_name": "COMPOSITE SCHOOL DABARSI [9090201202]",
+    "lat": 28.7144118,
+    "lon": 77.575729
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090206102",
+    "school_name": "COMPOSITE SCHOOL INAYATPUR [9090206102]",
+    "lat": 28.6428133,
+    "lon": 77.5408718
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201507",
+    "school_name": "COMPOSITE SCHOOL DASNA [9090201507]",
+    "lat": 28.6770769,
+    "lon": 77.5216527
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090206002",
+    "school_name": "COMPOSITE SCHOOL DEENANATH POOTHI [9090206002]",
+    "lat": 28.6548413,
+    "lon": 77.5420582
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200602",
+    "school_name": "COMPOSITE SCHOOL MANKI [9090200602]",
+    "lat": 28.7990645,
+    "lon": 77.5470742
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200702",
+    "school_name": "COMPOSITE SCHOOL MANOTA [9090200702]",
+    "lat": 28.7833665,
+    "lon": 77.5294771
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201601",
+    "school_name": "COMPOSITE SCHOOL KALLU GARHI [9090201601]",
+    "lat": 28.7017567,
+    "lon": 77.5278633
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090202203",
+    "school_name": "COMPOSITE SCHOOL MAKREDA [9090202203]",
+    "lat": 28.756843,
+    "lon": 77.4304682
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090204601",
+    "school_name": "COMPOSITE SCHOOL MATHURAPUR [9090204601]",
+    "lat": 28.7486356,
+    "lon": 77.4108438
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201002",
+    "school_name": "COMPOSITE SCHOOL MUBARIKPUR [9090201002]",
+    "lat": 28.7028974,
+    "lon": 77.5598308
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090204401",
+    "school_name": "COMPOSITE SCHOOL MORTI [9090204401]",
+    "lat": 28.7044289,
+    "lon": 77.4161672
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090205602",
+    "school_name": "COMPOSITE SCHOOL RAGHUNATHPUR [9090205602]",
+    "lat": 28.65843,
+    "lon": 77.539305
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090205202",
+    "school_name": "COMPOSITE SCHOOL RASULPUR SIKRAUDA [9090205202]",
+    "lat": 28.6935871,
+    "lon": 77.5095766
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090202003",
+    "school_name": "COMPOSITE SCHOOL SHAHPUR [9090202003]",
+    "lat": 28.7376265,
+    "lon": 77.4451786
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090204302",
+    "school_name": "COMPOSITE SCHOOL SHAMSHER [9090204302]",
+    "lat": 28.7411291,
+    "lon": 77.4057636
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200502",
+    "school_name": "COMPOSITE SCHOOL SIKRI KALAN [9090200502]",
+    "lat": 28.8071417,
+    "lon": 77.5443072
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201103",
+    "school_name": "P.S. BABBAL GARHI [9090201103]",
+    "lat": 28.7084684,
+    "lon": 77.5276435
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090204901",
+    "school_name": "P.S. AKILPUR [9090204901]",
+    "lat": 28.731656,
+    "lon": 77.5853986
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090204501",
+    "school_name": "P.S. ATAUR [9090204501]",
+    "lat": 28.7246416,
+    "lon": 77.403522
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090205401",
+    "school_name": "COMPOSITE SCHOOL USMAN GARHI [9090205401]",
+    "lat": 28.6736169,
+    "lon": 77.5125043
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090205101",
+    "school_name": "P.S. BHIKANPUR [9090205101]",
+    "lat": 28.7488088,
+    "lon": 77.4604683
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201301",
+    "school_name": "P.S. CHITTORA [9090201301]",
+    "lat": 28.7300989,
+    "lon": 77.5531648
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201502",
+    "school_name": "P.S. DASNA-II [9090201502]",
+    "lat": 28.6771753,
+    "lon": 77.5215754
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200401",
+    "school_name": "P.S. DAUSA-I [9090200401]",
+    "lat": 28.7822785,
+    "lon": 77.5595883
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090205701",
+    "school_name": "P.S. IKLA [9090205701]",
+    "lat": 28.6512562,
+    "lon": 77.5295156
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200402",
+    "school_name": "P.S. DAUSA-II [9090200402]",
+    "lat": 28.8109001,
+    "lon": 77.5664197
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201701",
+    "school_name": "P.S. GOOJAR GARHI [9090201701]",
+    "lat": 28.6587417,
+    "lon": 77.5167533
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200911",
+    "school_name": "P.S. GAUR PURAM [9090200911]",
+    "lat": 28.6890857,
+    "lon": 77.5569943
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201524",
+    "school_name": "P.S. JHOONDPURA [9090201524]",
+    "lat": 28.7012369,
+    "lon": 77.5150232
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200202",
+    "school_name": "P.S. KANUAJ-II [9090200202]",
+    "lat": 28.7341346,
+    "lon": 77.5125203
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200801",
+    "school_name": "P.S. KAJAMPUR [9090200801]",
+    "lat": 28.8000829,
+    "lon": 77.5511259
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090204801",
+    "school_name": "P.S. INDRA GARHI [9090204801]",
+    "lat": 28.6846152,
+    "lon": 77.495131
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090205001",
+    "school_name": "P.S. KUDIYA GARHI [9090205001]",
+    "lat": 28.6651494,
+    "lon": 77.5334036
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200102",
+    "school_name": "P.S. JALALBAD-II [9090200102]",
+    "lat": 28.7732564,
+    "lon": 77.5369274
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200201",
+    "school_name": "P.S. KANUJA-I [9090200201]",
+    "lat": 28.7355646,
+    "lon": 77.5113829
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200101",
+    "school_name": "P.S. JALALABAD-I [9090200101]",
+    "lat": 28.760925,
+    "lon": 77.5377585
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201101",
+    "school_name": "P.S. KUSALIYA [9090201101]",
+    "lat": 28.7165781,
+    "lon": 77.5311406
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090205901",
+    "school_name": "P.S. MASAUTA [9090205901]",
+    "lat": 28.7111441,
+    "lon": 77.5899879
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201901",
+    "school_name": "P.S. MATIYALA [9090201901]",
+    "lat": 28.7070629,
+    "lon": 77.4983376
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201001",
+    "school_name": "P.S. MASOORI [9090201001]",
+    "lat": 28.6945803,
+    "lon": 77.5534782
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200901",
+    "school_name": "P.S. NAHAL [9090200901]",
+    "lat": 28.7290567,
+    "lon": 77.5535231
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090205301",
+    "school_name": "P.S. MISWAPUR [9090205301]",
+    "lat": 28.768904,
+    "lon": 77.5513082
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090202201",
+    "school_name": "P.S. MEHMOODABAD [9090202201]",
+    "lat": 28.7610997,
+    "lon": 77.447631
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090204201",
+    "school_name": "P.S. NAGLA FIROZPUR MOHANPUR [9090204201]",
+    "lat": 28.7330378,
+    "lon": 77.4008022
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090205801",
+    "school_name": "P.S. NIDORI [9090205801]",
+    "lat": 28.7187862,
+    "lon": 77.5857619
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200907",
+    "school_name": "P.S. NAHAL KI MADAIYA [9090200907]",
+    "lat": 28.7156044,
+    "lon": 77.5398328
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201204",
+    "school_name": "P.S. NETA GARHI [9090201204]",
+    "lat": 28.7058269,
+    "lon": 77.5792649
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090204701",
+    "school_name": "P.S. NIGRAWATI [9090204701]",
+    "lat": 28.7187862,
+    "lon": 77.5857619
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201515",
+    "school_name": "P.S. NANKAGARHI [9090201515]",
+    "lat": 28.6889577,
+    "lon": 77.5052223
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200302",
+    "school_name": "P.S. NOORPUR-II [9090200302]",
+    "lat": 28.7453242,
+    "lon": 77.5503998
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200301",
+    "school_name": "P.S. NOORPUR-I [9090200301]",
+    "lat": 28.7473297,
+    "lon": 77.5505771
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201517",
+    "school_name": "P.S. RAJEEV PURAM [9090201517]",
+    "lat": 28.6787649,
+    "lon": 77.5305294
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201012",
+    "school_name": "P.S. TAJ COLONY [9090201012]",
+    "lat": 28.69551,
+    "lon": 77.5460205
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201602",
+    "school_name": "P.S.MAYUR VIHAR [9090201602]",
+    "lat": 28.6877215,
+    "lon": 77.5150349
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201401",
+    "school_name": "P.S. SAMAYPUR KATIYAR [9090201401]",
+    "lat": 28.7315433,
+    "lon": 77.5718033
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090205501",
+    "school_name": "P.S. YASIN GARHI [9090205501]",
+    "lat": 28.6823919,
+    "lon": 77.5178148
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200902",
+    "school_name": "U.P.S. NAHAL [9090200902]",
+    "lat": 28.7136649,
+    "lon": 77.5540802
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201004",
+    "school_name": "U.P.S. MASOORI [9090201004]",
+    "lat": 28.6890659,
+    "lon": 77.5460731
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201702",
+    "school_name": "U.P.S. GOOJAR GARHI [9090201702]",
+    "lat": 28.6729446,
+    "lon": 77.5032403
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201102",
+    "school_name": "U.P.S. KUSHLIYA [9090201102]",
+    "lat": 28.7083613,
+    "lon": 77.5285402
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090204503",
+    "school_name": "U.P.S. ATAUR [9090204503]",
+    "lat": 28.725596,
+    "lon": 77.3999
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200103",
+    "school_name": "U.P.S. JALALABAD [9090200103]",
+    "lat": 28.7652158,
+    "lon": 77.5384494
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090205702",
+    "school_name": "U.P.S. IKLA [9090205702]",
+    "lat": 28.6552094,
+    "lon": 77.5305921
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200203",
+    "school_name": "U.P.S. KANAUJA [9090200203]",
+    "lat": 28.7348556,
+    "lon": 77.4965455
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200305",
+    "school_name": "U.P.S. NOORPUR [9090200305]",
+    "lat": 28.7415886,
+    "lon": 77.5498557
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090204702",
+    "school_name": "U.P.S. NIGRAWATI [9090204702]",
+    "lat": 28.7303961,
+    "lon": 77.598626
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090205802",
+    "school_name": "U.P.S. NIDORI [9090205802]",
+    "lat": 28.7187862,
+    "lon": 77.5857619
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090200802",
+    "school_name": "UPS KAJAMPUR [9090200802]",
+    "lat": 28.797867,
+    "lon": 77.5499421
+  },
+  {
+    "district": "GHAZIABAD",
+    "block": "RAZAPUR",
+    "school_id": "9090201902",
+    "school_name": "UPS MATIYALA [9090201902]",
+    "lat": 28.7055305,
+    "lon": 77.5018489
+  }
+]

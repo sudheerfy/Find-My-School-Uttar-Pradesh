@@ -1,0 +1,4098 @@
+[
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203502",
+    "school_name": "COMPOSITE SCHOOL AQILPUR [9100203502]",
+    "lat": 28.6108921,
+    "lon": 77.5632981
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100207002",
+    "school_name": "COMPOSITE SCHOOL BASANTPUR [9100207002]",
+    "lat": 28.4707984,
+    "lon": 77.6086817
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100205302",
+    "school_name": "COMPOSITE SCHOOL BEEL AKBARPUR [9100205302]",
+    "lat": 28.5188939,
+    "lon": 77.5884764
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100206602",
+    "school_name": "COMPOSITE SCHOOL BODAKI [9100206602]",
+    "lat": 28.5083596,
+    "lon": 77.5701813
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100202902",
+    "school_name": "COMPOSITE SCHOOL BADHPURA [9100202902]",
+    "lat": 28.5600379,
+    "lon": 77.5539859
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100206902",
+    "school_name": "COMPOSITE SCHOOL DABARA [9100206902]",
+    "lat": 28.4539212,
+    "lon": 77.5775239
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201102",
+    "school_name": "COMPOSITE SCHOOL CHHAYESA [9100201102]",
+    "lat": 28.5220546,
+    "lon": 77.6746105
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100208123",
+    "school_name": "COMPOSITE SCHOOL DADRI [9100208123]",
+    "lat": 28.5555979,
+    "lon": 77.5527319
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100205403",
+    "school_name": "COMPOSITE SCHOOL CHITEHARA [9100205403]",
+    "lat": 28.5402001,
+    "lon": 77.5667666
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100206004",
+    "school_name": "COMPOSITE SCHOOL GHORI BACHHERA [9100206004]",
+    "lat": 28.4778442,
+    "lon": 77.5752911
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200706",
+    "school_name": "COMPOSITE SCHOOL JAMSHEDPURA(JARCHA) [9100200706]",
+    "lat": 28.5657599,
+    "lon": 77.6568993
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100205902",
+    "school_name": "COMPOSITE SCHOOL DATAVALI [9100205902]",
+    "lat": 28.5130551,
+    "lon": 77.568569
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203607",
+    "school_name": "COMPOSITE SCHOOL DHOOM MANIKPUR [9100203607]",
+    "lat": 28.5759456,
+    "lon": 77.5308067
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203802",
+    "school_name": "COMPOSITE SCHOOL JAUN SAMANA [9100203802]",
+    "lat": 28.5803823,
+    "lon": 77.5051477
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203102",
+    "school_name": "COMPOSITE SCHOOL KALDA [9100203102]",
+    "lat": 28.6326625,
+    "lon": 77.5388335
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100206102",
+    "school_name": "COMPOSITE SCHOOL JUNPAT [9100206102]",
+    "lat": 28.4850798,
+    "lon": 77.5416999
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203904",
+    "school_name": "COMPOSITE SCHOOL KAILASHPUR [9100203904]",
+    "lat": 28.5528228,
+    "lon": 77.5230308
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100206702",
+    "school_name": "COMPOSITE SCHOOL KATEHRA [9100206702]",
+    "lat": 28.5381853,
+    "lon": 77.5492239
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100207704",
+    "school_name": "COMPOSITE SCHOOL KEMRALA [9100207704]",
+    "lat": 28.4877919,
+    "lon": 77.5943573
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200202",
+    "school_name": "COMPOSITE SCHOOL KHAGODA [9100200202]",
+    "lat": 28.5922346,
+    "lon": 77.6312603
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100208302",
+    "school_name": "COMPOSITE SCHOOL KHANDERA [9100208302]",
+    "lat": 28.529801,
+    "lon": 77.623274
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200705",
+    "school_name": "COMPOSITE SCHOOL KHURSHAIDPURA [9100200705]",
+    "lat": 28.568999,
+    "lon": 77.6654587
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100207908",
+    "school_name": "COMPOSITE SCHOOL MAYECHA [9100207908]",
+    "lat": 28.4486206,
+    "lon": 77.5979386
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203302",
+    "school_name": "COMPOSITE SCHOOL KUDI KHERA [9100203302]",
+    "lat": 28.5982237,
+    "lon": 77.5410173
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100205005",
+    "school_name": "COMPOSITE SCHOOL LUHARALI [9100205005]",
+    "lat": 28.4903157,
+    "lon": 77.6239881
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100204702",
+    "school_name": "COMPOSITE SCHOOL NAGLA NAINSUKH [9100204702]",
+    "lat": 28.5112986,
+    "lon": 77.6338931
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100204803",
+    "school_name": "COMPOSITE SCHOOL NOORPUR [9100204803]",
+    "lat": 28.5460509,
+    "lon": 77.6460459
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100205805",
+    "school_name": "COMPOSITE SCHOOL PALLA [9100205805]",
+    "lat": 28.5183234,
+    "lon": 77.5556726
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100207402",
+    "school_name": "COMPOSITE SCHOOL RAIPUR BANGAR [9100207402]",
+    "lat": 28.4638049,
+    "lon": 77.5830303
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100204404",
+    "school_name": "COMPOSITE SCHOOL NAI BASTI [9100204404]",
+    "lat": 28.5358376,
+    "lon": 77.5914809
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100204502",
+    "school_name": "COMPOSITE SCHOOL PHOOLPUR [9100204502]",
+    "lat": 28.5406181,
+    "lon": 77.605602
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100202211",
+    "school_name": "COMPOSITE SCHOOL RAJATPUR [9100202211]",
+    "lat": 28.5976194,
+    "lon": 77.5593294
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100207602",
+    "school_name": "COMPOSITE SCHOOL RAMGARH [9100207602]",
+    "lat": 28.4964309,
+    "lon": 77.5805681
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100206803",
+    "school_name": "COMPOSITE SCHOOL RITHAURI [9100206803]",
+    "lat": 28.4614248,
+    "lon": 77.6043846
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100207302",
+    "school_name": "COMPOSITE SCHOOL RAMPUR FATEHPUR [9100207302]",
+    "lat": 28.444002,
+    "lon": 77.5828966
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100205604",
+    "school_name": "COMPOSITE SCHOOL RANOULI LATIFPUR [9100205604]",
+    "lat": 28.5786559,
+    "lon": 77.5819997
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203703",
+    "school_name": "COMPOSITE SCHOOL SADONPUR [9100203703]",
+    "lat": 28.5884231,
+    "lon": 77.5132933
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201505",
+    "school_name": "COMPOSITE SCHOOL RASOOLPUR DASNA [9100201505]",
+    "lat": 28.6052572,
+    "lon": 77.5914923
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201403",
+    "school_name": "COMPOSITE SCHOOL SALARPUR KALAN [9100201403]",
+    "lat": 28.5901691,
+    "lon": 77.6029522
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100208002",
+    "school_name": "COMPOSITE SCHOOL ROOPVAS [9100208002]",
+    "lat": 28.5563751,
+    "lon": 77.5360779
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100207102",
+    "school_name": "COMPOSITE SCHOOL SAMAUDDINPUR [9100207102]",
+    "lat": 28.4702745,
+    "lon": 77.6068912
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201702",
+    "school_name": "COMPOSITE SCHOOL UPRALASI [9100201702]",
+    "lat": 28.5604314,
+    "lon": 77.6255283
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200402",
+    "school_name": "COMPOSITE SCHOOL TATARPUR [9100200402]",
+    "lat": 28.6275779,
+    "lon": 77.6080427
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200602",
+    "school_name": "J H S CHAUNA [9100200602]",
+    "lat": 28.6331547,
+    "lon": 77.5935838
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203608",
+    "school_name": "J H S DERI MACHHA [9100203608]",
+    "lat": 28.5842744,
+    "lon": 77.5175966
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200902",
+    "school_name": "J H S CHHAULAS [9100200902]",
+    "lat": 28.5282361,
+    "lon": 77.6473388
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201902",
+    "school_name": "J H S GULAVATHI KHURD [9100201902]",
+    "lat": 28.5662605,
+    "lon": 77.6394728
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203609",
+    "school_name": "J H S DERI SKUNNER [9100203609]",
+    "lat": 28.5697617,
+    "lon": 77.512025
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203202",
+    "school_name": "J H S MAHAVAD [9100203202]",
+    "lat": 28.6111479,
+    "lon": 77.5384745
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100202801",
+    "school_name": "J H S JAITVARPUR [9100202801]",
+    "lat": 28.6108539,
+    "lon": 77.5821802
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201802",
+    "school_name": "J H S MUTHIYANI [9100201802]",
+    "lat": 28.5704794,
+    "lon": 77.6184866
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200804",
+    "school_name": "J H S KALAUNDA [9100200804]",
+    "lat": 28.5428496,
+    "lon": 77.6697502
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200103",
+    "school_name": "J H S UNCHA AMIPUR [9100200103]",
+    "lat": 28.59726715,
+    "lon": 77.63011932
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100205202",
+    "school_name": "J H S NAGLA CHAMROO [9100205202]",
+    "lat": 28.4994742,
+    "lon": 77.6415631
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203402",
+    "school_name": "J H S SHADIPUR CHHIROULI [9100203402]",
+    "lat": 28.6455713,
+    "lon": 77.5542956
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100205303",
+    "school_name": "P S  NAI BEEL [9100205303]",
+    "lat": 28.521298,
+    "lon": 77.5962213
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100206402",
+    "school_name": "J H S VIRODI CHAKRASENPUR [9100206402]",
+    "lat": 28.4809679,
+    "lon": 77.5417712
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100208401",
+    "school_name": "P S AJAYABPUR [9100208401]",
+    "lat": 28.4733833,
+    "lon": 77.5893884
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203002",
+    "school_name": "P S BAMBAVAD 2 [9100203002]",
+    "lat": 28.6129797,
+    "lon": 77.5477863
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100204001",
+    "school_name": "P S AMKA 1 [9100204001]",
+    "lat": 28.56236076,
+    "lon": 77.53065491
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100207801",
+    "school_name": "P S BHOGPUR [9100207801]",
+    "lat": 28.4946516,
+    "lon": 77.5956254
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100204101",
+    "school_name": "P S AMKA 2 [9100204101]",
+    "lat": 28.5586077,
+    "lon": 77.5295171
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100202201",
+    "school_name": "P S BISAHARA [9100202201]",
+    "lat": 28.5904126,
+    "lon": 77.5721649
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203610",
+    "school_name": "P S BHOOD BASTI [9100203610]",
+    "lat": 28.57471,
+    "lon": 77.5436617
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203001",
+    "school_name": "P S BAMBAVAD 1 [9100203001]",
+    "lat": 28.6106355,
+    "lon": 77.5514494
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100204601",
+    "school_name": "P S ANANDPUR [9100204601]",
+    "lat": 28.5272434,
+    "lon": 77.6072272
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100207706",
+    "school_name": "P S CHAKRASENPUR KI MADIYA [9100207706]",
+    "lat": 28.4921457,
+    "lon": 77.6065331
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100207703",
+    "school_name": "P S CHAKRASENPUR [9100207703]",
+    "lat": 28.4880271,
+    "lon": 77.6008035
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200601",
+    "school_name": "P S CHAUNA [9100200601]",
+    "lat": 28.6333926,
+    "lon": 77.5933746
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200901",
+    "school_name": "P S CHHAULAS [9100200901]",
+    "lat": 28.5288121,
+    "lon": 77.6469501
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200903",
+    "school_name": "P S CHHAULAS KI MADHAIA [9100200903]",
+    "lat": 28.5352415,
+    "lon": 77.6613079
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201301",
+    "school_name": "P S DADUPUR [9100201301]",
+    "lat": 28.564618,
+    "lon": 77.5982967
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100208153",
+    "school_name": "P S DADRI 3 [9100208153]",
+    "lat": 28.5408474,
+    "lon": 77.5559299
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100208152",
+    "school_name": "P S DADRI 2 [9100208152]",
+    "lat": 28.5272518,
+    "lon": 77.5474325
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201001",
+    "school_name": "P S DAYANAGAR [9100201001]",
+    "lat": 28.5082447,
+    "lon": 77.6668296
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100205410",
+    "school_name": "P S CHITEHARA II [9100205410]",
+    "lat": 28.5348966,
+    "lon": 77.5654846
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201601",
+    "school_name": "P S DHANUVAS [9100201601]",
+    "lat": 28.5577967,
+    "lon": 77.6171416
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203603",
+    "school_name": "P S DERI SKUNNER [9100203603]",
+    "lat": 28.5684163,
+    "lon": 77.5138198
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203602",
+    "school_name": "P S DERI MACHHA [9100203602]",
+    "lat": 28.586801,
+    "lon": 77.5195052
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100202703",
+    "school_name": "P S DHOKALPURA [9100202703]",
+    "lat": 28.605117,
+    "lon": 77.5700388
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100202601",
+    "school_name": "P S GARHI DADRI [9100202601]",
+    "lat": 28.5546031,
+    "lon": 77.5605878
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203606",
+    "school_name": "P S DHOOM KHERA [9100203606]",
+    "lat": 28.5753383,
+    "lon": 77.5237383
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201901",
+    "school_name": "P S GULAVATHI KHURD [9100201901]",
+    "lat": 28.5664615,
+    "lon": 77.6455584
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100206201",
+    "school_name": "P S JAITPUR VAISHPUR [9100206201]",
+    "lat": 28.490333,
+    "lon": 77.5376302
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200701",
+    "school_name": "P S JARCHA 1 [9100200701]",
+    "lat": 28.5706387,
+    "lon": 77.6532702
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200801",
+    "school_name": "P S KALAUNDA 1 [9100200801]",
+    "lat": 28.5479331,
+    "lon": 77.6746878
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200702",
+    "school_name": "P S JARCHA 2 [9100200702]",
+    "lat": 28.5707092,
+    "lon": 77.6527175
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100208601",
+    "school_name": "P S JHUMMANPURA [9100208601]",
+    "lat": 28.5445695,
+    "lon": 77.6203647
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100202701",
+    "school_name": "P S JAITVARPUR [9100202701]",
+    "lat": 28.6101032,
+    "lon": 77.5818221
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100206005",
+    "school_name": "P S JOLGARIH [9100206005]",
+    "lat": 28.4871734,
+    "lon": 77.5682108
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100208801",
+    "school_name": "P S KAKRAT [9100208801]",
+    "lat": 28.5829617,
+    "lon": 77.5706709
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200802",
+    "school_name": "P S KALAUNDA 2 [9100200802]",
+    "lat": 28.5489236,
+    "lon": 77.6734764
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201202",
+    "school_name": "P S KHATANA 2 [9100201202]",
+    "lat": 28.5510737,
+    "lon": 77.5923003
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201201",
+    "school_name": "P S KHATANA 1 [9100201201]",
+    "lat": 28.5593584,
+    "lon": 77.6004697
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203201",
+    "school_name": "P S MAHAVAD [9100203201]",
+    "lat": 28.6130424,
+    "lon": 77.5370885
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100205101",
+    "school_name": "P S KOT [9100205101]",
+    "lat": 28.5098417,
+    "lon": 77.6115463
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100205102",
+    "school_name": "P S KOT DERI [9100205102]",
+    "lat": 28.5094,
+    "lon": 77.6066467
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100207902",
+    "school_name": "P S MAYECHA 2 [9100207902]",
+    "lat": 28.450387,
+    "lon": 77.6015197
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100207901",
+    "school_name": "P S MAYECHA 1 [9100207901]",
+    "lat": 28.4512111,
+    "lon": 77.6029235
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100208301",
+    "school_name": "P S MILK KHANDERA [9100208301]",
+    "lat": 28.5205315,
+    "lon": 77.6333153
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100206301",
+    "school_name": "P S MATHURAPUR [9100206301]",
+    "lat": 28.4740055,
+    "lon": 77.5578221
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100205201",
+    "school_name": "P S NAGLA CHAMROO [9100205201]",
+    "lat": 28.4991907,
+    "lon": 77.641334
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201801",
+    "school_name": "P S MUTHIYANI [9100201801]",
+    "lat": 28.5727675,
+    "lon": 77.620813
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100206502",
+    "school_name": "P S NAVADA [9100206502]",
+    "lat": 28.4739119,
+    "lon": 77.5232146
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201405",
+    "school_name": "P S ROSANGADHI [9100201405]",
+    "lat": 28.5745179,
+    "lon": 77.5942394
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100202702",
+    "school_name": "P S PIYAVALI TAJPUR [9100202702]",
+    "lat": 28.6066938,
+    "lon": 77.5843213
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100202101",
+    "school_name": "P S PATADI [9100202101]",
+    "lat": 28.5930704,
+    "lon": 77.6020844
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100208501",
+    "school_name": "P S RAGHUVEER GARHI(JARCHA) [9100208501]",
+    "lat": 28.5814355,
+    "lon": 77.6490657
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203702",
+    "school_name": "P S SADONPUR 2 [9100203702]",
+    "lat": 28.5890603,
+    "lon": 77.5109151
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100204902",
+    "school_name": "P S SAINTHALI 2 [9100204902]",
+    "lat": 28.5096326,
+    "lon": 77.6529301
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100203401",
+    "school_name": "P S SHADIPUR CHHIDAULI [9100203401]",
+    "lat": 28.6399506,
+    "lon": 77.5524132
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200301",
+    "school_name": "P S SIDHIPUR [9100200301]",
+    "lat": 28.6239849,
+    "lon": 77.592423
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100204904",
+    "school_name": "P S SAINTHALI KI MADIYA [9100204904]",
+    "lat": 28.5004383,
+    "lon": 77.6652783
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100205501",
+    "school_name": "P S SHAHPUR KHURD [9100205501]",
+    "lat": 28.5585214,
+    "lon": 77.5829779
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100201401",
+    "school_name": "P S SALARPUR KALAN 1 [9100201401]",
+    "lat": 28.5901691,
+    "lon": 77.6029522
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100200101",
+    "school_name": "P S UNCHA AMIPUR [9100200101]",
+    "lat": 28.59355164,
+    "lon": 77.6245575
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100301302",
+    "school_name": "COMPOSITE SCHOOL  ATTA GOOJARAN [9100301302]",
+    "lat": 28.35866,
+    "lon": 77.5168278
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100204802",
+    "school_name": "P S VEERPURA [9100204802]",
+    "lat": 28.555483,
+    "lon": 77.6416975
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DADRI",
+    "school_id": "9100206401",
+    "school_name": "P S VIRODI CHAKRASENPUR [9100206401]",
+    "lat": 28.4804679,
+    "lon": 77.5416684
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100308202",
+    "school_name": "COMPOSITE SCHOOL  RONI [9100308202]",
+    "lat": 28.4161927,
+    "lon": 77.6116206
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100309604",
+    "school_name": "COMPOSITE SCHOOL  SALEMPUR GOOJAR [9100309604]",
+    "lat": 28.4131351,
+    "lon": 77.5896155
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100302702",
+    "school_name": "COMPOSITE SCHOOL ACHHEJA BUJURG [9100302702]",
+    "lat": 28.3133335,
+    "lon": 77.5567474
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100304702",
+    "school_name": "COMPOSITE SCHOOL  MOHAMMADPUR JADON [9100304702]",
+    "lat": 28.2516067,
+    "lon": 77.6362509
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100307603",
+    "school_name": "COMPOSITE SCHOOL AMARPUR [9100307603]",
+    "lat": 28.3821937,
+    "lon": 77.5557147
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100310402",
+    "school_name": "COMPOSITE SCHOOL ATAI MURADPUR [9100310402]",
+    "lat": 28.3932487,
+    "lon": 77.5560622
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100301602",
+    "school_name": "COMPOSITE SCHOOL ATTA FATEHPUR [9100301602]",
+    "lat": 28.3158133,
+    "lon": 77.5134001
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100302302",
+    "school_name": "COMPOSITE SCHOOL ACHEPUR [9100302302]",
+    "lat": 28.292556,
+    "lon": 77.6011524
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311602",
+    "school_name": "COMPOSITE SCHOOL BIRONDA [9100311602]",
+    "lat": 28.4731992,
+    "lon": 77.5409141
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100312803",
+    "school_name": "COMPOSITE SCHOOL BADAULI BANGAR [9100312803]",
+    "lat": 28.4570523,
+    "lon": 77.4611221
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100305904",
+    "school_name": "COMPOSITE SCHOOL BANJARPUR [9100305904]",
+    "lat": 28.3856167,
+    "lon": 77.64512
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100302905",
+    "school_name": "COMPOSITE SCHOOL BHATTA [9100302905]",
+    "lat": 28.3158383,
+    "lon": 77.610395
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100315304",
+    "school_name": "COMPOSITE SCHOOL DANKAUR [9100315304]",
+    "lat": 28.3502661,
+    "lon": 77.5517854
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100306704",
+    "school_name": "COMPOSITE SCHOOL CHACHULA [9100306704]",
+    "lat": 28.3559719,
+    "lon": 77.5884802
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100306602",
+    "school_name": "COMPOSITE SCHOOL CHUHARPUR BANGER [9100306602]",
+    "lat": 28.3500705,
+    "lon": 77.6412785
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100309305",
+    "school_name": "COMPOSITE SCHOOL DAULA RAJPURA [9100309305]",
+    "lat": 28.4691722,
+    "lon": 77.6259347
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100316902",
+    "school_name": "COMPOSITE SCHOOL DERI KHOOBAN [9100316902]",
+    "lat": 28.3241927,
+    "lon": 77.5261926
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100315802",
+    "school_name": "COMPOSITE SCHOOL DERI GUJRAN [9100315802]",
+    "lat": 28.3521584,
+    "lon": 77.5752066
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100308302",
+    "school_name": "COMPOSITE SCHOOL CHIRASI [9100308302]",
+    "lat": 28.4313597,
+    "lon": 77.6267524
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100302602",
+    "school_name": "COMPOSITE SCHOOL DOONGARPUR REELKA [9100302602]",
+    "lat": 28.3323422,
+    "lon": 77.5614952
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100309805",
+    "school_name": "COMPOSITE SCHOOL GHANGHOLA [9100309805]",
+    "lat": 28.4276463,
+    "lon": 77.6074384
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100309002",
+    "school_name": "COMPOSITE SCHOOL FAJAYALPUR [9100309002]",
+    "lat": 28.4577602,
+    "lon": 77.6338618
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100313001",
+    "school_name": "COMPOSITE SCHOOL DERIN KYAMBAKASPUR [9100313001]",
+    "lat": 28.4430476,
+    "lon": 77.4436708
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100313604",
+    "school_name": "COMPOSITE SCHOOL GHARBARA [9100313604]",
+    "lat": 28.41091,
+    "lon": 77.50867
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100309902",
+    "school_name": "COMPOSITE SCHOOL KULIPURA [9100309902]",
+    "lat": 28.4178618,
+    "lon": 77.6028118
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311204",
+    "school_name": "COMPOSITE SCHOOL KHANPUR [9100311204]",
+    "lat": 28.4281526,
+    "lon": 77.5704881
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100306103",
+    "school_name": "COMPOSITE SCHOOL JUNEDPUR [9100306103]",
+    "lat": 28.3654403,
+    "lon": 77.6029805
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100301002",
+    "school_name": "COMPOSITE SCHOOL KADALPUR [9100301002]",
+    "lat": 28.2828364,
+    "lon": 77.5230875
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100313402",
+    "school_name": "COMPOSITE SCHOOL JHATTA [9100313402]",
+    "lat": 28.4636623,
+    "lon": 77.4501956
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100301202",
+    "school_name": "COMPOSITE SCHOOL KHERLI BHAV [9100301202]",
+    "lat": 28.2900382,
+    "lon": 77.5439454
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100308402",
+    "school_name": "COMPOSITE SCHOOL GIRDHARPUR [9100308402]",
+    "lat": 28.4129462,
+    "lon": 77.6239238
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100310003",
+    "school_name": "COMPOSITE SCHOOL LUKSAR [9100310003]",
+    "lat": 28.4158852,
+    "lon": 77.550657
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100302005",
+    "school_name": "COMPOSITE SCHOOL MIRJAPUR [9100302005]",
+    "lat": 28.2960319,
+    "lon": 77.575733
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100309402",
+    "school_name": "COMPOSITE SCHOOL MANDAPA [9100309402]",
+    "lat": 28.4575847,
+    "lon": 77.6356501
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311104",
+    "school_name": "COMPOSITE SCHOOL LADPURA [9100311104]",
+    "lat": 28.428704,
+    "lon": 77.58983
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311205",
+    "school_name": "COMPOSITE SCHOOL MOMNATHAL [9100311205]",
+    "lat": 28.4228821,
+    "lon": 77.4969219
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100302204",
+    "school_name": "COMPOSITE SCHOOL NEELONI SHAHPUR  [9100302204]",
+    "lat": 28.2819003,
+    "lon": 77.6000919
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100303002",
+    "school_name": "COMPOSITE SCHOOL MUTAINA [9100303002]",
+    "lat": 28.3039323,
+    "lon": 77.6226461
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100300203",
+    "school_name": "COMPOSITE SCHOOL MOONJKHERA [9100300203]",
+    "lat": 28.3110439,
+    "lon": 77.5322542
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100302805",
+    "school_name": "COMPOSITE SCHOOL PARSAUL [9100302805]",
+    "lat": 28.3073023,
+    "lon": 77.60255
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100307105",
+    "school_name": "COMPOSITE SCHOOL NAVADA [9100307105]",
+    "lat": 28.3777881,
+    "lon": 77.5745634
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311002",
+    "school_name": "COMPOSITE SCHOOL SIRSA [9100311002]",
+    "lat": 28.4325142,
+    "lon": 77.5808614
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100310102",
+    "school_name": "COMPOSITE SCHOOL MURSHADPUR [9100310102]",
+    "lat": 28.394439,
+    "lon": 77.5223633
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100316202",
+    "school_name": "COMPOSITE SCHOOL NANUA KA RAJPUR [9100316202]",
+    "lat": 28.3666089,
+    "lon": 77.5618853
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100308002",
+    "school_name": "COMPOSITE SCHOOL TALADA [9100308002]",
+    "lat": 28.3695647,
+    "lon": 77.6133269
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100307902",
+    "school_name": "COMPOSITE SCHOOL PIPALKA [9100307902]",
+    "lat": 28.3968231,
+    "lon": 77.5893434
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100301102",
+    "school_name": "COMPOSITE SCHOOL RAMPUR KHADAR [9100301102]",
+    "lat": 28.2619162,
+    "lon": 77.5110355
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100306502",
+    "school_name": "COMPOSITE SCHOOL THASRANA [9100306502]",
+    "lat": 28.3350495,
+    "lon": 77.6243453
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100302502",
+    "school_name": "COMPOSITE SCHOOL USMANPUR [9100302502]",
+    "lat": 28.3272468,
+    "lon": 77.585096
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100308702",
+    "school_name": "GOVT. GIRLS J H S [9100308702]",
+    "lat": 28.4062964,
+    "lon": 77.6416207
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100304802",
+    "school_name": "COMPOSITE SCHOOL UTRAVALI [9100304802]",
+    "lat": 28.2753283,
+    "lon": 77.6233961
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100313303",
+    "school_name": "COMPOSITE SCHOOL YAKUTPUR [9100313303]",
+    "lat": 28.4837386,
+    "lon": 77.4269871
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311302",
+    "school_name": "J H S DADHA [9100311302]",
+    "lat": 28.4489873,
+    "lon": 77.5658959
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100307303",
+    "school_name": "J H S DADUPUR [9100307303]",
+    "lat": 28.413848,
+    "lon": 77.5674943
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100307802",
+    "school_name": "J H S DALELGARH [9100307802]",
+    "lat": 28.3916357,
+    "lon": 77.6053793
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100305806",
+    "school_name": "J H S BULAND KHERA [9100305806]",
+    "lat": 28.3819305,
+    "lon": 77.6176651
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100312102",
+    "school_name": "J H S CHUHARPUR KHADAR [9100312102]",
+    "lat": 28.4258426,
+    "lon": 77.5088253
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311203",
+    "school_name": "J H S KASNA [9100311203]",
+    "lat": 28.4409206,
+    "lon": 77.5456411
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100313803",
+    "school_name": "J H S CHITEE [9100313803]",
+    "lat": 28.4205435,
+    "lon": 77.6598762
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100314204",
+    "school_name": "J H S DEVTA [9100314204]",
+    "lat": 28.4047917,
+    "lon": 77.6525583
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100300701",
+    "school_name": "J H S LATIFPUR [9100300701]",
+    "lat": 28.2916129,
+    "lon": 77.5114818
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100314101",
+    "school_name": "P S ASTAULI [9100314101]",
+    "lat": 28.3918905,
+    "lon": 77.6589784
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100309701",
+    "school_name": "P S AMINABAD NYANA [9100309701]",
+    "lat": 28.4090371,
+    "lon": 77.5893434
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100314301",
+    "school_name": "P S AZAMPUR GARHI [9100314301]",
+    "lat": 28.3981483,
+    "lon": 77.6448317
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100300204",
+    "school_name": "J H S SILARPUR [9100300204]",
+    "lat": 28.3155851,
+    "lon": 77.5538813
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311501",
+    "school_name": "P S AINCHHAR [9100311501]",
+    "lat": 28.4629363,
+    "lon": 77.5410591
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311802",
+    "school_name": "J H S TUGALPUR [9100311802]",
+    "lat": 28.4673772,
+    "lon": 77.5037988
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100316301",
+    "school_name": "P S BAGPUR [9100316301]",
+    "lat": 28.3955475,
+    "lon": 77.5871945
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100317201",
+    "school_name": "P  S BALLA KI MADEYA [9100317201]",
+    "lat": 28.455005,
+    "lon": 77.5385971
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100315502",
+    "school_name": "P S BILASPUR 2 [9100315502]",
+    "lat": 28.3895291,
+    "lon": 77.6194237
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100315501",
+    "school_name": "P S BILASPUR 1 [9100315501]",
+    "lat": 28.3930586,
+    "lon": 77.6226461
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100300303",
+    "school_name": "P S BALLU KHERA [9100300303]",
+    "lat": 28.3160431,
+    "lon": 77.5357074
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100310801",
+    "school_name": "P S BISAICH [9100310801]",
+    "lat": 28.4046759,
+    "lon": 77.5721078
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100313801",
+    "school_name": "P S CHITEE [9100313801]",
+    "lat": 28.4173416,
+    "lon": 77.6562969
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100302003",
+    "school_name": "P S CHAPARGARH [9100302003]",
+    "lat": 28.3087952,
+    "lon": 77.5520508
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100313603",
+    "school_name": "P S BUDHHA GHARBARA [9100313603]",
+    "lat": 28.4136333,
+    "lon": 77.53555
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100304102",
+    "school_name": "P S CHACHURA [9100304102]",
+    "lat": 28.2756776,
+    "lon": 77.6799229
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100317101",
+    "school_name": "P S BULAND KHERA [9100317101]",
+    "lat": 28.3804875,
+    "lon": 77.6156294
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100305002",
+    "school_name": "P S CHAGAULI [9100305002]",
+    "lat": 28.3074677,
+    "lon": 77.6770552
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100312101",
+    "school_name": "P S CHUHARPUR KHADAR [9100312101]",
+    "lat": 28.4288745,
+    "lon": 77.5082676
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100307801",
+    "school_name": "P S DALELGARH [9100307801]",
+    "lat": 28.3913097,
+    "lon": 77.6061897
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100307301",
+    "school_name": "P S DADUPUR [9100307301]",
+    "lat": 28.3901827,
+    "lon": 77.5684172
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100300121",
+    "school_name": "P S DANKAUR DEHAT [9100300121]",
+    "lat": 28.3504058,
+    "lon": 77.5518179
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311301",
+    "school_name": "P S DADHA [9100311301]",
+    "lat": 28.4480339,
+    "lon": 77.5682108
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100314201",
+    "school_name": "P S DEVATA 1 [9100314201]",
+    "lat": 28.4002254,
+    "lon": 77.6562633
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100305802",
+    "school_name": "P S DHANAURI 2 [9100305802]",
+    "lat": 28.3473736,
+    "lon": 77.6070047
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100304601",
+    "school_name": "P S DUBALI [9100304601]",
+    "lat": 28.2689269,
+    "lon": 77.6449619
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100312601",
+    "school_name": "P S GARHI SAMASTIPUR [9100312601]",
+    "lat": 28.4494896,
+    "lon": 77.4947532
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100305801",
+    "school_name": "P S DHANAURI 1 [9100305801]",
+    "lat": 28.3433778,
+    "lon": 77.6061977
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100305807",
+    "school_name": "P S EASEPUR [9100305807]",
+    "lat": 28.371973,
+    "lon": 77.6250169
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100314202",
+    "school_name": "P S DEVATA 2 [9100314202]",
+    "lat": 28.4024905,
+    "lon": 77.6582286
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100313301",
+    "school_name": "P S GULAVALI [9100313301]",
+    "lat": 28.4727598,
+    "lon": 77.4477873
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100301401",
+    "school_name": "P S GUNPURA [9100301401]",
+    "lat": 28.3553768,
+    "lon": 77.5258876
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100308701",
+    "school_name": "P S GURUKUL KHERALI [9100308701]",
+    "lat": 28.4205763,
+    "lon": 77.6602341
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100307201",
+    "school_name": "P S HATEVA 1 [9100307201]",
+    "lat": 28.3827834,
+    "lon": 77.5864645
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100304501",
+    "school_name": "P S HAJIPUR [9100304501]",
+    "lat": 28.268436,
+    "lon": 77.6360997
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100307202",
+    "school_name": "P S HATEVA 2 [9100307202]",
+    "lat": 28.3710107,
+    "lon": 77.5931626
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100310701",
+    "school_name": "P S IMALIYAKA [9100310701]",
+    "lat": 28.4102406,
+    "lon": 77.5667375
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100308502",
+    "school_name": "P S JAMALPUR 2 [9100308502]",
+    "lat": 28.4141767,
+    "lon": 77.6408367
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100310301",
+    "school_name": "P S JAGANPUR AFJALPUR [9100310301]",
+    "lat": 28.3809021,
+    "lon": 77.5239843
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100316801",
+    "school_name": "P S KANARASA [9100316801]",
+    "lat": 28.3737041,
+    "lon": 77.5957899
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100300901",
+    "school_name": "P S MAKANPUR BANGAR [9100300901]",
+    "lat": 28.2721717,
+    "lon": 77.5040724
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311401",
+    "school_name": "P S KAYAMPUR [9100311401]",
+    "lat": 28.4567309,
+    "lon": 77.554954
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100300401",
+    "school_name": "P S LATIFPUR [9100300401]",
+    "lat": 28.2903592,
+    "lon": 77.5112636
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100308501",
+    "school_name": "P S JAMALPUR 1 [9100308501]",
+    "lat": 28.4175302,
+    "lon": 77.6387568
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311201",
+    "school_name": "P S KASNA [9100311201]",
+    "lat": 28.4374596,
+    "lon": 77.5389781
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100306102",
+    "school_name": "P S JUNEDPUR KI MAIDYA [9100306102]",
+    "lat": 28.3549589,
+    "lon": 77.6029522
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100316501",
+    "school_name": "P S KAUNDLI BANGAR [9100316501]",
+    "lat": 28.4388216,
+    "lon": 77.4804145
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100300804",
+    "school_name": "P S MAKANPUR KHADAR [9100300804]",
+    "lat": 28.2721659,
+    "lon": 77.5019579
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100302001",
+    "school_name": "P S MIRJAPUR 1 [9100302001]",
+    "lat": 28.2929034,
+    "lon": 77.5716415
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100301203",
+    "school_name": "P S MILAK KHERLI BHAV [9100301203]",
+    "lat": 28.3018784,
+    "lon": 77.5485219
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100305803",
+    "school_name": "P S MILAK DHANAURI [9100305803]",
+    "lat": 28.3365276,
+    "lon": 77.5914357
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100313804",
+    "school_name": "P S NAGLA CHITEE [9100313804]",
+    "lat": 28.4205763,
+    "lon": 77.6602341
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100312804",
+    "school_name": "P S PANDIT DARIN [9100312804]",
+    "lat": 28.4442838,
+    "lon": 77.4696593
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100302205",
+    "school_name": "P S NEELONI [9100302205]",
+    "lat": 28.2893407,
+    "lon": 77.5697404
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311202",
+    "school_name": "P S NATON KI MADHAIA [9100311202]",
+    "lat": 28.4427107,
+    "lon": 77.5416999
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100301701",
+    "school_name": "P S NAURANGPUR [9100301701]",
+    "lat": 28.3477943,
+    "lon": 77.5134975
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100306702",
+    "school_name": "P S MOHAMMADPUR DERIN [9100306702]",
+    "lat": 28.3447628,
+    "lon": 77.5585386
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100315901",
+    "school_name": "P S PACHYATAN INAYATPUR [9100315901]",
+    "lat": 28.4291933,
+    "lon": 77.6210733
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100317001",
+    "school_name": "P S MUNH PHAD [9100317001]",
+    "lat": 28.3628323,
+    "lon": 77.5727533
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100316701",
+    "school_name": "P S POUVARI [9100316701]",
+    "lat": 28.4068015,
+    "lon": 77.5588356
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100306002",
+    "school_name": "P S PATLA KHERA [9100306002]",
+    "lat": 28.3961737,
+    "lon": 77.6487801
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100316001",
+    "school_name": "P S RAJPUR KALAN [9100316001]",
+    "lat": 28.4195976,
+    "lon": 77.647628
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100306901",
+    "school_name": "P S KANARSI [9100306901]",
+    "lat": 28.3731176,
+    "lon": 77.5882447
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100316101",
+    "school_name": "P S SAKKA [9100316101]",
+    "lat": 28.3276674,
+    "lon": 77.6066854
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100306201",
+    "school_name": "P S ROSHANPUR [9100306201]",
+    "lat": 28.3587059,
+    "lon": 77.6093317
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100309602",
+    "school_name": "P S SALEMPUR GOOJAR 2 [9100309602]",
+    "lat": 28.4147393,
+    "lon": 77.5937325
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100302101",
+    "school_name": "P S RAMPUR BANGAR [9100302101]",
+    "lat": 28.3011652,
+    "lon": 77.5766132
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100308101",
+    "school_name": "P S RAMPUR MAJRA [9100308101]",
+    "lat": 28.4013517,
+    "lon": 77.61445
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100303801",
+    "school_name": "P S RASOOLPUR IQBAL [9100303801]",
+    "lat": 28.2912492,
+    "lon": 77.6520165
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311215",
+    "school_name": "P S SAFIPUR [9100311215]",
+    "lat": 28.4496184,
+    "lon": 77.4768296
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100309501",
+    "school_name": "P S SALEPUR KHURD [9100309501]",
+    "lat": 28.4644067,
+    "lon": 77.6378683
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100300201",
+    "school_name": "P S SILARPUR [9100300201]",
+    "lat": 28.3450479,
+    "lon": 77.5499404
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100307001",
+    "school_name": "P S SAMASPUR [9100307001]",
+    "lat": 28.3689578,
+    "lon": 77.5832547
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100314401",
+    "school_name": "P S SHARAKPUR 1 [9100314401]",
+    "lat": 28.37477,
+    "lon": 77.6490883
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100314402",
+    "school_name": "P S SHARAKPUR 2 [9100314402]",
+    "lat": 28.3766193,
+    "lon": 77.6501423
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100311801",
+    "school_name": "P S TUGALPUR [9100311801]",
+    "lat": 28.4677858,
+    "lon": 77.5031912
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100404602",
+    "school_name": "COMPOSITE SCHOOL  DUNDHERA [9100404602]",
+    "lat": 28.1531111,
+    "lon": 77.5649471
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "DANKAUR",
+    "school_id": "9100300501",
+    "school_name": "P S SUHEDI MUHINDINPUR [9100300501]",
+    "lat": 28.2937896,
+    "lon": 77.5198123
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100402402",
+    "school_name": "COMPOSITE SCHOOL  BHAIPUR BRAHAMNAN [9100402402]",
+    "lat": 28.2479596,
+    "lon": 77.5606317
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100407903",
+    "school_name": "COMPOSITE SCHOOL  ROHI [9100407903]",
+    "lat": 28.1091095,
+    "lon": 77.5630459
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100407204",
+    "school_name": "COMPOSITE SCHOOL CHAUROLI [9100407204]",
+    "lat": 28.1228738,
+    "lon": 77.6157707
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100401208",
+    "school_name": "COMPOSITE SCHOOL  KHERA MOHAMDABAD [9100401208]",
+    "lat": 28.2565003,
+    "lon": 77.5618239
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100407302",
+    "school_name": "COMPOSITE SCHOOL CHAKBIRAMPUR [9100407302]",
+    "lat": 28.218345,
+    "lon": 77.6174076
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100400109",
+    "school_name": "COMPOSITE SCHOOL  JEWAR 1 [9100400109]",
+    "lat": 28.1251759,
+    "lon": 77.560717
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100405102",
+    "school_name": "COMPOSITE SCHOOL BHAGWANTPUR [9100405102]",
+    "lat": 28.1104217,
+    "lon": 77.5194964
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100410702",
+    "school_name": "COMPOSITE SCHOOL ALAWARPR [9100410702]",
+    "lat": 28.115759,
+    "lon": 77.5746584
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100405402",
+    "school_name": "COMPOSITE SCHOOL CHHATANGA KHURD [9100405402]",
+    "lat": 28.0934433,
+    "lon": 77.5183669
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100402802",
+    "school_name": "COMPOSITE SCHOOL JAUNCHANA [9100402802]",
+    "lat": 28.2507022,
+    "lon": 77.6455708
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100411101",
+    "school_name": "COMPOSITE SCHOOL GOPALGARH [9100411101]",
+    "lat": 28.092858,
+    "lon": 77.55876
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100404802",
+    "school_name": "COMPOSITE SCHOOL JEWAR KHADAR [9100404802]",
+    "lat": 28.1471017,
+    "lon": 77.5335867
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100405302",
+    "school_name": "COMPOSITE SCHOOL JHUPPA [9100405302]",
+    "lat": 28.0938466,
+    "lon": 77.4771881
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100400110",
+    "school_name": "COMPOSITE SCHOOL JEWAR 2 [9100400110]",
+    "lat": 28.1217371,
+    "lon": 77.5535231
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100405002",
+    "school_name": "COMPOSITE SCHOOL KANIGARHI [9100405002]",
+    "lat": 28.1327444,
+    "lon": 77.5145623
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100407503",
+    "school_name": "COMPOSITE SCHOOL MUDRAH [9100407503]",
+    "lat": 28.1901376,
+    "lon": 77.6405468
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100403302",
+    "school_name": "COMPOSITE SCHOOL MURADGARHI [9100403302]",
+    "lat": 28.2311024,
+    "lon": 77.6114142
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100408402",
+    "school_name": "COMPOSITE SCHOOL KURAIB [9100408402]",
+    "lat": 28.1941004,
+    "lon": 77.5996202
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100407102",
+    "school_name": "COMPOSITE SCHOOL MANGRAULI [9100407102]",
+    "lat": 28.1144712,
+    "lon": 77.5893185
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100406702",
+    "school_name": "COMPOSITE SCHOOL KHWAJPUR [9100406702]",
+    "lat": 28.1429778,
+    "lon": 77.6047427
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100404408",
+    "school_name": "COMPOSITE SCHOOL NAGLA KANCHAN [9100404408]",
+    "lat": 28.1971996,
+    "lon": 77.5580008
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100406002",
+    "school_name": "COMPOSITE SCHOOL NAGLA SHARIF [9100406002]",
+    "lat": 28.1099375,
+    "lon": 77.5626081
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100406804",
+    "school_name": "COMPOSITE SCHOOL NEEMKA [9100406804]",
+    "lat": 28.1387913,
+    "lon": 77.6140528
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100401402",
+    "school_name": "COMPOSITE SCHOOL PACHOKARA [9100401402]",
+    "lat": 28.27293,
+    "lon": 77.600351
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100406202",
+    "school_name": "COMPOSITE SCHOOL RAMNER [9100406202]",
+    "lat": 28.1486021,
+    "lon": 77.5971148
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100408302",
+    "school_name": "COMPOSITE SCHOOL TIRTHALI [9100408302]",
+    "lat": 28.223971,
+    "lon": 77.5869438
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100401207",
+    "school_name": "COMPOSITE SCHOOL RAUNIJA [9100401207]",
+    "lat": 28.2764017,
+    "lon": 77.5622153
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100404202",
+    "school_name": "COMPOSITE SCHOOL RAMPUR [9100404202]",
+    "lat": 28.1715177,
+    "lon": 77.5667779
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100402102",
+    "school_name": "J H S ANVARGARH [9100402102]",
+    "lat": 28.2647405,
+    "lon": 77.5208664
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100406502",
+    "school_name": "COMPOSITE SCHOOL SABAUTA MUSTAFABAD [9100406502]",
+    "lat": 28.1489957,
+    "lon": 77.5852867
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100406602",
+    "school_name": "J H S BANVARIVAS [9100406602]",
+    "lat": 28.1617429,
+    "lon": 77.6096688
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409403",
+    "school_name": "J H S CHANCHALI [9100409403]",
+    "lat": 28.1564052,
+    "lon": 77.6770552
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100403202",
+    "school_name": "J H S BHIKANPUR [9100403202]",
+    "lat": 28.2205608,
+    "lon": 77.6544353
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409602",
+    "school_name": "J H S BHAVOKARA [9100409602]",
+    "lat": 28.1238486,
+    "lon": 77.6506712
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100408901",
+    "school_name": "J H S DASTAMPUR [9100408901]",
+    "lat": 28.1591186,
+    "lon": 77.6581349
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100400207",
+    "school_name": "J H S JAHANGIRPUR [9100400207]",
+    "lat": 28.1775234,
+    "lon": 77.7031122
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409802",
+    "school_name": "J H S LAUDANA [9100409802]",
+    "lat": 28.1265885,
+    "lon": 77.7237327
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100402302",
+    "school_name": "P S ALIYABADMAHANDIPUR [9100402302]",
+    "lat": 28.0970146,
+    "lon": 77.5409304
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100411301",
+    "school_name": "J H S MAHADEVPURAM KANYA [9100411301]",
+    "lat": 28.2389207,
+    "lon": 77.5528065
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100403101",
+    "school_name": "P S AQALPUR [9100403101]",
+    "lat": 28.2178995,
+    "lon": 77.6294487
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100411002",
+    "school_name": "P S BALLAM NAGAR / KARAUL [9100411002]",
+    "lat": 28.1811633,
+    "lon": 77.5660615
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100405801",
+    "school_name": "P S BEGMABAD [9100405801]",
+    "lat": 28.1828476,
+    "lon": 77.5521657
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100401509",
+    "school_name": "P S AMBEDKRNAGAR BARD 1 RABUPURA [9100401509]",
+    "lat": 28.2506,
+    "lon": 77.5976315
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409601",
+    "school_name": "P S BHAVOKARA [9100409601]",
+    "lat": 28.118338,
+    "lon": 77.6458291
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100406601",
+    "school_name": "P S BANVARIVAS [9100406601]",
+    "lat": 28.1602689,
+    "lon": 77.6127466
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409101",
+    "school_name": "P S BANKAPUR [9100409101]",
+    "lat": 28.1543021,
+    "lon": 77.6472926
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100402101",
+    "school_name": "P S ANWARGARH [9100402101]",
+    "lat": 28.2645891,
+    "lon": 77.5208931
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100403201",
+    "school_name": "P S BHIKANPUR [9100403201]",
+    "lat": 28.2185619,
+    "lon": 77.6530611
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100411501",
+    "school_name": "P S BHOYARA / ISMILENAGAR [9100411501]",
+    "lat": 28.2129456,
+    "lon": 77.6597516
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100407401",
+    "school_name": "P S BIRAMPUR [9100407401]",
+    "lat": 28.2107456,
+    "lon": 77.6205948
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100402201",
+    "school_name": "P S CHAK JALALABAD [9100402201]",
+    "lat": 28.272026,
+    "lon": 77.5497169
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100405702",
+    "school_name": "P S DAYANATPUR 2 [9100405702]",
+    "lat": 28.1770116,
+    "lon": 77.5678526
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100405701",
+    "school_name": "P S DAYANATPUR 1 [9100405701]",
+    "lat": 28.1747161,
+    "lon": 77.5757234
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100410901",
+    "school_name": "P S CHATANGA KALAN [9100410901]",
+    "lat": 28.1061956,
+    "lon": 77.5356273
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100408902",
+    "school_name": "P S DASTAMPUR [9100408902]",
+    "lat": 28.1772162,
+    "lon": 77.6566549
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409206",
+    "school_name": "P S CHACK JAHAGIRPUR [9100409206]",
+    "lat": 28.1797257,
+    "lon": 77.7049221
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100402501",
+    "school_name": "P S BHUNNA TAGA [9100402501]",
+    "lat": 28.250588,
+    "lon": 77.6093978
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409401",
+    "school_name": "P S CHANCHALI 1 [9100409401]",
+    "lat": 28.1379363,
+    "lon": 77.6789524
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100405004",
+    "school_name": "P S CHOTI KANIGARHI [9100405004]",
+    "lat": 28.1220278,
+    "lon": 77.5264379
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100400901",
+    "school_name": "P S GARHI [9100400901]",
+    "lat": 28.1635885,
+    "lon": 77.6736947
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100404901",
+    "school_name": "P S GOVINDGARH [9100404901]",
+    "lat": 28.1104416,
+    "lon": 77.5194621
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409001",
+    "school_name": "P S DHANASIA [9100409001]",
+    "lat": 28.1596846,
+    "lon": 77.6577287
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409207",
+    "school_name": "P S GARH THORA [9100409207]",
+    "lat": 28.1310107,
+    "lon": 77.6447651
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409501",
+    "school_name": "P S DIYORAR [9100409501]",
+    "lat": 28.1280628,
+    "lon": 77.6640582
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100408201",
+    "school_name": "P S DHANPURA [9100408201]",
+    "lat": 28.2326521,
+    "lon": 77.5573363
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100410201",
+    "school_name": "P S HIMAYUNPUR [9100410201]",
+    "lat": 28.1151286,
+    "lon": 77.6740825
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100400202",
+    "school_name": "P S JAHANGIRPUR 2 [9100400202]",
+    "lat": 28.1795286,
+    "lon": 77.7024781
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100400102",
+    "school_name": "P S JEWAR 2 [9100400102]",
+    "lat": 28.1236544,
+    "lon": 77.5577203
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100405303",
+    "school_name": "P S JHUPPA KALAN [9100405303]",
+    "lat": 28.1023213,
+    "lon": 77.5175773
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100400201",
+    "school_name": "P S JAHANGIRPUR 1 [9100400201]",
+    "lat": 28.1797257,
+    "lon": 77.7049221
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100400801",
+    "school_name": "P S JAFARGARH [9100400801]",
+    "lat": 28.159507,
+    "lon": 77.6898648
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100406901",
+    "school_name": "P S MADALPUR [9100406901]",
+    "lat": 28.1283552,
+    "lon": 77.580573
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100407701",
+    "school_name": "P S KANPUR [9100407701]",
+    "lat": 28.1896794,
+    "lon": 77.6434106
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409801",
+    "school_name": "P S LAUDANA [9100409801]",
+    "lat": 28.1263298,
+    "lon": 77.7237157
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100402701",
+    "school_name": "P S KALUPURA [9100402701]",
+    "lat": 28.2438011,
+    "lon": 77.6475825
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100403001",
+    "school_name": "P S MYANA [9100403001]",
+    "lat": 28.2288253,
+    "lon": 77.6319466
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100402601",
+    "school_name": "P S MAQSOODPUR [9100402601]",
+    "lat": 28.2443471,
+    "lon": 77.6226702
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100400701",
+    "school_name": "P S NAGALIA [9100400701]",
+    "lat": 28.1797257,
+    "lon": 77.7049221
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100400501",
+    "school_name": "P S MILAK KARIMABAD [9100400501]",
+    "lat": 28.1806817,
+    "lon": 77.6609483
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100402901",
+    "school_name": "P S MARHARA [9100402901]",
+    "lat": 28.2477294,
+    "lon": 77.6741889
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409301",
+    "school_name": "P S MOHABALIPUR [9100409301]",
+    "lat": 28.1522341,
+    "lon": 77.6629056
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100402301",
+    "school_name": "P S MEHANDIPUR [9100402301]",
+    "lat": 28.2413112,
+    "lon": 77.5552187
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100404405",
+    "school_name": "P S NAGLA CHANDAN [9100404405]",
+    "lat": 28.1917661,
+    "lon": 77.5518163
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100400131",
+    "school_name": "P S NAGLA CHANDIGARH [9100400131]",
+    "lat": 28.243792,
+    "lon": 77.5197889
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100411401",
+    "school_name": "P S NAGLA BANJARA [9100411401]",
+    "lat": 28.1283261,
+    "lon": 77.5872607
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100404406",
+    "school_name": "P S NAGLA BHATONA [9100404406]",
+    "lat": 28.2090405,
+    "lon": 77.5768581
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100401801",
+    "school_name": "P S NAGLA PADAM [9100401801]",
+    "lat": 28.2639801,
+    "lon": 77.6020657
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100404402",
+    "school_name": "P S NAGLA KARAULI [9100404402]",
+    "lat": 28.2010099,
+    "lon": 77.5749676
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100411201",
+    "school_name": "P S NAGLA HANDA [9100411201]",
+    "lat": 28.2064511,
+    "lon": 77.6065573
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100400133",
+    "school_name": "P S NEW BASTI JEWAR [9100400133]",
+    "lat": 28.1146784,
+    "lon": 77.5707182
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100401701",
+    "school_name": "P S NAGLA SHRIGOPAL [9100401701]",
+    "lat": 28.2647061,
+    "lon": 77.6025941
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100407902",
+    "school_name": "P S NAGLA GANESHI [9100407902]",
+    "lat": 28.1091518,
+    "lon": 77.5630416
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100406802",
+    "school_name": "P S NEEMKA 2 [9100406802]",
+    "lat": 28.1333615,
+    "lon": 77.6058169
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100408601",
+    "school_name": "P S PHALENDA BANGAR [9100408601]",
+    "lat": 28.2126915,
+    "lon": 77.5503764
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100408001",
+    "school_name": "P S PAROHI [9100408001]",
+    "lat": 28.1677888,
+    "lon": 77.6381032
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100410601",
+    "school_name": "P S PURANNAGAR [9100410601]",
+    "lat": 28.1385145,
+    "lon": 77.5224059
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100406101",
+    "school_name": "P S KISHORPUR [9100406101]",
+    "lat": 28.1635115,
+    "lon": 77.6024227
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100401510",
+    "school_name": "P S PHOOLBIHAR BARD 11 RABUPURA [9100401510]",
+    "lat": 28.2464331,
+    "lon": 77.5993711
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100401301",
+    "school_name": "P S RUSTAMPUR [9100401301]",
+    "lat": 28.266794,
+    "lon": 77.5785907
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100401501",
+    "school_name": "P S RABUPURA 1 [9100401501]",
+    "lat": 28.2513044,
+    "lon": 77.6015197
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100401502",
+    "school_name": "P S RABUPURA 2 [9100401502]",
+    "lat": 28.2551282,
+    "lon": 77.6000873
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100408101",
+    "school_name": "P S SIRAULI BANGAR [9100408101]",
+    "lat": 28.2324514,
+    "lon": 77.5490673
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100405201",
+    "school_name": "P S SHAMSHAMNAGAR [9100405201]",
+    "lat": 28.1153896,
+    "lon": 77.5220279
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100407801",
+    "school_name": "P S RANHERA [9100407801]",
+    "lat": 28.1838145,
+    "lon": 77.6257263
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100411001",
+    "school_name": "P S SIRSA MACHIPUR [9100411001]",
+    "lat": 28.1556334,
+    "lon": 77.5497975
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100407601",
+    "school_name": "P S SHAHPUR NAGLA [9100407601]",
+    "lat": 28.2126027,
+    "lon": 77.6305228
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100410801",
+    "school_name": "P S SAHABNAGAR [9100410801]",
+    "lat": 28.1352804,
+    "lon": 77.5599716
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100406301",
+    "school_name": "P S SIVARA [9100406301]",
+    "lat": 28.1629062,
+    "lon": 77.5807158
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100406401",
+    "school_name": "P S SABAUTA JAFARABAD [9100406401]",
+    "lat": 28.1462419,
+    "lon": 77.5735839
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100408603",
+    "school_name": "P S SULTANPUR [9100408603]",
+    "lat": 28.2201681,
+    "lon": 77.5678526
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409201",
+    "school_name": "P S THORA 1 [9100409201]",
+    "lat": 28.1431854,
+    "lon": 77.6382048
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100108202",
+    "school_name": "COMPOSITE SCHOOL  AGAHPUR [9100108202]",
+    "lat": 28.5627284,
+    "lon": 77.3629306
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100409202",
+    "school_name": "P S THORA 2 [9100409202]",
+    "lat": 28.1414131,
+    "lon": 77.6388055
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100402001",
+    "school_name": "P S TAKIPUR [9100402001]",
+    "lat": 28.2546309,
+    "lon": 77.5414688
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101302",
+    "school_name": "COMPOSITE SCHOOL  DURIYAI [9100101302]",
+    "lat": 28.6344086,
+    "lon": 77.5024916
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100110504",
+    "school_name": "COMPOSITE SCHOOL  HOSHIYARPUR [9100110504]",
+    "lat": 28.5770397,
+    "lon": 77.3659994
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "JEWAR",
+    "school_id": "9100408303",
+    "school_name": "P.S KHERA  TIRTHALI [9100408303]",
+    "lat": 28.2134938,
+    "lon": 77.5918873
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100109703",
+    "school_name": "COMPOSITE SCHOOL  BAHLOLPUR [9100109703]",
+    "lat": 28.6142131,
+    "lon": 77.3983507
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100108102",
+    "school_name": "COMPOSITE SCHOOL  MORNA [9100108102]",
+    "lat": 28.5801939,
+    "lon": 77.353798
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100108306",
+    "school_name": "COMPOSITE SCHOOL  SADARPUR [9100108306]",
+    "lat": 28.5517062,
+    "lon": 77.3518623
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100110603",
+    "school_name": "COMPOSITE SCHOOL  MAMURA [9100110603]",
+    "lat": 28.6074481,
+    "lon": 77.3776152
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100107904",
+    "school_name": "COMPOSITE SCHOOL  SALARPUR [9100107904]",
+    "lat": 28.5465789,
+    "lon": 77.3836579
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100108904",
+    "school_name": "COMPOSITE SCHOOL CHHALERA [9100108904]",
+    "lat": 28.5600862,
+    "lon": 77.3444021
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100108002",
+    "school_name": "COMPOSITE SCHOOL BHURA [9100108002]",
+    "lat": 28.5467889,
+    "lon": 77.399848
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100109903",
+    "school_name": "COMPOSITE SCHOOL CHHAJARSI [9100109903]",
+    "lat": 28.6287623,
+    "lon": 77.3909551
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100100402",
+    "school_name": "COMPOSITE SCHOOL HAIBATPUR [9100100402]",
+    "lat": 28.6065586,
+    "lon": 77.425045
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100111502",
+    "school_name": "COMPOSITE SCHOOL KHERA DHARAMPURA [9100111502]",
+    "lat": 28.6116325,
+    "lon": 77.4854247
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100110202",
+    "school_name": "COMPOSITE SCHOOL KANAVANI [9100110202]",
+    "lat": 28.6453211,
+    "lon": 77.3844824
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103403",
+    "school_name": "COMPOSITE SCHOOL KULESARA [9100103403]",
+    "lat": 28.5288749,
+    "lon": 77.4338014
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100110706",
+    "school_name": "COMPOSITE SCHOOL GIJHORE [9100110706]",
+    "lat": 28.591807,
+    "lon": 77.3596469
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100105702",
+    "school_name": "COMPOSITE SCHOOL KAKRALA [9100105702]",
+    "lat": 28.5507749,
+    "lon": 77.4033133
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100104302",
+    "school_name": "COMPOSITE SCHOOL LAKHNAWALI [9100104302]",
+    "lat": 28.5029574,
+    "lon": 77.4552534
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102904",
+    "school_name": "COMPOSITE SCHOOL KHAIRPUR [9100102904]",
+    "lat": 28.5883665,
+    "lon": 77.4599788
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103002",
+    "school_name": "COMPOSITE SCHOOL KHERA CHAUGANPUR [9100103002]",
+    "lat": 28.5714486,
+    "lon": 77.4632057
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100105203",
+    "school_name": "COMPOSITE SCHOOL MAKODA [9100105203]",
+    "lat": 28.5071713,
+    "lon": 77.5399084
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100100804",
+    "school_name": "COMPOSITE SCHOOL MILAK LACHHI [9100100804]",
+    "lat": 28.5891187,
+    "lon": 77.4688957
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100104801",
+    "school_name": "COMPOSITE SCHOOL NAVADA RASOOLPUR [9100104801]",
+    "lat": 28.6194796,
+    "lon": 77.3658511
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100109105",
+    "school_name": "COMPOSITE SCHOOL NITHARI [9100109105]",
+    "lat": 28.5757616,
+    "lon": 77.3448255
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100109302",
+    "school_name": "COMPOSITE SCHOOL NAYA BAANS SECTOR 15 [9100109302]",
+    "lat": 28.5812176,
+    "lon": 77.3120105
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100109403",
+    "school_name": "COMPOSITE SCHOOL PARTHALA KHANJAR PUR [9100109403]",
+    "lat": 28.6194825,
+    "lon": 77.3657265
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100108604",
+    "school_name": "COMPOSITE SCHOOL RAIPUR [9100108604]",
+    "lat": 28.5400817,
+    "lon": 77.3341741
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102105",
+    "school_name": "COMPOSITE SCHOOL SADULLAPUR [9100102105]",
+    "lat": 28.5857537,
+    "lon": 77.4848068
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100105302",
+    "school_name": "COMPOSITE SCHOOL PALI [9100105302]",
+    "lat": 28.5225535,
+    "lon": 77.5492679
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100110907",
+    "school_name": "COMPOSITE SCHOOL SECTOR 12 [9100110907]",
+    "lat": 28.5956118,
+    "lon": 77.3388221
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100111401",
+    "school_name": "COMPOSITE SCHOOL SHYORAJPUR [9100111401]",
+    "lat": 28.5405031,
+    "lon": 77.5212568
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100107202",
+    "school_name": "COMPOSITE SCHOOL SHAHPUR [9100107202]",
+    "lat": 28.516755,
+    "lon": 77.36757
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100108502",
+    "school_name": "COMPOSITE SCHOOL SULTANPUR [9100108502]",
+    "lat": 28.5205641,
+    "lon": 77.3676411
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102004",
+    "school_name": "COMPOSITE SCHOOL VAIDPURA [9100102004]",
+    "lat": 28.5804831,
+    "lon": 77.4912973
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101503",
+    "school_name": "COMPOSITE SCHOOL VISHNOOLI [9100101503]",
+    "lat": 28.6116661,
+    "lon": 77.5015488
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100106802",
+    "school_name": "COMPOSITE SCHOOL YAKOOBPUR [9100106802]",
+    "lat": 28.5245176,
+    "lon": 77.4058486
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101603",
+    "school_name": "J H S ACHHEJA [9100101603]",
+    "lat": 28.5972268,
+    "lon": 77.4972623
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102803",
+    "school_name": "J H S BISRAKH [9100102803]",
+    "lat": 28.570499,
+    "lon": 77.4371263
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100111301",
+    "school_name": "J H S ASGARPUR [9100111301]",
+    "lat": 28.5159887,
+    "lon": 77.3510599
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100105905",
+    "school_name": "J H S GADHI SHAHEDRA [9100105905]",
+    "lat": 28.5033605,
+    "lon": 77.4214064
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100107805",
+    "school_name": "J H S BARAULA [9100107805]",
+    "lat": 28.5664953,
+    "lon": 77.3720996
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103907",
+    "school_name": "J H S DEVLA [9100103907]",
+    "lat": 28.5225821,
+    "lon": 77.5011274
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100100104",
+    "school_name": "J H S CHIPIYANA BUJURG [9100100104]",
+    "lat": 28.6212989,
+    "lon": 77.4466221
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101202",
+    "school_name": "J H S GIRDHARPUR [9100101202]",
+    "lat": 28.6334778,
+    "lon": 77.4842939
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100106103",
+    "school_name": "J H S CHHAPRAULI [9100106103]",
+    "lat": 28.4877912,
+    "lon": 77.4182192
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100107503",
+    "school_name": "J H S GEJHA [9100107503]",
+    "lat": 28.5281148,
+    "lon": 77.3835815
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100104402",
+    "school_name": "J H S GULISTANPUR [9100104402]",
+    "lat": 28.510245,
+    "lon": 77.5109082
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103305",
+    "school_name": "J H S HALDAUNI [9100103305]",
+    "lat": 28.5381653,
+    "lon": 77.4417118
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100109205",
+    "school_name": "J H S HARAULA [9100109205]",
+    "lat": 28.5868604,
+    "lon": 77.3223405
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102703",
+    "school_name": "J H S KHODNA KHURD [9100102703]",
+    "lat": 28.5334348,
+    "lon": 77.5019219
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102305",
+    "school_name": "J H S SUNPURA [9100102305]",
+    "lat": 28.5704949,
+    "lon": 77.5029972
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100105503",
+    "school_name": "J H S NAGLA CHARANDAS [9100105503]",
+    "lat": 28.5444417,
+    "lon": 77.3846717
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103202",
+    "school_name": "J H S JALPURA [9100103202]",
+    "lat": 28.5515057,
+    "lon": 77.4400534
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100100602",
+    "school_name": "J H S ITEHARA [9100100602]",
+    "lat": 28.6043956,
+    "lon": 77.4350519
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101601",
+    "school_name": "P S ACHHEJA 1 [9100101601]",
+    "lat": 28.5967411,
+    "lon": 77.5017093
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103702",
+    "school_name": "J H S TUSIYANA [9100103702]",
+    "lat": 28.5516362,
+    "lon": 77.4854333
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101602",
+    "school_name": "P S ACHHEJA 2 [9100101602]",
+    "lat": 28.5966159,
+    "lon": 77.4998492
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100106903",
+    "school_name": "J H S VAJIDPUR [9100106903]",
+    "lat": 28.496529,
+    "lon": 77.3911159
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103101",
+    "school_name": "P S AIMNABAD [9100103101]",
+    "lat": 28.5604947,
+    "lon": 77.4452751
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100109203",
+    "school_name": "P S ATTA 2 [9100109203]",
+    "lat": 28.5716762,
+    "lon": 77.327716
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100108801",
+    "school_name": "P S ASGARPUR [9100108801]",
+    "lat": 28.5210301,
+    "lon": 77.3502091
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100107801",
+    "school_name": "P S BARAULA 1 [9100107801]",
+    "lat": 28.5658109,
+    "lon": 77.3798566
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100104101",
+    "school_name": "P S BEGAMPUR [9100104101]",
+    "lat": 28.5031116,
+    "lon": 77.4617561
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100109202",
+    "school_name": "P S ATTA 1 [9100109202]",
+    "lat": 28.5741383,
+    "lon": 77.3260917
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101801",
+    "school_name": "P S BADALPUR 1 [9100101801]",
+    "lat": 28.5966129,
+    "lon": 77.5200187
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100108401",
+    "school_name": "P S BAKHTAVARPUR [9100108401]",
+    "lat": 28.5343836,
+    "lon": 77.3536808
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101802",
+    "school_name": "P S BADALPUR 2 [9100101802]",
+    "lat": 28.5995747,
+    "lon": 77.5163386
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102601",
+    "school_name": "P S BHANAUTA [9100102601]",
+    "lat": 28.553731,
+    "lon": 77.503351
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100107701",
+    "school_name": "P S BHANGEL [9100107701]",
+    "lat": 28.5387339,
+    "lon": 77.3896269
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100107802",
+    "school_name": "P S BARAULA 2 [9100107802]",
+    "lat": 28.564065,
+    "lon": 77.3714356
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102802",
+    "school_name": "P S BISRAKH 2 [9100102802]",
+    "lat": 28.5711467,
+    "lon": 77.436805
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100100501",
+    "school_name": "P S CHAK SABERI [9100100501]",
+    "lat": 28.6143345,
+    "lon": 77.4092583
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100110901",
+    "school_name": "P S CHAURA [9100110901]",
+    "lat": 28.5953745,
+    "lon": 77.3443276
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100106101",
+    "school_name": "P S CHHAPRAULI [9100106101]",
+    "lat": 28.4908151,
+    "lon": 77.4136001
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101101",
+    "school_name": "P S CHHAPRAULA [9100101101]",
+    "lat": 28.6203067,
+    "lon": 77.480485
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100108901",
+    "school_name": "P S CHHALERA 1 [9100108901]",
+    "lat": 28.5592773,
+    "lon": 77.343882
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101701",
+    "school_name": "P S DUJANA 1 [9100101701]",
+    "lat": 28.6149706,
+    "lon": 77.5156133
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100100101",
+    "school_name": "P S CHIPIYANA [9100100101]",
+    "lat": 28.6280164,
+    "lon": 77.4530985
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100109801",
+    "school_name": "P S CHOTPUR [9100109801]",
+    "lat": 28.6169126,
+    "lon": 77.4001146
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101005",
+    "school_name": "P S CHOTI MILAK [9100101005]",
+    "lat": 28.5994252,
+    "lon": 77.4486611
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100105001",
+    "school_name": "P S DEVLA [9100105001]",
+    "lat": 28.5234257,
+    "lon": 77.5056644
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101702",
+    "school_name": "P S DUJANA 2 [9100101702]",
+    "lat": 28.6423284,
+    "lon": 77.5178609
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100109501",
+    "school_name": "P S GARHI CHOUKHANDI [9100109501]",
+    "lat": 28.601515,
+    "lon": 77.3973667
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100107501",
+    "school_name": "P S GEJHA [9100107501]",
+    "lat": 28.5259248,
+    "lon": 77.3844239
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100104401",
+    "school_name": "P S GULISTANPUR [9100104401]",
+    "lat": 28.5118567,
+    "lon": 77.512795
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100107601",
+    "school_name": "P S HAJIPUR [9100107601]",
+    "lat": 28.5392172,
+    "lon": 77.3667071
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101201",
+    "school_name": "P S GIRDHARPUR [9100101201]",
+    "lat": 28.6353325,
+    "lon": 77.4883461
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103201",
+    "school_name": "P S JALPURA [9100103201]",
+    "lat": 28.5458854,
+    "lon": 77.4396552
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100100601",
+    "school_name": "P S ITEHARA [9100100601]",
+    "lat": 28.6036344,
+    "lon": 77.4390302
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100105601",
+    "school_name": "P S ILABAS [9100105601]",
+    "lat": 28.5307402,
+    "lon": 77.4171586
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100109201",
+    "school_name": "P S HARAULA [9100109201]",
+    "lat": 28.5873007,
+    "lon": 77.3223402
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100110502",
+    "school_name": "P S JHUNDPURA [9100110502]",
+    "lat": 28.5982339,
+    "lon": 77.3321021
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103301",
+    "school_name": "P S HALDAUNI [9100103301]",
+    "lat": 28.5341627,
+    "lon": 77.4423121
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101901",
+    "school_name": "P S KACHERA [9100101901]",
+    "lat": 28.6360721,
+    "lon": 77.5143205
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101905",
+    "school_name": "P S KACHERA 2 [9100101905]",
+    "lat": 28.6424758,
+    "lon": 77.5178658
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100110001",
+    "school_name": "P S HAZRATPUR [9100110001]",
+    "lat": 28.6214449,
+    "lon": 77.3767642
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102902",
+    "school_name": "P S KHAIRPUR 2 [9100102902]",
+    "lat": 28.5652492,
+    "lon": 77.4621301
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101705",
+    "school_name": "P S KHERA DUJANA [9100101705]",
+    "lat": 28.6278027,
+    "lon": 77.5257204
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100111001",
+    "school_name": "P S KANAWANI COLONY [9100111001]",
+    "lat": 28.645298,
+    "lon": 77.3803203
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102502",
+    "school_name": "P S KHERI 2 [9100102502]",
+    "lat": 28.5490996,
+    "lon": 77.489018
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101401",
+    "school_name": "P S KHERA HATHIPUR [9100101401]",
+    "lat": 28.619671,
+    "lon": 77.4971101
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102702",
+    "school_name": "P S KHODNA KHURD  2 [9100102702]",
+    "lat": 28.5377666,
+    "lon": 77.4983376
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102701",
+    "school_name": "P S KHODNA KHURD [9100102701]",
+    "lat": 28.5396596,
+    "lon": 77.5003096
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100105101",
+    "school_name": "P S KHODNA KALAN [9100105101]",
+    "lat": 28.5387178,
+    "lon": 77.5008466
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102501",
+    "school_name": "P S KHERI 1 [9100102501]",
+    "lat": 28.5556264,
+    "lon": 77.5038334
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100110602",
+    "school_name": "P S MAMURA 2 [9100110602]",
+    "lat": 28.606741,
+    "lon": 77.3768925
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100104001",
+    "school_name": "P S MALAKPUR [9100104001]",
+    "lat": 28.5062515,
+    "lon": 77.4682252
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100107821",
+    "school_name": "P S MAN. KANSHI RAM [9100107821]",
+    "lat": 28.5507627,
+    "lon": 77.3465651
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100105501",
+    "school_name": "P S NAGLA CHARANDAS [9100105501]",
+    "lat": 28.5412568,
+    "lon": 77.4066513
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103909",
+    "school_name": "P S NALGRAH [9100103909]",
+    "lat": 28.4841077,
+    "lon": 77.426312
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100105902",
+    "school_name": "P S MOHIAPUR [9100105902]",
+    "lat": 28.4798507,
+    "lon": 77.43163
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100104201",
+    "school_name": "P S MUBARIKPUR [9100104201]",
+    "lat": 28.529595,
+    "lon": 77.4546449
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100100201",
+    "school_name": "P S RICHHPAL GARHI [9100100201]",
+    "lat": 28.6234154,
+    "lon": 77.4331158
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100106902",
+    "school_name": "P S NAGLI  SAKHPUR [9100106902]",
+    "lat": 28.5024262,
+    "lon": 77.3774819
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100100701",
+    "school_name": "P S PATVARI [9100100701]",
+    "lat": 28.581177,
+    "lon": 77.455289
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100106803",
+    "school_name": "P S NAYA GAON [9100106803]",
+    "lat": 28.530543,
+    "lon": 77.4172189
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100107204",
+    "school_name": "P S ROHILAPUR [9100107204]",
+    "lat": 28.5110256,
+    "lon": 77.3735349
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100101001",
+    "school_name": "P S ROJA YAQOOBPUR [9100101001]",
+    "lat": 28.6080601,
+    "lon": 77.4616928
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100100301",
+    "school_name": "P S SABERI [9100100301]",
+    "lat": 28.6197458,
+    "lon": 77.4370859
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100100901",
+    "school_name": "P S ROJA JALALPUR [9100100901]",
+    "lat": 28.6013482,
+    "lon": 77.4691981
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100108301",
+    "school_name": "P S SADARPUR 1 [9100108301]",
+    "lat": 28.5537979,
+    "lon": 77.3513782
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102202",
+    "school_name": "P S SAINI 2 [9100102202]",
+    "lat": 28.5675183,
+    "lon": 77.4859939
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102201",
+    "school_name": "P S SAINI 1 [9100102201]",
+    "lat": 28.5668888,
+    "lon": 77.4796976
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102102",
+    "school_name": "P S SADULLAPUR 2 [9100102102]",
+    "lat": 28.588792,
+    "lon": 77.486888
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100104601",
+    "school_name": "P S SAKIPUR [9100104601]",
+    "lat": 28.5039242,
+    "lon": 77.5287558
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103911",
+    "school_name": "P S SANTOSH COLONY [9100103911]",
+    "lat": 28.543175,
+    "lon": 77.5397238
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100105901",
+    "school_name": "P S SHAHEDRA [9100105901]",
+    "lat": 28.5022985,
+    "lon": 77.4188823
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100110903",
+    "school_name": "P S SECTOR-22 [9100110903]",
+    "lat": 28.5962355,
+    "lon": 77.3407236
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100110401",
+    "school_name": "P S SARFABAD [9100110401]",
+    "lat": 28.5877866,
+    "lon": 77.3864576
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100110301",
+    "school_name": "P S SOHARKHAN [9100110301]",
+    "lat": 28.5739348,
+    "lon": 77.4054657
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103601",
+    "school_name": "P S SUTYANA [9100103601]",
+    "lat": 28.532144,
+    "lon": 77.4495803
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100111201",
+    "school_name": "P S TIGRI [9100111201]",
+    "lat": 28.6265524,
+    "lon": 77.4107004
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100105401",
+    "school_name": "P S THAP KHERA [9100105401]",
+    "lat": 28.5083254,
+    "lon": 77.554158
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102301",
+    "school_name": "P S SUNPURA 1 [9100102301]",
+    "lat": 28.5706022,
+    "lon": 77.4970103
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100102302",
+    "school_name": "P S SUNPURA 2 [9100102302]",
+    "lat": 28.5651914,
+    "lon": 77.4935146
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103901",
+    "school_name": "P S SURAJPUR [9100103901]",
+    "lat": 28.5118896,
+    "lon": 77.4804898
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100103701",
+    "school_name": "P S TUSIYANA [9100103701]",
+    "lat": 28.5556569,
+    "lon": 77.4746786
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100107001",
+    "school_name": "P S VAJIDPUR [9100107001]",
+    "lat": 28.5016529,
+    "lon": 77.3807111
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100104901",
+    "school_name": "P S TILAPTA 1 [9100104901]",
+    "lat": 28.5324212,
+    "lon": 77.5301633
+  },
+  {
+    "district": "GAUTAM BUDDHA NAGAR",
+    "block": "VISRAKH",
+    "school_id": "9100104902",
+    "school_name": "P S TILAPTA 2 [9100104902]",
+    "lat": 28.5323143,
+    "lon": 77.530096
+  }
+]

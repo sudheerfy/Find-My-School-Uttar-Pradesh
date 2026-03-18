@@ -1,0 +1,7082 @@
+[
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703702",
+    "school_name": "COMPOSITE SCHOOL  JAGATPUR [9710703702]",
+    "lat": 25.4220458,
+    "lon": 82.3737001
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703102",
+    "school_name": "COMPOSITE SCHOOL  NAGMALPUR [9710703102]",
+    "lat": 25.389075,
+    "lon": 82.4175711
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710701202",
+    "school_name": "COMPOSITE SCHOOL BHANDA [9710701202]",
+    "lat": 25.5137227,
+    "lon": 82.3092586
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704002",
+    "school_name": "COMPOSITE SCHOOL  NAJARPUR [9710704002]",
+    "lat": 25.4074981,
+    "lon": 82.3602766
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710705102",
+    "school_name": "COMPOSITE SCHOOL AMILAHARA [9710705102]",
+    "lat": 25.3934472,
+    "lon": 82.3891986
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710701503",
+    "school_name": "COMPOSITE SCHOOL  GAURA [9710701503]",
+    "lat": 25.4729533,
+    "lon": 82.3667175
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704601",
+    "school_name": "KANYA UPS DANOOPUR WEST PATTI [9710704601]",
+    "lat": 25.4036834,
+    "lon": 82.3860366
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710702201",
+    "school_name": "COMPOSITE SCHOOL GOPLAHA [9710702201]",
+    "lat": 25.4943601,
+    "lon": 82.3378598
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704902",
+    "school_name": "COMPOSITE SCHOOL SAGARPUR [9710704902]",
+    "lat": 25.4057618,
+    "lon": 82.3551912
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704802",
+    "school_name": "COMPOSITE SCHOOL DASHVATPUR [9710704802]",
+    "lat": 25.3923808,
+    "lon": 82.3809532
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703502",
+    "school_name": "COMPOSITE SCHOOL KHEOKHAR [9710703502]",
+    "lat": 25.4107179,
+    "lon": 82.3552576
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710705502",
+    "school_name": "COMPOSITE SCHOOL SHERPUR [9710705502]",
+    "lat": 25.5031461,
+    "lon": 82.3250106
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710701402",
+    "school_name": "COMPOSITE SCHOOL GANGA RAMPUR [9710701402]",
+    "lat": 25.4537374,
+    "lon": 82.3721409
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710706702",
+    "school_name": "COMPOSITE SCHOOL JODHAPUR [9710706702]",
+    "lat": 25.4143983,
+    "lon": 82.38659
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710705302",
+    "school_name": "COMPOSITE SCHOOL VEERAMPUR [9710705302]",
+    "lat": 25.3902559,
+    "lon": 82.372243
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710700101",
+    "school_name": "P S ABHOLI [9710700101]",
+    "lat": 25.4468861,
+    "lon": 82.3677344
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704202",
+    "school_name": "COMPOSITE SCHOOL MATETHOO [9710704202]",
+    "lat": 25.4181051,
+    "lon": 82.3946277
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710701301",
+    "school_name": "P S ANAND DIH [9710701301]",
+    "lat": 25.4645007,
+    "lon": 82.3456976
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710700401",
+    "school_name": "P S FATTUPUR [9710700401]",
+    "lat": 25.4284826,
+    "lon": 82.3463758
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710701801",
+    "school_name": "P S BAURIBOJH [9710701801]",
+    "lat": 25.4671305,
+    "lon": 82.3115185
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710700901",
+    "school_name": "P S BHANI PUR [9710700901]",
+    "lat": 25.485545,
+    "lon": 82.312237
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710700601",
+    "school_name": "P S GOKULPATTI [9710700601]",
+    "lat": 25.4295182,
+    "lon": 82.3848342
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710702801",
+    "school_name": "P S BHAUTHAR [9710702801]",
+    "lat": 25.4922095,
+    "lon": 82.3621437
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710705601",
+    "school_name": "P S DURGAGANJ [9710705601]",
+    "lat": 25.479876,
+    "lon": 82.33722
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710705001",
+    "school_name": "P S BAVAI [9710705001]",
+    "lat": 25.3912949,
+    "lon": 82.3567379
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710700201",
+    "school_name": "P S GARAURA [9710700201]",
+    "lat": 25.4608992,
+    "lon": 82.3455876
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710701502",
+    "school_name": "P S GAURA 2 [9710701502]",
+    "lat": 25.4771338,
+    "lon": 82.3511031
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710701001",
+    "school_name": "P S DHANAU BACHCHHPATTI [9710701001]",
+    "lat": 25.485634,
+    "lon": 82.3119862
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703001",
+    "school_name": "P S DANUPUR POORAB PATTI [9710703001]",
+    "lat": 25.406275,
+    "lon": 82.4009517
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704602",
+    "school_name": "P S DANOOPUR WEST PATTI [9710704602]",
+    "lat": 25.4024172,
+    "lon": 82.3928215
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710701802",
+    "school_name": "P S NIVICHAUR [9710701802]",
+    "lat": 25.4564528,
+    "lon": 82.3324722
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710702501",
+    "school_name": "P S NAVALPUR [9710702501]",
+    "lat": 25.501758,
+    "lon": 82.338415
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710700301",
+    "school_name": "P S GUALI [9710700301]",
+    "lat": 25.4387059,
+    "lon": 82.3731578
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704701",
+    "school_name": "P S MAURAMSHALA [9710704701]",
+    "lat": 25.4106227,
+    "lon": 82.3921363
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710702001",
+    "school_name": "P S MILKI PUR [9710702001]",
+    "lat": 25.4468034,
+    "lon": 82.3378983
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703601",
+    "school_name": "P S MAKANPUR ROHI [9710703601]",
+    "lat": 25.4254782,
+    "lon": 82.3734967
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710702901",
+    "school_name": "P S HARDUA [9710702901]",
+    "lat": 25.5262515,
+    "lon": 82.3307764
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710700501",
+    "school_name": "P S KHARAGSEN PATTI [9710700501]",
+    "lat": 25.4267083,
+    "lon": 82.37792
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710701701",
+    "school_name": "P S MASUDHI [9710701701]",
+    "lat": 25.4765884,
+    "lon": 82.3318189
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710701101",
+    "school_name": "P S PARYAGPUR [9710701101]",
+    "lat": 25.4944947,
+    "lon": 82.2909398
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710706601",
+    "school_name": "P S LOKMANPUR [9710706601]",
+    "lat": 25.4005598,
+    "lon": 82.3612936
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710700801",
+    "school_name": "P S KURWA [9710700801]",
+    "lat": 25.4882027,
+    "lon": 82.2995673
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703801",
+    "school_name": "P S VISAULI KRIPAL PUR [9710703801]",
+    "lat": 25.4187978,
+    "lon": 82.3568429
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710707202",
+    "school_name": "PS BHAVAPUR [9710707202]",
+    "lat": 25.397552,
+    "lon": 82.4021322
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710707601",
+    "school_name": "PS DAYALPUR [9710707601]",
+    "lat": 25.4930383,
+    "lon": 82.3067164
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710705201",
+    "school_name": "PS ASAYEEPUR [9710705201]",
+    "lat": 25.410185,
+    "lon": 82.3846667
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703301",
+    "school_name": "P S RAMCHANDARPUR [9710703301]",
+    "lat": 25.3916636,
+    "lon": 82.4089213
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703503",
+    "school_name": "PS DURGAPUR BRAHMAD BASTI [9710703503]",
+    "lat": 25.4184451,
+    "lon": 82.3537728
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710706801",
+    "school_name": "P S VIJAYEEPUR [9710706801]",
+    "lat": 25.3945159,
+    "lon": 82.3728282
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710702701",
+    "school_name": "P S SARAI KANS RAI [9710702701]",
+    "lat": 25.4764703,
+    "lon": 82.3565474
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703201",
+    "school_name": "P S SADAUPUR [9710703201]",
+    "lat": 25.4014289,
+    "lon": 82.4102269
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710701601",
+    "school_name": "P S SARAIHOLA [9710701601]",
+    "lat": 25.4471482,
+    "lon": 82.3657005
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704301",
+    "school_name": "PS BHIKHMAPUR [9710704301]",
+    "lat": 25.4389707,
+    "lon": 82.377501
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710700701",
+    "school_name": "P S SHRIPUR [9710700701]",
+    "lat": 25.4549698,
+    "lon": 82.3601109
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710706301",
+    "school_name": "PS HIMMATPUR [9710706301]",
+    "lat": 25.4895462,
+    "lon": 82.3392548
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703903",
+    "school_name": "PS NEVADAROHI [9710703903]",
+    "lat": 25.4085032,
+    "lon": 82.367345
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704402",
+    "school_name": "PS KANAKPUR [9710704402]",
+    "lat": 25.4356845,
+    "lon": 82.4074457
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710708001",
+    "school_name": "PS KARANPUR [9710708001]",
+    "lat": 25.4945229,
+    "lon": 82.3429849
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704404",
+    "school_name": "PS KANAKPUR THAKUR BASTI [9710704404]",
+    "lat": 25.4308163,
+    "lon": 82.3946977
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703403",
+    "school_name": "PS MAHASINGH PATTI [9710703403]",
+    "lat": 25.3940616,
+    "lon": 82.4205944
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710707002",
+    "school_name": "PS GOVINDPATTI  2 MEDHI [9710707002]",
+    "lat": 25.4452626,
+    "lon": 82.4006762
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710706002",
+    "school_name": "PS GOPIPUR [9710706002]",
+    "lat": 25.4849065,
+    "lon": 82.3551129
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710707001",
+    "school_name": "PS GOVIND PATTI [9710707001]",
+    "lat": 25.425933,
+    "lon": 82.3919805
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710707901",
+    "school_name": "PS HARIKARANPUR [9710707901]",
+    "lat": 25.4732859,
+    "lon": 82.3660395
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710707701",
+    "school_name": "PS GHATMAPUR JAMINE SHERPUR [9710707701]",
+    "lat": 25.461984,
+    "lon": 82.3256889
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710707501",
+    "school_name": "PS KATHARE JAMINE PANDEYPUR [9710707501]",
+    "lat": 25.4938782,
+    "lon": 82.2991681
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704702",
+    "school_name": "U P S MAURAMSHALA [9710704702]",
+    "lat": 25.4103221,
+    "lon": 82.3721409
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704501",
+    "school_name": "PS VEERBHADRAPATTI [9710704501]",
+    "lat": 25.410885,
+    "lon": 82.4042313
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710700102",
+    "school_name": "U P S ABHOLI [9710700102]",
+    "lat": 25.4464217,
+    "lon": 82.3693383
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703602",
+    "school_name": "U P S MAKANPUR ROHI [9710703602]",
+    "lat": 25.4254782,
+    "lon": 82.3734967
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710702303",
+    "school_name": "PS RAMNAGAR [9710702303]",
+    "lat": 25.5136359,
+    "lon": 82.3497665
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710701901",
+    "school_name": "U P S CHAUR [9710701901]",
+    "lat": 25.4579682,
+    "lon": 82.3192442
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710707801",
+    "school_name": "PS SEMRA [9710707801]",
+    "lat": 25.4802902,
+    "lon": 82.3592595
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710700802",
+    "school_name": "U P S KURWA [9710700802]",
+    "lat": 25.4876919,
+    "lon": 82.299562
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710706901",
+    "school_name": "PS SARAYRUDDI [9710706901]",
+    "lat": 25.3986991,
+    "lon": 82.3522673
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710708101",
+    "school_name": "PS SANJAY NAGAR CHAKGUMANI [9710708101]",
+    "lat": 25.4031054,
+    "lon": 82.3890865
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704502",
+    "school_name": "PS VEERBHADRAPATTI   2 [9710704502]",
+    "lat": 25.4281495,
+    "lon": 82.3881679
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710707401",
+    "school_name": "PS TEMA JAMINE SHERPUR [9710707401]",
+    "lat": 25.4671083,
+    "lon": 82.3505014
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710700602",
+    "school_name": "UPS GOKULPATTI [9710700602]",
+    "lat": 25.4300401,
+    "lon": 82.3782144
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704401",
+    "school_name": "UPS KANAKPUR [9710704401]",
+    "lat": 25.42966,
+    "lon": 82.395635
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710411702",
+    "school_name": "COMPOSITE SCHOOL  JHAUVA [9710411702]",
+    "lat": 25.2907453,
+    "lon": 82.685301
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710705602",
+    "school_name": "UPS DURGAGANJ [9710705602]",
+    "lat": 25.4786251,
+    "lon": 82.3309305
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710400702",
+    "school_name": "COMPOSITE SCHOOL ALUVA [9710400702]",
+    "lat": 25.3261493,
+    "lon": 82.5233806
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703202",
+    "school_name": "U P S SADAUPUR [9710703202]",
+    "lat": 25.4057517,
+    "lon": 82.4004958
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710701803",
+    "school_name": "UPS BAURIBOJH [9710701803]",
+    "lat": 25.4672669,
+    "lon": 82.311826
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710702802",
+    "school_name": "UPS BHAUTHAR [9710702802]",
+    "lat": 25.4919829,
+    "lon": 82.3626985
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710705702",
+    "school_name": "UPS BIRAPUR [9710705702]",
+    "lat": 25.4795166,
+    "lon": 82.3233146
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710702301",
+    "school_name": "UPS RAMNAGAR [9710702301]",
+    "lat": 25.5126701,
+    "lon": 82.3453585
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710703003",
+    "school_name": "UPS DANUPUR POORAB PATTI [9710703003]",
+    "lat": 25.4057953,
+    "lon": 82.4004761
+  },
+  {
+    "district": "BHADOHI",
+    "block": "ABHOLI",
+    "school_id": "9710704303",
+    "school_name": "UPS BHIKHMAPUR [9710704303]",
+    "lat": 25.4453553,
+    "lon": 82.400316
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710401202",
+    "school_name": "COMPOSITE SCHOOL DABHAKA [9710401202]",
+    "lat": 25.2963158,
+    "lon": 82.4885884
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710423402",
+    "school_name": "COMPOSITE SCHOOL BHAVANIPUR [9710423402]",
+    "lat": 25.2376006,
+    "lon": 82.4561506
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710409702",
+    "school_name": "COMPOSITE SCHOOL CHAKLALA [9710409702]",
+    "lat": 25.2914214,
+    "lon": 82.6339307
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710413702",
+    "school_name": "COMPOSITE SCHOOL DWARIKAPUR [9710413702]",
+    "lat": 25.2529266,
+    "lon": 82.6254072
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710412502",
+    "school_name": "COMPOSITE SCHOOL BASANTAPUR [9710412502]",
+    "lat": 25.2641727,
+    "lon": 82.623321
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710400402",
+    "school_name": "COMPOSITE SCHOOL BAIRAKHAS [9710400402]",
+    "lat": 25.3374326,
+    "lon": 82.5104245
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710415902",
+    "school_name": "COMPOSITE SCHOOL GAMBHIRSINGHPUR [9710415902]",
+    "lat": 25.2625964,
+    "lon": 82.5714975
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710406602",
+    "school_name": "COMPOSITE SCHOOL BEJVAN [9710406602]",
+    "lat": 25.3110266,
+    "lon": 82.5826498
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710421202",
+    "school_name": "COMPOSITE SCHOOL CHANDPURA [9710421202]",
+    "lat": 25.2521741,
+    "lon": 82.474768
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710414401",
+    "school_name": "COMPOSITE SCHOOL CHAKAPUR [9710414401]",
+    "lat": 25.261499,
+    "lon": 82.6083271
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710420705",
+    "school_name": "COMPOSITE SCHOOL AMAVAMAFI YADAV BASTI [9710420705]",
+    "lat": 25.2700726,
+    "lon": 82.458084
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710424902",
+    "school_name": "COMPOSITE SCHOOL BARJI [9710424902]",
+    "lat": 25.2424339,
+    "lon": 82.4642752
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710425302",
+    "school_name": "COMPOSITE SCHOOL GHOSIYA [9710425302]",
+    "lat": 25.2657044,
+    "lon": 82.5309282
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710403102",
+    "school_name": "COMPOSITE SCHOOL MADHOSINGH GHOSIYA [9710403102]",
+    "lat": 25.2680135,
+    "lon": 82.5348883
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710415502",
+    "school_name": "COMPOSITE SCHOOL MATAKIPUR [9710415502]",
+    "lat": 25.2494731,
+    "lon": 82.5961654
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710419702",
+    "school_name": "COMPOSITE SCHOOL KHAMARIYA [9710419702]",
+    "lat": 25.2523466,
+    "lon": 82.5136639
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710417804",
+    "school_name": "COMPOSITE SCHOOL NARTHUA [9710417804]",
+    "lat": 25.2816077,
+    "lon": 82.5591208
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710418802",
+    "school_name": "COMPOSITE SCHOOL GORIDIH [9710418802]",
+    "lat": 25.2481163,
+    "lon": 82.5307454
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710422701",
+    "school_name": "COMPOSITE SCHOOL PURESHAMBHU [9710422701]",
+    "lat": 25.2699616,
+    "lon": 82.4338031
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710420404",
+    "school_name": "COMPOSITE SCHOOL MADHOPUR [9710420404]",
+    "lat": 25.2726892,
+    "lon": 82.4727372
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710405203",
+    "school_name": "COMPOSITE SCHOOL HARINARAYANPUR [9710405203]",
+    "lat": 25.2978399,
+    "lon": 82.5474969
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710401502",
+    "school_name": "COMPOSITE SCHOOL LALANAGAR [9710401502]",
+    "lat": 25.276775,
+    "lon": 82.484915
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710419402",
+    "school_name": "COMPOSITE SCHOOL LASMADIYA [9710419402]",
+    "lat": 25.2628007,
+    "lon": 82.5099581
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710401402",
+    "school_name": "COMPOSITE SCHOOL KHARAGPUR [9710401402]",
+    "lat": 25.2965862,
+    "lon": 82.4771733
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710410402",
+    "school_name": "COMPOSITE SCHOOL SARIPUR. [9710410402]",
+    "lat": 25.2619497,
+    "lon": 82.6542518
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710415603",
+    "school_name": "COMPOSITE SCHOOL VASDEVPUR [9710415603]",
+    "lat": 25.2606079,
+    "lon": 82.5758911
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710424702",
+    "school_name": "K U P S MULAPUR [9710424702]",
+    "lat": 25.2313522,
+    "lon": 82.4641028
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710405902",
+    "school_name": "COMPOSITE SCHOOL SAMDHAKHAS [9710405902]",
+    "lat": 25.2932967,
+    "lon": 82.576345
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710423602",
+    "school_name": "K U P S BANJARI [9710423602]",
+    "lat": 25.2474037,
+    "lon": 82.4534422
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710415102",
+    "school_name": "COMPOSITE SCHOOL VANULI [9710415102]",
+    "lat": 25.2567621,
+    "lon": 82.6093405
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710402002",
+    "school_name": "COMPOSITE SCHOOL RAMAPUR [9710402002]",
+    "lat": 25.2893843,
+    "lon": 82.490093
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710427501",
+    "school_name": "COMPOSITE SCHOOL SANVARA [9710427501]",
+    "lat": 25.2658368,
+    "lon": 82.5846773
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710405702",
+    "school_name": "COMPOSITE SCHOOL UGAPUR [9710405702]",
+    "lat": 25.2984915,
+    "lon": 82.5632577
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710404902",
+    "school_name": "COMPOSITE SCHOOL SIUAR [9710404902]",
+    "lat": 25.2788657,
+    "lon": 82.5363389
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710416402",
+    "school_name": "COMPOSITE SCHOOL VARIGANV [9710416402]",
+    "lat": 25.2526267,
+    "lon": 82.5625976
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710403801",
+    "school_name": "K UPS CHAK JUDAVAN [9710403801]",
+    "lat": 25.3024859,
+    "lon": 82.5143789
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710417105",
+    "school_name": "P  S UMAPUR [9710417105]",
+    "lat": 25.2402127,
+    "lon": 82.5379283
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710418001",
+    "school_name": "P S  CHINTA MANI PUR [9710418001]",
+    "lat": 25.2888057,
+    "lon": 82.5508778
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710405101",
+    "school_name": "P S  NAKTAPUR [9710405101]",
+    "lat": 25.2896379,
+    "lon": 82.5309282
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710425801",
+    "school_name": "P S  PARANAPUR [9710425801]",
+    "lat": 25.2532616,
+    "lon": 82.6056247
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710423301",
+    "school_name": "P S  JAHANGIRABAD [9710423301]",
+    "lat": 25.2396845,
+    "lon": 82.4321098
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710401001",
+    "school_name": "P S ACHHAVAR [9710401001]",
+    "lat": 25.3157805,
+    "lon": 82.4947338
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710414301",
+    "school_name": "P S  MAHRAJGANJ  1 [9710414301]",
+    "lat": 25.2546403,
+    "lon": 82.6184602
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710415001",
+    "school_name": "P  S TIURI [9710415001]",
+    "lat": 25.2530152,
+    "lon": 82.6154205
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710417101",
+    "school_name": "P S  SAHASEPUR [9710417101]",
+    "lat": 25.2394894,
+    "lon": 82.5441159
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710425403",
+    "school_name": "K UPS KHAMARIYA [9710425403]",
+    "lat": 25.2379833,
+    "lon": 82.516961
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710409201",
+    "school_name": "P S  GHAMHAPUR [9710409201]",
+    "lat": 25.2885677,
+    "lon": 82.6331049
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710408101",
+    "school_name": "P S  DIGHVAT [9710408101]",
+    "lat": 25.28848,
+    "lon": 82.62942
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710417701",
+    "school_name": "P S AURAI 1 [9710417701]",
+    "lat": 25.2706279,
+    "lon": 82.5638132
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710420701",
+    "school_name": "P S AMAVAMAFI [9710420701]",
+    "lat": 25.2665777,
+    "lon": 82.469824
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710410701",
+    "school_name": "P S BABOOSARAY [9710410701]",
+    "lat": 25.2580335,
+    "lon": 82.6643781
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710423801",
+    "school_name": "P S CHAK BESAHOO [9710423801]",
+    "lat": 25.2654955,
+    "lon": 82.456223
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710402701",
+    "school_name": "P S BHABHAURA [9710402701]",
+    "lat": 25.2711167,
+    "lon": 82.5201083
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710423101",
+    "school_name": "P S CHAK NIRANJAN [9710423101]",
+    "lat": 25.2532033,
+    "lon": 82.4407145
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710401901",
+    "school_name": "P S BANDIPATTI [9710401901]",
+    "lat": 25.2886869,
+    "lon": 82.4993359
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710402601",
+    "school_name": "P S AURANGABAD [9710402601]",
+    "lat": 25.2739327,
+    "lon": 82.5116495
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710417601",
+    "school_name": "P S AURAI 2 [9710417601]",
+    "lat": 25.2602332,
+    "lon": 82.5568806
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710423601",
+    "school_name": "P S BANJARI [9710423601]",
+    "lat": 25.2520201,
+    "lon": 82.4500483
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710406701",
+    "school_name": "P S BHARATPUR [9710406701]",
+    "lat": 25.3042109,
+    "lon": 82.5932471
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710425701",
+    "school_name": "P S DIH BADGANV. [9710425701]",
+    "lat": 25.2758943,
+    "lon": 82.6532391
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710419001",
+    "school_name": "P S DALPAT PUR. [9710419001]",
+    "lat": 25.2499763,
+    "lon": 82.5162643
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710409301",
+    "school_name": "P S DODVA [9710409301]",
+    "lat": 25.3018839,
+    "lon": 82.6399442
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710401801",
+    "school_name": "P S FAUDIPUR [9710401801]",
+    "lat": 25.2953184,
+    "lon": 82.4997402
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710414701",
+    "school_name": "P S DEHARIYA. [9710414701]",
+    "lat": 25.258299,
+    "lon": 82.60326
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710403301",
+    "school_name": "P S GARAULI [9710403301]",
+    "lat": 25.283618,
+    "lon": 82.5211204
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710403401",
+    "school_name": "P S GHOORIPUR [9710403401]",
+    "lat": 25.2887427,
+    "lon": 82.5133062
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710400301",
+    "school_name": "P S GHARAUNDHA [9710400301]",
+    "lat": 25.3187409,
+    "lon": 82.5312664
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710410101",
+    "school_name": "P S GIRDBADGANV [9710410101]",
+    "lat": 25.2781023,
+    "lon": 82.6458121
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710421801",
+    "school_name": "P S GOPPUR [9710421801]",
+    "lat": 25.2759093,
+    "lon": 82.4564891
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710424001",
+    "school_name": "P S DERVA [9710424001]",
+    "lat": 25.2376401,
+    "lon": 82.449718
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710418301",
+    "school_name": "P S BHAVANIPUR [9710418301]",
+    "lat": 25.2651564,
+    "lon": 82.5201057
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710417001",
+    "school_name": "P S KATHARI [9710417001]",
+    "lat": 25.2428672,
+    "lon": 82.5539822
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710425402",
+    "school_name": "P S KHAMARIYA 2 [9710425402]",
+    "lat": 25.2430443,
+    "lon": 82.510046
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710416201",
+    "school_name": "P S HATHIYADIL [9710416201]",
+    "lat": 25.2672631,
+    "lon": 82.6204867
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710412901",
+    "school_name": "P S ITAWA [9710412901]",
+    "lat": 25.2469111,
+    "lon": 82.6295662
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710418501",
+    "school_name": "P S JETHUPUR [9710418501]",
+    "lat": 25.2668502,
+    "lon": 82.5414255
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710421602",
+    "school_name": "P S JAGARNATHPUR 2 [9710421602]",
+    "lat": 25.2430839,
+    "lon": 82.4625826
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710425401",
+    "school_name": "P S KHAMARIYA1 [9710425401]",
+    "lat": 25.2436752,
+    "lon": 82.5090646
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710421101",
+    "school_name": "P S KOILARA [9710421101]",
+    "lat": 25.2602978,
+    "lon": 82.4825928
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710417401",
+    "school_name": "P S HAMIDPATTI [9710417401]",
+    "lat": 25.2548733,
+    "lon": 82.5491051
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710421601",
+    "school_name": "P S JAGARNATHPUR 1 [9710421601]",
+    "lat": 25.2570182,
+    "lon": 82.4686756
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710400201",
+    "school_name": "P S KATBANA [9710400201]",
+    "lat": 25.371015,
+    "lon": 82.5127041
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710405601",
+    "school_name": "P S KURAUNA [9710405601]",
+    "lat": 25.2950489,
+    "lon": 82.5526742
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710401101",
+    "school_name": "P S MAVAYA HARDOPATTI [9710401101]",
+    "lat": 25.2988596,
+    "lon": 82.4916225
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710413901",
+    "school_name": "P S MAHRAJGANJ [9710413901]",
+    "lat": 25.2636615,
+    "lon": 82.6147449
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710402801",
+    "school_name": "P S MADHOSINGH [9710402801]",
+    "lat": 25.2662953,
+    "lon": 82.5207822
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710414901",
+    "school_name": "P S MUKTAPUR. [9710414901]",
+    "lat": 25.2625783,
+    "lon": 82.5931246
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710424701",
+    "school_name": "P S MULAPUR [9710424701]",
+    "lat": 25.2416572,
+    "lon": 82.4707064
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710404301",
+    "school_name": "P S MUHAMMAD PUR [9710404301]",
+    "lat": 25.2983092,
+    "lon": 82.5233156
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710415301",
+    "school_name": "P S MEGHIPUR [9710415301]",
+    "lat": 25.244897,
+    "lon": 82.5637236
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710412001",
+    "school_name": "P S LEELA PUR [9710412001]",
+    "lat": 25.28008,
+    "lon": 82.644045
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710409401",
+    "school_name": "P S MAGANI [9710409401]",
+    "lat": 25.2882037,
+    "lon": 82.6352771
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710422101",
+    "school_name": "P S MADHORAMPUR [9710422101]",
+    "lat": 25.2698168,
+    "lon": 82.4451593
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710404701",
+    "school_name": "P S MAHATHUVA [9710404701]",
+    "lat": 25.3061423,
+    "lon": 82.5275547
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710400601",
+    "school_name": "P S PEEPERGANV 2 [9710400601]",
+    "lat": 25.3142529,
+    "lon": 82.5153703
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710400602",
+    "school_name": "P S PEEPERGANV 1 [9710400602]",
+    "lat": 25.2992039,
+    "lon": 82.5169121
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710411301",
+    "school_name": "P S PILAKHINI [9710411301]",
+    "lat": 25.3008732,
+    "lon": 82.6739233
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710413401",
+    "school_name": "P S PATKHAULI. [9710413401]",
+    "lat": 25.2463483,
+    "lon": 82.623755
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710420201",
+    "school_name": "P S NATAVA MAHABIR [9710420201]",
+    "lat": 25.2653267,
+    "lon": 82.5089432
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710425501",
+    "school_name": "P S NUANV [9710425501]",
+    "lat": 25.2487778,
+    "lon": 82.5639696
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710419201",
+    "school_name": "P S NARUAR [9710419201]",
+    "lat": 25.2457223,
+    "lon": 82.4901446
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710402201",
+    "school_name": "P S NEVADA [9710402201]",
+    "lat": 25.288277,
+    "lon": 82.4995265
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710402003",
+    "school_name": "P S RAMAPUR 1 [9710402003]",
+    "lat": 25.2827461,
+    "lon": 82.484678
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710407901",
+    "school_name": "P S PURE NOHARY [9710407901]",
+    "lat": 25.291782,
+    "lon": 82.5866162
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710422501",
+    "school_name": "P S RAJAIPUR [9710422501]",
+    "lat": 25.2786708,
+    "lon": 82.4324808
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710411602",
+    "school_name": "P S NARAYANPUR [9710411602]",
+    "lat": 25.2550667,
+    "lon": 82.6417607
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710423001",
+    "school_name": "P S RAMPUR KAYATHAN [9710423001]",
+    "lat": 25.2657128,
+    "lon": 82.4300861
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710405801",
+    "school_name": "P S SAYAR [9710405801]",
+    "lat": 25.302429,
+    "lon": 82.5508778
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710411801",
+    "school_name": "P S THEGIPUR [9710411801]",
+    "lat": 25.2788573,
+    "lon": 82.6535767
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710405901",
+    "school_name": "P S SAMDHA DAVANPUR [9710405901]",
+    "lat": 25.3004494,
+    "lon": 82.5891603
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710408201",
+    "school_name": "P S TULAPUR [9710408201]",
+    "lat": 25.275213,
+    "lon": 82.617447
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710411901",
+    "school_name": "P S UMARHA [9710411901]",
+    "lat": 25.2707204,
+    "lon": 82.6391674
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710407801",
+    "school_name": "P S UDAY KARAN PUR [9710407801]",
+    "lat": 25.299076,
+    "lon": 82.6235844
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710425201",
+    "school_name": "P S SHUKULPUR [9710425201]",
+    "lat": 25.2819313,
+    "lon": 82.5241644
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710417702",
+    "school_name": "P S UPRAUTH [9710417702]",
+    "lat": 25.2742887,
+    "lon": 82.5623715
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710413301",
+    "school_name": "P S VIKRAMPUR KALA [9710413301]",
+    "lat": 25.2527378,
+    "lon": 82.6300191
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710411601",
+    "school_name": "P S VIKRAMPUR [9710411601]",
+    "lat": 25.2958112,
+    "lon": 82.6786885
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710425601",
+    "school_name": "P S TULSIPUR [9710425601]",
+    "lat": 25.2514467,
+    "lon": 82.6282541
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710402202",
+    "school_name": "P S VIVIPUR [9710402202]",
+    "lat": 25.281233,
+    "lon": 82.4973305
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710420603",
+    "school_name": "PS ALMAU [9710420603]",
+    "lat": 25.2603096,
+    "lon": 82.4825189
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710404803",
+    "school_name": "PS AKELVA [9710404803]",
+    "lat": 25.3127505,
+    "lon": 82.5282316
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710430001",
+    "school_name": "PS DIGHVAT MARCHIYA [9710430001]",
+    "lat": 25.2909489,
+    "lon": 82.6289515
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710421301",
+    "school_name": "PS DOMANPUR [9710421301]",
+    "lat": 25.244205,
+    "lon": 82.4790132
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710401301",
+    "school_name": "PS CHAKVA GHANSHYAM [9710401301]",
+    "lat": 25.302964,
+    "lon": 82.4803357
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710410501",
+    "school_name": "PS CHERAPUR [9710410501]",
+    "lat": 25.2619497,
+    "lon": 82.6542518
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710429601",
+    "school_name": "PS DASHMI KI VARI [9710429601]",
+    "lat": 25.2434527,
+    "lon": 82.5164263
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710424802",
+    "school_name": "PS CHAVAR [9710424802]",
+    "lat": 25.2447933,
+    "lon": 82.5028105
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710408401",
+    "school_name": "PS BHAKTAPUR [9710408401]",
+    "lat": 25.2726133,
+    "lon": 82.6186353
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710421402",
+    "school_name": "PS CHAKNANDABIR [9710421402]",
+    "lat": 25.2558906,
+    "lon": 82.4754449
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710419502",
+    "school_name": "PS BHAVNATHPATTI [9710419502]",
+    "lat": 25.2486452,
+    "lon": 82.4951672
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710400302",
+    "school_name": "PS JAGDARI [9710400302]",
+    "lat": 25.3261039,
+    "lon": 82.5458064
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710415303",
+    "school_name": "PS KAIYARMAU [9710415303]",
+    "lat": 25.251904,
+    "lon": 82.5825522
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710414001",
+    "school_name": "PS KOLAHALPUR UPARWAR [9710414001]",
+    "lat": 25.2343656,
+    "lon": 82.6267229
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710416802",
+    "school_name": "PS MAHDEVA [9710416802]",
+    "lat": 25.3065345,
+    "lon": 82.5144857
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710401601",
+    "school_name": "PS HEERACHAK [9710401601]",
+    "lat": 25.2813163,
+    "lon": 82.4774336
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710429201",
+    "school_name": "PS NAKKUPATTI [9710429201]",
+    "lat": 25.2415002,
+    "lon": 82.5400111
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710400801",
+    "school_name": "PS KALIYAPUR URF PUREDALTHAMMAN [9710400801]",
+    "lat": 25.3188734,
+    "lon": 82.5080902
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710415903",
+    "school_name": "PS GAMBHIR SINGH PUR [9710415903]",
+    "lat": 25.263293,
+    "lon": 82.5853532
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710429902",
+    "school_name": "PS MUKUNDPATTI (SAROJ BASTI) [9710429902]",
+    "lat": 25.2404064,
+    "lon": 82.5335051
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710412302",
+    "school_name": "PS LASMARA [9710412302]",
+    "lat": 25.2548954,
+    "lon": 82.627324
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710404601",
+    "school_name": "PS GHAMHAPUR [9710404601]",
+    "lat": 25.292669,
+    "lon": 82.5326191
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710429501",
+    "school_name": "PS MADHAIPUR WARD NO. 13 [9710429501]",
+    "lat": 25.2305417,
+    "lon": 82.5055603
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710410601",
+    "school_name": "PS NIJAMPUR [9710410601]",
+    "lat": 25.2824728,
+    "lon": 82.6522264
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710407401",
+    "school_name": "PS PURE RISALSINGH [9710407401]",
+    "lat": 25.3162981,
+    "lon": 82.5630475
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710408301",
+    "school_name": "PS PAYAGAPUR [9710408301]",
+    "lat": 25.2701586,
+    "lon": 82.6194735
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710411102",
+    "school_name": "PS SHIVRAMPUR [9710411102]",
+    "lat": 25.2625651,
+    "lon": 82.6651483
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710421901",
+    "school_name": "PS RAIPURI [9710421901]",
+    "lat": 25.2629263,
+    "lon": 82.4458804
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710400103",
+    "school_name": "PS SAMHAIBHATANI [9710400103]",
+    "lat": 25.3532643,
+    "lon": 82.5079284
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710405903",
+    "school_name": "PS SAMDHAKHAS [9710405903]",
+    "lat": 25.2975501,
+    "lon": 82.5788292
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710411502",
+    "school_name": "PS SIKANDARA [9710411502]",
+    "lat": 25.3008802,
+    "lon": 82.6738389
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710416601",
+    "school_name": "PS PURSOTTAMPUR [9710416601]",
+    "lat": 25.2515133,
+    "lon": 82.5558149
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710400501",
+    "school_name": "PS PUREMIYA KHAN [9710400501]",
+    "lat": 25.3379467,
+    "lon": 82.5114248
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710413501",
+    "school_name": "PS SULTANAPUR [9710413501]",
+    "lat": 25.2550071,
+    "lon": 82.5015006
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710411101",
+    "school_name": "PS SINHAPUR [9710411101]",
+    "lat": 25.2594145,
+    "lon": 82.6689527
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710402901",
+    "school_name": "PS TRILOKPUR [9710402901]",
+    "lat": 25.2775849,
+    "lon": 82.5245084
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710401902",
+    "school_name": "U P S BANDIPATTI [9710401902]",
+    "lat": 25.288277,
+    "lon": 82.4995265
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710417102",
+    "school_name": "U P S  SAHASIPUR [9710417102]",
+    "lat": 25.2452336,
+    "lon": 82.547248
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710413402",
+    "school_name": "U P S PATKHAULI. [9710413402]",
+    "lat": 25.2523686,
+    "lon": 82.6319687
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710402602",
+    "school_name": "UPS  AURANGABAD [9710402602]",
+    "lat": 25.2707995,
+    "lon": 82.5164846
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710421802",
+    "school_name": "UP S GOPPUR [9710421802]",
+    "lat": 25.2792098,
+    "lon": 82.4490408
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710412902",
+    "school_name": "U P S ITAWA [9710412902]",
+    "lat": 25.2355823,
+    "lon": 82.6206349
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710416701",
+    "school_name": "PS VITTHALPUR [9710416701]",
+    "lat": 25.2457507,
+    "lon": 82.5566332
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710410102",
+    "school_name": "U P S GIRDBADGANV [9710410102]",
+    "lat": 25.2714881,
+    "lon": 82.6387219
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710420702",
+    "school_name": "UP S AMAVAMAFI [9710420702]",
+    "lat": 25.2587037,
+    "lon": 82.4656292
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710408801",
+    "school_name": "UPS CHAKAUDA [9710408801]",
+    "lat": 25.2834917,
+    "lon": 82.6363367
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710423302",
+    "school_name": "U P S  JAHANGIRABAD [9710423302]",
+    "lat": 25.2474037,
+    "lon": 82.4534422
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710425602",
+    "school_name": "U P S TULSIPUR [9710425602]",
+    "lat": 25.2517971,
+    "lon": 82.631397
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710405001",
+    "school_name": "UPS CHAKBEERA [9710405001]",
+    "lat": 25.2873515,
+    "lon": 82.536677
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710421102",
+    "school_name": "UPS KOILARA [9710421102]",
+    "lat": 25.2516211,
+    "lon": 82.4855976
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710412301",
+    "school_name": "UPS LASMADA [9710412301]",
+    "lat": 25.2663867,
+    "lon": 82.6345117
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710419002",
+    "school_name": "UPS DALPATPUR [9710419002]",
+    "lat": 25.2422454,
+    "lon": 82.5199216
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710403402",
+    "school_name": "UPS JATHI [9710403402]",
+    "lat": 25.292283,
+    "lon": 82.5177381
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710422301",
+    "school_name": "UPS GOPIGANJ [9710422301]",
+    "lat": 25.27575,
+    "lon": 82.4429133
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710407001",
+    "school_name": "UPS LOKMANPUR [9710407001]",
+    "lat": 25.3054804,
+    "lon": 82.5968411
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710403601",
+    "school_name": "UPS MAHTHUA [9710403601]",
+    "lat": 25.3119339,
+    "lon": 82.5325784
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710413902",
+    "school_name": "UPS MAHRAJGANJ [9710413902]",
+    "lat": 25.2569825,
+    "lon": 82.6110966
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710402203",
+    "school_name": "UPS NEVADA [9710402203]",
+    "lat": 25.2733829,
+    "lon": 82.5008239
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710429502",
+    "school_name": "UPS MADHAIPUR WARD NO. 13 [9710429502]",
+    "lat": 25.2406979,
+    "lon": 82.5025155
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710429901",
+    "school_name": "UPS MUKUNDPATTI [9710429901]",
+    "lat": 25.2399289,
+    "lon": 82.5228209
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710421902",
+    "school_name": "UPS RAIPURI [9710421902]",
+    "lat": 25.2660442,
+    "lon": 82.4496594
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710109403",
+    "school_name": "COMPOSITE SCHOOL AMAVA [9710109403]",
+    "lat": 25.3759224,
+    "lon": 82.674404
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710112102",
+    "school_name": "COMPOSITE  SCHOOL DARUNAHA [9710112102]",
+    "lat": 25.3345584,
+    "lon": 82.6407478
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710106303",
+    "school_name": "COMPOSITE SCHOOL  JAMUA [9710106303]",
+    "lat": 25.3665429,
+    "lon": 82.6471625
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710408203",
+    "school_name": "UPS TULAPUR [9710408203]",
+    "lat": 25.2701586,
+    "lon": 82.6194735
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710100302",
+    "school_name": "COMPOSITE SCHOOL AMILAURI [9710100302]",
+    "lat": 25.424948,
+    "lon": 82.524923
+  },
+  {
+    "district": "BHADOHI",
+    "block": "AURAI",
+    "school_id": "9710400101",
+    "school_name": "UPS SAMHAIBHATANI [9710400101]",
+    "lat": 25.3656899,
+    "lon": 82.5278846
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710111002",
+    "school_name": "COMPOSITE SCHOOL BHULAIPUR [9710111002]",
+    "lat": 25.3827048,
+    "lon": 82.6984958
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710124502",
+    "school_name": "COMPOSITE SCHOOL ATHGODVA [9710124502]",
+    "lat": 25.3242859,
+    "lon": 82.6845078
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710105102",
+    "school_name": "COMPOSITE SCHOOL BHIKHARIPUR [9710105102]",
+    "lat": 25.3826594,
+    "lon": 82.5941382
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710106902",
+    "school_name": "COMPOSITE SCHOOL BHAKAURA [9710106902]",
+    "lat": 25.3781025,
+    "lon": 82.6118378
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710114302",
+    "school_name": "COMPOSITE SCHOOL BHAGVANPUR [9710114302]",
+    "lat": 25.3598259,
+    "lon": 82.5934316
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710118502",
+    "school_name": "COMPOSITE SCHOOL CHAKDHARNI [9710118502]",
+    "lat": 25.371696,
+    "lon": 82.4851081
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710105903",
+    "school_name": "COMPOSITE SCHOOL CHAURI [9710105903]",
+    "lat": 25.3746875,
+    "lon": 82.6393295
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710123603",
+    "school_name": "COMPOSITE SCHOOL DURASI [9710123603]",
+    "lat": 25.3106126,
+    "lon": 82.6860815
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710111902",
+    "school_name": "COMPOSITE SCHOOL HARICHANDANPUR [9710111902]",
+    "lat": 25.3819091,
+    "lon": 82.6656541
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710116002",
+    "school_name": "COMPOSITE SCHOOL HARIYANV [9710116002]",
+    "lat": 25.3685005,
+    "lon": 82.5514217
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710113702",
+    "school_name": "COMPOSITE SCHOOL GIRIYA [9710113702]",
+    "lat": 25.3186159,
+    "lon": 82.5987328
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710124402",
+    "school_name": "COMPOSITE SCHOOL GOVINDPUR [9710124402]",
+    "lat": 25.3106231,
+    "lon": 82.6859503
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710121302",
+    "school_name": "COMPOSITE SCHOOL DALAPUR [9710121302]",
+    "lat": 25.3048189,
+    "lon": 82.6498633
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710124902",
+    "school_name": "COMPOSITE SCHOOL CHATANIPUR [9710124902]",
+    "lat": 25.3191572,
+    "lon": 82.6586622
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710109802",
+    "school_name": "COMPOSITE SCHOOL KANDHIYA [9710109802]",
+    "lat": 25.3642023,
+    "lon": 82.6775198
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710114903",
+    "school_name": "COMPOSITE SCHOOL KANTAPUR [9710114903]",
+    "lat": 25.3659061,
+    "lon": 82.6416809
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710123902",
+    "school_name": "COMPOSITE SCHOOL JAGARNATHPUR [9710123902]",
+    "lat": 25.3216781,
+    "lon": 82.6969012
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710115602",
+    "school_name": "COMPOSITE SCHOOL KANSRAYPUR [9710115602]",
+    "lat": 25.3755299,
+    "lon": 82.5766246
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710107303",
+    "school_name": "COMPOSITE SCHOOL MANIKPUR [9710107303]",
+    "lat": 25.380721,
+    "lon": 82.6214999
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710107002",
+    "school_name": "COMPOSITE SCHOOL MADHORAMPUR [9710107002]",
+    "lat": 25.3691545,
+    "lon": 82.6358401
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710121902",
+    "school_name": "COMPOSITE SCHOOL MISIRPUR [9710121902]",
+    "lat": 25.3374079,
+    "lon": 82.562019
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710104102",
+    "school_name": "COMPOSITE SCHOOL KUKRAUTHI [9710104102]",
+    "lat": 25.3942961,
+    "lon": 82.6060246
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710115203",
+    "school_name": "COMPOSITE SCHOOL SARROI [9710115203]",
+    "lat": 25.3627218,
+    "lon": 82.5741191
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710109102",
+    "school_name": "COMPOSITE SCHOOL RAVELI [9710109102]",
+    "lat": 25.3884446,
+    "lon": 82.6563046
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710105902",
+    "school_name": "COMPOSITE SCHOOL ROTAHA [9710105902]",
+    "lat": 25.3750559,
+    "lon": 82.6397936
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710103601",
+    "school_name": "COMPOSITE SCHOOL MARDANPUR [9710103601]",
+    "lat": 25.444158,
+    "lon": 82.5728494
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710120903",
+    "school_name": "COMPOSITE SCHOOL RAMAIPUR [9710120903]",
+    "lat": 25.3208529,
+    "lon": 82.6468066
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710117602",
+    "school_name": "COMPOSITE SCHOOL PIPIRIS [9710117602]",
+    "lat": 25.3899835,
+    "lon": 82.5278846
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710103502",
+    "school_name": "COMPOSITE SCHOOL PARGASPUR [9710103502]",
+    "lat": 25.4364574,
+    "lon": 82.6070125
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710104902",
+    "school_name": "COMPOSITE SCHOOL RAIMALPUR [9710104902]",
+    "lat": 25.4025602,
+    "lon": 82.6019087
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710105202",
+    "school_name": "COMPOSITE SCHOOL SONHAR [9710105202]",
+    "lat": 25.4060197,
+    "lon": 82.6194735
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710124102",
+    "school_name": "COMPOSITE SCHOOL TIKAITPUR [9710124102]",
+    "lat": 25.3356697,
+    "lon": 82.663028
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710112702",
+    "school_name": "COMPOSITE SCHOOL SURHAN [9710112702]",
+    "lat": 25.3358529,
+    "lon": 82.6593152
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710124701",
+    "school_name": "COMPOSITE SCHOOL SAUPUR [9710124701]",
+    "lat": 25.3029406,
+    "lon": 82.6555438
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710121602",
+    "school_name": "COMPOSITE SCHOOL VISAPUR [9710121602]",
+    "lat": 25.3372796,
+    "lon": 82.5815296
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710104201",
+    "school_name": "P S AHAMADPUR FULWARIYA [9710104201]",
+    "lat": 25.3888583,
+    "lon": 82.5988666
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710117501",
+    "school_name": "P S AJAY PUR [9710117501]",
+    "lat": 25.375885,
+    "lon": 82.4967639
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710107501",
+    "school_name": "P S ANEGPUR [9710107501]",
+    "lat": 25.4019196,
+    "lon": 82.6184602
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710100703",
+    "school_name": "COMPOSITE SCHOOL YAKOOBPUR [9710100703]",
+    "lat": 25.4303861,
+    "lon": 82.5504301
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710123502",
+    "school_name": "COMPOSITE SCHOOL VARVAKHAS [9710123502]",
+    "lat": 25.3205155,
+    "lon": 82.6781179
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710125701",
+    "school_name": "P S ARAJI DIBUI [9710125701]",
+    "lat": 25.3886901,
+    "lon": 82.6704532
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710122002",
+    "school_name": "COMPOSITE SCHOOL UCHETHA [9710122002]",
+    "lat": 25.3391688,
+    "lon": 82.5704114
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710122301",
+    "school_name": "P S ARJUNPUR [9710122301]",
+    "lat": 25.3120694,
+    "lon": 82.662353
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710101901",
+    "school_name": "P S ASTI [9710101901]",
+    "lat": 25.43247,
+    "lon": 82.5606555
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710109501",
+    "school_name": "P S ASHOGAPUR [9710109501]",
+    "lat": 25.3740158,
+    "lon": 82.6876366
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710125801",
+    "school_name": "P S ASNAV [9710125801]",
+    "lat": 25.3427852,
+    "lon": 82.542251
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710121701",
+    "school_name": "P S BABHANAUTI  2ND [9710121701]",
+    "lat": 25.3382485,
+    "lon": 82.566823
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710110902",
+    "school_name": "P S BAHARI [9710110902]",
+    "lat": 25.3756498,
+    "lon": 82.6960799
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710114101",
+    "school_name": "P S BHUAJAG [9710114101]",
+    "lat": 25.3514451,
+    "lon": 82.6091097
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710121101",
+    "school_name": "P S BAHUTARA KHURD [9710121101]",
+    "lat": 25.3208245,
+    "lon": 82.6467163
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710114301",
+    "school_name": "P S BHAGVANPUR KANEHARI [9710114301]",
+    "lat": 25.3412918,
+    "lon": 82.6012753
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710119201",
+    "school_name": "P S CHAK HARI BANS P KHURD [9710119201]",
+    "lat": 25.3375164,
+    "lon": 82.5312664
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710126101",
+    "school_name": "P S BHADARMANPUR [9710126101]",
+    "lat": 25.3574096,
+    "lon": 82.6272898
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710109001",
+    "school_name": "P S BARDAHA [9710109001]",
+    "lat": 25.3682728,
+    "lon": 82.6670782
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710108701",
+    "school_name": "P S BARALA [9710108701]",
+    "lat": 25.3671242,
+    "lon": 82.636696
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710119901",
+    "school_name": "P S CHAK HARI BANSPASIYAN KALA [9710119901]",
+    "lat": 25.3355272,
+    "lon": 82.5428403
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710116301",
+    "school_name": "P S CHAUBEYPUR [9710116301]",
+    "lat": 25.3639335,
+    "lon": 82.5731874
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710124801",
+    "school_name": "P S DHANVATIYA [9710124801]",
+    "lat": 25.3286352,
+    "lon": 82.6827341
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710100901",
+    "school_name": "P S DUDVA DHARAMPUR [9710100901]",
+    "lat": 25.4191706,
+    "lon": 82.5011622
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710102401",
+    "school_name": "P S GANGAPUR [9710102401]",
+    "lat": 25.3905454,
+    "lon": 82.5452303
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710108001",
+    "school_name": "P S JAGDISHPUR [9710108001]",
+    "lat": 25.3623609,
+    "lon": 82.6518888
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710113701",
+    "school_name": "P S GIRIYA [9710113701]",
+    "lat": 25.3531116,
+    "lon": 82.6065947
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710124201",
+    "school_name": "P S HADHIBARI [9710124201]",
+    "lat": 25.3650839,
+    "lon": 82.6750885
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710104601",
+    "school_name": "P S JAHIDPUR [9710104601]",
+    "lat": 25.4035748,
+    "lon": 82.5869531
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710115301",
+    "school_name": "P S DULMDASPUR [9710115301]",
+    "lat": 25.3463661,
+    "lon": 82.5661576
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710118801",
+    "school_name": "P S JANGALA [9710118801]",
+    "lat": 25.3154563,
+    "lon": 82.5528741
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710100501",
+    "school_name": "P S EYAYEE [9710100501]",
+    "lat": 25.4319877,
+    "lon": 82.5345679
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710123701",
+    "school_name": "P S GOHILANV [9710123701]",
+    "lat": 25.3078231,
+    "lon": 82.6626061
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710114201",
+    "school_name": "P S JOGIPUR [9710114201]",
+    "lat": 25.3650678,
+    "lon": 82.6103539
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710112201",
+    "school_name": "P S KAPAL DEEH [9710112201]",
+    "lat": 25.3470313,
+    "lon": 82.6534305
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710118101",
+    "school_name": "P S KURAYA [9710118101]",
+    "lat": 25.3940641,
+    "lon": 82.4961699
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710110001",
+    "school_name": "P S LACHACHHAPUR [9710110001]",
+    "lat": 25.3677482,
+    "lon": 82.6667252
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710104701",
+    "school_name": "P S MAHBOOBPUR [9710104701]",
+    "lat": 25.3958624,
+    "lon": 82.5886563
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710119501",
+    "school_name": "P S MARCHVAR [9710119501]",
+    "lat": 25.330964,
+    "lon": 82.5109729
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710111401",
+    "school_name": "P S MAYEE HARDOPATTI. [9710111401]",
+    "lat": 25.380526,
+    "lon": 82.6839513
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710120301",
+    "school_name": "P S MAMHAR [9710120301]",
+    "lat": 25.308333,
+    "lon": 82.6464873
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710125901",
+    "school_name": "P S MAYEE [9710125901]",
+    "lat": 25.3865288,
+    "lon": 82.6795835
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710112801",
+    "school_name": "P S LATHIYA [9710112801]",
+    "lat": 25.3345584,
+    "lon": 82.6407478
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710122201",
+    "school_name": "P S KHETALPUR [9710122201]",
+    "lat": 25.3288753,
+    "lon": 82.5934625
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710119801",
+    "school_name": "P S MALLUPUR [9710119801]",
+    "lat": 25.329108,
+    "lon": 82.5416109
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710111601",
+    "school_name": "P S MAYEE RAJPUTANA [9710111601]",
+    "lat": 25.3840385,
+    "lon": 82.673153
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710125401",
+    "school_name": "P S NAIBAZAR 1 [9710125401]",
+    "lat": 25.42559,
+    "lon": 82.5852087
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710125402",
+    "school_name": "P S NAIBAZAR 2 [9710125402]",
+    "lat": 25.415997,
+    "lon": 82.5876469
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710119301",
+    "school_name": "P S PURE MUDIYA [9710119301]",
+    "lat": 25.3549816,
+    "lon": 82.5417491
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710116401",
+    "school_name": "P S PRAJAPATIPUR [9710116401]",
+    "lat": 25.3635505,
+    "lon": 82.5583151
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710101301",
+    "school_name": "P S PIPRI [9710101301]",
+    "lat": 25.420246,
+    "lon": 82.5623476
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710102101",
+    "school_name": "P S RADEE [9710102101]",
+    "lat": 25.4231697,
+    "lon": 82.5554241
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710108401",
+    "school_name": "P S PURSHOTTAMPUR [9710108401]",
+    "lat": 25.3869572,
+    "lon": 82.6431112
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710100801",
+    "school_name": "P S NEVADAKALA [9710100801]",
+    "lat": 25.4236559,
+    "lon": 82.5025155
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710101701",
+    "school_name": "P S PUREKISHUNSINGH [9710101701]",
+    "lat": 25.4447403,
+    "lon": 82.5581525
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710114801",
+    "school_name": "P S NIDOOR [9710114801]",
+    "lat": 25.3574096,
+    "lon": 82.6272898
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710108301",
+    "school_name": "P S NARPATPUR [9710108301]",
+    "lat": 25.3665429,
+    "lon": 82.6471625
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710114401",
+    "school_name": "P S PALHAYA [9710114401]",
+    "lat": 25.3747503,
+    "lon": 82.627241
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710115501",
+    "school_name": "P S RAGHOPUR [9710115501]",
+    "lat": 25.367906,
+    "lon": 82.6008952
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710110701",
+    "school_name": "P S RAGHUPUR [9710110701]",
+    "lat": 25.3604769,
+    "lon": 82.7028443
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710101001",
+    "school_name": "P.S. NAGUA [9710101001]",
+    "lat": 25.4009474,
+    "lon": 82.5179065
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710120701",
+    "school_name": "P S SARVATKHANI [9710120701]",
+    "lat": 25.3167306,
+    "lon": 82.6389789
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710120001",
+    "school_name": "P S UDHAVAMAFI [9710120001]",
+    "lat": 25.3434924,
+    "lon": 82.5474969
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710112501",
+    "school_name": "P S SAVARPUR [9710112501]",
+    "lat": 25.3493092,
+    "lon": 82.6485897
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710113601",
+    "school_name": "P S VIGHI [9710113601]",
+    "lat": 25.3283658,
+    "lon": 82.6279464
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710107401",
+    "school_name": "P S SAMALKOT [9710107401]",
+    "lat": 25.374533,
+    "lon": 82.6244182
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710122701",
+    "school_name": "P SBABHANAUTI 1ST [9710122701]",
+    "lat": 25.3340897,
+    "lon": 82.5654136
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710101501",
+    "school_name": "P S RAYA [9710101501]",
+    "lat": 25.4228349,
+    "lon": 82.5448794
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710116701",
+    "school_name": "P S RAMRAYPUR [9710116701]",
+    "lat": 25.3817551,
+    "lon": 82.5912735
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710118601",
+    "school_name": "P S SANAKDEEH [9710118601]",
+    "lat": 25.3902767,
+    "lon": 82.4996583
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710127101",
+    "school_name": "PS BARKHANDI [9710127101]",
+    "lat": 25.3676162,
+    "lon": 82.5295755
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710122501",
+    "school_name": "PS BHADHAUNA [9710122501]",
+    "lat": 25.3413848,
+    "lon": 82.6022004
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710106603",
+    "school_name": "PS CHAK BHUIDHAR [9710106603]",
+    "lat": 25.3732485,
+    "lon": 82.6461019
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710111102",
+    "school_name": "PS CHANDAPUR [9710111102]",
+    "lat": 25.3747059,
+    "lon": 82.5025155
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710103201",
+    "school_name": "PS CHAKSHERVA [9710103201]",
+    "lat": 25.4369829,
+    "lon": 82.5863318
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710107706",
+    "school_name": "PS CHAURI NIDOOR PATTI [9710107706]",
+    "lat": 25.3869572,
+    "lon": 82.6431112
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710105401",
+    "school_name": "PS CHHITAUNA [9710105401]",
+    "lat": 25.4060449,
+    "lon": 82.6266182
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710122801",
+    "school_name": "PS BHALA [9710122801]",
+    "lat": 25.337138,
+    "lon": 82.6113672
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710117803",
+    "school_name": "PS CHAKBASUHI [9710117803]",
+    "lat": 25.3924105,
+    "lon": 82.4744295
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710113002",
+    "school_name": "PS BHAGAUTIDASPUR 2 [9710113002]",
+    "lat": 25.3184273,
+    "lon": 82.5991545
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710112403",
+    "school_name": "PS CHANDIGAHANA [9710112403]",
+    "lat": 25.341841,
+    "lon": 82.6655227
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710109603",
+    "school_name": "PS DHANAPUR [9710109603]",
+    "lat": 25.3629481,
+    "lon": 82.687725
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710102901",
+    "school_name": "PS DOMANPUR [9710102901]",
+    "lat": 25.4317944,
+    "lon": 82.5937419
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710119101",
+    "school_name": "PS JHINGURPUR [9710119101]",
+    "lat": 25.3396518,
+    "lon": 82.5526017
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710106201",
+    "school_name": "PS KOLHAN [9710106201]",
+    "lat": 25.375184,
+    "lon": 82.6374807
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710109901",
+    "school_name": "PS JOLHAPUR [9710109901]",
+    "lat": 25.3630536,
+    "lon": 82.6805771
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710115002",
+    "school_name": "PS DOMANPUR (PALHAIYA) [9710115002]",
+    "lat": 25.3570335,
+    "lon": 82.6209688
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710112802",
+    "school_name": "PS LATHIYA CHAUHAN BASTI [9710112802]",
+    "lat": 25.3581616,
+    "lon": 82.6562772
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710113902",
+    "school_name": "PS DUBAHA [9710113902]",
+    "lat": 25.3574538,
+    "lon": 82.6420983
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710123301",
+    "school_name": "PS LEELADHARPUR [9710123301]",
+    "lat": 25.3312239,
+    "lon": 82.5673254
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710120801",
+    "school_name": "PS GODAPAR [9710120801]",
+    "lat": 25.3226553,
+    "lon": 82.6228068
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710102502",
+    "school_name": "PS FATTUPUR [9710102502]",
+    "lat": 25.4053149,
+    "lon": 82.5469717
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710115902",
+    "school_name": "PS JAIRAMPUR [9710115902]",
+    "lat": 25.362297,
+    "lon": 82.5630004
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710117709",
+    "school_name": "PS MOOSI DAGDAUA [9710117709]",
+    "lat": 25.3761231,
+    "lon": 82.5436938
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710117702",
+    "school_name": "PS MOOSI  [9710117702]",
+    "lat": 25.3732055,
+    "lon": 82.5341992
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710113203",
+    "school_name": "PS TARAPUR [9710113203]",
+    "lat": 25.3216015,
+    "lon": 82.6025844
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710101402",
+    "school_name": "PS UMARI   [9710101402]",
+    "lat": 25.4571332,
+    "lon": 82.5674417
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710126803",
+    "school_name": "PS SULTANAPUR [9710126803]",
+    "lat": 25.3696204,
+    "lon": 82.5545966
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710103801",
+    "school_name": "PS RAGHUNATHPUR [9710103801]",
+    "lat": 25.4132968,
+    "lon": 82.5958275
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710103001",
+    "school_name": "PS SIKHARI [9710103001]",
+    "lat": 25.431753,
+    "lon": 82.6023015
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710112703",
+    "school_name": "PS SURHAN MAURY BASTI [9710112703]",
+    "lat": 25.3176602,
+    "lon": 82.6637031
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710105601",
+    "school_name": "PS SEVAPUR [9710105601]",
+    "lat": 25.4060197,
+    "lon": 82.6194735
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710109301",
+    "school_name": "PS RAMDEVPATTI [9710109301]",
+    "lat": 25.393764,
+    "lon": 82.6597807
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710109701",
+    "school_name": "PS SONBARSA [9710109701]",
+    "lat": 25.3154825,
+    "lon": 82.601369
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710102801",
+    "school_name": "PS SARAYA [9710102801]",
+    "lat": 25.3916207,
+    "lon": 82.5529062
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710117001",
+    "school_name": "PS VISHUNPUR [9710117001]",
+    "lat": 25.3529593,
+    "lon": 82.5863349
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710117901",
+    "school_name": "PS VEERAPATTI [9710117901]",
+    "lat": 25.3923893,
+    "lon": 82.4904441
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710107502",
+    "school_name": "U P S ANEGPUR [9710107502]",
+    "lat": 25.3852663,
+    "lon": 82.6420066
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710114305",
+    "school_name": "U P S BHAGVANPUR KANEHARI [9710114305]",
+    "lat": 25.3427371,
+    "lon": 82.6035306
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710121104",
+    "school_name": "U P S BAHUTARA KHURD [9710121104]",
+    "lat": 25.3169221,
+    "lon": 82.6386477
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710122702",
+    "school_name": "UPS BABHANAUTI [9710122702]",
+    "lat": 25.3349582,
+    "lon": 82.5631545
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710101502",
+    "school_name": "UP S RAYA [9710101502]",
+    "lat": 25.4204428,
+    "lon": 82.5353994
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710108003",
+    "school_name": "UP S JAGDISHPUR [9710108003]",
+    "lat": 25.3721524,
+    "lon": 82.6562772
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710125403",
+    "school_name": "UPS  NAIBAZAR [9710125403]",
+    "lat": 25.4094732,
+    "lon": 82.5856911
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710117502",
+    "school_name": "UPS AJAYPUR [9710117502]",
+    "lat": 25.3654982,
+    "lon": 82.4879664
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710109006",
+    "school_name": "U P S BARDAHA [9710109006]",
+    "lat": 25.3685737,
+    "lon": 82.6657282
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710119702",
+    "school_name": "U P S SANVAIYA [9710119702]",
+    "lat": 25.3392275,
+    "lon": 82.5214586
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710101902",
+    "school_name": "UPS ASTI [9710101902]",
+    "lat": 25.4329899,
+    "lon": 82.5626852
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710114102",
+    "school_name": "UPS BHUAJAG [9710114102]",
+    "lat": 25.3486965,
+    "lon": 82.617068
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710114202",
+    "school_name": "UPS JAOGIPUR [9710114202]",
+    "lat": 25.3437265,
+    "lon": 82.60326
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710102501",
+    "school_name": "UPS FATTUPUR [9710102501]",
+    "lat": 25.4041444,
+    "lon": 82.5397918
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710101601",
+    "school_name": "UPS KANYA TULSICHAK [9710101601]",
+    "lat": 25.4472667,
+    "lon": 82.5564196
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710118902",
+    "school_name": "UPS RAJAEEPUR [9710118902]",
+    "lat": 25.3136356,
+    "lon": 82.5613574
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514901",
+    "school_name": "COMPOSITE SCHOOL  ARAI [9710514901]",
+    "lat": 25.2669818,
+    "lon": 82.2406586
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710122901",
+    "school_name": "UPS KANYA  DATTIPUR [9710122901]",
+    "lat": 25.3184273,
+    "lon": 82.5991545
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710111402",
+    "school_name": "UPS MAYEE HARDOPATI [9710111402]",
+    "lat": 25.3896638,
+    "lon": 82.6866894
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710508601",
+    "school_name": "COMPOSITE SCHOOL  KEDARPUR [9710508601]",
+    "lat": 25.2590987,
+    "lon": 82.3703197
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710101403",
+    "school_name": "UPS UMARI [9710101403]",
+    "lat": 25.4529689,
+    "lon": 82.54952
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710110702",
+    "school_name": "UPS RAGHUPUR [9710110702]",
+    "lat": 25.3665855,
+    "lon": 82.7072294
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710516203",
+    "school_name": "COMPOSITE SCHOOL  KUDIKALA [9710516203]",
+    "lat": 25.2155617,
+    "lon": 82.2112352
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710511502",
+    "school_name": "COMPOSITE SCHOOL ARTA [9710511502]",
+    "lat": 25.2684669,
+    "lon": 82.3376124
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710508202",
+    "school_name": "COMPOSITE SCHOOL BERAS PUR. [9710508202]",
+    "lat": 25.2643579,
+    "lon": 82.3743563
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710517502",
+    "school_name": "COMPOSITE SCHOOL AMILAUR [9710517502]",
+    "lat": 25.2579533,
+    "lon": 82.4238517
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710510102",
+    "school_name": "COMPOSITE SCHOOL CHANDAPUR [9710510102]",
+    "lat": 25.2926227,
+    "lon": 82.3521398
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710503902",
+    "school_name": "COMPOSITE SCHOOL BHAGWANPUR [9710503902]",
+    "lat": 25.324783,
+    "lon": 82.4162875
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514104",
+    "school_name": "COMPOSITE SCHOOL BARIPUR [9710514104]",
+    "lat": 25.2815736,
+    "lon": 82.2800114
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710502402",
+    "school_name": "COMPOSITE SCHOOL BADAGAON [9710502402]",
+    "lat": 25.3335116,
+    "lon": 82.3778293
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710513702",
+    "school_name": "COMPOSITE SCHOOL BASAHI [9710513702]",
+    "lat": 25.3120775,
+    "lon": 82.3243283
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710500902",
+    "school_name": "COMPOSITE SCHOOL BANAUDHA (BARAIPUR) [9710500902]",
+    "lat": 25.350399,
+    "lon": 82.3424299
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710516702",
+    "school_name": "COMPOSITE SCHOOL BHABHAURI [9710516702]",
+    "lat": 25.1923666,
+    "lon": 82.2367679
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710502001",
+    "school_name": "COMPOSITE SCHOOL BHARATPUR [9710502001]",
+    "lat": 25.341738,
+    "lon": 82.3765712
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710517302",
+    "school_name": "COMPOSITE SCHOOL CHHECHHUA [9710517302]",
+    "lat": 25.2080151,
+    "lon": 82.2754725
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710503002",
+    "school_name": "COMPOSITE SCHOOL GANDHI [9710503002]",
+    "lat": 25.316539,
+    "lon": 82.4032009
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514202",
+    "school_name": "COMPOSITE SCHOOL GOLKHARA [9710514202]",
+    "lat": 25.295017,
+    "lon": 82.2921022
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710517002",
+    "school_name": "COMPOSITE SCHOOL GAJADHAR PUR [9710517002]",
+    "lat": 25.1852763,
+    "lon": 82.2515785
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710515402",
+    "school_name": "COMPOSITE SCHOOL DUGANA [9710515402]",
+    "lat": 25.2361067,
+    "lon": 82.2127967
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710511702",
+    "school_name": "COMPOSITE SCHOOL GOPALAPUR [9710511702]",
+    "lat": 25.2696747,
+    "lon": 82.3111677
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710511802",
+    "school_name": "COMPOSITE SCHOOL GARH KALINJAR [9710511802]",
+    "lat": 25.269569,
+    "lon": 82.311182
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710509306",
+    "school_name": "COMPOSITE SCHOOL DARVANSI [9710509306]",
+    "lat": 25.304489,
+    "lon": 82.3538351
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710519102",
+    "school_name": "COMPOSITE SCHOOL DEEGH TALVA [9710519102]",
+    "lat": 25.233639,
+    "lon": 82.2242431
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710504402",
+    "school_name": "COMPOSITE SCHOOL GULAURI [9710504402]",
+    "lat": 25.262019,
+    "lon": 82.4137468
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710509502",
+    "school_name": "COMPOSITE SCHOOL GODHANA [9710509502]",
+    "lat": 25.3277668,
+    "lon": 82.352728
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710508404",
+    "school_name": "COMPOSITE SCHOOL JAGAPUR [9710508404]",
+    "lat": 25.2755341,
+    "lon": 82.3704462
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710513902",
+    "school_name": "COMPOSITE SCHOOL MADANPUR [9710513902]",
+    "lat": 25.2883023,
+    "lon": 82.3291601
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514702",
+    "school_name": "COMPOSITE SCHOOL KEVTAHI [9710514702]",
+    "lat": 25.2876108,
+    "lon": 82.2771696
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710519501",
+    "school_name": "COMPOSITE SCHOOL KALATULSI [9710519501]",
+    "lat": 25.1848661,
+    "lon": 82.2515908
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710518102",
+    "school_name": "COMPOSITE SCHOOL KOIRAUNA [9710518102]",
+    "lat": 25.2911538,
+    "lon": 82.3097457
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710501602",
+    "school_name": "COMPOSITE SCHOOL KANCHANPUR [9710501602]",
+    "lat": 25.3503315,
+    "lon": 82.375081
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710515605",
+    "school_name": "COMPOSITE SCHOOL ITAHRA [9710515605]",
+    "lat": 25.2191561,
+    "lon": 82.2220313
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710502102",
+    "school_name": "COMPOSITE SCHOOL KALNUA [9710502102]",
+    "lat": 25.3286786,
+    "lon": 82.3802753
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710515102",
+    "school_name": "COMPOSITE SCHOOL KHEMAPUR [9710515102]",
+    "lat": 25.2512364,
+    "lon": 82.2292961
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710516902",
+    "school_name": "COMPOSITE SCHOOL KALIK MAVAYA [9710516902]",
+    "lat": 25.2000266,
+    "lon": 82.2492282
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710500202",
+    "school_name": "COMPOSITE SCHOOL KHARAGPUR [9710500202]",
+    "lat": 25.3129446,
+    "lon": 82.3051373
+  },
+  {
+    "district": "BHADOHI",
+    "block": "BHADOHI",
+    "school_id": "9710118702",
+    "school_name": "UP S KHEMHAYEEPUR [9710118702]",
+    "lat": 25.3495413,
+    "lon": 82.5428865
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710510802",
+    "school_name": "COMPOSITE SCHOOL NAGARDAH [9710510802]",
+    "lat": 25.2540513,
+    "lon": 82.3182266
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710502904",
+    "school_name": "COMPOSITE SCHOOL SAGARRAIPUR [9710502904]",
+    "lat": 25.3343818,
+    "lon": 82.3976353
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710505206",
+    "school_name": "COMPOSITE SCHOOL SUJATPUR [9710505206]",
+    "lat": 25.2758945,
+    "lon": 82.3999706
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710512502",
+    "school_name": "COMPOSITE SCHOOL SEMRADH [9710512502]",
+    "lat": 25.2403784,
+    "lon": 82.3325941
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710502902",
+    "school_name": "COMPOSITE SCHOOL SEEKHA PUR [9710502902]",
+    "lat": 25.3353361,
+    "lon": 82.4094158
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710513502",
+    "school_name": "COMPOSITE SCHOOL TRIBHUVANPUR [9710513502]",
+    "lat": 25.3250504,
+    "lon": 82.3741746
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710500406",
+    "school_name": "COMPOSITE SCHOOL SUDHAVAI [9710500406]",
+    "lat": 25.3336179,
+    "lon": 82.3548522
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710511401",
+    "school_name": "COMPOSITE SCHOOL TULSIPATTI [9710511401]",
+    "lat": 25.2726309,
+    "lon": 82.3454205
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710509105",
+    "school_name": "COMPOSITE SCHOOL SONEPUR (YADAV BASTI) [9710509105]",
+    "lat": 25.2590468,
+    "lon": 82.3356905
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710504002",
+    "school_name": "COMPOSITE SCHOOL TILANGA [9710504002]",
+    "lat": 25.2725097,
+    "lon": 82.4096964
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710520701",
+    "school_name": "COMPOSITE SCHOOL SITAMARHI [9710520701]",
+    "lat": 25.2674516,
+    "lon": 82.2717388
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710500404",
+    "school_name": "COMPOSITE SCHOOL VAHDANAGAR [9710500404]",
+    "lat": 25.3154691,
+    "lon": 82.352235
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710505602",
+    "school_name": "COMPOSITE SCHOOL VIHROJPUR [9710505602]",
+    "lat": 25.26951,
+    "lon": 82.3951586
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710516201",
+    "school_name": "P S  KUDI 1 [9710516201]",
+    "lat": 25.2142425,
+    "lon": 82.2169852
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710511301",
+    "school_name": "P S  DASHARAM PATTI [9710511301]",
+    "lat": 25.2752843,
+    "lon": 82.33722
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710515301",
+    "school_name": "P S  CHAKIYA [9710515301]",
+    "lat": 25.2609747,
+    "lon": 82.2398286
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710501802",
+    "school_name": "COMPSOITE SCHOOL KALAPUR [9710501802]",
+    "lat": 25.3395944,
+    "lon": 82.3565474
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710505204",
+    "school_name": "P S BAKUNTH PATTI [9710505204]",
+    "lat": 25.2805786,
+    "lon": 82.4039953
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710502301",
+    "school_name": "P S BALIPUR [9710502301]",
+    "lat": 25.3188284,
+    "lon": 82.3748525
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710512001",
+    "school_name": "P S BADARI [9710512001]",
+    "lat": 25.2492217,
+    "lon": 82.3599376
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710512901",
+    "school_name": "P S BHIKHIPUR [9710512901]",
+    "lat": 25.296793,
+    "lon": 82.3240055
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710504601",
+    "school_name": "P S AMILAUR [9710504601]",
+    "lat": 25.2539598,
+    "lon": 82.4208064
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710515201",
+    "school_name": "P S BANKAT [9710515201]",
+    "lat": 25.2730204,
+    "lon": 82.2518011
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710519701",
+    "school_name": "P S BHAGAT PATTI [9710519701]",
+    "lat": 25.2989699,
+    "lon": 82.3751915
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710518902",
+    "school_name": "P S BASGOTIMAVAIYA [9710518902]",
+    "lat": 25.2058264,
+    "lon": 82.2337114
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710517801",
+    "school_name": "P S CHERAPUR [9710517801]",
+    "lat": 25.2930702,
+    "lon": 82.3752142
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514803",
+    "school_name": "P S DEEGH UPARVAR [9710514803]",
+    "lat": 25.2389258,
+    "lon": 82.2401639
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710505901",
+    "school_name": "P S CHHATAMI [9710505901]",
+    "lat": 25.2922553,
+    "lon": 82.3960998
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710519801",
+    "school_name": "P S CHAUKHADI [9710519801]",
+    "lat": 25.3340592,
+    "lon": 82.3846811
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710509301",
+    "school_name": "P S DARVANSI 1 [9710509301]",
+    "lat": 25.2947241,
+    "lon": 82.3429849
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710516802",
+    "school_name": "P S DHANTULSI 2 [9710516802]",
+    "lat": 25.2082215,
+    "lon": 82.2239331
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710503301",
+    "school_name": "P S CHAK MANDHATA [9710503301]",
+    "lat": 25.3169542,
+    "lon": 82.4192247
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710512301",
+    "school_name": "P S GOPALPUR [9710512301]",
+    "lat": 25.2533806,
+    "lon": 82.3691704
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710512201",
+    "school_name": "P S DANIPATTI [9710512201]",
+    "lat": 25.2537621,
+    "lon": 82.3623106
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710507001",
+    "school_name": "P S GHANSHYAMPUR [9710507001]",
+    "lat": 25.2804524,
+    "lon": 82.3882196
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710517601",
+    "school_name": "P S DHANAPUR [9710517601]",
+    "lat": 25.2774204,
+    "lon": 82.3975844
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710516801",
+    "school_name": "P S DHANTULSI 1 [9710516801]",
+    "lat": 25.1944995,
+    "lon": 82.2376055
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710502702",
+    "school_name": "P S JANGIGANJ 2 [9710502702]",
+    "lat": 25.3067482,
+    "lon": 82.3747629
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710502701",
+    "school_name": "P S JANGIGANJ 1 [9710502701]",
+    "lat": 25.3050695,
+    "lon": 82.3721409
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710503701",
+    "school_name": "P S JANGAL PUR [9710503701]",
+    "lat": 25.3133143,
+    "lon": 82.3891759
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710503501",
+    "school_name": "P S KHANAPUR [9710503501]",
+    "lat": 25.3281332,
+    "lon": 82.4053504
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710513401",
+    "school_name": "P S KOIRAUNA 1 [9710513401]",
+    "lat": 25.2902776,
+    "lon": 82.3121644
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514804",
+    "school_name": "P S KATRA [9710514804]",
+    "lat": 25.2511579,
+    "lon": 82.2288573
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710509101",
+    "school_name": "P S INARGANV [9710509101]",
+    "lat": 25.2500961,
+    "lon": 82.3412894
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514301",
+    "school_name": "P S KURHAVA [9710514301]",
+    "lat": 25.2788892,
+    "lon": 82.2863332
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710500601",
+    "school_name": "P S KURMAICHA [9710500601]",
+    "lat": 25.3358982,
+    "lon": 82.32385
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710511901",
+    "school_name": "P S IBRAHIMPUR [9710511901]",
+    "lat": 25.2320408,
+    "lon": 82.3480711
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710518201",
+    "school_name": "P S JHARIHAG PUR [9710518201]",
+    "lat": 25.2718147,
+    "lon": 82.2496718
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710506501",
+    "school_name": "P S KAULA PUR [9710506501]",
+    "lat": 25.2916222,
+    "lon": 82.4105492
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710501701",
+    "school_name": "P S PARASURAM PUR [9710501701]",
+    "lat": 25.3427163,
+    "lon": 82.3714227
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514501",
+    "school_name": "P S NAREPAR [9710514501]",
+    "lat": 25.2887444,
+    "lon": 82.2644565
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710516501",
+    "school_name": "P S SHERPUR [9710516501]",
+    "lat": 25.2023798,
+    "lon": 82.2210891
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710515901",
+    "school_name": "P S MAVAYA THANSINGH. [9710515901]",
+    "lat": 25.1951396,
+    "lon": 82.2055171
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710502201",
+    "school_name": "P S SARAY JAGDISH [9710502201]",
+    "lat": 25.2968252,
+    "lon": 82.3766594
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710515607",
+    "school_name": "P S MANNI ITAHARA [9710515607]",
+    "lat": 25.2292872,
+    "lon": 82.2222306
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710509801",
+    "school_name": "P S SEVAK PATTI [9710509801]",
+    "lat": 25.289678,
+    "lon": 82.3521398
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710517701",
+    "school_name": "P S PURA KANOON GOYAN [9710517701]",
+    "lat": 25.2910862,
+    "lon": 82.3900512
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710500101",
+    "school_name": "P S NAVDHAN [9710500101]",
+    "lat": 25.3233922,
+    "lon": 82.3280631
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710511001",
+    "school_name": "P S SHERPUR PINDARA [9710511001]",
+    "lat": 25.2846078,
+    "lon": 82.3324722
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710512401",
+    "school_name": "P S PURVA [9710512401]",
+    "lat": 25.2309034,
+    "lon": 82.3409446
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710509601",
+    "school_name": "P S SADASHIV PATTI [9710509601]",
+    "lat": 25.292273,
+    "lon": 82.3356193
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710500801",
+    "school_name": "P S UNJMUGARAHA [9710500801]",
+    "lat": 25.3204367,
+    "lon": 82.3196487
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710511101",
+    "school_name": "P S VERVAN PAHAD PUR. [9710511101]",
+    "lat": 25.2681555,
+    "lon": 82.3224902
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710508001",
+    "school_name": "P S SONAICHA [9710508001]",
+    "lat": 25.2834355,
+    "lon": 82.3609051
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710516301",
+    "school_name": "PS BHATGAVA [9710516301]",
+    "lat": 25.2215775,
+    "lon": 82.2088451
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710505001",
+    "school_name": "PS ANAPUR [9710505001]",
+    "lat": 25.2833434,
+    "lon": 82.4148014
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710507702",
+    "school_name": "P S VARI 2 [9710507702]",
+    "lat": 25.2708362,
+    "lon": 82.3650226
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710501002",
+    "school_name": "PS BELAHUA [9710501002]",
+    "lat": 25.353912,
+    "lon": 82.3558693
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710516404",
+    "school_name": "PS BAHPURA [9710516404]",
+    "lat": 25.202019,
+    "lon": 82.2151683
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710507701",
+    "school_name": "P S VARI 1 [9710507701]",
+    "lat": 25.2720027,
+    "lon": 82.3618709
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710503601",
+    "school_name": "P S TULAPUR ROHI [9710503601]",
+    "lat": 25.3267483,
+    "lon": 82.4070444
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514601",
+    "school_name": "P SMAJHGANV [9710514601]",
+    "lat": 25.2967223,
+    "lon": 82.2979892
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710508701",
+    "school_name": "P S VIRNAI [9710508701]",
+    "lat": 25.2888034,
+    "lon": 82.3779029
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710507202",
+    "school_name": "PS KISHUNDEVPUR [9710507202]",
+    "lat": 25.299066,
+    "lon": 82.3852516
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710503102",
+    "school_name": "PS KHORABIR [9710503102]",
+    "lat": 25.3210427,
+    "lon": 82.4056056
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710509401",
+    "school_name": "PS MAILAUNA [9710509401]",
+    "lat": 25.3112901,
+    "lon": 82.3572254
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710521201",
+    "school_name": "PS DAURIYAHI [9710521201]",
+    "lat": 25.3140183,
+    "lon": 82.36207
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710515701",
+    "school_name": "PS KUDIKHURD [9710515701]",
+    "lat": 25.2115735,
+    "lon": 82.2129939
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710513201",
+    "school_name": "PS BHAVAPUR [9710513201]",
+    "lat": 25.2969483,
+    "lon": 82.3154617
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710501401",
+    "school_name": "PS BICHHIYA  [9710501401]",
+    "lat": 25.3360337,
+    "lon": 82.3446803
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514401",
+    "school_name": "PS FULVARIYA [9710514401]",
+    "lat": 25.2745023,
+    "lon": 82.3080494
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710520601",
+    "school_name": "PS DULHIKAWARI [9710520601]",
+    "lat": 25.2962982,
+    "lon": 82.31918
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514801",
+    "school_name": "PS DEEGH  [9710514801]",
+    "lat": 25.2419359,
+    "lon": 82.2435079
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710517902",
+    "school_name": "PS GANGAPUR TALIYA [9710517902]",
+    "lat": 25.2627013,
+    "lon": 82.3501055
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710512603",
+    "school_name": "PS MAHMADPUR YADAV BASTI [9710512603]",
+    "lat": 25.2474124,
+    "lon": 82.3351708
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710500501",
+    "school_name": "PS MANGAPATTI [9710500501]",
+    "lat": 25.3225234,
+    "lon": 82.3476012
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514508",
+    "school_name": "PS NAREPAR SHUKLAN BASTI [9710514508]",
+    "lat": 25.2880138,
+    "lon": 82.2696004
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710501302",
+    "school_name": "PS SEENKI CHAURA [9710501302]",
+    "lat": 25.3417553,
+    "lon": 82.3321333
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710509402",
+    "school_name": "PS MAILAUNA (MUSLIM BASTI) [9710509402]",
+    "lat": 25.3052796,
+    "lon": 82.3690903
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710520001",
+    "school_name": "PS PICHHVAIRYA BANKAT [9710520001]",
+    "lat": 25.3362931,
+    "lon": 82.3484425
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710519001",
+    "school_name": "PS MARSADA [9710519001]",
+    "lat": 25.2706928,
+    "lon": 82.3409503
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710511302",
+    "school_name": "U P S  DASHARAM PATTI [9710511302]",
+    "lat": 25.2719871,
+    "lon": 82.3304373
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710521001",
+    "school_name": "PS RAJAPUR [9710521001]",
+    "lat": 25.3230545,
+    "lon": 82.3051641
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710500108",
+    "school_name": "PS NAVDHAN BAHCHARIYAN [9710500108]",
+    "lat": 25.3142828,
+    "lon": 82.3361396
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710501101",
+    "school_name": "PS PURNAGARI [9710501101]",
+    "lat": 25.3564907,
+    "lon": 82.3437286
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710510401",
+    "school_name": "PS OJHAPUR [9710510401]",
+    "lat": 25.270598,
+    "lon": 82.3178874
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710520201",
+    "school_name": "PS VARI INARAPAR [9710520201]",
+    "lat": 25.2557955,
+    "lon": 82.3589205
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710507703",
+    "school_name": "U P S BAIRI [9710507703]",
+    "lat": 25.2668509,
+    "lon": 82.3611922
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710509102",
+    "school_name": "U P S INARGANV [9710509102]",
+    "lat": 25.2543344,
+    "lon": 82.3522408
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710508702",
+    "school_name": "U P S BHAGATPATTI [9710508702]",
+    "lat": 25.2910492,
+    "lon": 82.3717321
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514808",
+    "school_name": "U P S DEEGH [9710514808]",
+    "lat": 25.246626,
+    "lon": 82.2189418
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710505902",
+    "school_name": "U P S CHHATAMI [9710505902]",
+    "lat": 25.2922721,
+    "lon": 82.3954828
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710512302",
+    "school_name": "U P S GOPALPUR [9710512302]",
+    "lat": 25.2476867,
+    "lon": 82.3611399
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710509303",
+    "school_name": "U P S K  DARVANSI [9710509303]",
+    "lat": 25.3026208,
+    "lon": 82.3432944
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710512902",
+    "school_name": "U P S BHIKHIPUR [9710512902]",
+    "lat": 25.2962542,
+    "lon": 82.3190076
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710500602",
+    "school_name": "U P S KURMAICHA [9710500602]",
+    "lat": 25.3408013,
+    "lon": 82.3202519
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514805",
+    "school_name": "U P S KATRA [9710514805]",
+    "lat": 25.2537133,
+    "lon": 82.23397
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710503302",
+    "school_name": "U P S CHAK MANDHATA [9710503302]",
+    "lat": 25.3037288,
+    "lon": 82.4246589
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710506502",
+    "school_name": "U P S KAULA PUR [9710506502]",
+    "lat": 25.2910428,
+    "lon": 82.4100421
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710501403",
+    "school_name": "UP S  BICHHIYA [9710501403]",
+    "lat": 25.3402333,
+    "lon": 82.3398283
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710511102",
+    "school_name": "U P S VERVAN PAHAD PUR. [9710511102]",
+    "lat": 25.2674236,
+    "lon": 82.3134774
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710514602",
+    "school_name": "U P SMAJHGANV [9710514602]",
+    "lat": 25.3013357,
+    "lon": 82.2980969
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710512002",
+    "school_name": "UPS BADARI [9710512002]",
+    "lat": 25.2398784,
+    "lon": 82.3620338
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710500105",
+    "school_name": "UP S NAVDHAN [9710500105]",
+    "lat": 25.3283558,
+    "lon": 82.3385765
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710513404",
+    "school_name": "UPS KHEDAUPUR ( PAYASIPUR) [9710513404]",
+    "lat": 25.2831064,
+    "lon": 82.3117085
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710511902",
+    "school_name": "UP S IBRAHIMPUR [9710511902]",
+    "lat": 25.2314629,
+    "lon": 82.3653616
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710505002",
+    "school_name": "UPS ANAPUR [9710505002]",
+    "lat": 25.2805308,
+    "lon": 82.4090734
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710515202",
+    "school_name": "UP S BANKAT [9710515202]",
+    "lat": 25.2718147,
+    "lon": 82.2496718
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710517901",
+    "school_name": "UPS GANGAPUR TALIYA [9710517901]",
+    "lat": 25.2557955,
+    "lon": 82.3589205
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710516403",
+    "school_name": "UPS BAHPURA [9710516403]",
+    "lat": 25.2135423,
+    "lon": 82.2194458
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710503503",
+    "school_name": "UP S KHANAPUR [9710503503]",
+    "lat": 25.3206511,
+    "lon": 82.3887477
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710515602",
+    "school_name": "UPS KONIYA [9710515602]",
+    "lat": 25.2136269,
+    "lon": 82.2163867
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710502706",
+    "school_name": "UPS KULMANPUR [9710502706]",
+    "lat": 25.3041406,
+    "lon": 82.3755304
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710520801",
+    "school_name": "UPS LAKHANPUR BHADRAON [9710520801]",
+    "lat": 25.2060096,
+    "lon": 82.2266933
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710501303",
+    "school_name": "UPS SEENKICHAURA [9710501303]",
+    "lat": 25.3416113,
+    "lon": 82.3315649
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710500803",
+    "school_name": "UPS UNJMUGRAHA [9710500803]",
+    "lat": 25.3219484,
+    "lon": 82.3233976
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710512402",
+    "school_name": "UPS PURVA [9710512402]",
+    "lat": 25.232475,
+    "lon": 82.3439183
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710508002",
+    "school_name": "UPS SONAICHA [9710508002]",
+    "lat": 25.2812219,
+    "lon": 82.3616405
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710216702",
+    "school_name": "COMPOSITE SCHOOL  ANARIPUR [9710216702]",
+    "lat": 25.313947,
+    "lon": 82.4359574
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710516502",
+    "school_name": "UPS SHERPUR [9710516502]",
+    "lat": 25.2018868,
+    "lon": 82.2207152
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710218501",
+    "school_name": "COMPOSITE SCHOOL  BADAVAPUR [9710218501]",
+    "lat": 25.315157,
+    "lon": 82.4561482
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710509602",
+    "school_name": "UPS SADASHIVPATTI [9710509602]",
+    "lat": 25.292496,
+    "lon": 82.3349681
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710221507",
+    "school_name": "ADARSH COMPOSITE SCHOOL  GYANPUR [9710221507]",
+    "lat": 25.3435062,
+    "lon": 82.4731733
+  },
+  {
+    "district": "BHADOHI",
+    "block": "DEEGH",
+    "school_id": "9710507501",
+    "school_name": "UPS PRYAGDASPUR [9710507501]",
+    "lat": 25.297794,
+    "lon": 82.3951859
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710207002",
+    "school_name": "COMPOSITE SCHOOL  BAYAVN [9710207002]",
+    "lat": 25.3889054,
+    "lon": 82.354907
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710214003",
+    "school_name": "COMPOSITE SCHOOL  CHAK SUNDER [9710214003]",
+    "lat": 25.3430767,
+    "lon": 82.4264267
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710209803",
+    "school_name": "COMPOSITE SCHOOL  DASHRATHPUR PALVARPUR [9710209803]",
+    "lat": 25.3870136,
+    "lon": 82.4471469
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710214302",
+    "school_name": "COMPOSITE SCHOOL  DUHIYA [9710214302]",
+    "lat": 25.3282184,
+    "lon": 82.4214822
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710207702",
+    "school_name": "COMPOSITE SCHOOL  HINCHHANPUR [9710207702]",
+    "lat": 25.3435256,
+    "lon": 82.4187808
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710210602",
+    "school_name": "COMPOSITE SCHOOL  BHAGVAS [9710210602]",
+    "lat": 25.3748714,
+    "lon": 82.4463135
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710209202",
+    "school_name": "COMPOSITE SCHOOL  CHHATRASHAHPUR [9710209202]",
+    "lat": 25.3666,
+    "lon": 82.4464901
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710207502",
+    "school_name": "COMPOSITE SCHOOL  CHAKSAHAB [9710207502]",
+    "lat": 25.3381678,
+    "lon": 82.4062798
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710205702",
+    "school_name": "COMPOSITE SCHOOL  KALIPUR [9710205702]",
+    "lat": 25.3551734,
+    "lon": 82.356747
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710218602",
+    "school_name": "COMPOSITE SCHOOL  JAUHARPUR [9710218602]",
+    "lat": 25.2863896,
+    "lon": 82.4470568
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710216502",
+    "school_name": "COMPOSITE SCHOOL  IBRAHIMPUR [9710216502]",
+    "lat": 25.31611,
+    "lon": 82.4507337
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710214602",
+    "school_name": "COMPOSITE SCHOOL  KASHIRAMPUR [9710214602]",
+    "lat": 25.3299944,
+    "lon": 82.450747
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710208303",
+    "school_name": "COMPOSITE SCHOOL  KUSAULI [9710208303]",
+    "lat": 25.3874378,
+    "lon": 82.3988043
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710204501",
+    "school_name": "COMPOSITE SCHOOL  KUBIHARDOPATTI [9710204501]",
+    "lat": 25.3545608,
+    "lon": 82.3164475
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710213102",
+    "school_name": "COMPOSITE SCHOOL  MILKI [9710213102]",
+    "lat": 25.3330335,
+    "lon": 82.4561106
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710204402",
+    "school_name": "COMPOSITE SCHOOL  MUGARI [9710204402]",
+    "lat": 25.3495532,
+    "lon": 82.3216187
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710210803",
+    "school_name": "COMPOSITE SCHOOL  PURE GAREDIYA [9710210803]",
+    "lat": 25.3987011,
+    "lon": 82.4688084
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710208903",
+    "school_name": "COMPOSITE SCHOOL  PALI BIND BASTI [9710208903]",
+    "lat": 25.3919382,
+    "lon": 82.4316449
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710205602",
+    "school_name": "COMPOSITE SCHOOL  RAMAIPUR [9710205602]",
+    "lat": 25.3598586,
+    "lon": 82.3639164
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710208502",
+    "school_name": "COMPOSITE SCHOOL  NAUVAPUR [9710208502]",
+    "lat": 25.3796946,
+    "lon": 82.3917975
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710220502",
+    "school_name": "COMPOSITE SCHOOL  RAM KA PURA [9710220502]",
+    "lat": 25.3162985,
+    "lon": 82.4832288
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710217902",
+    "school_name": "COMPOSITE SCHOOL  SARAI RAJPUTANI [9710217902]",
+    "lat": 25.3021597,
+    "lon": 82.4712237
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710217802",
+    "school_name": "COMPOSITE SCHOOL  SARAI MISRANI [9710217802]",
+    "lat": 25.3092627,
+    "lon": 82.4679986
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710215902",
+    "school_name": "COMPOSITE SCHOOL  VADAKHAS [9710215902]",
+    "lat": 25.3174695,
+    "lon": 82.4317965
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710209404",
+    "school_name": "COMPOSITE SCHOOL  VARI [9710209404]",
+    "lat": 25.4016038,
+    "lon": 82.441543
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710208102",
+    "school_name": "COMPOSITE SCHOOL  VARIPARVA [9710208102]",
+    "lat": 25.3695836,
+    "lon": 82.3896626
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710207604",
+    "school_name": "COMPOSITE SCHOOL BANPURVA [9710207604]",
+    "lat": 25.3577752,
+    "lon": 82.4274285
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710211802",
+    "school_name": "COMPOSITE SCHOOL BHUSAULA [9710211802]",
+    "lat": 25.3589665,
+    "lon": 82.4815766
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710211103",
+    "school_name": "COMPOSITE SCHOOL CHAKSIKHARI [9710211103]",
+    "lat": 25.3800444,
+    "lon": 82.4726501
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710221901",
+    "school_name": "COMPOSITE SCHOOL  VISHWANATHPUR [9710221901]",
+    "lat": 25.3524916,
+    "lon": 82.337452
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710203902",
+    "school_name": "COMPOSITE SCHOOL CHAURAKALA [9710203902]",
+    "lat": 25.3516005,
+    "lon": 82.3319489
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710216002",
+    "school_name": "COMPOSITE SCHOOL CHITAIPUR [9710216002]",
+    "lat": 25.3224925,
+    "lon": 82.433707
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710219902",
+    "school_name": "COMPOSITE SCHOOL BHUDKI [9710219902]",
+    "lat": 25.3383341,
+    "lon": 82.4889981
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710219602",
+    "school_name": "COMPOSITE SCHOOL BHIRIURA [9710219602]",
+    "lat": 25.3800756,
+    "lon": 82.4277071
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710223502",
+    "school_name": "COMPOSITE SCHOOL CHAHARPUR KATHAUTA [9710223502]",
+    "lat": 25.2954677,
+    "lon": 82.435835
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710209801",
+    "school_name": "COMPOSITE SCHOOL DASHRATHPUR [9710209801]",
+    "lat": 25.3912808,
+    "lon": 82.3381017
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710215702",
+    "school_name": "COMPOSITE SCHOOL DHANAPUR [9710215702]",
+    "lat": 25.3017271,
+    "lon": 82.4149822
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710203302",
+    "school_name": "COMPOSITE SCHOOL HARIHARPUR BAIDA [9710203302]",
+    "lat": 25.3080917,
+    "lon": 82.4319499
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710221516",
+    "school_name": "COMPOSITE SCHOOL GYANPUR [9710221516]",
+    "lat": 25.3343079,
+    "lon": 82.4682105
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710208602",
+    "school_name": "COMPOSITE SCHOOL GHATAMPUR [9710208602]",
+    "lat": 25.3670794,
+    "lon": 82.4349428
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710208402",
+    "school_name": "COMPOSITE SCHOOL GANESHRAYPUR [9710208402]",
+    "lat": 25.3875436,
+    "lon": 82.4155134
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710214802",
+    "school_name": "COMPOSITE SCHOOL GYANPUR DEHAT [9710214802]",
+    "lat": 25.3355804,
+    "lon": 82.4594681
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710215002",
+    "school_name": "COMPOSITE SCHOOL GHIRDHARPUR [9710215002]",
+    "lat": 25.314438,
+    "lon": 82.4624107
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710223702",
+    "school_name": "COMPOSITE SCHOOL HARIHARPUR SANI [9710223702]",
+    "lat": 25.3615832,
+    "lon": 82.338628
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710210302",
+    "school_name": "COMPOSITE SCHOOL KASHIYAPUR [9710210302]",
+    "lat": 25.3989592,
+    "lon": 82.4350824
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710212303",
+    "school_name": "COMPOSITE SCHOOL KESHAVPUR [9710212303]",
+    "lat": 25.3539117,
+    "lon": 82.4629211
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710212902",
+    "school_name": "COMPOSITE SCHOOL JORAI [9710212902]",
+    "lat": 25.34922,
+    "lon": 82.4717417
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710208002",
+    "school_name": "COMPOSITE SCHOOL KARI GAVN [9710208002]",
+    "lat": 25.3630856,
+    "lon": 82.3929165
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710219302",
+    "school_name": "COMPOSITE SCHOOL SARIPUR [9710219302]",
+    "lat": 25.2911494,
+    "lon": 82.4737526
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710206102",
+    "school_name": "COMPOSITE SCHOOL RAGHURAMPUR [9710206102]",
+    "lat": 25.3681074,
+    "lon": 82.3741299
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710204901",
+    "school_name": "COMPOSITE SCHOOL ROHI [9710204901]",
+    "lat": 25.3882637,
+    "lon": 82.3229732
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710207102",
+    "school_name": "COMPOSITE SCHOOL NATHAIPUR [9710207102]",
+    "lat": 25.3630856,
+    "lon": 82.3929165
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710208901",
+    "school_name": "COMPOSITE SCHOOL PALI [9710208901]",
+    "lat": 25.3780243,
+    "lon": 82.4307552
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710210702",
+    "school_name": "KANYA U P S KAVAL [9710210702]",
+    "lat": 25.3927371,
+    "lon": 82.4786013
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710223602",
+    "school_name": "P S AINACHH [9710223602]",
+    "lat": 25.3747291,
+    "lon": 82.3645981
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710219701",
+    "school_name": "P S BHAGVANPUR [9710219701]",
+    "lat": 25.3201593,
+    "lon": 82.4874301
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710220001",
+    "school_name": "P S BANKAT CHHANAURA [9710220001]",
+    "lat": 25.3508469,
+    "lon": 82.488908
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710212402",
+    "school_name": "COMPOSITE SCHOOL RAIPUR [9710212402]",
+    "lat": 25.3496183,
+    "lon": 82.4389226
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710214401",
+    "school_name": "P S BHAV SINGHPUR [9710214401]",
+    "lat": 25.3097896,
+    "lon": 82.4351577
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710214102",
+    "school_name": "COMPOSITE SCHOOL SINGHPUR [9710214102]",
+    "lat": 25.3212422,
+    "lon": 82.4575047
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710211603",
+    "school_name": "P S CHAKKALOOTI [9710211603]",
+    "lat": 25.386353,
+    "lon": 82.4527665
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710221401",
+    "school_name": "P S CHAKAVA [9710221401]",
+    "lat": 25.3142795,
+    "lon": 82.4869512
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710211401",
+    "school_name": "P S CHAK KISHUNDAS [9710211401]",
+    "lat": 25.372631,
+    "lon": 82.4630922
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710211104",
+    "school_name": "P S CHAKMANSINGH [9710211104]",
+    "lat": 25.3882159,
+    "lon": 82.4736052
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710208201",
+    "school_name": "P S BHIDIURA [9710208201]",
+    "lat": 25.344273,
+    "lon": 82.4795804
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710213001",
+    "school_name": "P S CHAKTODAR [9710213001]",
+    "lat": 25.3411117,
+    "lon": 82.4654716
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710219401",
+    "school_name": "P S DAYARAM DEHARIYA [9710219401]",
+    "lat": 25.2788562,
+    "lon": 82.4781524
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710208801",
+    "school_name": "P S BHOPAT PATTI [9710208801]",
+    "lat": 25.3679673,
+    "lon": 82.4212718
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710203701",
+    "school_name": "P S CHAKSARNATH [9710203701]",
+    "lat": 25.3649555,
+    "lon": 82.3392247
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710210201",
+    "school_name": "P S GHORAHA [9710210201]",
+    "lat": 25.3861446,
+    "lon": 82.4528864
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710215401",
+    "school_name": "P S GAHARPUR [9710215401]",
+    "lat": 25.2989259,
+    "lon": 82.4243202
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710217301",
+    "school_name": "P S GERAI [9710217301]",
+    "lat": 25.2855286,
+    "lon": 82.4189687
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710221602",
+    "school_name": "P S GOPIGANJ 1 [9710221602]",
+    "lat": 25.2876138,
+    "lon": 82.4282678
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710221515",
+    "school_name": "P S GYANPUR 2 [9710221515]",
+    "lat": 25.3280369,
+    "lon": 82.4679986
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710212904",
+    "school_name": "P S JORAI II [9710212904]",
+    "lat": 25.3565962,
+    "lon": 82.4578433
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710206201",
+    "school_name": "P S JEEYANPUR [9710206201]",
+    "lat": 25.3752776,
+    "lon": 82.3760346
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710218101",
+    "school_name": "P S JAKHAV [9710218101]",
+    "lat": 25.2944041,
+    "lon": 82.4483859
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710221101",
+    "school_name": "P S KANSAPUR [9710221101]",
+    "lat": 25.3424465,
+    "lon": 82.4906734
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710215801",
+    "school_name": "P S HOLPUR [9710215801]",
+    "lat": 25.3069698,
+    "lon": 82.398952
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710216901",
+    "school_name": "P S JOGINKA [9710216901]",
+    "lat": 25.2925617,
+    "lon": 82.4250978
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710216201",
+    "school_name": "P S JAGAPUR [9710216201]",
+    "lat": 25.3187235,
+    "lon": 82.4508858
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710210901",
+    "school_name": "P S JAISINGHPUR [9710210901]",
+    "lat": 25.4037038,
+    "lon": 82.4689136
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710221607",
+    "school_name": "P S KALI MAHAL GOPIGANJ [9710221607]",
+    "lat": 25.2810406,
+    "lon": 82.4363002
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710207601",
+    "school_name": "P S KASIDAHA 1 [9710207601]",
+    "lat": 25.3677593,
+    "lon": 82.4193285
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710207606",
+    "school_name": "P S KASIDAHA 2 [9710207606]",
+    "lat": 25.3712162,
+    "lon": 82.3982696
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710220901",
+    "school_name": "P S KASTOORIPUR [9710220901]",
+    "lat": 25.3540694,
+    "lon": 82.5092815
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710206501",
+    "school_name": "P S MEENAPUR [9710206501]",
+    "lat": 25.3886831,
+    "lon": 82.3610179
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710217401",
+    "school_name": "P S MADANPUR [9710217401]",
+    "lat": 25.3020322,
+    "lon": 82.4131422
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710211201",
+    "school_name": "P S NANDAPUR [9710211201]",
+    "lat": 25.3627974,
+    "lon": 82.4639366
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710212101",
+    "school_name": "P S LAKHANO [9710212101]",
+    "lat": 25.3427631,
+    "lon": 82.4556731
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710212301",
+    "school_name": "P S KESHAVPUR [9710212301]",
+    "lat": 25.3502211,
+    "lon": 82.4483636
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710223501",
+    "school_name": "P S KATHAUTA [9710223501]",
+    "lat": 25.2938244,
+    "lon": 82.4253363
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710210701",
+    "school_name": "P S KAVAL [9710210701]",
+    "lat": 25.3807807,
+    "lon": 82.4673025
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710218901",
+    "school_name": "P S LOHRAKHAS [9710218901]",
+    "lat": 25.2839918,
+    "lon": 82.4651195
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710207103",
+    "school_name": "P S NATHAIPUR II D A B [9710207103]",
+    "lat": 25.3397411,
+    "lon": 82.3872128
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710203101",
+    "school_name": "P S PILKHUNA [9710203101]",
+    "lat": 25.3685215,
+    "lon": 82.3395939
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710210003",
+    "school_name": "P S PAKARI KHURD 2 [9710210003]",
+    "lat": 25.4089836,
+    "lon": 82.439662
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710216101",
+    "school_name": "P S PURE BAHURIYA [9710216101]",
+    "lat": 25.309581,
+    "lon": 82.4310938
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710217001",
+    "school_name": "P S PURE JHAMMAN [9710217001]",
+    "lat": 25.2810121,
+    "lon": 82.4195782
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710220801",
+    "school_name": "P S SAMHAI [9710220801]",
+    "lat": 25.3552711,
+    "lon": 82.5087308
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710205201",
+    "school_name": "P S ROHI [9710205201]",
+    "lat": 25.3951425,
+    "lon": 82.3255432
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710206301",
+    "school_name": "P S SARIPUR 1 [9710206301]",
+    "lat": 25.3443468,
+    "lon": 82.42483
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710218701",
+    "school_name": "P S PURE TIKA [9710218701]",
+    "lat": 25.2873861,
+    "lon": 82.4361736
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710215501",
+    "school_name": "P S SONAKHARI [9710215501]",
+    "lat": 25.2937963,
+    "lon": 82.4356583
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710207201",
+    "school_name": "P S PUREBAHURIYA 2 [9710207201]",
+    "lat": 25.3489553,
+    "lon": 82.4023012
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710212801",
+    "school_name": "P S SHIVRAMPUR [9710212801]",
+    "lat": 25.3586594,
+    "lon": 82.4493835
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710207401",
+    "school_name": "P S SANSARAPUR [9710207401]",
+    "lat": 25.3451737,
+    "lon": 82.4216603
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710219001",
+    "school_name": "P S PUREDEEVAN [9710219001]",
+    "lat": 25.2895471,
+    "lon": 82.4526878
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710211901",
+    "school_name": "P S SAMHAI RAJPUTANI [9710211901]",
+    "lat": 25.3647091,
+    "lon": 82.5197359
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710204601",
+    "school_name": "P S SOVARI [9710204601]",
+    "lat": 25.361746,
+    "lon": 82.3155128
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710203501",
+    "school_name": "P S SRIKANTPUR [9710203501]",
+    "lat": 25.3851974,
+    "lon": 82.327724
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710220808",
+    "school_name": "PS  LAXMANPATTI MAURYA BASTI [9710220808]",
+    "lat": 25.3505003,
+    "lon": 82.4783971
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710221528",
+    "school_name": "PS BADADIH CHHOTA DIH GYANPUR [9710221528]",
+    "lat": 25.32579,
+    "lon": 82.4658983
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710209501",
+    "school_name": "PS GALHAYA [9710209501]",
+    "lat": 25.3936628,
+    "lon": 82.4520741
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710222101",
+    "school_name": "PS CHAKHAR HETGIRI [9710222101]",
+    "lat": 25.3987128,
+    "lon": 82.4537807
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710216301",
+    "school_name": "P S THANIPUR [9710216301]",
+    "lat": 25.3013403,
+    "lon": 82.4354963
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710211702",
+    "school_name": "PS CHAK GANESHA [9710211702]",
+    "lat": 25.3921353,
+    "lon": 82.4776118
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710209302",
+    "school_name": "PS DULAHIPUR [9710209302]",
+    "lat": 25.3607666,
+    "lon": 82.440242
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710213201",
+    "school_name": "PS DEVAJITPUR [9710213201]",
+    "lat": 25.3339524,
+    "lon": 82.4541193
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710223401",
+    "school_name": "P S TINBARVA [9710223401]",
+    "lat": 25.3807949,
+    "lon": 82.4564018
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710221002",
+    "school_name": "PS GHARAV [9710221002]",
+    "lat": 25.3478568,
+    "lon": 82.4965343
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710213701",
+    "school_name": "P S UMARIYA [9710213701]",
+    "lat": 25.3357423,
+    "lon": 82.4400014
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710223801",
+    "school_name": "PS GHOORIPUR HANUMAN MANDIR [9710223801]",
+    "lat": 25.2976478,
+    "lon": 82.4425807
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710204905",
+    "school_name": "PS ROHI SUKLAN BASTI [9710204905]",
+    "lat": 25.3815803,
+    "lon": 82.3312632
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710204904",
+    "school_name": "PS MOHANPUR ROHI [9710204904]",
+    "lat": 25.361746,
+    "lon": 82.3155128
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710206601",
+    "school_name": "PS KANTIRAMPUR [9710206601]",
+    "lat": 25.3871378,
+    "lon": 82.3662373
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710214902",
+    "school_name": "PS GIRDHARPUR 2 [9710214902]",
+    "lat": 25.3231663,
+    "lon": 82.4612376
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710210001",
+    "school_name": "PS PAKRI KHURD 1 [9710210001]",
+    "lat": 25.4123154,
+    "lon": 82.4426521
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710214901",
+    "school_name": "PS GIRDHARPUR 1 [9710214901]",
+    "lat": 25.3655707,
+    "lon": 82.4937243
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710221104",
+    "school_name": "PS KANSAPUR 2 [9710221104]",
+    "lat": 25.3383674,
+    "lon": 82.488785
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710223901",
+    "school_name": "PS SARAI DIHWA [9710223901]",
+    "lat": 25.3074589,
+    "lon": 82.4690953
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710210101",
+    "school_name": "PS PAKARIKALA BARDAR BASTI [9710210101]",
+    "lat": 25.4121726,
+    "lon": 82.4427178
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710207608",
+    "school_name": "PS KASIDAHA (HARIJAN BASTI) [9710207608]",
+    "lat": 25.3665783,
+    "lon": 82.4201382
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710223701",
+    "school_name": "PS HARIHARPUR SANI [9710223701]",
+    "lat": 25.3649555,
+    "lon": 82.3392247
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710219801",
+    "school_name": "PS SRIPUR [9710219801]",
+    "lat": 25.3323965,
+    "lon": 82.4990727
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710220601",
+    "school_name": "PS TEJIKAPURA [9710220601]",
+    "lat": 25.3224668,
+    "lon": 82.4790994
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710209405",
+    "school_name": "PS VARI NAYAPURVA [9710209405]",
+    "lat": 25.377906,
+    "lon": 82.4377309
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710215502",
+    "school_name": "U P S SONAKHARI [9710215502]",
+    "lat": 25.3002564,
+    "lon": 82.4287231
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710203103",
+    "school_name": "U P S PILKHUNA [9710203103]",
+    "lat": 25.3685215,
+    "lon": 82.3395939
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710221102",
+    "school_name": "U P S KANSAPUR [9710221102]",
+    "lat": 25.3406438,
+    "lon": 82.4912155
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710213702",
+    "school_name": "U P S K  UMARIYA [9710213702]",
+    "lat": 25.3334329,
+    "lon": 82.4401169
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710218103",
+    "school_name": "U P S JAKHAV [9710218103]",
+    "lat": 25.2981066,
+    "lon": 82.4514108
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710220802",
+    "school_name": "U P S  LAXMAN PATTI [9710220802]",
+    "lat": 25.3542481,
+    "lon": 82.5055603
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710206304",
+    "school_name": "U P S DAYARAM DEHARIYA [9710206304]",
+    "lat": 25.2788562,
+    "lon": 82.4781524
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710221402",
+    "school_name": "U P S CHAKAVA [9710221402]",
+    "lat": 25.3250818,
+    "lon": 82.4822135
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710212104",
+    "school_name": "U P S LAKHNO [9710212104]",
+    "lat": 25.3427243,
+    "lon": 82.4474467
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710207603",
+    "school_name": "UP S KASIDAHA [9710207603]",
+    "lat": 25.3660885,
+    "lon": 82.4181344
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710210002",
+    "school_name": "UPS  PAKARI KHURD [9710210002]",
+    "lat": 25.4084092,
+    "lon": 82.4375156
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710208204",
+    "school_name": "UPS BHIDIURA [9710208204]",
+    "lat": 25.3318694,
+    "lon": 82.4844446
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710218902",
+    "school_name": "UPS LOHRAKHAS [9710218902]",
+    "lat": 25.276537,
+    "lon": 82.4615671
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710210202",
+    "school_name": "UPS GHORAHA [9710210202]",
+    "lat": 25.4103414,
+    "lon": 82.4327671
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710211105",
+    "school_name": "UPS NANDAPUR [9710211105]",
+    "lat": 25.373447,
+    "lon": 82.4703407
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710217002",
+    "school_name": "UPS PURE JHAMMAN [9710217002]",
+    "lat": 25.279398,
+    "lon": 82.4224365
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710216202",
+    "school_name": "UPS JAGAPUR [9710216202]",
+    "lat": 25.3180321,
+    "lon": 82.4448157
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710217402",
+    "school_name": "UPS MADANPUR [9710217402]",
+    "lat": 25.301664,
+    "lon": 82.4131422
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710218801",
+    "school_name": "UPS PURE GULAB [9710218801]",
+    "lat": 25.2903981,
+    "lon": 82.4354157
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710204602",
+    "school_name": "UPS SOVARI [9710204602]",
+    "lat": 25.364873,
+    "lon": 82.315129
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710206202",
+    "school_name": "UPS JEEYANPUR [9710206202]",
+    "lat": 25.3786657,
+    "lon": 82.3789278
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710207402",
+    "school_name": "UPS SANSARAPUR [9710207402]",
+    "lat": 25.3460189,
+    "lon": 82.4094035
+  },
+  {
+    "district": "BHADOHI",
+    "block": "GYANPUR",
+    "school_id": "9710203601",
+    "school_name": "UPS VIGHIYA [9710203601]",
+    "lat": 25.3794434,
+    "lon": 82.3366979
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710307203",
+    "school_name": "COMPOSITE SCHOOL ARJUNPUR [9710307203]",
+    "lat": 25.486836,
+    "lon": 82.375066
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710315201",
+    "school_name": "COMPOSITE SCHOOL CHAK DUKHRAN [9710315201]",
+    "lat": 25.4502567,
+    "lon": 82.46187
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710308902",
+    "school_name": "COMPOSITE SCHOOL BELA [9710308902]",
+    "lat": 25.4747755,
+    "lon": 82.4382221
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710308502",
+    "school_name": "COMPOSITE SCHOOL BHATEVARA [9710308502]",
+    "lat": 25.4466291,
+    "lon": 82.3982355
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710312702",
+    "school_name": "COMPOSITE SCHOOL KAURAR [9710312702]",
+    "lat": 25.4597214,
+    "lon": 82.4453581
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710316202",
+    "school_name": "COMPOSITE SCHOOL  LALIPUR [9710316202]",
+    "lat": 25.4608956,
+    "lon": 82.4679986
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710319502",
+    "school_name": "COMPOSITE SCHOOL BARMOHANI [9710319502]",
+    "lat": 25.443857,
+    "lon": 82.4980871
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710320202",
+    "school_name": "COMPOSITE SCHOOL LAGANVARI [9710320202]",
+    "lat": 25.43658,
+    "lon": 82.5197767
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710312602",
+    "school_name": "COMPOSITE SCHOOL GODMA [9710312602]",
+    "lat": 25.4906426,
+    "lon": 82.4522617
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710321602",
+    "school_name": "COMPOSITE SCHOOL MAKANPUR [9710321602]",
+    "lat": 25.4291127,
+    "lon": 82.4820104
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710310102",
+    "school_name": "COMPOSITE SCHOOL CHAKBANVARI [9710310102]",
+    "lat": 25.5048041,
+    "lon": 82.4345459
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710309901",
+    "school_name": "COMPOSITE SCHOOL MARDAN SHAHPUR [9710309901]",
+    "lat": 25.5099167,
+    "lon": 82.4306738
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710317902",
+    "school_name": "COMPOSITE SCHOOL SIYARAHA [9710317902]",
+    "lat": 25.4326414,
+    "lon": 82.4959445
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710321304",
+    "school_name": "P S  MODH STATION [9710321304]",
+    "lat": 25.4329522,
+    "lon": 82.4749177
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710310201",
+    "school_name": "P S ABARNA [9710310201]",
+    "lat": 25.4849558,
+    "lon": 82.4369411
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710310701",
+    "school_name": "K UPS BAHUTA CHAKDAHI [9710310701]",
+    "lat": 25.4897111,
+    "lon": 82.4242938
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710316801",
+    "school_name": "P S  BANAKAT [9710316801]",
+    "lat": 25.4236722,
+    "lon": 82.4628584
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710312802",
+    "school_name": "COMPOSITE SCHOOL SANATHPUR [9710312802]",
+    "lat": 25.4635651,
+    "lon": 82.4573378
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710321104",
+    "school_name": "COMPOSITE SCHOOL SURIYAWAN [9710321104]",
+    "lat": 25.459121,
+    "lon": 82.4192395
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710321305",
+    "school_name": "COMPOSITE SCHOOL MODH BAZAR [9710321305]",
+    "lat": 25.4047069,
+    "lon": 82.4845824
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710311001",
+    "school_name": "P S ABHIYA [9710311001]",
+    "lat": 25.5215592,
+    "lon": 82.3993085
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710307901",
+    "school_name": "P  S BAHRAICHI [9710307901]",
+    "lat": 25.426056,
+    "lon": 82.4344804
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710308401",
+    "school_name": "P S AKAUNI [9710308401]",
+    "lat": 25.449115,
+    "lon": 82.3869283
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710314101",
+    "school_name": "P S BADLI KA PURA [9710314101]",
+    "lat": 25.4388626,
+    "lon": 82.4529224
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710314601",
+    "school_name": "P S BHIKHARIRAMPUR [9710314601]",
+    "lat": 25.443416,
+    "lon": 82.4500565
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710309601",
+    "school_name": "P S HARIHARPUR [9710309601]",
+    "lat": 25.5048991,
+    "lon": 82.4391043
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710310702",
+    "school_name": "P S BAHUTA [9710310702]",
+    "lat": 25.4972071,
+    "lon": 82.4229654
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710316601",
+    "school_name": "P S HARIPATTI [9710316601]",
+    "lat": 25.4281998,
+    "lon": 82.4750301
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710324301",
+    "school_name": "P S BHIMSENPUR [9710324301]",
+    "lat": 25.4793034,
+    "lon": 82.4182233
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710317301",
+    "school_name": "P S CHAKISHUNRAI [9710317301]",
+    "lat": 25.4286532,
+    "lon": 82.4707064
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710306801",
+    "school_name": "P S CHANAURA [9710306801]",
+    "lat": 25.469161,
+    "lon": 82.3746451
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710311901",
+    "school_name": "P S KAIRA [9710311901]",
+    "lat": 25.4827664,
+    "lon": 82.416513
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710314201",
+    "school_name": "P S DANGAHARI [9710314201]",
+    "lat": 25.4247799,
+    "lon": 82.4492427
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710313801",
+    "school_name": "P S CHHAPARIYA [9710313801]",
+    "lat": 25.4608594,
+    "lon": 82.4164038
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710315701",
+    "school_name": "P S DUHIA [9710315701]",
+    "lat": 25.4515226,
+    "lon": 82.483784
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710320401",
+    "school_name": "P S KARIYAVN 1 [9710320401]",
+    "lat": 25.4681854,
+    "lon": 82.4902138
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710320402",
+    "school_name": "P S KARIYAVN 2 [9710320402]",
+    "lat": 25.4665812,
+    "lon": 82.5003218
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710312501",
+    "school_name": "P S KAROR [9710312501]",
+    "lat": 25.480371,
+    "lon": 82.4604767
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710317402",
+    "school_name": "P S KOCHHIYA [9710317402]",
+    "lat": 25.4159759,
+    "lon": 82.4701988
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710319101",
+    "school_name": "P S KOKALMAU [9710319101]",
+    "lat": 25.4561777,
+    "lon": 82.505222
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710324201",
+    "school_name": "P S KUWARPUR [9710324201]",
+    "lat": 25.458654,
+    "lon": 82.4546866
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710312401",
+    "school_name": "P S MANGURA [9710312401]",
+    "lat": 25.4785558,
+    "lon": 82.4534686
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710307301",
+    "school_name": "P S MAHJUDA [9710307301]",
+    "lat": 25.4154718,
+    "lon": 82.4361736
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710315801",
+    "school_name": "P S KASTURIPUR [9710315801]",
+    "lat": 25.444271,
+    "lon": 82.4595359
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710313601",
+    "school_name": "P S MAHUAPUR [9710313601]",
+    "lat": 25.4465744,
+    "lon": 82.4327871
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710307601",
+    "school_name": "P S MAHDEPUR [9710307601]",
+    "lat": 25.4296689,
+    "lon": 82.4117872
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710308301",
+    "school_name": "P S KUSAURA [9710308301]",
+    "lat": 25.4500133,
+    "lon": 82.4086167
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710315401",
+    "school_name": "P S KIRTIPUR [9710315401]",
+    "lat": 25.4537189,
+    "lon": 82.4791922
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710308001",
+    "school_name": "P S SHUKULPUR [9710308001]",
+    "lat": 25.4256989,
+    "lon": 82.4423744
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710321201",
+    "school_name": "P S SITARAM PUR [9710321201]",
+    "lat": 25.4669017,
+    "lon": 82.40313
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710306601",
+    "school_name": "P S PATTIBEJAVAN [9710306601]",
+    "lat": 25.4814516,
+    "lon": 82.3833272
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710317901",
+    "school_name": "P S SIYARAHA 1 [9710317901]",
+    "lat": 25.4324782,
+    "lon": 82.4960162
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710313501",
+    "school_name": "P S SUJANPUR [9710313501]",
+    "lat": 25.4854359,
+    "lon": 82.4691335
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710320901",
+    "school_name": "P S MANIGANJ [9710320901]",
+    "lat": 25.4632893,
+    "lon": 82.4570503
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710312201",
+    "school_name": "P S TULAPUR BAHUDRAN [9710312201]",
+    "lat": 25.4917947,
+    "lon": 82.4026839
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710324401",
+    "school_name": "P S PUREBADAL [9710324401]",
+    "lat": 25.5137439,
+    "lon": 82.437185
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710318701",
+    "school_name": "P S MURFORA [9710318701]",
+    "lat": 25.4367627,
+    "lon": 82.5196079
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710306901",
+    "school_name": "P S SARAIBHAVSINGH [9710306901]",
+    "lat": 25.4692518,
+    "lon": 82.3747031
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710321102",
+    "school_name": "P S SURIYAWAN1 [9710321102]",
+    "lat": 25.4635675,
+    "lon": 82.4169531
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710307501",
+    "school_name": "P S PRATAP SINGH PATTI [9710307501]",
+    "lat": 25.3998784,
+    "lon": 82.4263523
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710321004",
+    "school_name": "PS CHAUGANA [9710321004]",
+    "lat": 25.4880016,
+    "lon": 82.4606365
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710319201",
+    "school_name": "PS BASPARA [9710319201]",
+    "lat": 25.444685,
+    "lon": 82.51101
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710307403",
+    "school_name": "PS BHORI [9710307403]",
+    "lat": 25.4234643,
+    "lon": 82.4270297
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710317001",
+    "school_name": "PS CHAKPARARI [9710317001]",
+    "lat": 25.434138,
+    "lon": 82.4712125
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710311102",
+    "school_name": "PS HARIPUR 2 [9710311102]",
+    "lat": 25.5058292,
+    "lon": 82.3816537
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710317601",
+    "school_name": "PS CHAK KUMARJATI [9710317601]",
+    "lat": 25.3809849,
+    "lon": 82.4688341
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710323101",
+    "school_name": "PS BHAT [9710323101]",
+    "lat": 25.4456673,
+    "lon": 82.4602649
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710349001",
+    "school_name": "PS CHAKBHAWANIDAS [9710349001]",
+    "lat": 25.4420459,
+    "lon": 82.4591974
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710314401",
+    "school_name": "P S VISHNUPUR [9710314401]",
+    "lat": 25.4341896,
+    "lon": 82.4442852
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710321302",
+    "school_name": "P SMODH DEEH [9710321302]",
+    "lat": 25.4069441,
+    "lon": 82.4805494
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710309801",
+    "school_name": "PS CHAKKUSAHI [9710309801]",
+    "lat": 25.4986224,
+    "lon": 82.4405805
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710311101",
+    "school_name": "PS HARIPUR 1 [9710311101]",
+    "lat": 25.5033085,
+    "lon": 82.3854899
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710352101",
+    "school_name": "PS KISHUNAPUR [9710352101]",
+    "lat": 25.4188083,
+    "lon": 82.45693
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710313701",
+    "school_name": "PS MALEPUR [9710313701]",
+    "lat": 25.4581388,
+    "lon": 82.4287231
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710311401",
+    "school_name": "PS NIDIURA [9710311401]",
+    "lat": 25.4983969,
+    "lon": 82.3889064
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710352001",
+    "school_name": "PS PATTI ACHAL SINGH [9710352001]",
+    "lat": 25.4637817,
+    "lon": 82.405445
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710307102",
+    "school_name": "PS KAPOORIPUR [9710307102]",
+    "lat": 25.4567295,
+    "lon": 82.394579
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710313101",
+    "school_name": "PS SINGHPUR [9710313101]",
+    "lat": 25.4587532,
+    "lon": 82.462706
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710317905",
+    "school_name": "PS SIYARAHA NAI BASTI [9710317905]",
+    "lat": 25.42457,
+    "lon": 82.4987939
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710308701",
+    "school_name": "PS KAUWAPUR [9710308701]",
+    "lat": 25.4614287,
+    "lon": 82.400117
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710307704",
+    "school_name": "PS KHARGAPUR [9710307704]",
+    "lat": 25.436254,
+    "lon": 82.421182
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710308801",
+    "school_name": "PS MANAPUR [9710308801]",
+    "lat": 25.4661098,
+    "lon": 82.4242019
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710306701",
+    "school_name": "PS KANTIRAMPUR [9710306701]",
+    "lat": 25.4893168,
+    "lon": 82.3852494
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710315103",
+    "school_name": "PS KOLHUA PANDEYPUR BANPURVA [9710315103]",
+    "lat": 25.4420459,
+    "lon": 82.4591974
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710310202",
+    "school_name": "U P S ABARNA [9710310202]",
+    "lat": 25.4841513,
+    "lon": 82.441871
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710306602",
+    "school_name": "U P S PATTIBEJAVAN [9710306602]",
+    "lat": 25.4676518,
+    "lon": 82.3921363
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710306902",
+    "school_name": "UP S SARAIBHAVSINGH [9710306902]",
+    "lat": 25.4517746,
+    "lon": 82.3697682
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710317403",
+    "school_name": "UP S KOCHHIYA [9710317403]",
+    "lat": 25.4159583,
+    "lon": 82.4702399
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710314602",
+    "school_name": "U P S BHIKHARIRAMPUR [9710314602]",
+    "lat": 25.430857,
+    "lon": 82.4348191
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710307302",
+    "school_name": "U P S MAHJUDA [9710307302]",
+    "lat": 25.4246925,
+    "lon": 82.4151747
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710307001",
+    "school_name": "PS VIHIYAPUR [9710307001]",
+    "lat": 25.4655376,
+    "lon": 82.3943197
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710312003",
+    "school_name": "PS TEZSINGHPUR [9710312003]",
+    "lat": 25.4758692,
+    "lon": 82.4076268
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710317501",
+    "school_name": "PS TAL SUPAILA [9710317501]",
+    "lat": 25.4073336,
+    "lon": 82.4621892
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710322801",
+    "school_name": "PS THATHARA [9710322801]",
+    "lat": 25.4712842,
+    "lon": 82.4449459
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710318001",
+    "school_name": "PS UGAIPUR [9710318001]",
+    "lat": 25.41995,
+    "lon": 82.491572
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710316602",
+    "school_name": "UP S HARIPATTI [9710316602]",
+    "lat": 25.4298399,
+    "lon": 82.4795061
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710313901",
+    "school_name": "UPS CHAKCHANDA [9710313901]",
+    "lat": 25.4400495,
+    "lon": 82.4561506
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710307401",
+    "school_name": "UPS BHORI [9710307401]",
+    "lat": 25.4191264,
+    "lon": 82.4220011
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710321303",
+    "school_name": "UPS MODH [9710321303]",
+    "lat": 25.3962803,
+    "lon": 82.4776887
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710313602",
+    "school_name": "UPS MAHUAPUR [9710313602]",
+    "lat": 25.445192,
+    "lon": 82.4393885
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710308201",
+    "school_name": "UPS DUHIYABHAN [9710308201]",
+    "lat": 25.4205887,
+    "lon": 82.4354963
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710321101",
+    "school_name": "UPS SURIYAWAN [9710321101]",
+    "lat": 25.4602467,
+    "lon": 82.4160017
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710311002",
+    "school_name": "UPS ABHIYA [9710311002]",
+    "lat": 25.5025089,
+    "lon": 82.3919508
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710316802",
+    "school_name": "UPS BANKAT [9710316802]",
+    "lat": 25.4356234,
+    "lon": 82.4636477
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710309602",
+    "school_name": "UPS HARIHARPUR [9710309602]",
+    "lat": 25.4952559,
+    "lon": 82.4350461
+  },
+  {
+    "district": "BHADOHI",
+    "block": "TOWN AREA BHADOHI",
+    "school_id": "9710603303",
+    "school_name": "COMPOSITE SCHOOL MAMDEVPUR [9710603303]",
+    "lat": 25.4170342,
+    "lon": 82.5677797
+  },
+  {
+    "district": "BHADOHI",
+    "block": "SURIYAVAN",
+    "school_id": "9710312502",
+    "school_name": "UPS KAROR [9710312502]",
+    "lat": 25.4608956,
+    "lon": 82.4679986
+  },
+  {
+    "district": "BHADOHI",
+    "block": "TOWN AREA BHADOHI",
+    "school_id": "9710600301",
+    "school_name": "COMPOSITE SCHOOL BHADOHI [9710600301]",
+    "lat": 25.3965326,
+    "lon": 82.5602172
+  },
+  {
+    "district": "BHADOHI",
+    "block": "TOWN AREA BHADOHI",
+    "school_id": "9710600501",
+    "school_name": "P S AYODHYA PURI [9710600501]",
+    "lat": 25.3970905,
+    "lon": 82.551892
+  },
+  {
+    "district": "BHADOHI",
+    "block": "TOWN AREA BHADOHI",
+    "school_id": "9710601901",
+    "school_name": "P S BHADOHI W N 25 [9710601901]",
+    "lat": 25.3942648,
+    "lon": 82.5687936
+  },
+  {
+    "district": "BHADOHI",
+    "block": "TOWN AREA BHADOHI",
+    "school_id": "9710601101",
+    "school_name": "P S KASHIPUR W N 10 [9710601101]",
+    "lat": 25.40267,
+    "lon": 82.5748772
+  },
+  {
+    "district": "BHADOHI",
+    "block": "TOWN AREA BHADOHI",
+    "school_id": "9710600801",
+    "school_name": "P S REVDA PARAS PUR [9710600801]",
+    "lat": 25.3848509,
+    "lon": 82.5804321
+  },
+  {
+    "district": "BHADOHI",
+    "block": "TOWN AREA BHADOHI",
+    "school_id": "9710600701",
+    "school_name": "P S THAKURA [9710600701]",
+    "lat": 25.4005901,
+    "lon": 82.569702
+  },
+  {
+    "district": "BHADOHI",
+    "block": "TOWN AREA BHADOHI",
+    "school_id": "9710600401",
+    "school_name": "P S GHAMHAPUR [9710600401]",
+    "lat": 25.3948279,
+    "lon": 82.5799464
+  },
+  {
+    "district": "BHADOHI",
+    "block": "TOWN AREA BHADOHI",
+    "school_id": "9710600101",
+    "school_name": "P S KUSHIYARA [9710600101]",
+    "lat": 25.3815736,
+    "lon": 82.5637117
+  },
+  {
+    "district": "BHADOHI",
+    "block": "TOWN AREA BHADOHI",
+    "school_id": "9710601301",
+    "school_name": "P S MARYAD PATTI [9710601301]",
+    "lat": 25.4086712,
+    "lon": 82.5698076
+  }
+]

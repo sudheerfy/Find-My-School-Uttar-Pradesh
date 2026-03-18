@@ -213,14 +213,28 @@
         }
 
         /* search input inside panel */
-        .dd-search {
+        .dd-search-wrap {
+            position: relative;
             padding: 0.5rem 0.75rem;
-            border: none;
             border-bottom: 1px solid #e2e8f0;
+            background: #f8fafc;
+        }
+
+        .dd-search-wrap svg.dd-search-icon {
+            position: absolute;
+            left: 0.95rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #94a3b8;
+        }
+
+        .dd-search {
+            padding: 0.1rem 0.1rem 0.1rem 1.6rem;
+            border: none;
             font-family: inherit;
             font-size: 0.82rem;
             color: #1e293b;
-            background: #f8fafc;
+            background: transparent;
             outline: none;
             width: 100%;
         }
@@ -229,7 +243,7 @@
             color: #94a3b8;
         }
 
-        .dd-search:focus {
+        .dd-search-wrap:focus-within {
             background: #fff;
         }
 
@@ -507,8 +521,12 @@
                     </svg>
                 </div>
                 <div class="dd-panel" id="pD">
-                    <input class="dd-search" type="text" placeholder="🔍  Search district..." id="sD"
-                        autocomplete="off" />
+                    <div class="dd-search-wrap">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search dd-search-icon" viewBox="0 0 16 16">
+                            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+                        </svg>
+                        <input class="dd-search" type="text" placeholder="Search district..." id="sD" autocomplete="off" />
+                    </div>
                     <div class="dd-list" id="lD"></div>
                     <div class="dd-no-result" id="nD">No results found</div>
                 </div>
@@ -533,7 +551,12 @@
                     </svg>
                 </div>
                 <div class="dd-panel" id="pB">
-                    <input class="dd-search" type="text" placeholder="🔍  Search block..." id="sB" autocomplete="off" />
+                    <div class="dd-search-wrap">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search dd-search-icon" viewBox="0 0 16 16">
+                            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+                        </svg>
+                        <input class="dd-search" type="text" placeholder="Search block..." id="sB" autocomplete="off" />
+                    </div>
                     <div class="dd-list" id="lB"></div>
                     <div class="dd-no-result" id="nB">No results found</div>
                 </div>
@@ -558,8 +581,12 @@
                     </svg>
                 </div>
                 <div class="dd-panel" id="pS">
-                    <input class="dd-search" type="text" placeholder="🔍  Search school..." id="sS"
-                        autocomplete="off" />
+                    <div class="dd-search-wrap">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search dd-search-icon" viewBox="0 0 16 16">
+                            <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+                        </svg>
+                        <input class="dd-search" type="text" placeholder="Search school..." id="sS" autocomplete="off" />
+                    </div>
                     <div class="dd-list" id="lS"></div>
                     <div class="dd-no-result" id="nN">No results found</div>
                 </div>
@@ -602,29 +629,90 @@
     </div>
 
     <script>
-        /* ── Config ── */
-        const BASE = "https://nbdiup.in/app";
-        const PROXY = "https://corsproxy.io/?url=";
-        const needProxy = () => window.location.origin !== "https://basiceducation.up.gov.in";
+        // District list (maps display label to JSON filename) //
+        const DISTRICTS = [
+            { label: "AGRA", file: "AGRA" },
+            { label: "ALIGARH", file: "ALIGARH" },
+            { label: "AMBEDKAR NAGAR", file: "AMBEDKAR_NAGAR" },
+            { label: "AMETHI", file: "AMETHI" },
+            { label: "AMROHA", file: "AMROHA" },
+            { label: "AURAIYA", file: "AURAIYA" },
+            { label: "AYODHYA", file: "AYODHYA" },
+            { label: "AZAMGARH", file: "AZAMGARH" },
+            { label: "BAGHPAT", file: "BAGHPAT" },
+            { label: "BAHRAICH", file: "BAHRAICH" },
+            { label: "BALLIA", file: "BALLIA" },
+            { label: "BALRAMPUR", file: "BALRAMPUR" },
+            { label: "BANDA", file: "BANDA" },
+            { label: "BARABANKI", file: "BARABANKI" },
+            { label: "BAREILLY", file: "BAREILLY" },
+            { label: "BASTI", file: "BASTI" },
+            { label: "BHADOHI", file: "BHADOHI" },
+            { label: "BIJNOR", file: "BIJNOR" },
+            { label: "BUDAUN", file: "BUDAUN" },
+            { label: "BULANDSHAHR", file: "BULANDSHAHR" },
+            { label: "CHANDAULI", file: "CHANDAULI" },
+            { label: "CHITRAKOOT", file: "CHITRAKOOT" },
+            { label: "DEORIA", file: "DEORIA" },
+            { label: "ETAH", file: "ETAH" },
+            { label: "ETAWAH", file: "ETAWAH" },
+            { label: "FARRUKHABAD", file: "FARRUKHABAD" },
+            { label: "FATEHPUR", file: "FATEHPUR" },
+            { label: "FIROZABAD", file: "FIROZABAD" },
+            { label: "GAUTAM BUDDHA NAGAR", file: "GAUTAM_BUDDHA_NAGAR" },
+            { label: "GHAZIABAD", file: "GHAZIABAD" },
+            { label: "GHAZIPUR", file: "GHAZIPUR" },
+            { label: "GONDA", file: "GONDA" },
+            { label: "GORAKHPUR", file: "GORAKHPUR" },
+            { label: "HAMIRPUR", file: "HAMIRPUR" },
+            { label: "HAPUR", file: "HAPUR" },
+            { label: "HARDOI", file: "HARDOI" },
+            { label: "HATHRAS", file: "HATHRAS" },
+            { label: "JALAUN", file: "JALAUN" },
+            { label: "JAUNPUR", file: "JAUNPUR" },
+            { label: "JHANSI", file: "JHANSI" },
+            { label: "KANNAUJ", file: "KANNAUJ" },
+            { label: "KANPUR DEHAT", file: "KANPUR_DEHAT" },
+            { label: "KANPUR NAGAR", file: "KANPUR_NAGAR" },
+            { label: "KASGANJ", file: "KASGANJ" },
+            { label: "KAUSHAMBI", file: "KAUSHAMBI" },
+            { label: "KHERI", file: "KHERI" },
+            { label: "KUSHI NAGAR", file: "KUSHI_NAGAR" },
+            { label: "LALITPUR", file: "LALITPUR" },
+            { label: "LUCKNOW", file: "LUCKNOW" },
+            { label: "MAHARAJGANJ", file: "MAHARAJGANJ" },
+            { label: "MAHOBA", file: "MAHOBA" },
+            { label: "MAINPURI", file: "MAINPURI" },
+            { label: "MATHURA", file: "MATHURA" },
+            { label: "MAU", file: "MAU" },
+            { label: "MEERUT", file: "MEERUT" },
+            { label: "MIRZAPUR", file: "MIRZAPUR" },
+            { label: "MORADABAD", file: "MORADABAD" },
+            { label: "MUZAFFARNAGAR", file: "MUZAFFARNAGAR" },
+            { label: "PILIBHIT", file: "PILIBHIT" },
+            { label: "PRATAPGARH", file: "PRATAPGARH" },
+            { label: "PRAYAGRAJ", file: "PRAYAGRAJ" },
+            { label: "RAE BARELI", file: "RAE_BARELI" },
+            { label: "RAMPUR", file: "RAMPUR" },
+            { label: "SAHARANPUR", file: "SAHARANPUR" },
+            { label: "SAMBHAL", file: "SAMBHAL" },
+            { label: "SANT KABEER NAGAR", file: "SANT_KABEER_NAGAR" },
+            { label: "SHAHJAHANPUR", file: "SHAHJAHANPUR" },
+            { label: "SHAMLI", file: "SHAMLI" },
+            { label: "SHRAVASTI", file: "SHRAVASTI" },
+            { label: "SIDDHARTH NAGAR", file: "SIDDHARTH_NAGAR" },
+            { label: "SITAPUR", file: "SITAPUR" },
+            { label: "SONBHADRA", file: "SONBHADRA" },
+            { label: "SULTANPUR", file: "SULTANPUR" },
+            { label: "UNNAO", file: "UNNAO" },
+            { label: "VARANASI", file: "VARANASI" }
+        ];
 
-        async function apiFetch(url) {
-            const u = needProxy() ? PROXY + encodeURIComponent(url) : url;
-            const r = await fetch(u);
-            if (!r.ok) throw new Error('HTTP ' + r.status);
-            return r.json();
-        }
+        /* Cache loaded district data */
+        let districtData = null;
+        let currentDistFile = '';
 
-        function getLang() {
-            const p = window.location.pathname.split('/');
-            return (p[1] === 'hi' || p[1] === 'en') ? p[1] : 'en';
-        }
-
-        /* ─────────────────────────────────────────────────────
-           Generic custom searchable dropdown
-           config = { wrapId, triggerId, valueElemId, panelId,
-                      searchId, listId, noResultId, hiddenId,
-                      onSelect(value, label) }
-        ───────────────────────────────────────────────────── */
+        /* Generic custom searchable dropdown */
         function makeDropdown(cfg) {
             const wrap = document.getElementById(cfg.wrapId);
             const trigger = document.getElementById(cfg.triggerId);
@@ -680,9 +768,8 @@
                 if (!wrap.contains(e.target)) close();
             });
 
-            /* Public API */
             return {
-                setOptions(items) {          // items = [{value, label}]
+                setOptions(items) {
                     list.innerHTML = '';
                     items.forEach(item => {
                         const div = document.createElement('div');
@@ -690,7 +777,6 @@
                         div.textContent = item.label;
                         div.dataset.value = item.value;
                         div.addEventListener('click', () => {
-                            // deactivate old
                             list.querySelectorAll('.dd-option').forEach(o => o.classList.remove('active'));
                             div.classList.add('active');
                             selectedValue = item.value;
@@ -706,16 +792,8 @@
                     noRes.style.display = 'none';
                 },
 
-                enable() {
-                    isDisabled = false;
-                    trigger.classList.remove('disabled');
-                },
-
-                disable() {
-                    isDisabled = true;
-                    trigger.classList.add('disabled');
-                    close();
-                },
+                enable() { isDisabled = false; trigger.classList.remove('disabled'); },
+                disable() { isDisabled = true; trigger.classList.add('disabled'); close(); },
 
                 reset(placeholder) {
                     list.innerHTML = '';
@@ -728,32 +806,20 @@
                 },
 
                 setLoading(on) { wrap.classList.toggle('loading', on); if (on) this.disable(); },
-
                 getValue() { return selectedValue; },
                 getLabel() { return selectedLabel; }
             };
         }
 
-        /* Parse HTML options from API into [{value,label}] */
-        function parseOptions(html) {
-            const t = document.createElement('div');
-            t.innerHTML = html;
-            return Array.from(t.querySelectorAll('option'))
-                .filter(o => o.value && o.value !== '0' && o.textContent.trim() !== 'Select')
-                .map(o => ({ value: o.value, label: o.textContent.trim() }));
-        }
-
-        /* ── Badge helpers ── */
+        /* Badge helpers */
         function showBadge(id, count) {
             const el = document.getElementById(id);
             el.textContent = count + ' found';
             el.classList.add('visible');
         }
-        function hideBadge(id) {
-            document.getElementById(id).classList.remove('visible');
-        }
+        function hideBadge(id) { document.getElementById(id).classList.remove('visible'); }
 
-        /* ── UI refs ── */
+        /* UI refs */
         const mainBtn = document.getElementById('mainBtn');
         const clearBtn = document.getElementById('clearBtn');
         const errBox = document.getElementById('errBox');
@@ -775,19 +841,20 @@
             clearErr();
             resBox.style.display = 'none';
             sLat = sLon = null;
+            districtData = null;
+            currentDistFile = '';
             mainBtn.disabled = true;
-            /* re-enable district after reset */
             ddD.enable();
             loadDistricts();
         }
 
         clearBtn.addEventListener('click', clearAll);
 
-        /* ── Create dropdowns ── */
+        /* Create dropdowns */
         const ddD = makeDropdown({
             wrapId: 'wD', triggerId: 'tD', valueElemId: 'vD',
             panelId: 'pD', searchId: 'sD', listId: 'lD', noResultId: 'nD', hiddenId: 'valD',
-            onSelect(val, label) {
+            onSelect(val) {
                 clearErr(); resBox.style.display = 'none'; sLat = sLon = null;
                 ddB.reset('Select Block'); ddS.reset('Select School');
                 hideBadge('cntB'); hideBadge('cntS');
@@ -799,7 +866,7 @@
         const ddB = makeDropdown({
             wrapId: 'wB', triggerId: 'tB', valueElemId: 'vB',
             panelId: 'pB', searchId: 'sB', listId: 'lB', noResultId: 'nB', hiddenId: 'valB',
-            onSelect(val, label) {
+            onSelect(val) {
                 clearErr(); resBox.style.display = 'none'; sLat = sLon = null;
                 ddS.reset('Select School'); hideBadge('cntS');
                 mainBtn.disabled = true;
@@ -813,75 +880,71 @@
             onSelect() { mainBtn.disabled = false; }
         });
 
-        /* ── Load Districts ── */
-        async function loadDistricts() {
-            ddD.setLoading(true);
+        /* Load Districts */
+        function loadDistricts() {
+            ddD.setOptions(DISTRICTS.map(d => ({ value: d.file, label: d.label })));
+            ddD.enable();
+        }
+
+        /* Load Blocks: fetch district JSON (flat array), extract unique block names */
+        async function loadBlocks(distFile) {
+            ddB.setLoading(true);
             try {
-                const d = await apiFetch(`${BASE}/api/map/getDropdown?languageType=${getLang()}&action=1&id=0`);
-                const items = parseOptions(d.EncRes);
-                ddD.setOptions(items);
-            } catch {
-                const list = ["AGRA", "ALIGARH", "AMBEDKAR NAGAR", "AMETHI", "AMROHA", "AURAIYA", "AYODHYA", "AZAMGARH", "BAGHPAT", "BAHRAICH", "BALLIA", "BALRAMPUR", "BANDA", "BARABANKI", "BAREILLY", "BASTI", "BHADOHI", "BIJNOR", "BUDAUN", "BULANDSHAHR", "CHANDAULI", "CHITRAKOOT", "DEORIA", "ETAH", "ETAWAH", "FARRUKHABAD", "FATEHPUR", "FIROZABAD", "GAUTAM BUDDHA NAGAR", "GHAZIABAD", "GHAZIPUR", "GONDA", "GORAKHPUR", "HAMIRPUR", "HAPUR", "HARDOI", "HATHRAS", "JALAUN", "JAUNPUR", "JHANSI", "KANNAUJ", "KANPUR DEHAT", "KANPUR NAGAR", "KASGANJ", "KAUSHAMBI", "KHERI", "KUSHI NAGAR", "LALITPUR", "LUCKNOW", "MAHARAJGANJ", "MAHOBA", "MAINPURI", "MATHURA", "MAU", "MEERUT", "MIRZAPUR", "MORADABAD", "MUZAFFARNAGAR", "PILIBHIT", "PRATAPGARH", "PRAYAGRAJ", "RAE BARELI", "RAMPUR", "SAHARANPUR", "SAMBHAL", "SANT KABEER NAGAR", "SHAHJAHANPUR", "SHAMLI", "SHRAVASTI", "SIDDHARTH NAGAR", "SITAPUR", "SONBHADRA", "SULTANPUR", "UNNAO", "VARANASI"];
-                ddD.setOptions(list.map(d => ({ value: d, label: d })));
+                const res = await fetch('data/' + distFile + '.json');
+                if (!res.ok) throw new Error('HTTP ' + res.status);
+                districtData = await res.json();  // flat array of school objects
+                currentDistFile = distFile;
+                // Get unique blocks, excluding falsy/empty values
+                const blocks = [...new Set(districtData.map(s => s.block).filter(Boolean))].sort();
+                ddB.setOptions(blocks.map(b => ({ value: b, label: b })));
+                ddB.enable();
+                showBadge('cntB', blocks.length);
+            } catch (e) {
+                showErr('Blocks load nahi hue. Agar aap double-click karke file khol rahe hain, to CORS error ho sakta hai. Kripya VSCode Live Server ya kisi local server ka use karein.');
+                console.error('Block load error:', e);
             } finally {
-                ddD.setLoading(false);
-                ddD.enable();
+                ddB.setLoading(false);
             }
         }
 
-        async function loadBlocks(districtVal) {
-            ddB.setLoading(true);
-            try {
-                const d = await apiFetch(`${BASE}/api/map/getDropdown?languageType=${getLang()}&action=2&id=${encodeURIComponent(districtVal)}`);
-                const items = parseOptions(d.EncRes);
-                ddB.setOptions(items);
-                ddB.enable();
-                showBadge('cntB', items.length);
-            } catch { showErr('Blocks load nahi hue. Internet check karein.'); }
-            finally { ddB.setLoading(false); }
+        /* Load Schools: filter flat array by block name */
+        function loadSchools(blockName) {
+            if (!districtData) {
+                showErr('Is block ke liye data nahi mila.');
+                return;
+            }
+            const schools = districtData.filter(s => s.block === blockName);
+            ddS.setOptions(schools.map(s => ({ value: s.school_id, label: s.school_name })));
+            ddS.enable();
+            showBadge('cntS', schools.length);
         }
 
-        async function loadSchools(blockVal) {
-            ddS.setLoading(true);
-            try {
-                const d = await apiFetch(`${BASE}/api/map/getDropdown?languageType=${getLang()}&action=3&id=${encodeURIComponent(blockVal)}`);
-                const items = parseOptions(d.EncRes);
-                ddS.setOptions(items);
-                ddS.enable();
-                showBadge('cntS', items.length);
-            } catch { showErr('Schools load nahi hue. Internet check karein.'); }
-            finally { ddS.setLoading(false); }
-        }
-
-        /* ── Search / Directions ── */
-        mainBtn.addEventListener('click', async function () {
+        /* Search: find school coords from loaded data */
+        mainBtn.addEventListener('click', function () {
             clearErr(); resBox.style.display = 'none';
             const id = ddS.getValue();
-            if (!id) { showErr('Pehle ek school select karein.'); return; }
-            mainBtn.classList.add('loading'); mainBtn.disabled = true;
-            try {
-                const d = await apiFetch(`${BASE}/api/map/GetLatLong?languageType=${getLang()}&action=4&id=${encodeURIComponent(id)}`);
-                const p = JSON.parse(d.EncRes);
-                sLat = p.Id; sLon = p.Text;
-                if (!sLat || !sLon) throw new Error('bad coords');
-                const schoolName = ddS.getLabel();
-                const distName = ddD.getLabel();
-                const blockName = ddB.getLabel();
-                const latStr = parseFloat(sLat).toFixed(5);
-                const lonStr = parseFloat(sLon).toFixed(5);
-                document.getElementById('rName').textContent = schoolName;
-                document.getElementById('rDist').textContent = distName;
-                document.getElementById('rBlock').textContent = blockName;
-                document.getElementById('rLat').textContent = latStr;
-                document.getElementById('rLon').textContent = lonStr;
-                /* set static Google Maps link */
-                rMapLink.href = `https://www.google.com/maps/search/?api=1&query=${sLat},${sLon}`;
-                resBox.style.display = 'block';
-            } catch { showErr('School location nahi mili. Dobara try karein.'); }
-            finally { mainBtn.classList.remove('loading'); mainBtn.disabled = false; }
+            const blockName = ddB.getLabel();
+            if (!id || !blockName || !districtData) { showErr('Pehle ek school select karein.'); return; }
+
+            // flat array mein school_id se dhundho (safe string comparison)
+            const school = districtData.find(s => String(s.school_id) === String(id));
+            if (!school || !school.lat || !school.lon) {
+                showErr('School ki location data mein nahi mili.'); return;
+            }
+
+            sLat = school.lat;
+            sLon = school.lon;
+
+            document.getElementById('rName').textContent = ddS.getLabel();
+            document.getElementById('rDist').textContent = (DISTRICTS.find(d => d.file === currentDistFile) || {}).label || currentDistFile;
+            document.getElementById('rBlock').textContent = blockName;
+            document.getElementById('rLat').textContent = parseFloat(sLat).toFixed(5);
+            document.getElementById('rLon').textContent = parseFloat(sLon).toFixed(5);
+            rMapLink.href = 'https://www.google.com/maps/search/?api=1&query=' + sLat + ',' + sLon;
+            resBox.style.display = 'block';
         });
 
-        /* ── Copy school info ── */
+        /* Copy school info */
         btnCopy.addEventListener('click', function () {
             const name = document.getElementById('rName').textContent;
             const dist = document.getElementById('rDist').textContent;
@@ -889,40 +952,41 @@
             const lat = document.getElementById('rLat').textContent;
             const lon = document.getElementById('rLon').textContent;
             const mapUrl = rMapLink.href;
-            const text = `School: ${name}\nDistrict: ${dist}\nBlock: ${block}\nLatitude: ${lat}\nLongitude: ${lon}\nGoogle Maps: ${mapUrl}`;
+            const text = 'School: ' + name + '\nDistrict: ' + dist + '\nBlock: ' + block + '\nLatitude: ' + lat + '\nLongitude: ' + lon + '\nGoogle Maps: ' + mapUrl;
             navigator.clipboard.writeText(text).then(() => {
                 btnCopy.classList.add('copied');
-                document.getElementById('copyIcon').textContent = '✓';
+                document.getElementById('copyIcon').textContent = String.fromCharCode(10003);
                 document.getElementById('copyLabel').textContent = ' Copied!';
                 setTimeout(() => {
                     btnCopy.classList.remove('copied');
-                    document.getElementById('copyIcon').textContent = '📋';
+                    document.getElementById('copyIcon').textContent = String.fromCharCode(128203);
                     document.getElementById('copyLabel').textContent = ' Copy';
                 }, 2000);
             }).catch(() => alert('Copy failed. Please copy manually.'));
         });
 
+        /* Get Directions */
         btnDir.addEventListener('click', function () {
             if (!sLat || !sLon) return;
             if (!('geolocation' in navigator)) {
-                window.open(`https://www.google.com/maps/search/?api=1&query=${sLat},${sLon}`, '_blank');
+                window.open('https://www.google.com/maps/search/?api=1&query=' + sLat + ',' + sLon, '_blank');
                 return;
             }
-            btnDir.textContent = '🔄 Location le raha hai...';
+            btnDir.textContent = 'Location le raha hai...';
             navigator.geolocation.getCurrentPosition(
-                pos => {
-                    window.open(`https://www.google.com/maps/dir/${pos.coords.latitude},${pos.coords.longitude}/${sLat},${sLon}`, '_blank');
-                    btnDir.textContent = '🗺️ Open in Google Maps';
+                function (pos) {
+                    window.open('https://www.google.com/maps/dir/' + pos.coords.latitude + ',' + pos.coords.longitude + '/' + sLat + ',' + sLon, '_blank');
+                    btnDir.textContent = 'Get Directions';
                 },
-                () => {
-                    window.open(`https://www.google.com/maps/search/?api=1&query=${sLat},${sLon}`, '_blank');
-                    btnDir.textContent = '🗺️ Open in Google Maps';
+                function () {
+                    window.open('https://www.google.com/maps/search/?api=1&query=' + sLat + ',' + sLon, '_blank');
+                    btnDir.textContent = 'Get Directions';
                 },
                 { timeout: 8000 }
             );
         });
 
-        /* ── Init ── */
+        /* Init */
         loadDistricts();
     </script>
 </body>

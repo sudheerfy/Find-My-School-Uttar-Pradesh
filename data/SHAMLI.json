@@ -1,0 +1,4770 @@
+[
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804302",
+    "school_name": "BADHEV-2 [9740804302]",
+    "lat": 29.4827715,
+    "lon": 77.2915257
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800501",
+    "school_name": "BAMNOLI [9740800501]",
+    "lat": 29.4367328,
+    "lon": 77.2767903
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802203",
+    "school_name": "BASTI BANGARN [9740802203]",
+    "lat": 29.4647083,
+    "lon": 77.1746767
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801402",
+    "school_name": "BUCHCHA KHERI-2 [9740801402]",
+    "lat": 29.3638213,
+    "lon": 77.1889543
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800702",
+    "school_name": "BHOORA-2 [9740800702]",
+    "lat": 29.4491462,
+    "lon": 77.2094987
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803101",
+    "school_name": "BENDA-1 [9740803101]",
+    "lat": 29.3871243,
+    "lon": 77.2600917
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801101",
+    "school_name": "B.B.PUR HTIYA [9740801101]",
+    "lat": 29.4885856,
+    "lon": 77.1920687
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800601",
+    "school_name": "BRALA [9740800601]",
+    "lat": 29.4622039,
+    "lon": 77.2285424
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803302",
+    "school_name": "AIRTI-2 [9740803302]",
+    "lat": 29.4131615,
+    "lon": 77.2600917
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801401",
+    "school_name": "BUCHCHA KHERI-1 [9740801401]",
+    "lat": 29.3831293,
+    "lon": 77.1637945
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804401",
+    "school_name": "GAJEPUR [9740804401]",
+    "lat": 29.4773883,
+    "lon": 77.2482383
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801303",
+    "school_name": "GOGWAN - 2 [9740801303]",
+    "lat": 29.4775009,
+    "lon": 77.2212948
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802101",
+    "school_name": "HAIDERPUR [9740802101]",
+    "lat": 29.383746,
+    "lon": 77.1774533
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800901",
+    "school_name": "JANDHAIRI [9740800901]",
+    "lat": 29.4737732,
+    "lon": 77.1866002
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803801",
+    "school_name": "JHAR KHERI [9740803801]",
+    "lat": 29.3734314,
+    "lon": 77.1974311
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804303",
+    "school_name": "JHS BADHEV [9740804303]",
+    "lat": 29.4791896,
+    "lon": 77.2941991
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803702",
+    "school_name": "JHS ARYA PURI [9740803702]",
+    "lat": 29.4061825,
+    "lon": 77.2101563
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803903",
+    "school_name": "JHANPURA-2 [9740803903]",
+    "lat": 29.3815525,
+    "lon": 77.2347731
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803202",
+    "school_name": "JHS ALIPUR [9740803202]",
+    "lat": 29.3955692,
+    "lon": 77.2550521
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803104",
+    "school_name": "JHS BENDA [9740803104]",
+    "lat": 29.3872991,
+    "lon": 77.2581522
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802602",
+    "school_name": "JHS AKBERPUR SUNHTI [9740802602]",
+    "lat": 29.4774041,
+    "lon": 77.1544481
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803303",
+    "school_name": "JHS AIRTI [9740803303]",
+    "lat": 29.4214683,
+    "lon": 77.2611692
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800603",
+    "school_name": "JHS BARALA [9740800603]",
+    "lat": 29.4604747,
+    "lon": 77.230339
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800703",
+    "school_name": "JHS BHOORA [9740800703]",
+    "lat": 29.4482645,
+    "lon": 77.2096146
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801205",
+    "school_name": "JHS BERNAVI [9740801205]",
+    "lat": 29.4996001,
+    "lon": 77.1655049
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801403",
+    "school_name": "JHS BUCHCHA KHERI [9740801403]",
+    "lat": 29.3593295,
+    "lon": 77.1919931
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804502",
+    "school_name": "JHS BUDHUPURA [9740804502]",
+    "lat": 29.472804,
+    "lon": 77.2399343
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801302",
+    "school_name": "JHS GOGWAN [9740801302]",
+    "lat": 29.4804626,
+    "lon": 77.2236656
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803002",
+    "school_name": "JHS GANDRAW [9740803002]",
+    "lat": 29.4360023,
+    "lon": 77.1733475
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800103",
+    "school_name": "JHS KANDELA [9740800103]",
+    "lat": 29.4319953,
+    "lon": 77.2403953
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803902",
+    "school_name": "JHS JAHNPURA [9740803902]",
+    "lat": 29.3807677,
+    "lon": 77.2389902
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800902",
+    "school_name": "JHS JANDHAIRI [9740800902]",
+    "lat": 29.4709799,
+    "lon": 77.1844563
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802202",
+    "school_name": "JHS KHURGAYAN [9740802202]",
+    "lat": 29.4411128,
+    "lon": 77.1587619
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800302",
+    "school_name": "JHS JAGANPUR [9740800302]",
+    "lat": 29.4223989,
+    "lon": 77.2347436
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804703",
+    "school_name": "JHS KASAIRWA KHURD [9740804703]",
+    "lat": 29.4579348,
+    "lon": 77.2658383
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803505",
+    "school_name": "JHS KANYAYA UNCHAGAWAN [9740803505]",
+    "lat": 29.3583435,
+    "lon": 77.22749
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804603",
+    "school_name": "JHS KASREWAKALA [9740804603]",
+    "lat": 29.451472,
+    "lon": 77.2535992
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803402",
+    "school_name": "JHS KISHOREPU [9740803402]",
+    "lat": 29.3543607,
+    "lon": 77.2385394
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802502",
+    "school_name": "JHS MALAK PUR [9740802502]",
+    "lat": 29.4300225,
+    "lon": 77.1684433
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802002",
+    "school_name": "JHS MAMOR [9740802002]",
+    "lat": 29.354881,
+    "lon": 77.1638783
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801002",
+    "school_name": "JHS MANGAL PUR [9740801002]",
+    "lat": 29.4842067,
+    "lon": 77.175845
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802302",
+    "school_name": "JHS MOHMMADPUR RAI [9740802302]",
+    "lat": 29.4246276,
+    "lon": 77.1564751
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802902",
+    "school_name": "JHS MANDAWAR [9740802902]",
+    "lat": 29.4659884,
+    "lon": 77.1616377
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800803",
+    "school_name": "JHS PAVTI KALA [9740800803]",
+    "lat": 29.488554,
+    "lon": 77.2014046
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801802",
+    "school_name": "JHS PANJEETH [9740801802]",
+    "lat": 29.3816867,
+    "lon": 77.1718375
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802403",
+    "school_name": "JHS NAGLA RAI [9740802403]",
+    "lat": 29.4181713,
+    "lon": 77.1474237
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801702",
+    "school_name": "JHS MAVI [9740801702]",
+    "lat": 29.3769743,
+    "lon": 77.1555265
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801902",
+    "school_name": "JHS RAMDA [9740801902]",
+    "lat": 29.3950153,
+    "lon": 77.1693132
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801202",
+    "school_name": "JHS PATHED [9740801202]",
+    "lat": 29.4952299,
+    "lon": 77.1409457
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800402",
+    "school_name": "JHS SAIKHPURA [9740800402]",
+    "lat": 29.4350765,
+    "lon": 77.2458821
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801503",
+    "school_name": "JHS TITERVARA [9740801503]",
+    "lat": 29.3444653,
+    "lon": 77.1855079
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802702",
+    "school_name": "JUNIOR BASARIA [9740802702]",
+    "lat": 29.4728993,
+    "lon": 77.1402896
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803503",
+    "school_name": "JHS UNCHAGAWAN [9740803503]",
+    "lat": 29.3579561,
+    "lon": 77.2267805
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800704",
+    "school_name": "KANYA JHS BHOORA [9740800704]",
+    "lat": 29.4498217,
+    "lon": 77.2091883
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801504",
+    "school_name": "KANYA JHS TITERVARA [9740801504]",
+    "lat": 29.3385638,
+    "lon": 77.1896731
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804006",
+    "school_name": "KANYAYA JHS TITOLI [9740804006]",
+    "lat": 29.4670005,
+    "lon": 77.2776964
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800202",
+    "school_name": "KANYA JHS HINGO KHARI [9740800202]",
+    "lat": 29.4403642,
+    "lon": 77.2408704
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803701",
+    "school_name": "KAIRANA DHEAT [9740803701]",
+    "lat": 29.389917,
+    "lon": 77.2121033
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803602",
+    "school_name": "KANYA JHS MANNA MAJARA [9740803602]",
+    "lat": 29.4083694,
+    "lon": 77.2468636
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801404",
+    "school_name": "KANYA JHS BUCHCHA KHERI [9740801404]",
+    "lat": 29.3627935,
+    "lon": 77.1857198
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801602",
+    "school_name": "KANYA JHS SAHPAT [9740801602]",
+    "lat": 29.3415946,
+    "lon": 77.1721505
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803802",
+    "school_name": "KANYA JHS JHAR KHERI [9740803802]",
+    "lat": 29.3725582,
+    "lon": 77.196984
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804602",
+    "school_name": "KASAIRWA KALAN-2 [9740804602]",
+    "lat": 29.4563697,
+    "lon": 77.2496753
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804701",
+    "school_name": "KASAIRWA KHURD-1 [9740804701]",
+    "lat": 29.4581175,
+    "lon": 77.2640425
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804702",
+    "school_name": "KASAIRWA KHURD-2 [9740804702]",
+    "lat": 29.4593003,
+    "lon": 77.2615284
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802501",
+    "school_name": "MALK PUR [9740802501]",
+    "lat": 29.4295133,
+    "lon": 77.1688283
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804201",
+    "school_name": "MUDET KHURD [9740804201]",
+    "lat": 29.4596757,
+    "lon": 77.2944124
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804101",
+    "school_name": "MUDET KALAN [9740804101]",
+    "lat": 29.4660786,
+    "lon": 77.3023834
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803401",
+    "school_name": "KISHORPUR [9740803401]",
+    "lat": 29.3620793,
+    "lon": 77.2394091
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801001",
+    "school_name": "MANGALPUR [9740801001]",
+    "lat": 29.4845579,
+    "lon": 77.1758569
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802201",
+    "school_name": "KHURGAYAN [9740802201]",
+    "lat": 29.4441657,
+    "lon": 77.1585702
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802001",
+    "school_name": "MAMOR [9740802001]",
+    "lat": 29.358131,
+    "lon": 77.1598355
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802204",
+    "school_name": "NAYA GAOUN KHURGAN [9740802204]",
+    "lat": 29.4506386,
+    "lon": 77.1571579
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740805001",
+    "school_name": "P.S. BADLU GHAR [9740805001]",
+    "lat": 29.3980088,
+    "lon": 77.2240256
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800805",
+    "school_name": "P.S PAWTI KALA-3 [9740800805]",
+    "lat": 29.4848879,
+    "lon": 77.198298
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800802",
+    "school_name": "PAVTI KALAN -2 [9740800802]",
+    "lat": 29.4856573,
+    "lon": 77.2062037
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740802402",
+    "school_name": "PS KHARA NAGLA RAI [9740802402]",
+    "lat": 29.4140154,
+    "lon": 77.1602405
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800604",
+    "school_name": "PS KUKARHEDI [9740800604]",
+    "lat": 29.4652066,
+    "lon": 77.2194983
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740800706",
+    "school_name": "PS BHOORA-3 [9740800706]",
+    "lat": 29.452972,
+    "lon": 77.205359
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801102",
+    "school_name": "PS DERA SARDEN [9740801102]",
+    "lat": 29.5010473,
+    "lon": 77.1898975
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740805101",
+    "school_name": "PS DAMERI KHURD [9740805101]",
+    "lat": 29.4714236,
+    "lon": 77.1598475
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803603",
+    "school_name": "PS GHISUGARH [9740803603]",
+    "lat": 29.4094746,
+    "lon": 77.2367432
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801804",
+    "school_name": "PS PANJEETH [9740801804]",
+    "lat": 29.3762397,
+    "lon": 77.1803063
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801903",
+    "school_name": "PS RAMADA PUCHADI [9740801903]",
+    "lat": 29.4105041,
+    "lon": 77.1702647
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740803501",
+    "school_name": "PS UNCHAGAWAN [9740803501]",
+    "lat": 29.35704,
+    "lon": 77.228155
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801203",
+    "school_name": "PS MUKANDPUR KHEDI [9740801203]",
+    "lat": 29.4935488,
+    "lon": 77.1538586
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804103",
+    "school_name": "PS MUDET KALAN-2 [9740804103]",
+    "lat": 29.4666314,
+    "lon": 77.3063998
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801601",
+    "school_name": "SAHPAT [9740801601]",
+    "lat": 29.3427102,
+    "lon": 77.1673305
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA [TOWN AREA]",
+    "school_id": "9741700146",
+    "school_name": "KANYA JHS KAIRANA [9741700146]",
+    "lat": 29.4013447,
+    "lon": 77.204407
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740801501",
+    "school_name": "TITERVARA-1 [9740801501]",
+    "lat": 29.345177,
+    "lon": 77.1917826
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA [TOWN AREA]",
+    "school_id": "9741700103",
+    "school_name": "P.S.ALLKHURAD [9741700103]",
+    "lat": 29.4001003,
+    "lon": 77.2026103
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA [TOWN AREA]",
+    "school_id": "9741700101",
+    "school_name": "P.S.DARBAR [9741700101]",
+    "lat": 29.3899754,
+    "lon": 77.2051628
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804001",
+    "school_name": "TITOLI-1 [9740804001]",
+    "lat": 29.4709153,
+    "lon": 77.2718581
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA [TOWN AREA]",
+    "school_id": "9741700112",
+    "school_name": "P.S KANYA N0 3 [9741700112]",
+    "lat": 29.3972585,
+    "lon": 77.2069157
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA",
+    "school_id": "9740804002",
+    "school_name": "TITOLI-2 [9740804002]",
+    "lat": 29.4679914,
+    "lon": 77.2737198
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA [TOWN AREA]",
+    "school_id": "9741700105",
+    "school_name": "P.S.JADID [9741700105]",
+    "lat": 29.3955805,
+    "lon": 77.2029965
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA [TOWN AREA]",
+    "school_id": "9741700109",
+    "school_name": "P.S.SHASTARI [9741700109]",
+    "lat": 29.3985223,
+    "lon": 77.2066597
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KAIRANA [TOWN AREA]",
+    "school_id": "9741700114",
+    "school_name": "P.S.ANSARIYAN [9741700114]",
+    "lat": 29.393183,
+    "lon": 77.2017126
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704101",
+    "school_name": "AALDI-1 [9740704101]",
+    "lat": 29.3657257,
+    "lon": 77.2512886
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704102",
+    "school_name": "AALDI-2 [9740704102]",
+    "lat": 29.3684177,
+    "lon": 77.2496729
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740702101",
+    "school_name": "BADSHAHPUR [9740702101]",
+    "lat": 29.3694983,
+    "lon": 77.3608217
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704902",
+    "school_name": "DUNDUKHERA-2 [9740704902]",
+    "lat": 29.3209801,
+    "lon": 77.1702647
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705601",
+    "school_name": "ELAM-1 [9740705601]",
+    "lat": 29.2751222,
+    "lon": 77.2981218
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703501",
+    "school_name": "BRHAMKHEDA [9740703501]",
+    "lat": 29.3960457,
+    "lon": 77.2970805
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705603",
+    "school_name": "ELAM-3 [9740705603]",
+    "lat": 29.2756763,
+    "lon": 77.2945319
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703901",
+    "school_name": "FATHEPUR [9740703901]",
+    "lat": 29.3649768,
+    "lon": 77.2737914
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705101",
+    "school_name": "DUDHAR [9740705101]",
+    "lat": 29.3327997,
+    "lon": 77.2166227
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705602",
+    "school_name": "ELAM-2 [9740705602]",
+    "lat": 29.2780867,
+    "lon": 77.289855
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705001",
+    "school_name": "GADI RAMKAUR-1 [9740705001]",
+    "lat": 29.3187158,
+    "lon": 77.1947044
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704801",
+    "school_name": "ESOPURTILA-1 [9740704801]",
+    "lat": 29.291512,
+    "lon": 77.168108
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705002",
+    "school_name": "GADI RAMKAUR-2 [9740705002]",
+    "lat": 29.3220666,
+    "lon": 77.1961419
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704701",
+    "school_name": "GADIMIYA [9740704701]",
+    "lat": 29.2960007,
+    "lon": 77.2180612
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704601",
+    "school_name": "GADIRAKHA [9740704601]",
+    "lat": 29.3006735,
+    "lon": 77.1889543
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704001",
+    "school_name": "GURJARPUR [9740704001]",
+    "lat": 29.3704528,
+    "lon": 77.264286
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704401",
+    "school_name": "GARHI DAULIT [9740704401]",
+    "lat": 29.3186642,
+    "lon": 77.2309952
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704501",
+    "school_name": "GADISHYAM [9740704501]",
+    "lat": 29.3075777,
+    "lon": 77.2342098
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704301",
+    "school_name": "GANGERU-1 [9740704301]",
+    "lat": 29.3116256,
+    "lon": 77.2126359
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705301",
+    "school_name": "ISLAMPUR GHASAULI [9740705301]",
+    "lat": 29.2960138,
+    "lon": 77.2403356
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704103",
+    "school_name": "JHS AALDI [9740704103]",
+    "lat": 29.3684447,
+    "lon": 77.2497766
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740701904",
+    "school_name": "J H S LISAD [9740701904]",
+    "lat": 29.3633072,
+    "lon": 77.3454918
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740702002",
+    "school_name": "HASANPUR-2 [9740702002]",
+    "lat": 29.367802,
+    "lon": 77.3484146
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703202",
+    "school_name": "JASALA-2 [9740703202]",
+    "lat": 29.35857405,
+    "lon": 77.30067104
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703201",
+    "school_name": "JASALA-1 [9740703201]",
+    "lat": 29.3641342,
+    "lon": 77.299899
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740706002",
+    "school_name": "JHS AMBETA [9740706002]",
+    "lat": 29.35167197,
+    "lon": 77.22919788
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700402",
+    "school_name": "JHS ATTA [9740700402]",
+    "lat": 29.3142608,
+    "lon": 77.3042479
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740701007",
+    "school_name": "JHS BHARSHI [9740701007]",
+    "lat": 29.2997651,
+    "lon": 77.3060141
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700307",
+    "school_name": "JHS DANGROL [9740700307]",
+    "lat": 29.2960182,
+    "lon": 77.3405185
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700117",
+    "school_name": "JHS BHABISA [9740700117]",
+    "lat": 29.307539,
+    "lon": 77.3229299
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703502",
+    "school_name": "JHS BRHAMKHEDA [9740703502]",
+    "lat": 29.387416,
+    "lon": 77.3005067
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700607",
+    "school_name": "JHS HARMAZPUR [9740700607]",
+    "lat": 29.3120894,
+    "lon": 77.3071337
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704303",
+    "school_name": "JHS GANGERU [9740704303]",
+    "lat": 29.3095964,
+    "lon": 77.2184204
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705302",
+    "school_name": "JHS ESLAMPURGHISAULI [9740705302]",
+    "lat": 29.294961,
+    "lon": 77.2394586
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700112",
+    "school_name": "JHS HAJIPUR [9740700112]",
+    "lat": 29.345336,
+    "lon": 77.2508058
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704403",
+    "school_name": "JHS GADIDAULAT [9740704403]",
+    "lat": 29.3355017,
+    "lon": 77.2464424
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703902",
+    "school_name": "JHS FATHEPUR [9740703902]",
+    "lat": 29.3635514,
+    "lon": 77.2738213
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740702003",
+    "school_name": "JHS HASANPUR [9740702003]",
+    "lat": 29.3705349,
+    "lon": 77.3441637
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703203",
+    "school_name": "JHS JASALA [9740703203]",
+    "lat": 29.3596795,
+    "lon": 77.3010301
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740701306",
+    "school_name": "JHS KANIYAN [9740701306]",
+    "lat": 29.2989404,
+    "lon": 77.300312
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700118",
+    "school_name": "JHS KANYA BHABISHA [9740700118]",
+    "lat": 29.3066478,
+    "lon": 77.3278529
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704202",
+    "school_name": "JHS KANYA MALAK PUR [9740704202]",
+    "lat": 29.3530544,
+    "lon": 77.2653448
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705402",
+    "school_name": "JHS KHERA KURTAN [9740705402]",
+    "lat": 29.291075,
+    "lon": 77.208675
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700208",
+    "school_name": "JHS KANYA SUNNA [9740700208]",
+    "lat": 29.3195396,
+    "lon": 77.3512857
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705202",
+    "school_name": "KANYA JHS CHADAW [9740705202]",
+    "lat": 29.3033851,
+    "lon": 77.2487978
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700506",
+    "school_name": "JHS MAKHULPUR [9740700506]",
+    "lat": 29.3349539,
+    "lon": 77.299953
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740702302",
+    "school_name": "JHS MATNAWALI [9740702302]",
+    "lat": 29.32318843,
+    "lon": 77.3074929
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700902",
+    "school_name": "JHS RAM PUR KHERI [9740700902]",
+    "lat": 29.335112,
+    "lon": 77.3115057
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704903",
+    "school_name": "KANYA JHS  DUNDKHERA [9740704903]",
+    "lat": 29.3217412,
+    "lon": 77.1817663
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703702",
+    "school_name": "JHS PIJAUKHARA [9740703702]",
+    "lat": 29.3689194,
+    "lon": 77.2895401
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705102",
+    "school_name": "KANYA JHS DUDHAR [9740705102]",
+    "lat": 29.3464861,
+    "lon": 77.2345878
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704803",
+    "school_name": "KANYA JHS ESOPURTILA [9740704803]",
+    "lat": 29.3104786,
+    "lon": 77.1760156
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704502",
+    "school_name": "KANYA JHS GADI SHYAM [9740704502]",
+    "lat": 29.3073648,
+    "lon": 77.2396172
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703801",
+    "school_name": "KHANDRAWALI-1 [9740703801]",
+    "lat": 29.3930602,
+    "lon": 77.2809218
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704312",
+    "school_name": "KANYA JHS GANGERU [9740704312]",
+    "lat": 29.3113781,
+    "lon": 77.2128039
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740702402",
+    "school_name": "KANYA JHS SALPHA [9740702402]",
+    "lat": 29.3819837,
+    "lon": 77.3437488
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740701901",
+    "school_name": "LISAD-1 [9740701901]",
+    "lat": 29.3572192,
+    "lon": 77.3464307
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740702501",
+    "school_name": "KIWANA-1 [9740702501]",
+    "lat": 29.3490859,
+    "lon": 77.3292186
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703303",
+    "school_name": "KANYA JHS MIMLA [9740703303]",
+    "lat": 29.3679395,
+    "lon": 77.3082935
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740702201",
+    "school_name": "KHIJARPUR [9740702201]",
+    "lat": 29.3493528,
+    "lon": 77.3868106
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705401",
+    "school_name": "KHERA KURTAN [9740705401]",
+    "lat": 29.2871984,
+    "lon": 77.207034
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740702502",
+    "school_name": "KIWANA-2 [9740702502]",
+    "lat": 29.3488695,
+    "lon": 77.3333398
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703802",
+    "school_name": "KHANDRAWALI-2 [9740703802]",
+    "lat": 29.3919703,
+    "lon": 77.2821735
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740701902",
+    "school_name": "LISAD-2 [9740701902]",
+    "lat": 29.3578353,
+    "lon": 77.3412364
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703601",
+    "school_name": "LOHRIPUR [9740703601]",
+    "lat": 29.3835274,
+    "lon": 77.2984574
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740701903",
+    "school_name": "LISAD-3 [9740701903]",
+    "lat": 29.3616212,
+    "lon": 77.3456851
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704201",
+    "school_name": "MALAKPUR [9740704201]",
+    "lat": 29.3479609,
+    "lon": 77.2572183
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740702301",
+    "school_name": "MATNAWLI [9740702301]",
+    "lat": 29.3728976,
+    "lon": 77.2973709
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703701",
+    "school_name": "PIJAUKHARA [9740703701]",
+    "lat": 29.3721304,
+    "lon": 77.2895401
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705902",
+    "school_name": "P.S. AZADPUR [9740705902]",
+    "lat": 29.3113385,
+    "lon": 77.3586409
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740705502",
+    "school_name": "P.S. ASADPUR JIDANA [9740705502]",
+    "lat": 29.3421459,
+    "lon": 77.2418884
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700801",
+    "school_name": "MUSTAFABAD [9740700801]",
+    "lat": 29.3315067,
+    "lon": 77.2715846
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740706101",
+    "school_name": "P.S. NANUPURI [9740706101]",
+    "lat": 29.3359635,
+    "lon": 77.2855203
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740706001",
+    "school_name": "P.S. AMBEHTA [9740706001]",
+    "lat": 29.31866413,
+    "lon": 77.23099496
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703302",
+    "school_name": "MIMALA-2 [9740703302]",
+    "lat": 29.3713432,
+    "lon": 77.3124774
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700115",
+    "school_name": "PS BHABISA-02 [9740700115]",
+    "lat": 29.3108223,
+    "lon": 77.312519
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740701006",
+    "school_name": "PS BHARESI-2 [9740701006]",
+    "lat": 29.2974147,
+    "lon": 77.3032868
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740704311",
+    "school_name": "PS BAMNOLI [9740704311]",
+    "lat": 29.3473956,
+    "lon": 77.2319403
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700116",
+    "school_name": "PS BHABISA-03 [9740700116]",
+    "lat": 29.3072386,
+    "lon": 77.3272375
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700606",
+    "school_name": "PS HARMAZPUR-2 [9740700606]",
+    "lat": 29.3132063,
+    "lon": 77.3039024
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700111",
+    "school_name": "PS HAJIPUR [9740700111]",
+    "lat": 29.3409023,
+    "lon": 77.248544
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700306",
+    "school_name": "PS DANGROUL-2 [9740700306]",
+    "lat": 29.3002151,
+    "lon": 77.3408142
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740701304",
+    "school_name": "PS KANIYAN-1 [9740701304]",
+    "lat": 29.2884492,
+    "lon": 77.3100059
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740701305",
+    "school_name": "PS KANIYAN-2 [9740701305]",
+    "lat": 29.2872747,
+    "lon": 77.3089289
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700504",
+    "school_name": "PS MAKHMULPUR-1 [9740700504]",
+    "lat": 29.3453715,
+    "lon": 77.3229299
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740701206",
+    "school_name": "PS NALA-1 [9740701206]",
+    "lat": 29.2826,
+    "lon": 77.271065
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703204",
+    "school_name": "PS NAI BASTI [9740703204]",
+    "lat": 29.3585744,
+    "lon": 77.3006711
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700505",
+    "school_name": "PS MAKHMULPUR-2 [9740700505]",
+    "lat": 29.3139547,
+    "lon": 77.3042615
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700109",
+    "school_name": "PS RAM PUR NUT [9740700109]",
+    "lat": 29.3231883,
+    "lon": 77.3074928
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700108",
+    "school_name": "PS SALAM PUR [9740700108]",
+    "lat": 29.3486492,
+    "lon": 77.2725676
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740701207",
+    "school_name": "PS NALA-2 [9740701207]",
+    "lat": 29.2826341,
+    "lon": 77.2755351
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740702401",
+    "school_name": "PS SALPHA [9740702401]",
+    "lat": 29.3774881,
+    "lon": 77.3243968
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703401",
+    "school_name": "RASULPUR GUJRAN-1 [9740703401]",
+    "lat": 29.3818026,
+    "lon": 77.314002
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700702",
+    "school_name": "PS SHAHPUR [9740700702]",
+    "lat": 29.3219211,
+    "lon": 77.3242506
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700901",
+    "school_name": "RAMPUR KHERI [9740700901]",
+    "lat": 29.3351639,
+    "lon": 77.3115264
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703402",
+    "school_name": "RASULPUR GUJRAN-2 [9740703402]",
+    "lat": 29.3899236,
+    "lon": 77.2937118
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740703804",
+    "school_name": "PS SALHA KHADI [9740703804]",
+    "lat": 29.3925977,
+    "lon": 77.2539856
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740700207",
+    "school_name": "PS SUNNA-2 [9740700207]",
+    "lat": 29.3241112,
+    "lon": 77.350568
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA [TOWN AREA]",
+    "school_id": "9741800101",
+    "school_name": "P.S.BOYS-1 [9741800101]",
+    "lat": 29.3119373,
+    "lon": 77.2758942
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA",
+    "school_id": "9740701104",
+    "school_name": "UPS BHANEDA [9740701104]",
+    "lat": 29.2996353,
+    "lon": 77.3060521
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA [TOWN AREA]",
+    "school_id": "9741800103",
+    "school_name": "P.S.BOYS-3 [9741800103]",
+    "lat": 29.3200242,
+    "lon": 77.2561408
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA [TOWN AREA]",
+    "school_id": "9741800105",
+    "school_name": "P.S.BOYS-5 [9741800105]",
+    "lat": 29.3207395,
+    "lon": 77.273515
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA [TOWN AREA]",
+    "school_id": "9741800102",
+    "school_name": "P.S.BOYS-2 [9741800102]",
+    "lat": 29.3195352,
+    "lon": 77.2684679
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA [TOWN AREA]",
+    "school_id": "9741800106",
+    "school_name": "P.S.BOYS-6 [9741800106]",
+    "lat": 29.3207395,
+    "lon": 77.273515
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA [TOWN AREA]",
+    "school_id": "9741800109",
+    "school_name": "P.S.GIRLS-2 [9741800109]",
+    "lat": 29.3200896,
+    "lon": 77.2827173
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA [TOWN AREA]",
+    "school_id": "9741800107",
+    "school_name": "P.S.BOYS-7 [9741800107]",
+    "lat": 29.3218714,
+    "lon": 77.2715846
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA [TOWN AREA]",
+    "school_id": "9741800110",
+    "school_name": "P.S.GIRLS-3 [9741800110]",
+    "lat": 29.3216393,
+    "lon": 77.2654792
+  },
+  {
+    "district": "SHAMLI",
+    "block": "KANDHLA [TOWN AREA]",
+    "school_id": "9741800112",
+    "school_name": "P.S.GIRLS-5 [9741800112]",
+    "lat": 29.3052725,
+    "lon": 77.2845128
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740907601",
+    "school_name": "AGDIPUR [9740907601]",
+    "lat": 29.5035794,
+    "lon": 77.2439725
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740905701",
+    "school_name": "ALAUDEENPUR [9740905701]",
+    "lat": 29.5441961,
+    "lon": 77.1936449
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904801",
+    "school_name": "AAMVALEE [9740904801]",
+    "lat": 29.5641655,
+    "lon": 77.1789344
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740905101",
+    "school_name": "AHMADGAR [9740905101]",
+    "lat": 29.5504105,
+    "lon": 77.1796099
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902601",
+    "school_name": "AMLAPUR [9740902601]",
+    "lat": 29.6466683,
+    "lon": 77.1969817
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906401",
+    "school_name": "ASHARPHPUR [9740906401]",
+    "lat": 29.5196584,
+    "lon": 77.161945
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902301",
+    "school_name": "ALIPURA [9740902301]",
+    "lat": 29.6493474,
+    "lon": 77.1717024
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906302",
+    "school_name": "BALHEDA [9740906302]",
+    "lat": 29.4904793,
+    "lon": 77.1569645
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740905601",
+    "school_name": "ANANDPUR [9740905601]",
+    "lat": 29.5407304,
+    "lon": 77.2023187
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910101",
+    "school_name": "AUDREE [9740910101]",
+    "lat": 29.5457984,
+    "lon": 77.3082108
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906701",
+    "school_name": "BEEBEEPUR JALALABAD [9740906701]",
+    "lat": 29.5285506,
+    "lon": 77.1929075
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904503",
+    "school_name": "BANI PUR [9740904503]",
+    "lat": 29.5291107,
+    "lon": 77.1767345
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740909101",
+    "school_name": "BEHDA [9740909101]",
+    "lat": 29.578499,
+    "lon": 77.2245373
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908901",
+    "school_name": "BHAMEREE [9740908901]",
+    "lat": 29.5857733,
+    "lon": 77.2273417
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901801",
+    "school_name": "BHOGI MAZRA [9740901801]",
+    "lat": 29.6066538,
+    "lon": 77.2230912
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740900201",
+    "school_name": "BHATU [9740900201]",
+    "lat": 29.5948624,
+    "lon": 77.3218529
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904501",
+    "school_name": "BEENA MAZRA [9740904501]",
+    "lat": 29.5835845,
+    "lon": 77.1682303
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901201",
+    "school_name": "DATHAIRA-1 [9740901201]",
+    "lat": 29.6626444,
+    "lon": 77.2300572
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908103",
+    "school_name": "CHOUNDAHERY [9740908103]",
+    "lat": 29.5536959,
+    "lon": 77.2564704
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904005",
+    "school_name": "BIDALEE SAADAT JHS [9740904005]",
+    "lat": 29.5734117,
+    "lon": 77.1322549
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908204",
+    "school_name": "DARGHAPUR JHS. [9740908204]",
+    "lat": 29.5391118,
+    "lon": 77.2582892
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904001",
+    "school_name": "BIDAULEE [9740904001]",
+    "lat": 29.578871,
+    "lon": 77.154471
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901002",
+    "school_name": "DADHINAGAR [9740901002]",
+    "lat": 29.6897183,
+    "lon": 77.2212367
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901601",
+    "school_name": "CHUNDHIYAREE [9740901601]",
+    "lat": 29.6166746,
+    "lon": 77.230267
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902501",
+    "school_name": "CHAUSANA [9740902501]",
+    "lat": 29.6676237,
+    "lon": 77.1814536
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901101",
+    "school_name": "GARI HASANPUR [9740901101]",
+    "lat": 29.6711863,
+    "lon": 77.2130309
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902401",
+    "school_name": "GANGARAMPUR KHEDKEE [9740902401]",
+    "lat": 29.6355117,
+    "lon": 77.212
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901202",
+    "school_name": "DATHAIRA-2 [9740901202]",
+    "lat": 29.6636483,
+    "lon": 77.229835
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906201",
+    "school_name": "FATEHPUR [9740906201]",
+    "lat": 29.5618284,
+    "lon": 77.1361126
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910601",
+    "school_name": "GARI PUKHTA-1 [9740910601]",
+    "lat": 29.5474803,
+    "lon": 77.3052155
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740900102",
+    "school_name": "DULLA KHEREE-2 [9740900102]",
+    "lat": 29.5882361,
+    "lon": 77.3192592
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740905401",
+    "school_name": "DERA BHGEERATH [9740905401]",
+    "lat": 29.5527467,
+    "lon": 77.20133
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903303",
+    "school_name": "DERA BAKSI PS [9740903303]",
+    "lat": 29.5683156,
+    "lon": 77.1623566
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740905404",
+    "school_name": "DERA BIRALIYAN [9740905404]",
+    "lat": 29.5588134,
+    "lon": 77.1749145
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740900101",
+    "school_name": "DULLA KHEREE-1 [9740900101]",
+    "lat": 29.5892063,
+    "lon": 77.318622
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910602",
+    "school_name": "GARI PUKTHA-2 [9740910602]",
+    "lat": 29.5441075,
+    "lon": 77.3048227
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910401",
+    "school_name": "HARI NAGAR [9740910401]",
+    "lat": 29.5514217,
+    "lon": 77.326805
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908303",
+    "school_name": "HOSHANGPUR 2 [9740908303]",
+    "lat": 29.5242818,
+    "lon": 77.2465925
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740900601",
+    "school_name": "HATHCHHOYA-1 [9740900601]",
+    "lat": 29.6224492,
+    "lon": 77.3013892
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908301",
+    "school_name": "HOSHANGPUR [9740908301]",
+    "lat": 29.528781,
+    "lon": 77.2575775
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901701",
+    "school_name": "HARSANA [9740901701]",
+    "lat": 29.5963984,
+    "lon": 77.2227151
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740909202",
+    "school_name": "J.H.S. BAJHERI [9740909202]",
+    "lat": 29.5988399,
+    "lon": 77.2301792
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902402",
+    "school_name": "J.H.S. GANGARAMPUR [9740902402]",
+    "lat": 29.6325403,
+    "lon": 77.2115228
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740905802",
+    "school_name": "J.H.S. JAINPUR [9740905802]",
+    "lat": 29.5564075,
+    "lon": 77.1425842
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906702",
+    "school_name": "J.H.S BEEBEEPUR JALALABAD [9740906702]",
+    "lat": 29.5285506,
+    "lon": 77.1929075
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740900603",
+    "school_name": "J.H.S. HATHCHHOYA [9740900603]",
+    "lat": 29.6233837,
+    "lon": 77.3035356
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740909801",
+    "school_name": "HASANPUR [9740909801]",
+    "lat": 29.5609699,
+    "lon": 77.2920998
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901903",
+    "school_name": "J.H.S. TODA [9740901903]",
+    "lat": 29.6256542,
+    "lon": 77.1951728
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906902",
+    "school_name": "J.H.S. VAIDKHERI [9740906902]",
+    "lat": 29.513178,
+    "lon": 77.1925863
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740900401",
+    "school_name": "JAHANGEERPUR [9740900401]",
+    "lat": 29.5873351,
+    "lon": 77.2992863
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740909903",
+    "school_name": "J.HS. TANA [9740909903]",
+    "lat": 29.522266,
+    "lon": 77.2752851
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908003",
+    "school_name": "J.HS. NAUNAGALI [9740908003]",
+    "lat": 29.5604161,
+    "lon": 77.2604509
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910703",
+    "school_name": "J.HS. OON [9740910703]",
+    "lat": 29.5843521,
+    "lon": 77.256908
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910203",
+    "school_name": "J.HS. RAJHAD [9740910203]",
+    "lat": 29.567447,
+    "lon": 77.3146731
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908502",
+    "school_name": "JHS AMBEHTA RIDAN [9740908502]",
+    "lat": 29.5592026,
+    "lon": 77.2920536
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910501",
+    "school_name": "JHINJHANA-1 [9740910501]",
+    "lat": 29.5514565,
+    "lon": 77.2342285
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740907101",
+    "school_name": "JAMALPUR [9740907101]",
+    "lat": 29.5043808,
+    "lon": 77.2190945
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910521",
+    "school_name": "JHINJHANA-3 [9740910521]",
+    "lat": 29.5265794,
+    "lon": 77.2216292
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906402",
+    "school_name": "JHS ASHARPHPUR [9740906402]",
+    "lat": 29.5208454,
+    "lon": 77.1578556
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903602",
+    "school_name": "JHS AJIJPUR [9740903602]",
+    "lat": 29.5998045,
+    "lon": 77.156605
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910502",
+    "school_name": "JHINJHANA-2 [9740910502]",
+    "lat": 29.5213148,
+    "lon": 77.2260203
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904702",
+    "school_name": "JHS BABARIYA COLONEY [9740904702]",
+    "lat": 29.5498788,
+    "lon": 77.1778128
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902502",
+    "school_name": "JHS CHAUSANA [9740902502]",
+    "lat": 29.6745288,
+    "lon": 77.1889543
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908102",
+    "school_name": "JHS BASSI CHAUNDARI [9740908102]",
+    "lat": 29.6258367,
+    "lon": 77.2299174
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902902",
+    "school_name": "JHS BHAREE [9740902902]",
+    "lat": 29.6644192,
+    "lon": 77.1533513
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902102",
+    "school_name": "JHS BALLA MAZRA [9740902102]",
+    "lat": 29.6403945,
+    "lon": 77.181905
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906102",
+    "school_name": "JHS DABHEREE BUJURG [9740906102]",
+    "lat": 29.542819,
+    "lon": 77.1609453
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901203",
+    "school_name": "JHS DATHAIRA [9740901203]",
+    "lat": 29.6644559,
+    "lon": 77.2258774
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906602",
+    "school_name": "JHS CHAUTRA [9740906602]",
+    "lat": 29.5300449,
+    "lon": 77.1152622
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904303",
+    "school_name": "JHS DHARMPURA [9740904303]",
+    "lat": 29.5392266,
+    "lon": 77.2051738
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740909302",
+    "school_name": "JHS GAGOR [9740909302]",
+    "lat": 29.5887288,
+    "lon": 77.24752
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904002",
+    "school_name": "JHS KERATU [9740904002]",
+    "lat": 29.5699538,
+    "lon": 77.1575329
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906303",
+    "school_name": "JHS DOKPURA [9740906303]",
+    "lat": 29.5066911,
+    "lon": 77.147963
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740905902",
+    "school_name": "JHS KABEERPUR [9740905902]",
+    "lat": 29.5546214,
+    "lon": 77.1280754
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904902",
+    "school_name": "JHS KHANPUR KALAN [9740904902]",
+    "lat": 29.5567305,
+    "lon": 77.1932669
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740909702",
+    "school_name": "JHS KHEDKEE [9740909702]",
+    "lat": 29.5708125,
+    "lon": 77.2991001
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901503",
+    "school_name": "JHS KHERI KHUSHNAM [9740901503]",
+    "lat": 29.6397551,
+    "lon": 77.2521897
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901402",
+    "school_name": "JHS LAWADAUDPUR [9740901402]",
+    "lat": 29.6440699,
+    "lon": 77.2672749
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906502",
+    "school_name": "JHS MANSOORA [9740906502]",
+    "lat": 29.5199595,
+    "lon": 77.1436372
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740909502",
+    "school_name": "JHS KHERA BHAU [9740909502]",
+    "lat": 29.586636,
+    "lon": 77.3067747
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902002",
+    "school_name": "JHS KHODSAMA [9740902002]",
+    "lat": 29.6328326,
+    "lon": 77.1626982
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903702",
+    "school_name": "JHS MYAN KASBA [9740903702]",
+    "lat": 29.5916824,
+    "lon": 77.1246065
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740900703",
+    "school_name": "JHS MUNDET KHADDAR [9740900703]",
+    "lat": 29.6441267,
+    "lon": 77.2818551
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740900902",
+    "school_name": "JHS NAI NAGALA NAVEEN [9740900902]",
+    "lat": 29.6655231,
+    "lon": 77.2663372
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908203",
+    "school_name": "JHS PURMAFI [9740908203]",
+    "lat": 29.54291,
+    "lon": 77.2722383
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908706",
+    "school_name": "JHS RANGANA [9740908706]",
+    "lat": 29.5592006,
+    "lon": 77.2212476
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740900503",
+    "school_name": "JHS SANPLA [9740900503]",
+    "lat": 29.6170956,
+    "lon": 77.2760568
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740907203",
+    "school_name": "JHS RAZAK NAGAR [9740907203]",
+    "lat": 29.5018101,
+    "lon": 77.2291389
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910003",
+    "school_name": "JHS PELKHA [9740910003]",
+    "lat": 29.5298067,
+    "lon": 77.2952683
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740900802",
+    "school_name": "JHS PHOONSGAR [9740900802]",
+    "lat": 29.6622243,
+    "lon": 77.2968553
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908602",
+    "school_name": "JHS SIKANDER PUR [9740908602]",
+    "lat": 29.5478705,
+    "lon": 77.2353069
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901302",
+    "school_name": "JHS SHAMLI SHAMLA [9740901302]",
+    "lat": 29.6277508,
+    "lon": 77.234947
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740911102",
+    "school_name": "JHS REDA [9740911102]",
+    "lat": 29.6000043,
+    "lon": 77.2169832
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902201",
+    "school_name": "JIJAULA [9740902201]",
+    "lat": 29.6462664,
+    "lon": 77.1772118
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906002",
+    "school_name": "JHS TISANG [9740906002]",
+    "lat": 29.533844,
+    "lon": 77.140553
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903302",
+    "school_name": "JHS UDPUR [9740903302]",
+    "lat": 29.6087788,
+    "lon": 77.1174146
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903501",
+    "school_name": "KAMALPUR [9740903501]",
+    "lat": 29.5885126,
+    "lon": 77.134879
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740907402",
+    "school_name": "KANYA J.H.S. LAPRANA [9740907402]",
+    "lat": 29.4889043,
+    "lon": 77.2537183
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740907303",
+    "school_name": "KANYA JHS TAPRANA [9740907303]",
+    "lat": 29.4892106,
+    "lon": 77.2534201
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740905201",
+    "school_name": "KHOKSA [9740905201]",
+    "lat": 29.5546394,
+    "lon": 77.1864386
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740905001",
+    "school_name": "KHARI JUNARDAR [9740905001]",
+    "lat": 29.5626726,
+    "lon": 77.1738591
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901502",
+    "school_name": "KHEREE KHUSHNAM-2 [9740901502]",
+    "lat": 29.6519095,
+    "lon": 77.2453648
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740905301",
+    "school_name": "KHANPUR JATAN [9740905301]",
+    "lat": 29.5291351,
+    "lon": 77.2245284
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740909501",
+    "school_name": "KHERA BHAU [9740909501]",
+    "lat": 29.5776516,
+    "lon": 77.2832
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904602",
+    "school_name": "KUPS MACHHRAULEE [9740904602]",
+    "lat": 29.586235,
+    "lon": 77.1853604
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901401",
+    "school_name": "LAVVADAUDPUR [9740901401]",
+    "lat": 29.6439929,
+    "lon": 77.2701481
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904402",
+    "school_name": "KUPS ULHAIHNEE [9740904402]",
+    "lat": 29.5894052,
+    "lon": 77.185001
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902801",
+    "school_name": "LAXMI PURA [9740902801]",
+    "lat": 29.6745288,
+    "lon": 77.1889543
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904601",
+    "school_name": "MACHHRAULEE [9740904601]",
+    "lat": 29.5887325,
+    "lon": 77.1850482
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740907802",
+    "school_name": "MALAINDEE-2 [9740907802]",
+    "lat": 29.5072069,
+    "lon": 77.2864662
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740907801",
+    "school_name": "MALAINDEE-1 [9740907801]",
+    "lat": 29.5084577,
+    "lon": 77.2906173
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903401",
+    "school_name": "MANGLAURA [9740903401]",
+    "lat": 29.6037812,
+    "lon": 77.1145286
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902903",
+    "school_name": "MUSTAFABAD PS [9740902903]",
+    "lat": 29.6466219,
+    "lon": 77.1384483
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908002",
+    "school_name": "NAUNANGALEE-2 [9740908002]",
+    "lat": 29.5588969,
+    "lon": 77.2652129
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910701",
+    "school_name": "OON-1 [9740910701]",
+    "lat": 29.5846676,
+    "lon": 77.2564656
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740907501",
+    "school_name": "NAYA GANV [9740907501]",
+    "lat": 29.4884529,
+    "lon": 77.2734626
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903801",
+    "school_name": "MIYAN KASBA [9740903801]",
+    "lat": 29.5931803,
+    "lon": 77.1220606
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910702",
+    "school_name": "OON-2 [9740910702]",
+    "lat": 29.5848382,
+    "lon": 77.2514713
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903101",
+    "school_name": "NAI NANGLA [9740903101]",
+    "lat": 29.6198775,
+    "lon": 77.1289214
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901004",
+    "school_name": "P S PATTI PANTU PURA [9740901004]",
+    "lat": 29.6788417,
+    "lon": 77.234815
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903308",
+    "school_name": "P.S HARI NAGAR [9740903308]",
+    "lat": 29.5963349,
+    "lon": 77.1205187
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740905801",
+    "school_name": "P.S JAINPUR [9740905801]",
+    "lat": 29.554193,
+    "lon": 77.1280823
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740900302",
+    "school_name": "P.S PINDURA [9740900302]",
+    "lat": 29.60380986,
+    "lon": 77.28465993
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902906",
+    "school_name": "P.S. BHAREE KORIYAN [9740902906]",
+    "lat": 29.6539653,
+    "lon": 77.1461795
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740911401",
+    "school_name": "P.S. KALAMAJRA [9740911401]",
+    "lat": 29.6091935,
+    "lon": 77.132517
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740912201",
+    "school_name": "P.S RAMGHAR [9740912201]",
+    "lat": 29.6187098,
+    "lon": 77.2518305
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740902003",
+    "school_name": "P.S. INDRANAGAR [9740902003]",
+    "lat": 29.6256823,
+    "lon": 77.1918294
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740911402",
+    "school_name": "P.S. DERA SINGAPUR [9740911402]",
+    "lat": 29.6014054,
+    "lon": 77.1605025
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740911301",
+    "school_name": "P.S. GUJJARPUR [9740911301]",
+    "lat": 29.5916824,
+    "lon": 77.1246065
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903309",
+    "school_name": "P.S. DERA LAL SINGH [9740903309]",
+    "lat": 29.5788367,
+    "lon": 77.1545483
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740911901",
+    "school_name": "P.S. MAJRABARI [9740911901]",
+    "lat": 29.6618266,
+    "lon": 77.1786029
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910901",
+    "school_name": "P.S. KIMMAGARH [9740910901]",
+    "lat": 29.6209029,
+    "lon": 77.2194748
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740911001",
+    "school_name": "P.S. NAYAGAON [9740911001]",
+    "lat": 29.6379195,
+    "lon": 77.2283894
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740911701",
+    "school_name": "P.S. PRADHAN NAGAR [9740911701]",
+    "lat": 29.6824818,
+    "lon": 77.2273052
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740911101",
+    "school_name": "P.S. REDA [9740911101]",
+    "lat": 29.6012401,
+    "lon": 77.2141645
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910522",
+    "school_name": "P.S. MALTI STORY JHINJHANA [9740910522]",
+    "lat": 29.5267875,
+    "lon": 77.2223727
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910801",
+    "school_name": "P.S. SEEGRAFARM [9740910801]",
+    "lat": 29.5475415,
+    "lon": 77.1823862
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740912503",
+    "school_name": "P.S. SHAHAPUR [9740912503]",
+    "lat": 29.5619551,
+    "lon": 77.1774533
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740911601",
+    "school_name": "P.S. THAHARPUR [9740911601]",
+    "lat": 29.6743183,
+    "lon": 77.2479517
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740911801",
+    "school_name": "P.S. SUNDER NAGAR [9740911801]",
+    "lat": 29.6539126,
+    "lon": 77.173394
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901001",
+    "school_name": "PANTHU PURA [9740901001]",
+    "lat": 29.6797853,
+    "lon": 77.2360808
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910301",
+    "school_name": "PATHANPUR [9740910301]",
+    "lat": 29.5671985,
+    "lon": 77.3258266
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740907901",
+    "school_name": "PEERKHERA [9740907901]",
+    "lat": 29.5006573,
+    "lon": 77.2657342
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910002",
+    "school_name": "PELKHA-2 [9740910002]",
+    "lat": 29.5270367,
+    "lon": 77.2944817
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740905501",
+    "school_name": "PATNI PARTAPPUR [9740905501]",
+    "lat": 29.5343504,
+    "lon": 77.1975793
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740907103",
+    "school_name": "PS CHANDANPURI [9740907103]",
+    "lat": 29.5183957,
+    "lon": 77.2130309
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740909401",
+    "school_name": "POORVEEYAN MAZRA [9740909401]",
+    "lat": 29.6207107,
+    "lon": 77.2617439
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740905903",
+    "school_name": "PS KABEERPUR KHURD [9740905903]",
+    "lat": 29.572192,
+    "lon": 77.1364721
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740907001",
+    "school_name": "PAVTEE KHURD [9740907001]",
+    "lat": 29.5080667,
+    "lon": 77.1834683
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740912401",
+    "school_name": "PS KALRI [9740912401]",
+    "lat": 29.5184624,
+    "lon": 77.147977
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740912001",
+    "school_name": "PS KARAVDA [9740912001]",
+    "lat": 29.5072216,
+    "lon": 77.2865848
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740912101",
+    "school_name": "PS LAHRIPUR [9740912101]",
+    "lat": 29.5890333,
+    "lon": 77.2268167
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740912301",
+    "school_name": "PS LAXMANPURA [9740912301]",
+    "lat": 29.5294344,
+    "lon": 77.1999205
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740911501",
+    "school_name": "PS ODARI KHADAR [9740911501]",
+    "lat": 29.5456188,
+    "lon": 77.1300879
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908702",
+    "school_name": "PS RANGANA [9740908702]",
+    "lat": 29.5616717,
+    "lon": 77.2196433
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740912502",
+    "school_name": "PS SINGRA [9740912502]",
+    "lat": 29.5509583,
+    "lon": 77.1751232
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903502",
+    "school_name": "RAMNAGAR [9740903502]",
+    "lat": 29.5858662,
+    "lon": 77.1277003
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908402",
+    "school_name": "PURMAFEE-2 [9740908402]",
+    "lat": 29.5418167,
+    "lon": 77.271825
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908703",
+    "school_name": "RANGANAFARM [9740908703]",
+    "lat": 29.5592643,
+    "lon": 77.2213032
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910201",
+    "school_name": "RAJHAD-1 [9740910201]",
+    "lat": 29.57250413,
+    "lon": 77.31684007
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740910202",
+    "school_name": "RAJHAD-2 [9740910202]",
+    "lat": 29.572631,
+    "lon": 77.316783
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906801",
+    "school_name": "RATAUND [9740906801]",
+    "lat": 29.5264196,
+    "lon": 77.165143
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903202",
+    "school_name": "SAKAUTI JHS [9740903202]",
+    "lat": 29.62534168,
+    "lon": 77.14158621
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903001",
+    "school_name": "SALHAPUR [9740903001]",
+    "lat": 29.6295187,
+    "lon": 77.1364721
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740907701",
+    "school_name": "SEVAPUR [9740907701]",
+    "lat": 29.4773423,
+    "lon": 77.2667086
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740909001",
+    "school_name": "SHAHPUR [9740909001]",
+    "lat": 29.5964428,
+    "lon": 77.2169832
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901301",
+    "school_name": "SHAMLI SHAMLA [9740901301]",
+    "lat": 29.6288604,
+    "lon": 77.2317137
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740903901",
+    "school_name": "SHEETALGAREE [9740903901]",
+    "lat": 29.5916824,
+    "lon": 77.1246065
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901206",
+    "school_name": "SIRSHAGARH [9740901206]",
+    "lat": 29.6633724,
+    "lon": 77.2780203
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740909601",
+    "school_name": "SIMBHALKA [9740909601]",
+    "lat": 29.5722943,
+    "lon": 77.2723121
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904201",
+    "school_name": "SOOBREE [9740904201]",
+    "lat": 29.5834312,
+    "lon": 77.1676813
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740909902",
+    "school_name": "TANA-2 [9740909902]",
+    "lat": 29.5247709,
+    "lon": 77.2747685
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901902",
+    "school_name": "TODA-2 [9740901902]",
+    "lat": 29.6222217,
+    "lon": 77.1937668
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906001",
+    "school_name": "TISANG [9740906001]",
+    "lat": 29.5374494,
+    "lon": 77.1406653
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904301",
+    "school_name": "THALEE [9740904301]",
+    "lat": 29.5795675,
+    "lon": 77.1645134
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740908802",
+    "school_name": "UPS DHINDHALEE [9740908802]",
+    "lat": 29.56576,
+    "lon": 77.2413183
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740907302",
+    "school_name": "TAPRANA-2 [9740907302]",
+    "lat": 29.4829574,
+    "lon": 77.2608076
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904401",
+    "school_name": "ULHAIHNEE [9740904401]",
+    "lat": 29.5894052,
+    "lon": 77.185001
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740901901",
+    "school_name": "TODA-1 [9740901901]",
+    "lat": 29.6256823,
+    "lon": 77.1918294
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740906901",
+    "school_name": "VED KHERI [9740906901]",
+    "lat": 29.5171099,
+    "lon": 77.1971223
+  },
+  {
+    "district": "SHAMLI",
+    "block": "OON",
+    "school_id": "9740904701",
+    "school_name": "YAHIYAPUR [9740904701]",
+    "lat": 29.5588682,
+    "lon": 77.1748169
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000301",
+    "school_name": "BALWA-1 [9741000301]",
+    "lat": 29.4033661,
+    "lon": 77.3064157
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004401",
+    "school_name": "BANAT-1 [9741004401]",
+    "lat": 29.4664734,
+    "lon": 77.353102
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004402",
+    "school_name": "BANAT-2 [9741004402]",
+    "lat": 29.4670121,
+    "lon": 77.3547583
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001801",
+    "school_name": "ADM PUR-1 [9741001801]",
+    "lat": 29.4163933,
+    "lon": 77.3891767
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000801",
+    "school_name": "BHAWRI-1 [9741000801]",
+    "lat": 29.3805368,
+    "lon": 77.3695878
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000302",
+    "school_name": "BALWA-2 [9741000302]",
+    "lat": 29.4025381,
+    "lon": 77.3089289
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001302",
+    "school_name": "BHAJU-2 [9741001302]",
+    "lat": 29.4105024,
+    "lon": 77.4180203
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000901",
+    "school_name": "BHIKKA MAZRA [9741000901]",
+    "lat": 29.395875,
+    "lon": 77.4011767
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001301",
+    "school_name": "BHAJU-1 [9741001301]",
+    "lat": 29.4088212,
+    "lon": 77.4190964
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002801",
+    "school_name": "BHIKKIDEH [9741002801]",
+    "lat": 29.4513873,
+    "lon": 77.3675751
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000802",
+    "school_name": "BHAWRI-2 [9741000802]",
+    "lat": 29.4027829,
+    "lon": 77.3746113
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002402",
+    "school_name": "BUTRARA-2 [9741002402]",
+    "lat": 29.45882,
+    "lon": 77.4234005
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002403",
+    "school_name": "BUTRARA-3 [9741002403]",
+    "lat": 29.4625764,
+    "lon": 77.4235119
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004001",
+    "school_name": "DHNENA [9741004001]",
+    "lat": 29.5382714,
+    "lon": 77.3484146
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001202",
+    "school_name": "BUTRARI-2 [9741001202]",
+    "lat": 29.3853691,
+    "lon": 77.3449558
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003202",
+    "school_name": "FATAH PUR-2 [9741003202]",
+    "lat": 29.4707925,
+    "lon": 77.3882457
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001201",
+    "school_name": "BUTRARI-1 [9741001201]",
+    "lat": 29.3910979,
+    "lon": 77.3494913
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002901",
+    "school_name": "GOHARPUR [9741002901]",
+    "lat": 29.4520946,
+    "lon": 77.3771301
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003802",
+    "school_name": "GOHARNI-2 [9741003802]",
+    "lat": 29.4814883,
+    "lon": 77.3149933
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001902",
+    "school_name": "CHUNSA-2 [9741001902]",
+    "lat": 29.4280032,
+    "lon": 77.4015662
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001705",
+    "school_name": "J H S SONTA [9741001705]",
+    "lat": 29.4474745,
+    "lon": 77.4502974
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003001",
+    "school_name": "JALALPUR [9741003001]",
+    "lat": 29.484831,
+    "lon": 77.3710231
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003401",
+    "school_name": "GOMTI PUR [9741003401]",
+    "lat": 29.5121427,
+    "lon": 77.3754701
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001803",
+    "school_name": "JHS ADAMPUR [9741001803]",
+    "lat": 29.4185968,
+    "lon": 77.3909892
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000502",
+    "school_name": "JHAL-2 [9741000502]",
+    "lat": 29.404622,
+    "lon": 77.338006
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004403",
+    "school_name": "JHS BANAT [9741004403]",
+    "lat": 29.4679172,
+    "lon": 77.3542835
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000105",
+    "school_name": "JHS BARLA JAT [9741000105]",
+    "lat": 29.4202816,
+    "lon": 77.3491091
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000303",
+    "school_name": "JHS BALWA [9741000303]",
+    "lat": 29.4053201,
+    "lon": 77.2970805
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001203",
+    "school_name": "JHS BUTRADI [9741001203]",
+    "lat": 29.3873035,
+    "lon": 77.3430492
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003203",
+    "school_name": "JHS FATEHPUR [9741003203]",
+    "lat": 29.4647012,
+    "lon": 77.3787478
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001303",
+    "school_name": "JHS BHAJU [9741001303]",
+    "lat": 29.4111818,
+    "lon": 77.4176617
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004004",
+    "school_name": "JHS DHANAINA [9741004004]",
+    "lat": 29.533385,
+    "lon": 77.3494913
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003004",
+    "school_name": "JHS JALAPUR [9741003004]",
+    "lat": 29.4839071,
+    "lon": 77.37283
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002903",
+    "school_name": "JHS GOHARPUR [9741002903]",
+    "lat": 29.4492549,
+    "lon": 77.3806376
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003703",
+    "school_name": "JHS BHANSWAAL [9741003703]",
+    "lat": 29.5152203,
+    "lon": 77.3234055
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003902",
+    "school_name": "JHS JENDHERI [9741003902]",
+    "lat": 29.5417983,
+    "lon": 77.3369292
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000705",
+    "school_name": "JHS LANK [9741000705]",
+    "lat": 29.3791135,
+    "lon": 77.3868818
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003602",
+    "school_name": "JHS KARAURI [9741003602]",
+    "lat": 29.4826033,
+    "lon": 77.3413436
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000503",
+    "school_name": "JHS JHAAL [9741000503]",
+    "lat": 29.4099027,
+    "lon": 77.3484146
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003102",
+    "school_name": "JHS SAMASPUR [9741003102]",
+    "lat": 29.4837547,
+    "lon": 77.3811878
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002502",
+    "school_name": "JHS KHANPUR [9741002502]",
+    "lat": 29.4498137,
+    "lon": 77.4187377
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000104",
+    "school_name": "JHS LILEON [9741000104]",
+    "lat": 29.4293233,
+    "lon": 77.2938133
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001002",
+    "school_name": "JHS KHERI PATTI [9741001002]",
+    "lat": 29.3919422,
+    "lon": 77.4104877
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000706",
+    "school_name": "KANYA  JHS LANK [9741000706]",
+    "lat": 29.381845,
+    "lon": 77.3788817
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001601",
+    "school_name": "KANJAR HARI [9741001601]",
+    "lat": 29.4312558,
+    "lon": 77.4166417
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002303",
+    "school_name": "JHS KARAUDA HATHI [9741002303]",
+    "lat": 29.4657591,
+    "lon": 77.4018965
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000403",
+    "school_name": "JHS SIMBHALKA [9741000403]",
+    "lat": 29.432352,
+    "lon": 77.3222119
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001402",
+    "school_name": "KANYA JHS BHANERA JAT [9741001402]",
+    "lat": 29.4336074,
+    "lon": 77.4272656
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001903",
+    "school_name": "KANYA JHS CHUNSA [9741001903]",
+    "lat": 29.4309972,
+    "lon": 77.4047482
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003803",
+    "school_name": "KANYA JHS GOHARNI [9741003803]",
+    "lat": 29.4805081,
+    "lon": 77.3149087
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004003",
+    "school_name": "KANYA JHS BHIKA MAZRA [9741004003]",
+    "lat": 29.4111009,
+    "lon": 77.4018784
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002103",
+    "school_name": "KANYA JHS KUDANA [9741002103]",
+    "lat": 29.4249801,
+    "lon": 77.3710992
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000201",
+    "school_name": "KHARI KRMU-1 [9741000201]",
+    "lat": 29.4365817,
+    "lon": 77.294905
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001501",
+    "school_name": "KASMPUR [9741001501]",
+    "lat": 29.4403594,
+    "lon": 77.4280631
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000202",
+    "school_name": "KHARI KRMU-2 [9741000202]",
+    "lat": 29.4358752,
+    "lon": 77.2948508
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002501",
+    "school_name": "KHANPUR [9741002501]",
+    "lat": 29.4589368,
+    "lon": 77.4208898
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000305",
+    "school_name": "KJHS BALAVA [9741000305]",
+    "lat": 29.4031232,
+    "lon": 77.3047468
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003301",
+    "school_name": "KHERI BERAGI [9741003301]",
+    "lat": 29.4656426,
+    "lon": 77.3852644
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004203",
+    "school_name": "KANYA JHS SILAWAR [9741004203]",
+    "lat": 29.5070757,
+    "lon": 77.3613343
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001001",
+    "school_name": "KHARI PATTI [9741001001]",
+    "lat": 29.3983047,
+    "lon": 77.4156802
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002301",
+    "school_name": "KRAUDA HATHI-1 [9741002301]",
+    "lat": 29.4660724,
+    "lon": 77.3993996
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002002",
+    "school_name": "KURMALI-2 [9741002002]",
+    "lat": 29.4359571,
+    "lon": 77.395001
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002302",
+    "school_name": "KRAUDA HATHI-2 [9741002302]",
+    "lat": 29.4678234,
+    "lon": 77.3907571
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000702",
+    "school_name": "LANK-2 [9741000702]",
+    "lat": 29.3784037,
+    "lon": 77.3771231
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002101",
+    "school_name": "KUDANA-1 [9741002101]",
+    "lat": 29.4316354,
+    "lon": 77.3667171
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002102",
+    "school_name": "KUDANA-2 [9741002102]",
+    "lat": 29.4211788,
+    "lon": 77.3878869
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002001",
+    "school_name": "KURMALI-1 [9741002001]",
+    "lat": 29.4437705,
+    "lon": 77.4040308
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000701",
+    "school_name": "LANK-1 [9741000701]",
+    "lat": 29.38638,
+    "lon": 77.3816014
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002111",
+    "school_name": "KUDANA-3 [9741002111]",
+    "lat": 29.4338772,
+    "lon": 77.3743971
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000704",
+    "school_name": "LANK-4 [9741000704]",
+    "lat": 29.3857674,
+    "lon": 77.3832227
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000703",
+    "school_name": "LANK-3 [9741000703]",
+    "lat": 29.3781724,
+    "lon": 77.3858469
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000101",
+    "school_name": "LILEON-1 [9741000101]",
+    "lat": 29.4216921,
+    "lon": 77.2918962
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000102",
+    "school_name": "LILOEN-2 [9741000102]",
+    "lat": 29.4281579,
+    "lon": 77.2930805
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004101",
+    "school_name": "MAHRAM PUR [9741004101]",
+    "lat": 29.4929422,
+    "lon": 77.3459174
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003701",
+    "school_name": "PS BHENSWAL [9741003701]",
+    "lat": 29.5165936,
+    "lon": 77.3172297
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741000304",
+    "school_name": "PS BALWA-3 [9741000304]",
+    "lat": 29.411036,
+    "lon": 77.3046666
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741001101",
+    "school_name": "PS KABRAUT [9741001101]",
+    "lat": 29.4057125,
+    "lon": 77.3508216
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004501",
+    "school_name": "P.S. NAHAR MAZRA [9741004501]",
+    "lat": 29.5244102,
+    "lon": 77.3370147
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004601",
+    "school_name": "PS NYAMTULLAPUR [9741004601]",
+    "lat": 29.52753,
+    "lon": 77.3587388
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002701",
+    "school_name": "NAGLI JAMALPUR [9741002701]",
+    "lat": 29.4362129,
+    "lon": 77.3735349
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004301",
+    "school_name": "RAMGAR [9741004301]",
+    "lat": 29.4947503,
+    "lon": 77.318746
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002404",
+    "school_name": "PURVA M ADAMIK BUTRARA [9741002404]",
+    "lat": 29.4577253,
+    "lon": 77.4252355
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004404",
+    "school_name": "PURVA MADHYAMIC VIDHYALYA BANAT [9741004404]",
+    "lat": 29.4640819,
+    "lon": 77.3480557
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741003501",
+    "school_name": "SIKKA [9741003501]",
+    "lat": 29.4979556,
+    "lon": 77.3591811
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002201",
+    "school_name": "SENHTA [9741002201]",
+    "lat": 29.4412464,
+    "lon": 77.3405185
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004201",
+    "school_name": "SILAWAR-1 [9741004201]",
+    "lat": 29.5142452,
+    "lon": 77.346318
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI [TOWN AREA]",
+    "school_id": "9741600116",
+    "school_name": "KANYA JHSNO2 [9741600116]",
+    "lat": 29.4514087,
+    "lon": 77.3144926
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741004202",
+    "school_name": "SILAWAR-2 [9741004202]",
+    "lat": 29.5121948,
+    "lon": 77.3470838
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI [TOWN AREA]",
+    "school_id": "9741600115",
+    "school_name": "BALAK JUNIOR HIGH SCHOOL [9741600115]",
+    "lat": 29.4511166,
+    "lon": 77.3050729
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI [TOWN AREA]",
+    "school_id": "9741600107",
+    "school_name": "P.S.NO.-7 [9741600107]",
+    "lat": 29.4425854,
+    "lon": 77.3077734
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI [TOWN AREA]",
+    "school_id": "9741600101",
+    "school_name": "P.S.NO.-1 [9741600101]",
+    "lat": 29.4414114,
+    "lon": 77.2977987
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI [TOWN AREA]",
+    "school_id": "9741600113",
+    "school_name": "P.S.NO.-13 [9741600113]",
+    "lat": 29.4394613,
+    "lon": 77.3182631
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI",
+    "school_id": "9741002601",
+    "school_name": "TALWA MAJRA [9741002601]",
+    "lat": 29.4601964,
+    "lon": 77.389322
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI [TOWN AREA]",
+    "school_id": "9741600137",
+    "school_name": "KANYA JHS 1 [9741600137]",
+    "lat": 29.4452892,
+    "lon": 77.3010301
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI [TOWN AREA]",
+    "school_id": "9741600103",
+    "school_name": "P.S.NO.-3 [9741600103]",
+    "lat": 29.4498838,
+    "lon": 77.3089447
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI [TOWN AREA]",
+    "school_id": "9741600105",
+    "school_name": "P.S.NO.-5 [9741600105]",
+    "lat": 29.4500252,
+    "lon": 77.3109874
+  },
+  {
+    "district": "SHAMLI",
+    "block": "SHAMLI [TOWN AREA]",
+    "school_id": "9741600187",
+    "school_name": "PS NO 15 GULSAN NAGAR [9741600187]",
+    "lat": 29.4412972,
+    "lon": 77.300312
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101301",
+    "school_name": "AHAMAD PURA [9741101301]",
+    "lat": 29.6327028,
+    "lon": 77.4114312
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101101",
+    "school_name": "ALI PURA [9741101101]",
+    "lat": 29.6679826,
+    "lon": 77.4710934
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104801",
+    "school_name": "BHANDAURA-1 [9741104801]",
+    "lat": 29.5104632,
+    "lon": 77.456483
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104802",
+    "school_name": "BHANDAURA-2 [9741104802]",
+    "lat": 29.51339637,
+    "lon": 77.45355729
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102401",
+    "school_name": "BHANEDA UDDA [9741102401]",
+    "lat": 29.6179348,
+    "lon": 77.3764054
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101601",
+    "school_name": "DABHERI [9741101601]",
+    "lat": 29.6318456,
+    "lon": 77.4359532
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103201",
+    "school_name": "BHAISANI ISLAM PURA-1 [9741103201]",
+    "lat": 29.563235,
+    "lon": 77.4605833
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101201",
+    "school_name": "DAKHAURI JAMALPURA [9741101201]",
+    "lat": 29.6460235,
+    "lon": 77.4586637
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102902",
+    "school_name": "DERA MANAK PUR [9741102902]",
+    "lat": 29.6319533,
+    "lon": 77.3703054
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103202",
+    "school_name": "BHAISANI ISLAM PURA-2 [9741103202]",
+    "lat": 29.5670914,
+    "lon": 77.4556761
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741106501",
+    "school_name": "DEVIPURA [9741106501]",
+    "lat": 29.5222867,
+    "lon": 77.3847517
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101002",
+    "school_name": "DEERA SOHJINI UMARPUR [9741101002]",
+    "lat": 29.6395305,
+    "lon": 77.3898058
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101801",
+    "school_name": "DULAWA [9741101801]",
+    "lat": 29.6476845,
+    "lon": 77.4079522
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104404",
+    "school_name": "G. JHS BANTI KHERA [9741104404]",
+    "lat": 29.4790162,
+    "lon": 77.3921922
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102702",
+    "school_name": "GANDEVADA-2 [9741102702]",
+    "lat": 29.6451884,
+    "lon": 77.3635296
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104403",
+    "school_name": "GAMDI BANTI KHERA [9741104403]",
+    "lat": 29.4904495,
+    "lon": 77.3919053
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103902",
+    "school_name": "GOGVAN JALAL PURA-2 [9741103902]",
+    "lat": 29.540033,
+    "lon": 77.439951
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104901",
+    "school_name": "HARAR FATEHPUR-1 [9741104901]",
+    "lat": 29.5529233,
+    "lon": 77.3944012
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103901",
+    "school_name": "GOGWAN JALAL PURA-1 [9741103901]",
+    "lat": 29.54234524,
+    "lon": 77.44643267
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104902",
+    "school_name": "HARAR FATEHPUR-2 [9741104902]",
+    "lat": 29.5523075,
+    "lon": 77.3922557
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103801",
+    "school_name": "HIRANVADA-1 [9741103801]",
+    "lat": 29.5103844,
+    "lon": 77.4517318
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100102",
+    "school_name": "HASANPUR LUHARI-2 [9741100102]",
+    "lat": 29.5983031,
+    "lon": 77.4781684
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100101",
+    "school_name": "HASANPUR LUHARI-1 [9741100101]",
+    "lat": 29.5956368,
+    "lon": 77.4760908
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103802",
+    "school_name": "HIRANVADA-2 [9741103802]",
+    "lat": 29.5189303,
+    "lon": 77.4366704
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102501",
+    "school_name": "GARHI ABDULLA KHAN-1 [9741102501]",
+    "lat": 29.6430019,
+    "lon": 77.3150321
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101401",
+    "school_name": "JALALABAD-1 [9741101401]",
+    "lat": 29.6171007,
+    "lon": 77.4362867
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105403",
+    "school_name": "JAGDEESH PUR HEEND [9741105403]",
+    "lat": 29.540625,
+    "lon": 77.36632
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100901",
+    "school_name": "IRSHADPURA [9741100901]",
+    "lat": 29.6332979,
+    "lon": 77.4649185
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101402",
+    "school_name": "JALALABAD-2 [9741101402]",
+    "lat": 29.6151361,
+    "lon": 77.4369152
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103701",
+    "school_name": "JAMALPUR [9741103701]",
+    "lat": 29.5547186,
+    "lon": 77.4381049
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102801",
+    "school_name": "JANIPUR [9741102801]",
+    "lat": 29.64311,
+    "lon": 77.3826576
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101702",
+    "school_name": "JHS AMBEHTA YAKOOBPUR [9741101702]",
+    "lat": 29.6415268,
+    "lon": 77.4180203
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103203",
+    "school_name": "JHS BHASANI ISLAMNPUR [9741103203]",
+    "lat": 29.5595915,
+    "lon": 77.4654058
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104803",
+    "school_name": "JHS BHANEDAUDA [9741104803]",
+    "lat": 29.6199725,
+    "lon": 77.3741777
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101504",
+    "school_name": "JHS CHANDAINA MAL [9741101504]",
+    "lat": 29.6549352,
+    "lon": 77.4544864
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102703",
+    "school_name": "JHS GANDEVADA [9741102703]",
+    "lat": 29.6450445,
+    "lon": 77.3654123
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102503",
+    "school_name": "JHS GARHI ABDULLA KHAN [9741102503]",
+    "lat": 29.6478835,
+    "lon": 77.3139551
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105702",
+    "school_name": "JHS BUNTTA [9741105702]",
+    "lat": 29.6147832,
+    "lon": 77.3326219
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100302",
+    "school_name": "JHS GAUSGARH [9741100302]",
+    "lat": 29.6020383,
+    "lon": 77.4449226
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104903",
+    "school_name": "JHS HARAD FATEHPUR [9741104903]",
+    "lat": 29.5533756,
+    "lon": 77.3944157
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103803",
+    "school_name": "JHS HIRANWADA [9741103803]",
+    "lat": 29.518745,
+    "lon": 77.43137
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105504",
+    "school_name": "JHS KAIL SHIKARPUR [9741105504]",
+    "lat": 29.5775869,
+    "lon": 77.3459022
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741106002",
+    "school_name": "JHS KAJIPUR [9741106002]",
+    "lat": 29.5610534,
+    "lon": 77.3319336
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101403",
+    "school_name": "JHS JALALABAD [9741101403]",
+    "lat": 29.617963,
+    "lon": 77.4323668
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105402",
+    "school_name": "JHS HEEND [9741105402]",
+    "lat": 29.5319825,
+    "lon": 77.3727477
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103302",
+    "school_name": "JHS KADER GARH [9741103302]",
+    "lat": 29.5772568,
+    "lon": 77.4837084
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102102",
+    "school_name": "JHS KHANPUR [9741102102]",
+    "lat": 29.6145677,
+    "lon": 77.4043895
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105803",
+    "school_name": "JHS KHERA GADAI [9741105803]",
+    "lat": 29.59670814,
+    "lon": 77.35192336
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100402",
+    "school_name": "JHS KHIYAWARI [9741100402]",
+    "lat": 29.5874374,
+    "lon": 77.4607743
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104702",
+    "school_name": "JHS MAHAVAT PURA [9741104702]",
+    "lat": 29.5164492,
+    "lon": 77.3852131
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103504",
+    "school_name": "JHS KUTUB GARH [9741103504]",
+    "lat": 29.5607442,
+    "lon": 77.4377463
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741106203",
+    "school_name": "JHS MADALPUR [9741106203]",
+    "lat": 29.5416217,
+    "lon": 77.351386
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102202",
+    "school_name": "JHS MANAT [9741102202]",
+    "lat": 29.6105115,
+    "lon": 77.3918334
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100504",
+    "school_name": "JHS MASAVI [9741100504]",
+    "lat": 29.5736965,
+    "lon": 77.4475646
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741106102",
+    "school_name": "JHS MAST GARH [9741106102]",
+    "lat": 29.553564,
+    "lon": 77.347881
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102303",
+    "school_name": "JHS MANTI HASAN PUR [9741102303]",
+    "lat": 29.5968572,
+    "lon": 77.3832227
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102602",
+    "school_name": "JHS PALTHERI [9741102602]",
+    "lat": 29.6339692,
+    "lon": 77.350568
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105103",
+    "school_name": "JHS NOJALI [9741105103]",
+    "lat": 29.5496325,
+    "lon": 77.3627697
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104202",
+    "school_name": "JHS RAIPURA [9741104202]",
+    "lat": 29.5338952,
+    "lon": 77.4104877
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104003",
+    "school_name": "JHS MOR MAZARA [9741104003]",
+    "lat": 29.5417481,
+    "lon": 77.4366704
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100803",
+    "school_name": "JHS NAGAL [9741100803]",
+    "lat": 29.6188753,
+    "lon": 77.4714764
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102002",
+    "school_name": "JHS SAUHAJANI UMARPURA [9741102002]",
+    "lat": 29.6357484,
+    "lon": 77.3986497
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101003",
+    "school_name": "JHS UMAR PURA [9741101003]",
+    "lat": 29.6304719,
+    "lon": 77.4700179
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105505",
+    "school_name": "JHS SONTA RASULPURA [9741105505]",
+    "lat": 29.5309679,
+    "lon": 77.4119998
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104104",
+    "school_name": "JHS TITARASI [9741104104]",
+    "lat": 29.5539382,
+    "lon": 77.4174595
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105202",
+    "school_name": "JHS USMANPUR [9741105202]",
+    "lat": 29.5469809,
+    "lon": 77.3754
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741106303",
+    "school_name": "JHS YAARPUR [9741106303]",
+    "lat": 29.5913435,
+    "lon": 77.3716653
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103301",
+    "school_name": "KADER GARH [9741103301]",
+    "lat": 29.5863059,
+    "lon": 77.4762646
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105503",
+    "school_name": "KAIL SIKARPUR-2 [9741105503]",
+    "lat": 29.5750369,
+    "lon": 77.3527213
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100502",
+    "school_name": "MAHMOOD GARH [9741100502]",
+    "lat": 29.5906376,
+    "lon": 77.4000847
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103401",
+    "school_name": "MARU KHERI [9741103401]",
+    "lat": 29.5740353,
+    "lon": 77.4856324
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104603",
+    "school_name": "MAJIDPUR KAIRI [9741104603]",
+    "lat": 29.5040687,
+    "lon": 77.4186477
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104701",
+    "school_name": "MAHAVAT PURA [9741104701]",
+    "lat": 29.51575,
+    "lon": 77.3864343
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741106201",
+    "school_name": "MADALPUR-1 [9741106201]",
+    "lat": 29.5417504,
+    "lon": 77.3506469
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104904",
+    "school_name": "KANYA JHS HARAD FATEHPUR [9741104904]",
+    "lat": 29.5537126,
+    "lon": 77.3942677
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100601",
+    "school_name": "MARGUB GARH [9741100601]",
+    "lat": 29.5879903,
+    "lon": 77.4431255
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102901",
+    "school_name": "MANAKPURA [9741102901]",
+    "lat": 29.6302851,
+    "lon": 77.3604366
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104001",
+    "school_name": "MOR MAJARA [9741104001]",
+    "lat": 29.5440707,
+    "lon": 77.4333072
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105001",
+    "school_name": "NAUJAL-1 [9741105001]",
+    "lat": 29.5747642,
+    "lon": 77.3700756
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103601",
+    "school_name": "MULLA PURA [9741103601]",
+    "lat": 29.5763486,
+    "lon": 77.4308385
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100802",
+    "school_name": "NAGAL-2 [9741100802]",
+    "lat": 29.6209221,
+    "lon": 77.474855
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104602",
+    "school_name": "P.S KAIRI [9741104602]",
+    "lat": 29.5015585,
+    "lon": 77.4004435
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103205",
+    "school_name": "P.R. VAKELGARH [9741103205]",
+    "lat": 29.6064359,
+    "lon": 77.4133366
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105002",
+    "school_name": "NAUJAL-2 [9741105002]",
+    "lat": 29.5716715,
+    "lon": 77.3695878
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105302",
+    "school_name": "P.S RASEED GARH [9741105302]",
+    "lat": 29.5777575,
+    "lon": 77.392545
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100701",
+    "school_name": "P.S ISMALE PUR [9741100701]",
+    "lat": 29.617968,
+    "lon": 77.4842373
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102601",
+    "school_name": "PALTHERI [9741102601]",
+    "lat": 29.6339692,
+    "lon": 77.350568
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104102",
+    "school_name": "PAWER KHERA [9741104102]",
+    "lat": 29.5480161,
+    "lon": 77.4200427
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100503",
+    "school_name": "PS  AABADGARH [9741100503]",
+    "lat": 29.5832953,
+    "lon": 77.38852
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741106302",
+    "school_name": "P.S YARPURA [9741106302]",
+    "lat": 29.5884609,
+    "lon": 77.3702036
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104203",
+    "school_name": "P.S LADO MAJRI [9741104203]",
+    "lat": 29.5187043,
+    "lon": 77.4314266
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104301",
+    "school_name": "PS BABRI [9741104301]",
+    "lat": 29.4956433,
+    "lon": 77.4280631
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741106306",
+    "school_name": "PS DERAYARPUR [9741106306]",
+    "lat": 29.5993761,
+    "lon": 77.3591744
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105601",
+    "school_name": "PS GURANA [9741105601]",
+    "lat": 29.617216,
+    "lon": 77.3495351
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103001",
+    "school_name": "PS JAFARPUR [9741103001]",
+    "lat": 29.6313667,
+    "lon": 77.3228441
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101305",
+    "school_name": "PS DERA KANTA [9741101305]",
+    "lat": 29.6167515,
+    "lon": 77.3789171
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100215",
+    "school_name": "PS LATIFGARH [9741100215]",
+    "lat": 29.5711495,
+    "lon": 77.4163813
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100117",
+    "school_name": "PS KISHOR PUR [9741100117]",
+    "lat": 29.6181045,
+    "lon": 77.4839762
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102405",
+    "school_name": "PS DERA KUTI [9741102405]",
+    "lat": 29.6107414,
+    "lon": 77.3868106
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105603",
+    "school_name": "PS KALLAR GURANA [9741105603]",
+    "lat": 29.6137942,
+    "lon": 77.3559147
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102406",
+    "school_name": "PS DERA DHAKA [9741102406]",
+    "lat": 29.6138099,
+    "lon": 77.3853754
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741102201",
+    "school_name": "PS MANAT [9741102201]",
+    "lat": 29.6177167,
+    "lon": 77.3778407
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104401",
+    "school_name": "PS.BANTI KHERA [9741104401]",
+    "lat": 29.4808157,
+    "lon": 77.401274
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100201",
+    "school_name": "PS.THNABHAWAN [9741100201]",
+    "lat": 29.5885366,
+    "lon": 77.4202718
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741104501",
+    "school_name": "SURAJ PURA [9741104501]",
+    "lat": 29.4966524,
+    "lon": 77.4560854
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741106401",
+    "school_name": "RAGHUNATHPUR [9741106401]",
+    "lat": 29.4782986,
+    "lon": 77.4327348
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105901",
+    "school_name": "THIRVA [9741105901]",
+    "lat": 29.5646175,
+    "lon": 77.3433515
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741105501",
+    "school_name": "SONTA RASULPURA [9741105501]",
+    "lat": 29.5349559,
+    "lon": 77.4107811
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741100202",
+    "school_name": "THNABHAWAN-2 [9741100202]",
+    "lat": 29.5871819,
+    "lon": 77.4193524
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103603",
+    "school_name": "UPS MULLAPUR [9741103603]",
+    "lat": 29.571953,
+    "lon": 77.426695
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741101902",
+    "school_name": "UPS KADARPUR [9741101902]",
+    "lat": 29.6488496,
+    "lon": 77.4018654
+  },
+  {
+    "district": "SHAMLI",
+    "block": "THANABHAWAN",
+    "school_id": "9741103101",
+    "school_name": "YUNISPUR [9741103101]",
+    "lat": 29.6209051,
+    "lon": 77.3430783
+  }
+]
